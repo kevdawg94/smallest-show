@@ -1,0 +1,73 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "silco-theater",
+ "name": "Silco Theater",
+ "city": "silvercity",
+ "area": "Silver City",
+ "region": "Silver City",
+ "url": "https://www.thesilcotheater.com/",
+ "films": [
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=4vdv8m906skr0n62szf54vkwh0",
+   "shows": [
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1129?siteToken=4vdv8m906skr0n62szf54vkwh0"
+    },
+    {
+     "at": "2026-12-06T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1130?siteToken=4vdv8m906skr0n62szf54vkwh0"
+    }
+   ]
+  },
+  {
+   "title": "The Holdovers",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=4vdv8m906skr0n62szf54vkwh0",
+   "shows": [
+    {
+     "at": "2026-12-07T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1133?siteToken=4vdv8m906skr0n62szf54vkwh0"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1134?siteToken=4vdv8m906skr0n62szf54vkwh0"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=4vdv8m906skr0n62szf54vkwh0",
+   "shows": [
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1136?siteToken=4vdv8m906skr0n62szf54vkwh0"
+    },
+    {
+     "at": "2026-12-11T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1138?siteToken=4vdv8m906skr0n62szf54vkwh0"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

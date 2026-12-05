@@ -1,0 +1,45 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "polk-theatre",
+ "name": "Polk Theatre",
+ "city": "lakeland",
+ "area": "Downtown Lakeland",
+ "region": "Lakeland",
+ "url": "https://www.polktheatre.org/",
+ "films": [
+  {
+   "title": "A Christmas Story",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://secure.sellingticket.com/design22/clients/index.aspx?designID=39751&OrganizationID=64",
+   "shows": [
+    {
+     "at": "2026-12-07T18:30",
+     "sold_out": false,
+     "url": "https://secure.sellingticket.com/design22/clients/index.aspx?designID=39751&OrganizationID=64"
+    }
+   ]
+  },
+  {
+   "title": "Edward Scissorhands",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://secure.sellingticket.com/design22/clients/index.aspx?designID=39767&OrganizationID=64",
+   "shows": [
+    {
+     "at": "2026-12-11T19:30",
+     "sold_out": false,
+     "url": "https://secure.sellingticket.com/design22/clients/index.aspx?designID=39767&OrganizationID=64"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T02:23",
+ "error": null,
+ "warning": null
+}

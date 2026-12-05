@@ -1,0 +1,65 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "vali-twin",
+ "name": "Vali Twin Cinema",
+ "city": "cody",
+ "area": "Powell",
+ "region": "Powell",
+ "url": "https://www.valitwincinema.com/",
+ "films": [
+  {
+   "title": "Hunger Games Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 120,
+   "url": "https://8579.formovietickets.com/T.ASP?WCI=BT&Page=schedule&SelectedDate=20261205",
+   "shows": [
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://8579.formovietickets.com/T.ASP?WCI=BT&Page=schedule&SelectedDate=20261205"
+    },
+    {
+     "at": "2026-12-06T15:00",
+     "sold_out": false,
+     "url": "https://8579.formovietickets.com/T.ASP?WCI=BT&Page=schedule&SelectedDate=20261206"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://8579.formovietickets.com/T.ASP?WCI=BT&Page=schedule&SelectedDate=20261210"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 94,
+   "url": "https://8579.formovietickets.com/T.ASP?WCI=BT&Page=schedule&SelectedDate=20261205",
+   "shows": [
+    {
+     "at": "2026-12-05T19:15",
+     "sold_out": false,
+     "url": "https://8579.formovietickets.com/T.ASP?WCI=BT&Page=schedule&SelectedDate=20261205"
+    },
+    {
+     "at": "2026-12-06T15:15",
+     "sold_out": false,
+     "url": "https://8579.formovietickets.com/T.ASP?WCI=BT&Page=schedule&SelectedDate=20261206"
+    },
+    {
+     "at": "2026-12-10T19:15",
+     "sold_out": false,
+     "url": "https://8579.formovietickets.com/T.ASP?WCI=BT&Page=schedule&SelectedDate=20261210"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

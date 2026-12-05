@@ -1,0 +1,57 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "tinker-street",
+ "name": "Tinker Street Cinema",
+ "city": "hudsonvalley",
+ "area": "Woodstock",
+ "region": "Kingston, Woodstock & New Paltz",
+ "url": "https://www.tscwoodstock.com/",
+ "films": [
+  {
+   "title": "Club Kid",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=4e7hcqnzzn7g3mh9xmjz297bwg",
+   "shows": [
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1693?siteToken=4e7hcqnzzn7g3mh9xmjz297bwg"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1694?siteToken=4e7hcqnzzn7g3mh9xmjz297bwg"
+    },
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1695?siteToken=4e7hcqnzzn7g3mh9xmjz297bwg"
+    },
+    {
+     "at": "2026-12-09T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1696?siteToken=4e7hcqnzzn7g3mh9xmjz297bwg"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1697?siteToken=4e7hcqnzzn7g3mh9xmjz297bwg"
+    },
+    {
+     "at": "2026-12-11T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1698?siteToken=4e7hcqnzzn7g3mh9xmjz297bwg"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,639 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "vip-rialto-macomb",
+ "name": "VIP Rialto Cinemas",
+ "city": "quincy",
+ "area": "Macomb",
+ "region": "Macomb",
+ "url": "https://vipcinemas.com/rialto-cinemas/",
+ "films": [
+  {
+   "title": "Hershey",
+   "rating": "PG",
+   "runtime_min": 110,
+   "url": "https://vipcinemas.com/rialto-cinemas/movie/27406",
+   "shows": [
+    {
+     "at": "2026-12-05T12:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33356"
+    },
+    {
+     "at": "2026-12-05T18:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33354"
+    },
+    {
+     "at": "2026-12-06T12:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33381"
+    },
+    {
+     "at": "2026-12-06T18:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33379"
+    },
+    {
+     "at": "2026-12-07T12:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33419"
+    },
+    {
+     "at": "2026-12-07T18:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33417"
+    },
+    {
+     "at": "2026-12-08T12:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33435"
+    },
+    {
+     "at": "2026-12-09T12:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33451"
+    },
+    {
+     "at": "2026-12-09T18:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33449"
+    }
+   ]
+  },
+  {
+   "title": "Focker-in-Law",
+   "rating": "PG-13",
+   "runtime_min": 105,
+   "url": "https://vipcinemas.com/rialto-cinemas/movie/27508",
+   "shows": [
+    {
+     "at": "2026-12-05T13:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33351"
+    },
+    {
+     "at": "2026-12-05T16:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33350"
+    },
+    {
+     "at": "2026-12-05T19:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33348"
+    },
+    {
+     "at": "2026-12-05T22:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33349"
+    },
+    {
+     "at": "2026-12-06T13:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33377"
+    },
+    {
+     "at": "2026-12-06T16:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33376"
+    },
+    {
+     "at": "2026-12-06T19:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33374"
+    },
+    {
+     "at": "2026-12-07T13:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33416"
+    },
+    {
+     "at": "2026-12-07T16:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33415"
+    },
+    {
+     "at": "2026-12-07T19:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33414"
+    },
+    {
+     "at": "2026-12-08T13:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33432"
+    },
+    {
+     "at": "2026-12-08T16:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33431"
+    },
+    {
+     "at": "2026-12-08T19:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33430"
+    },
+    {
+     "at": "2026-12-09T13:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33448"
+    },
+    {
+     "at": "2026-12-09T16:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33447"
+    },
+    {
+     "at": "2026-12-09T19:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33446"
+    },
+    {
+     "at": "2026-12-10T13:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33464"
+    },
+    {
+     "at": "2026-12-10T16:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33463"
+    },
+    {
+     "at": "2026-12-10T19:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33462"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 109,
+   "url": "https://vipcinemas.com/rialto-cinemas/movie/27505",
+   "shows": [
+    {
+     "at": "2026-12-05T13:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33346"
+    },
+    {
+     "at": "2026-12-05T16:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33345"
+    },
+    {
+     "at": "2026-12-05T18:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33343"
+    },
+    {
+     "at": "2026-12-05T21:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33344"
+    },
+    {
+     "at": "2026-12-06T10:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33373"
+    },
+    {
+     "at": "2026-12-06T13:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33372"
+    },
+    {
+     "at": "2026-12-06T16:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33371"
+    },
+    {
+     "at": "2026-12-06T18:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33369"
+    },
+    {
+     "at": "2026-12-07T13:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33412"
+    },
+    {
+     "at": "2026-12-07T16:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33411"
+    },
+    {
+     "at": "2026-12-07T18:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33410"
+    },
+    {
+     "at": "2026-12-08T13:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33429"
+    },
+    {
+     "at": "2026-12-08T16:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33428"
+    },
+    {
+     "at": "2026-12-08T18:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33427"
+    },
+    {
+     "at": "2026-12-09T13:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33445"
+    },
+    {
+     "at": "2026-12-09T16:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33444"
+    },
+    {
+     "at": "2026-12-09T18:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33443"
+    },
+    {
+     "at": "2026-12-10T13:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33461"
+    },
+    {
+     "at": "2026-12-10T16:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33460"
+    },
+    {
+     "at": "2026-12-10T18:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33459"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 158,
+   "url": "https://vipcinemas.com/rialto-cinemas/movie/27504",
+   "shows": [
+    {
+     "at": "2026-12-05T13:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33341"
+    },
+    {
+     "at": "2026-12-05T15:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33340"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33338"
+    },
+    {
+     "at": "2026-12-05T21:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33339"
+    },
+    {
+     "at": "2026-12-06T09:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33368"
+    },
+    {
+     "at": "2026-12-06T13:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33367"
+    },
+    {
+     "at": "2026-12-06T15:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33366"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33364"
+    },
+    {
+     "at": "2026-12-07T13:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33408"
+    },
+    {
+     "at": "2026-12-07T15:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33407"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33406"
+    },
+    {
+     "at": "2026-12-08T13:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33426"
+    },
+    {
+     "at": "2026-12-08T15:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33425"
+    },
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33424"
+    },
+    {
+     "at": "2026-12-09T13:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33442"
+    },
+    {
+     "at": "2026-12-09T15:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33441"
+    },
+    {
+     "at": "2026-12-09T19:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33440"
+    },
+    {
+     "at": "2026-12-10T13:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33458"
+    },
+    {
+     "at": "2026-12-10T15:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33457"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33456"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": 110,
+   "url": "https://vipcinemas.com/rialto-cinemas/movie/28061",
+   "shows": [
+    {
+     "at": "2026-12-05T14:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/32815"
+    },
+    {
+     "at": "2026-12-05T17:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/32816"
+    },
+    {
+     "at": "2026-12-05T19:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/32817"
+    },
+    {
+     "at": "2026-12-05T22:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/32818"
+    },
+    {
+     "at": "2026-12-06T11:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33359"
+    },
+    {
+     "at": "2026-12-06T14:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33360"
+    },
+    {
+     "at": "2026-12-06T17:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33361"
+    },
+    {
+     "at": "2026-12-06T19:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33362"
+    },
+    {
+     "at": "2026-12-07T14:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33403"
+    },
+    {
+     "at": "2026-12-07T17:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33404"
+    },
+    {
+     "at": "2026-12-07T19:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33405"
+    },
+    {
+     "at": "2026-12-08T14:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33421"
+    },
+    {
+     "at": "2026-12-08T17:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33422"
+    },
+    {
+     "at": "2026-12-08T19:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33423"
+    },
+    {
+     "at": "2026-12-09T14:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33437"
+    },
+    {
+     "at": "2026-12-09T17:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33438"
+    },
+    {
+     "at": "2026-12-09T19:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33439"
+    },
+    {
+     "at": "2026-12-10T14:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33453"
+    },
+    {
+     "at": "2026-12-10T17:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33454"
+    },
+    {
+     "at": "2026-12-10T19:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33455"
+    }
+   ]
+  },
+  {
+   "title": "Ebenezer",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://vipcinemas.com/rialto-cinemas/movie/27645",
+   "shows": [
+    {
+     "at": "2026-12-05T15:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33355"
+    },
+    {
+     "at": "2026-12-05T21:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33353"
+    },
+    {
+     "at": "2026-12-06T15:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33380"
+    },
+    {
+     "at": "2026-12-07T15:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33418"
+    },
+    {
+     "at": "2026-12-08T15:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33434"
+    },
+    {
+     "at": "2026-12-09T15:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33450"
+    }
+   ]
+  },
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": 97,
+   "url": "https://vipcinemas.com/rialto-cinemas/movie/10254",
+   "shows": [
+    {
+     "at": "2026-12-06T10:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33358"
+    }
+   ]
+  },
+  {
+   "title": "The Gallerist",
+   "rating": "R",
+   "runtime_min": 94,
+   "url": "https://vipcinemas.com/rialto-cinemas/movie/28342",
+   "shows": [
+    {
+     "at": "2026-12-06T11:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33382"
+    },
+    {
+     "at": "2026-12-07T12:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33420"
+    },
+    {
+     "at": "2026-12-08T12:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33436"
+    },
+    {
+     "at": "2026-12-09T12:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/33452"
+    }
+   ]
+  },
+  {
+   "title": "Zero A.D: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://vipcinemas.com/rialto-cinemas/movie/27400",
+   "shows": [
+    {
+     "at": "2026-12-10T13:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/31884"
+    },
+    {
+     "at": "2026-12-10T16:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/31885"
+    },
+    {
+     "at": "2026-12-10T19:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/31886"
+    },
+    {
+     "at": "2026-12-11T10:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/31887"
+    },
+    {
+     "at": "2026-12-11T13:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/31888"
+    },
+    {
+     "at": "2026-12-11T16:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/31889"
+    },
+    {
+     "at": "2026-12-11T19:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/31890"
+    },
+    {
+     "at": "2026-12-11T22:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/31891"
+    }
+   ]
+  },
+  {
+   "title": "How the Grinch Stole Christmas",
+   "rating": "PG",
+   "runtime_min": 104,
+   "url": "https://vipcinemas.com/rialto-cinemas/movie/10717",
+   "shows": [
+    {
+     "at": "2026-12-11T10:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/rialto-cinemas/tickets/32787"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,88 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "morris-theatre",
+ "name": "Morris Theatre",
+ "city": "msp",
+ "area": "Morris",
+ "region": "Western Minnesota",
+ "url": "https://morristheatre.net/",
+ "films": [
+  {
+   "title": "The Polar Express",
+   "rating": "G",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=ns6gdetcv1d6wrqwkt0789kgw8",
+   "shows": [
+    {
+     "at": "2026-12-05T12:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9060?siteToken=ns6gdetcv1d6wrqwkt0789kgw8"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=ns6gdetcv1d6wrqwkt0789kgw8",
+   "shows": [
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9106?siteToken=ns6gdetcv1d6wrqwkt0789kgw8"
+    },
+    {
+     "at": "2026-12-06T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9113?siteToken=ns6gdetcv1d6wrqwkt0789kgw8"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9107?siteToken=ns6gdetcv1d6wrqwkt0789kgw8"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9108?siteToken=ns6gdetcv1d6wrqwkt0789kgw8"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=ns6gdetcv1d6wrqwkt0789kgw8",
+   "shows": [
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9110?siteToken=ns6gdetcv1d6wrqwkt0789kgw8"
+    },
+    {
+     "at": "2026-12-06T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9114?siteToken=ns6gdetcv1d6wrqwkt0789kgw8"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9111?siteToken=ns6gdetcv1d6wrqwkt0789kgw8"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9112?siteToken=ns6gdetcv1d6wrqwkt0789kgw8"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,83 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "manlius-art-cinema",
+ "name": "Manlius Art Cinema",
+ "city": "syracuse",
+ "area": "Manlius",
+ "region": "Syracuse & Manlius",
+ "url": "https://www.manliuscinema.com/",
+ "films": [
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=mvwmvahhw6238mdza98rhjfkjm",
+   "shows": [
+    {
+     "at": "2026-12-05T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/990?siteToken=mvwmvahhw6238mdza98rhjfkjm"
+    },
+    {
+     "at": "2026-12-05T18:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/986?siteToken=mvwmvahhw6238mdza98rhjfkjm"
+    },
+    {
+     "at": "2026-12-06T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/989?siteToken=mvwmvahhw6238mdza98rhjfkjm"
+    },
+    {
+     "at": "2026-12-07T18:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/987?siteToken=mvwmvahhw6238mdza98rhjfkjm"
+    },
+    {
+     "at": "2026-12-09T18:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/991?siteToken=mvwmvahhw6238mdza98rhjfkjm"
+    },
+    {
+     "at": "2026-12-10T18:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/988?siteToken=mvwmvahhw6238mdza98rhjfkjm"
+    }
+   ]
+  },
+  {
+   "title": "Surrealist American Shorts & The Great Buster Keat",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=mvwmvahhw6238mdza98rhjfkjm",
+   "shows": [
+    {
+     "at": "2026-12-08T18:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/926?siteToken=mvwmvahhw6238mdza98rhjfkjm"
+    }
+   ]
+  },
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=mvwmvahhw6238mdza98rhjfkjm",
+   "shows": [
+    {
+     "at": "2026-12-11T18:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/979?siteToken=mvwmvahhw6238mdza98rhjfkjm"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

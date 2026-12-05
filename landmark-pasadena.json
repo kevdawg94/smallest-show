@@ -1,0 +1,805 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "landmark-pasadena",
+ "name": "Landmark Pasadena",
+ "city": "la",
+ "area": "Pasadena",
+ "region": "Valley & Pasadena",
+ "url": "https://www.landmarktheatres.com/theaters/g01ch-landmark-theatres-pasadena/",
+ "films": [
+  {
+   "title": "The Metropolitan Opera: Samson et Dalila (2026)",
+   "rating": "NR",
+   "runtime_min": 234,
+   "url": "https://www.landmarktheatres.com/theaters/g01ch-landmark-theatres-pasadena/",
+   "shows": [
+    {
+     "at": "2026-12-05T09:00",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/784b5a89-a590-5062-bf54-01d52aebcca6"
+    }
+   ]
+  },
+  {
+   "title": "In Waves",
+   "rating": "PG-13",
+   "runtime_min": 91,
+   "url": "https://www.landmarktheatres.com/theaters/g01ch-landmark-theatres-pasadena/",
+   "shows": [
+    {
+     "at": "2026-12-05T12:05",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/05b38638-96ef-52aa-b96c-9aaf2014e925"
+    },
+    {
+     "at": "2026-12-06T11:30",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/d484cdfd-4803-5faa-a6e7-0e0fa19f4cf3"
+    },
+    {
+     "at": "2026-12-07T12:10",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/7862f64a-4f6b-5774-933c-c87d910ec42c"
+    },
+    {
+     "at": "2026-12-08T12:10",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/f554023b-05c9-538a-b494-30ca57b62b08"
+    },
+    {
+     "at": "2026-12-09T12:10",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/380fbeef-d42b-5c8a-b7ae-1a2ba6c90845"
+    },
+    {
+     "at": "2026-12-10T12:35",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/50a7ab13-f20f-5857-9fa5-3ef0f49085bb"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": 127,
+   "url": "https://www.landmarktheatres.com/theaters/g01ch-landmark-theatres-pasadena/",
+   "shows": [
+    {
+     "at": "2026-12-05T12:20",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/ff4c1b7d-84e8-55b7-a038-ae3e061d97e7"
+    },
+    {
+     "at": "2026-12-05T16:00",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/f3e00b65-e790-58d6-98c7-2efe58b7d0c2"
+    },
+    {
+     "at": "2026-12-05T18:00",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/488369ed-ca06-5135-954d-51f78e81dcdb"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/bb3a62e3-ccca-564e-a123-041e3184cece"
+    },
+    {
+     "at": "2026-12-05T21:50",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/30b427d2-7a20-5d62-b34f-b86891d67a6b"
+    },
+    {
+     "at": "2026-12-06T12:15",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/f24cfd00-0c72-5bca-8659-fbaceff252df"
+    },
+    {
+     "at": "2026-12-06T16:00",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/1831d6a2-b991-5d00-8d9a-68e3a1f22b9c"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/9dc62931-653a-53c2-95b8-40f547abcc5b"
+    },
+    {
+     "at": "2026-12-07T12:45",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/d6a43221-408a-5716-bb32-edc92d556d3d"
+    },
+    {
+     "at": "2026-12-07T15:55",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/afa04321-b264-580c-a5c2-dba28453153a"
+    },
+    {
+     "at": "2026-12-07T19:10",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/a91acfa2-f8dd-5af2-af28-ef763e19ea9e"
+    },
+    {
+     "at": "2026-12-08T12:45",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/6e25ccfc-382b-5077-a040-140c7353d67e"
+    },
+    {
+     "at": "2026-12-08T16:05",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/3621609f-24c4-58e3-b103-d5756559ce4f"
+    },
+    {
+     "at": "2026-12-08T19:20",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/50526895-d96d-5615-bab7-4d8257180142"
+    },
+    {
+     "at": "2026-12-09T12:45",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/8a31c487-8448-5d05-a594-c504f95c9b2b"
+    },
+    {
+     "at": "2026-12-09T16:05",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/5da141ff-cf1a-5d9e-b264-5902da703da2"
+    },
+    {
+     "at": "2026-12-09T19:30",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/3c4fab03-a2e1-52cc-96fc-452956cb23c1"
+    },
+    {
+     "at": "2026-12-10T12:15",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/08a8eab3-8a7d-5511-80af-56f2fea106bf"
+    },
+    {
+     "at": "2026-12-10T15:50",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/de1373eb-ff47-50d7-b407-99807f1a6cbd"
+    },
+    {
+     "at": "2026-12-10T19:30",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/f54c0d30-7e8d-5178-b73a-073ecfef7d07"
+    }
+   ]
+  },
+  {
+   "title": "Ray Gunn",
+   "rating": "PG",
+   "runtime_min": 119,
+   "url": "https://www.landmarktheatres.com/theaters/g01ch-landmark-theatres-pasadena/",
+   "shows": [
+    {
+     "at": "2026-12-05T12:30",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/c23d308e-6a31-50d1-b64c-5bb70ffbbc6e"
+    },
+    {
+     "at": "2026-12-05T15:15",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/653fbb52-817d-5f96-aa99-6e5003a0b209"
+    },
+    {
+     "at": "2026-12-05T19:15",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/25cfd026-f061-5eed-a4d7-9cfc04509800"
+    },
+    {
+     "at": "2026-12-05T22:05",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/0ab0169e-b10f-5c18-a9d7-7e9977d2e647"
+    },
+    {
+     "at": "2026-12-06T12:20",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/405f9c4c-c29d-5af3-9740-a6d28db94f3d"
+    },
+    {
+     "at": "2026-12-06T15:15",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/1d0562e7-fe58-5158-b121-8f8f48266815"
+    },
+    {
+     "at": "2026-12-06T19:05",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/462dc724-3d66-5288-9d32-3be79640e170"
+    },
+    {
+     "at": "2026-12-07T12:25",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/39794e02-dc97-5b47-8e38-0bf873b4235b"
+    },
+    {
+     "at": "2026-12-07T15:40",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/53b204ec-7f04-5a4e-a28a-73f7396f6aa8"
+    },
+    {
+     "at": "2026-12-07T19:20",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/6b26a250-d76d-5948-a7ab-f3926e7b2313"
+    },
+    {
+     "at": "2026-12-08T12:40",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/90e4c087-58b0-5d25-844d-f5e003d35783"
+    },
+    {
+     "at": "2026-12-08T16:10",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/c356a348-7506-54cd-bb8e-8b086d9671dd"
+    },
+    {
+     "at": "2026-12-08T19:25",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/846ed878-110b-5e9b-9f65-244cc9635d97"
+    },
+    {
+     "at": "2026-12-09T12:40",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/86bc6fb7-bac2-5511-b601-1910b486b7ba"
+    },
+    {
+     "at": "2026-12-09T15:45",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/86c5eaac-fd3c-5f9a-9521-81344e7b2e3b"
+    },
+    {
+     "at": "2026-12-09T19:20",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/de30af8b-86d6-5791-95d5-ae28e70b8ff3"
+    },
+    {
+     "at": "2026-12-10T12:45",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/ffba053f-d00a-5031-b92b-3d20adb3354b"
+    },
+    {
+     "at": "2026-12-10T15:45",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/f14fbc91-db56-5459-9cc5-c8385822b4dd"
+    },
+    {
+     "at": "2026-12-10T19:20",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/4ebae79f-b18f-509a-8c80-c58b81806a5a"
+    }
+   ]
+  },
+  {
+   "title": "Wild Horse Nine",
+   "rating": "R",
+   "runtime_min": 118,
+   "url": "https://www.landmarktheatres.com/theaters/g01ch-landmark-theatres-pasadena/",
+   "shows": [
+    {
+     "at": "2026-12-05T12:40",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/f8e2fe02-4c71-548f-a704-27ce7ef56f6a"
+    },
+    {
+     "at": "2026-12-05T15:40",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/54985d6a-4c2a-587a-9afe-70567564325c"
+    },
+    {
+     "at": "2026-12-05T19:20",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/4ad814d0-7a1f-5b80-9ca3-8d2f7214a618"
+    },
+    {
+     "at": "2026-12-05T22:00",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/32aac72a-afca-5833-8550-36f2eff76c9c"
+    },
+    {
+     "at": "2026-12-06T12:05",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/68e77bd9-a86c-5638-9d64-51083d8dbd87"
+    },
+    {
+     "at": "2026-12-06T15:30",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/8bcbeed4-36df-5ed7-b485-ea2f5f60c5c7"
+    },
+    {
+     "at": "2026-12-06T18:55",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/8ae24717-2e9f-5fde-a544-cf0aaea98135"
+    },
+    {
+     "at": "2026-12-07T12:20",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/bef9d5b9-98df-5eb3-8bf2-b17e873edf9d"
+    },
+    {
+     "at": "2026-12-07T15:35",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/78f64694-6abf-5b62-8e2c-a63c3bec2c1b"
+    },
+    {
+     "at": "2026-12-07T19:05",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/00563be1-8a5e-5aa8-ab1a-50d6541a4b2b"
+    },
+    {
+     "at": "2026-12-08T12:00",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/d0d21536-baed-5d45-a77b-5e8633fdc02f"
+    },
+    {
+     "at": "2026-12-08T16:55",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/5bb67f25-7bee-5a29-9504-5083cd9724b1"
+    },
+    {
+     "at": "2026-12-08T19:35",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/32826e88-4386-5b3d-97cc-97d694ce3662"
+    },
+    {
+     "at": "2026-12-09T12:35",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/3d7dbb29-0582-5563-9b96-33605d35dfa4"
+    },
+    {
+     "at": "2026-12-09T16:10",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/676e356d-7ab3-55ac-990c-9f0ac7a7121e"
+    },
+    {
+     "at": "2026-12-09T19:25",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/99f5c6fb-d8c8-56ff-8667-d7fb5fb3427c"
+    },
+    {
+     "at": "2026-12-10T12:05",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/ccda81de-d951-5f79-8a21-824f53be3835"
+    },
+    {
+     "at": "2026-12-10T14:40",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/c0977e76-c181-598d-b70a-e0d7eb29ac44"
+    },
+    {
+     "at": "2026-12-10T17:10",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/b19bb385-5ecc-56d7-8671-001ee0174635"
+    },
+    {
+     "at": "2026-12-10T19:40",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/142fac9e-5d00-56ef-a75f-a8da4330ec5e"
+    }
+   ]
+  },
+  {
+   "title": "You Can See Everything",
+   "rating": "R",
+   "runtime_min": 174,
+   "url": "https://www.landmarktheatres.com/theaters/g01ch-landmark-theatres-pasadena/",
+   "shows": [
+    {
+     "at": "2026-12-05T12:50",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/46228e11-381a-5b07-9a22-919cf1e1d68f"
+    },
+    {
+     "at": "2026-12-05T15:30",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/4307a5e0-eabe-5b85-bd39-81dcb738eef6"
+    },
+    {
+     "at": "2026-12-05T18:35",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/34402abd-62c2-5dbf-b26c-94e5fbaf0fcc"
+    },
+    {
+     "at": "2026-12-05T21:15",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/782b97f8-d221-5c2c-b49f-dc1d162ee5c1"
+    },
+    {
+     "at": "2026-12-06T12:10",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/a1d21855-0dc9-5e39-a39a-d59a2e779470"
+    },
+    {
+     "at": "2026-12-06T15:05",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/4237c96e-43c3-5eca-83e7-48e999761920"
+    },
+    {
+     "at": "2026-12-06T18:35",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/d40a9687-113f-5b43-97cb-155527b2a35a"
+    },
+    {
+     "at": "2026-12-07T12:05",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/bd95cbd3-7521-5fd0-8367-49da068074dc"
+    },
+    {
+     "at": "2026-12-07T15:05",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/e3eedf12-b516-50ca-84df-d38968158e0a"
+    },
+    {
+     "at": "2026-12-07T18:45",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/362fd7ec-fd97-54af-b619-f43c4191b67d"
+    },
+    {
+     "at": "2026-12-08T12:15",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/6dfa6e2e-53ca-5c94-aa10-6e1f1131a08d"
+    },
+    {
+     "at": "2026-12-08T15:50",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/8ffde451-ed8d-50c2-a985-eab53fbb30af"
+    },
+    {
+     "at": "2026-12-08T18:55",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/4f8d47c5-0778-518c-a8e0-ddbd2bb6703a"
+    },
+    {
+     "at": "2026-12-09T12:05",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/79cb1c75-38c9-5d3d-a125-fda784f2f56e"
+    },
+    {
+     "at": "2026-12-09T15:55",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/decc2a6f-77ae-55d6-8621-a23aee7e5be9"
+    },
+    {
+     "at": "2026-12-09T18:45",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/117ad87d-9b14-522c-986a-3fce41c546ca"
+    },
+    {
+     "at": "2026-12-10T12:25",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/4d94a693-562b-5d37-99cb-32a5c3f003c1"
+    },
+    {
+     "at": "2026-12-10T15:55",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/35ff9cfd-75cb-5d42-bfa3-174956169cd9"
+    }
+   ]
+  },
+  {
+   "title": "Paper Tiger",
+   "rating": "R",
+   "runtime_min": 114,
+   "url": "https://www.landmarktheatres.com/theaters/g01ch-landmark-theatres-pasadena/",
+   "shows": [
+    {
+     "at": "2026-12-05T13:10",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/d9a38656-ccf3-5cfa-89bb-7b85b65a79a0"
+    },
+    {
+     "at": "2026-12-05T15:55",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/3e437502-5908-5c02-9baf-28fc3f3b6d76"
+    },
+    {
+     "at": "2026-12-05T18:45",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/3d3ef23a-cfae-5574-8fa1-21f43c320bd2"
+    },
+    {
+     "at": "2026-12-05T22:10",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/1fa08087-e928-5a73-bd87-0588f7aaeac5"
+    },
+    {
+     "at": "2026-12-06T13:30",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/10f247f7-d7fc-528c-b18a-a975c66781d8"
+    },
+    {
+     "at": "2026-12-06T15:55",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/5642d344-e338-5d01-871f-719e9ef3bcda"
+    },
+    {
+     "at": "2026-12-06T18:45",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/eff52056-f517-589d-934b-d3007027f840"
+    },
+    {
+     "at": "2026-12-07T12:35",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/fac35a76-80c5-58da-99bb-685426d72107"
+    },
+    {
+     "at": "2026-12-07T15:50",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/a1ac6aa4-6e54-53d5-997e-b0f668760283"
+    },
+    {
+     "at": "2026-12-08T13:00",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/38cb2801-1a0f-5e9c-94b7-22708641fc8b"
+    },
+    {
+     "at": "2026-12-08T16:15",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/8cb3e16a-22f7-50ee-b562-fdc126559a84"
+    },
+    {
+     "at": "2026-12-09T12:55",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/8783479e-ec83-5012-bfef-bef91f78d272"
+    },
+    {
+     "at": "2026-12-09T15:50",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/e1933559-15ac-59d7-875d-aa318ed1131c"
+    },
+    {
+     "at": "2026-12-09T19:35",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/5fe6bfff-3299-593b-a5cb-417cecffe6d7"
+    }
+   ]
+  },
+  {
+   "title": "Focker In-Law",
+   "rating": "PG-13",
+   "runtime_min": 106,
+   "url": "https://www.landmarktheatres.com/theaters/g01ch-landmark-theatres-pasadena/",
+   "shows": [
+    {
+     "at": "2026-12-05T13:40",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/64766f59-4f42-5ed2-8153-1acdd583e312"
+    },
+    {
+     "at": "2026-12-05T16:30",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/035c952f-7c20-5ea6-b95b-6f14d1ed9268"
+    },
+    {
+     "at": "2026-12-05T19:10",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/cedf45a0-6cc6-55cb-9258-9e77a4f5f930"
+    },
+    {
+     "at": "2026-12-05T21:35",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/48fe6d0e-7335-52c9-abde-9fc063f3677f"
+    },
+    {
+     "at": "2026-12-06T12:50",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/30223cda-d2be-537e-9128-c53baa52718f"
+    },
+    {
+     "at": "2026-12-06T15:50",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/3f8cf04a-ab95-5687-be44-997083e7ca7b"
+    },
+    {
+     "at": "2026-12-06T19:20",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/b4ef7a14-e5ed-5bbf-8eda-27970c4e101f"
+    },
+    {
+     "at": "2026-12-07T12:15",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/713e9445-b625-5cf4-bf44-6789b609388f"
+    },
+    {
+     "at": "2026-12-07T14:40",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/f5e79ac6-3033-5ec5-9257-2d3465c1569f"
+    },
+    {
+     "at": "2026-12-07T17:10",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/26479876-ec13-5ad9-8d91-61870d48eef2"
+    },
+    {
+     "at": "2026-12-07T19:35",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/0af601ad-f441-5b97-9142-9117ff81081e"
+    },
+    {
+     "at": "2026-12-08T12:05",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/f8c226ac-fdfd-57b9-92f6-37f6250c5417"
+    },
+    {
+     "at": "2026-12-08T14:40",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/af562cc5-1168-5c08-8b09-4d457007d47b"
+    },
+    {
+     "at": "2026-12-08T17:15",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/411b37ca-b367-504f-bfcb-a5cfee825d24"
+    },
+    {
+     "at": "2026-12-08T19:45",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/77362fc0-d9a7-5960-9120-7078fd6c09be"
+    },
+    {
+     "at": "2026-12-09T12:15",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/0aff0ad0-1d2b-5786-a837-b741743e2a38"
+    },
+    {
+     "at": "2026-12-09T14:50",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/c309a872-bc77-5b24-9729-fad1bf774ae2"
+    },
+    {
+     "at": "2026-12-09T17:10",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/f6c95456-3355-5201-ab25-49aa8b347d12"
+    },
+    {
+     "at": "2026-12-09T19:50",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/5f6a6bfe-699b-5847-82a8-3a5fc23c4152"
+    },
+    {
+     "at": "2026-12-10T12:10",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/e3c15203-2b3d-556c-8f1e-6545a9f54d24"
+    },
+    {
+     "at": "2026-12-10T14:45",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/93064f8c-9391-5132-9fe1-6ab2f4cfadce"
+    },
+    {
+     "at": "2026-12-10T17:05",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/418d30f7-e019-5797-8437-3922618dae47"
+    },
+    {
+     "at": "2026-12-10T19:35",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/f85a1e99-3f6f-5bab-b164-f69ab817c99b"
+    }
+   ]
+  },
+  {
+   "title": "La Bola Negra",
+   "rating": "R",
+   "runtime_min": 160,
+   "url": "https://www.landmarktheatres.com/theaters/g01ch-landmark-theatres-pasadena/",
+   "shows": [
+    {
+     "at": "2026-12-05T14:40",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/ce74f9fc-8b45-5069-9c5e-85a92396e979"
+    },
+    {
+     "at": "2026-12-05T21:10",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/0f9bda12-192a-5c06-8ffe-fc861b52601b"
+    },
+    {
+     "at": "2026-12-06T15:45",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/9b88d148-a691-5990-85ad-227582db249d"
+    },
+    {
+     "at": "2026-12-06T19:10",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/00101d01-e9f3-5d29-a2e2-bcb594c229f0"
+    },
+    {
+     "at": "2026-12-07T15:00",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/7f8c6d3d-d8b7-5709-86b3-f85b213aca3e"
+    },
+    {
+     "at": "2026-12-07T19:15",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/eab357a3-4bbd-5fd7-a588-3eb75fc4c575"
+    },
+    {
+     "at": "2026-12-08T14:25",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/4445b2db-e501-51a1-80b2-d092a1e15915"
+    },
+    {
+     "at": "2026-12-08T18:05",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/6470e965-872d-5101-a382-36c68a0f3c84"
+    },
+    {
+     "at": "2026-12-09T15:00",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/0b285de8-bff6-57cb-a16a-2bcb1154a49a"
+    },
+    {
+     "at": "2026-12-09T18:55",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/f874b45d-4f29-5092-8e73-b9c72b7d0f27"
+    },
+    {
+     "at": "2026-12-10T15:15",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/518f147e-fab7-50bd-9f06-e3ae79fe3559"
+    },
+    {
+     "at": "2026-12-10T18:45",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/c26babc7-2dff-5585-bad3-9e483fa20513"
+    }
+   ]
+  },
+  {
+   "title": "The Royal Ballet - The Nutcracker (2025)",
+   "rating": null,
+   "runtime_min": 130,
+   "url": "https://www.landmarktheatres.com/theaters/g01ch-landmark-theatres-pasadena/",
+   "shows": [
+    {
+     "at": "2026-12-06T12:00",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/abb5c081-cb19-5de1-b9c7-5d072f641421"
+    }
+   ]
+  },
+  {
+   "title": "The Polar Express",
+   "rating": "G",
+   "runtime_min": 99,
+   "url": "https://www.landmarktheatres.com/theaters/g01ch-landmark-theatres-pasadena/",
+   "shows": [
+    {
+     "at": "2026-12-08T14:30",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/cf376e58-8e93-5eb0-b78c-94eaea2ba9a0"
+    },
+    {
+     "at": "2026-12-08T19:30",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/f9c8440c-1637-51cd-873b-3e61db337680"
+    }
+   ]
+  },
+  {
+   "title": "Ink",
+   "rating": "R",
+   "runtime_min": 116,
+   "url": "https://www.landmarktheatres.com/theaters/g01ch-landmark-theatres-pasadena/",
+   "shows": [
+    {
+     "at": "2026-12-11T16:00",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/dd150c35-dcc6-5cda-b158-1b498389b921"
+    },
+    {
+     "at": "2026-12-11T19:00",
+     "sold_out": false,
+     "url": "https://booking.landmarktheatres.com/launch/ticketing/84505f7f-30fe-5dc9-9653-28167321c698"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,55 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "grand-lander",
+ "name": "Grand Theatre",
+ "city": "lander",
+ "area": "Lander",
+ "region": "Lander",
+ "url": "https://barrycinemas.com/grand-theater-lander",
+ "films": [
+  {
+   "title": "Arthur Christmas",
+   "rating": "PG",
+   "runtime_min": 97,
+   "url": "https://barrycinemas.com/grand-theater-lander/movie/28374",
+   "shows": [
+    {
+     "at": "2026-12-05T13:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/grand-theater-lander/tickets/29915f1c-dbed-f111-91f2-002248b556ef"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 109,
+   "url": "https://barrycinemas.com/grand-theater-lander/movie/28214",
+   "shows": [
+    {
+     "at": "2026-12-05T18:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/grand-theater-lander/tickets/2b915f1c-dbed-f111-91f2-002248b556ef"
+    },
+    {
+     "at": "2026-12-06T18:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/grand-theater-lander/tickets/28915f1c-dbed-f111-91f2-002248b556ef"
+    },
+    {
+     "at": "2026-12-08T18:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/grand-theater-lander/tickets/2a915f1c-dbed-f111-91f2-002248b556ef"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

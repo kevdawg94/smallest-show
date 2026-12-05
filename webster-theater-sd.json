@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "webster-theater-sd",
+ "name": "Webster Theater",
+ "city": "siouxfalls",
+ "area": "Webster",
+ "region": "Webster",
+ "url": "https://www.thewebstertheatresd.org/",
+ "films": [
+  {
+   "title": "Disney's Hexed",
+   "rating": "PG",
+   "runtime_min": 106,
+   "url": "https://www.thewebstertheatresd.org/",
+   "shows": [
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://www.thewebstertheatresd.org/"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://www.thewebstertheatresd.org/"
+    }
+   ]
+  },
+  {
+   "title": "ZERO A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://www.thewebstertheatresd.org/",
+   "shows": [
+    {
+     "at": "2026-12-11T19:00",
+     "sold_out": false,
+     "url": "https://www.thewebstertheatresd.org/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

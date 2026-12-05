@@ -1,0 +1,63 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "arena-theater",
+ "name": "Arena Theater",
+ "city": "mendocino",
+ "area": "Point Arena",
+ "region": "Mendocino Coast",
+ "url": "https://arenatheater.org/",
+ "films": [
+  {
+   "title": "Met Opera: Samson et Dalila",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://arenatheater.eventive.org/films/6a4bf0b27a7cce455f916723",
+   "shows": [
+    {
+     "at": "2026-12-05T09:00",
+     "sold_out": false,
+     "url": "https://arenatheater.eventive.org/schedule /6a5e8b1ca05c7e7e46d6e276"
+    }
+   ]
+  },
+  {
+   "title": "Light It Up – Fundraiser for the New Light Board",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://arenatheater.eventive.org/films/6ae6281b80d9a845be79df68",
+   "shows": [
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://arenatheater.eventive.org/schedule /6ae6291812eea29631e6f8e7"
+    }
+   ]
+  },
+  {
+   "title": "California Schemin'",
+   "rating": null,
+   "runtime_min": 107,
+   "url": "https://arenatheater.eventive.org/films/6b0746fd26abef01f61998fc",
+   "shows": [
+    {
+     "at": "2026-12-06T16:00",
+     "sold_out": false,
+     "url": "https://arenatheater.eventive.org/schedule /6b0747a4d466a50b5439061f"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://arenatheater.eventive.org/schedule /6b0747d35ca093686bb39cc6"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

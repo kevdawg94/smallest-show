@@ -1,0 +1,930 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "ncg-greenville",
+ "name": "Greenville Cinemas",
+ "city": "grandrapids",
+ "area": "Greenville",
+ "region": "Grand Rapids",
+ "url": "https://ncgmovies.com/movie-theater/greenville",
+ "films": [
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 109,
+   "url": "https://ncgmovies.com/movie/Greenville/Hexed",
+   "shows": [
+    {
+     "at": "2026-12-05T10:50",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movie/Greenville/Hexed"
+    },
+    {
+     "at": "2026-12-05T13:20",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54214"
+    },
+    {
+     "at": "2026-12-05T15:55",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54213"
+    },
+    {
+     "at": "2026-12-05T18:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54212"
+    },
+    {
+     "at": "2026-12-05T21:05",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54211"
+    },
+    {
+     "at": "2026-12-06T10:50",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54233"
+    },
+    {
+     "at": "2026-12-06T13:25",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54238"
+    },
+    {
+     "at": "2026-12-06T16:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54249"
+    },
+    {
+     "at": "2026-12-06T18:35",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54244"
+    },
+    {
+     "at": "2026-12-06T21:10",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54254"
+    },
+    {
+     "at": "2026-12-07T10:50",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54282"
+    },
+    {
+     "at": "2026-12-07T13:25",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54261"
+    },
+    {
+     "at": "2026-12-07T16:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54271"
+    },
+    {
+     "at": "2026-12-07T18:35",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54266"
+    },
+    {
+     "at": "2026-12-07T22:05",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54278"
+    },
+    {
+     "at": "2026-12-08T11:15",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54284"
+    },
+    {
+     "at": "2026-12-08T13:25",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54290"
+    },
+    {
+     "at": "2026-12-08T16:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54303"
+    },
+    {
+     "at": "2026-12-08T18:35",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54297"
+    },
+    {
+     "at": "2026-12-08T21:50",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54308"
+    },
+    {
+     "at": "2026-12-09T10:50",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54335"
+    },
+    {
+     "at": "2026-12-09T13:25",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54324"
+    },
+    {
+     "at": "2026-12-09T16:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54334"
+    },
+    {
+     "at": "2026-12-09T18:35",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54319"
+    },
+    {
+     "at": "2026-12-09T22:05",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hexed/HO00002179-5171-54327"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": 110,
+   "url": "https://ncgmovies.com/movie/Greenville/Violent-Night-2",
+   "shows": [
+    {
+     "at": "2026-12-05T11:25",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53821"
+    },
+    {
+     "at": "2026-12-05T14:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53822"
+    },
+    {
+     "at": "2026-12-05T16:35",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53819"
+    },
+    {
+     "at": "2026-12-05T19:10",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53820"
+    },
+    {
+     "at": "2026-12-05T21:45",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53818"
+    },
+    {
+     "at": "2026-12-06T11:25",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53824"
+    },
+    {
+     "at": "2026-12-06T14:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53823"
+    },
+    {
+     "at": "2026-12-06T16:35",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53826"
+    },
+    {
+     "at": "2026-12-06T19:10",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53825"
+    },
+    {
+     "at": "2026-12-06T21:45",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53827"
+    },
+    {
+     "at": "2026-12-07T11:25",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53828"
+    },
+    {
+     "at": "2026-12-07T14:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53832"
+    },
+    {
+     "at": "2026-12-07T16:35",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53831"
+    },
+    {
+     "at": "2026-12-07T19:10",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53830"
+    },
+    {
+     "at": "2026-12-07T21:45",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53829"
+    },
+    {
+     "at": "2026-12-08T11:25",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53833"
+    },
+    {
+     "at": "2026-12-08T14:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53837"
+    },
+    {
+     "at": "2026-12-08T16:35",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53836"
+    },
+    {
+     "at": "2026-12-08T19:10",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53835"
+    },
+    {
+     "at": "2026-12-08T21:45",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53834"
+    },
+    {
+     "at": "2026-12-09T11:25",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53838"
+    },
+    {
+     "at": "2026-12-09T14:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53842"
+    },
+    {
+     "at": "2026-12-09T16:35",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53841"
+    },
+    {
+     "at": "2026-12-09T19:10",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53840"
+    },
+    {
+     "at": "2026-12-09T21:45",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Violent-Night-2/HO00002181-5171-53839"
+    }
+   ]
+  },
+  {
+   "title": "Focker-in-Law",
+   "rating": "PG-13",
+   "runtime_min": 105,
+   "url": "https://ncgmovies.com/movie/Greenville/Focker-in-Law",
+   "shows": [
+    {
+     "at": "2026-12-05T11:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54219"
+    },
+    {
+     "at": "2026-12-05T14:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54223"
+    },
+    {
+     "at": "2026-12-05T16:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54222"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54221"
+    },
+    {
+     "at": "2026-12-05T21:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54220"
+    },
+    {
+     "at": "2026-12-06T11:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54242"
+    },
+    {
+     "at": "2026-12-06T14:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54237"
+    },
+    {
+     "at": "2026-12-06T16:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54247"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54243"
+    },
+    {
+     "at": "2026-12-06T21:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54251"
+    },
+    {
+     "at": "2026-12-07T11:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54264"
+    },
+    {
+     "at": "2026-12-07T14:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54259"
+    },
+    {
+     "at": "2026-12-07T16:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54269"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54280"
+    },
+    {
+     "at": "2026-12-07T21:20",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54276"
+    },
+    {
+     "at": "2026-12-08T11:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54294"
+    },
+    {
+     "at": "2026-12-08T14:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54289"
+    },
+    {
+     "at": "2026-12-08T16:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54301"
+    },
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54296"
+    },
+    {
+     "at": "2026-12-08T21:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54305"
+    },
+    {
+     "at": "2026-12-09T11:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54321"
+    },
+    {
+     "at": "2026-12-09T14:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54312"
+    },
+    {
+     "at": "2026-12-09T16:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54316"
+    },
+    {
+     "at": "2026-12-09T19:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54325"
+    },
+    {
+     "at": "2026-12-09T21:20",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Focker-in-Law/HO00002178-5171-54329"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://ncgmovies.com/movie/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping",
+   "shows": [
+    {
+     "at": "2026-12-05T11:45",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54206"
+    },
+    {
+     "at": "2026-12-05T15:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54209"
+    },
+    {
+     "at": "2026-12-05T18:15",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54208"
+    },
+    {
+     "at": "2026-12-05T21:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54207"
+    },
+    {
+     "at": "2026-12-06T11:45",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54241"
+    },
+    {
+     "at": "2026-12-06T15:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54235"
+    },
+    {
+     "at": "2026-12-06T18:15",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54245"
+    },
+    {
+     "at": "2026-12-06T21:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54252"
+    },
+    {
+     "at": "2026-12-07T11:45",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54263"
+    },
+    {
+     "at": "2026-12-07T15:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54272"
+    },
+    {
+     "at": "2026-12-07T18:15",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54267"
+    },
+    {
+     "at": "2026-12-07T21:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54275"
+    },
+    {
+     "at": "2026-12-08T11:45",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54293"
+    },
+    {
+     "at": "2026-12-08T15:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54287"
+    },
+    {
+     "at": "2026-12-08T18:15",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54299"
+    },
+    {
+     "at": "2026-12-08T21:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54306"
+    },
+    {
+     "at": "2026-12-09T11:45",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54322"
+    },
+    {
+     "at": "2026-12-09T15:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54333"
+    },
+    {
+     "at": "2026-12-09T18:15",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54318"
+    },
+    {
+     "at": "2026-12-09T21:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-5171-54330"
+    }
+   ]
+  },
+  {
+   "title": "Hershey",
+   "rating": "PG",
+   "runtime_min": 108,
+   "url": "https://ncgmovies.com/movie/Greenville/Hershey",
+   "shows": [
+    {
+     "at": "2026-12-05T12:40",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hershey/HO00002194-5171-54231"
+    },
+    {
+     "at": "2026-12-06T12:15",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hershey/HO00002194-5171-54232"
+    },
+    {
+     "at": "2026-12-07T12:15",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hershey/HO00002194-5171-54265"
+    },
+    {
+     "at": "2026-12-08T12:15",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hershey/HO00002194-5171-54283"
+    },
+    {
+     "at": "2026-12-09T12:15",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Hershey/HO00002194-5171-54320"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": 128,
+   "url": "https://ncgmovies.com/movie/Greenville/I-Play-Rocky",
+   "shows": [
+    {
+     "at": "2026-12-05T13:20",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54227"
+    },
+    {
+     "at": "2026-12-05T16:10",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54226"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54225"
+    },
+    {
+     "at": "2026-12-05T21:50",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54224"
+    },
+    {
+     "at": "2026-12-06T10:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54234"
+    },
+    {
+     "at": "2026-12-06T13:20",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54239"
+    },
+    {
+     "at": "2026-12-06T16:10",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54248"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54256"
+    },
+    {
+     "at": "2026-12-06T21:50",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54250"
+    },
+    {
+     "at": "2026-12-07T10:45",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54258"
+    },
+    {
+     "at": "2026-12-07T13:35",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54262"
+    },
+    {
+     "at": "2026-12-07T16:25",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54270"
+    },
+    {
+     "at": "2026-12-07T19:15",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54279"
+    },
+    {
+     "at": "2026-12-07T21:10",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54257"
+    },
+    {
+     "at": "2026-12-08T10:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54285"
+    },
+    {
+     "at": "2026-12-08T13:20",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54291"
+    },
+    {
+     "at": "2026-12-08T16:10",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54302"
+    },
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54295"
+    },
+    {
+     "at": "2026-12-08T21:10",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54304"
+    },
+    {
+     "at": "2026-12-09T10:45",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54313"
+    },
+    {
+     "at": "2026-12-09T13:35",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54323"
+    },
+    {
+     "at": "2026-12-09T16:25",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54315"
+    },
+    {
+     "at": "2026-12-09T19:15",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54326"
+    },
+    {
+     "at": "2026-12-09T21:10",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/I-Play-Rocky/HO00002190-5171-54314"
+    }
+   ]
+  },
+  {
+   "title": "Ebenezer: A Christmas Carol",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://ncgmovies.com/movie/Greenville/Ebenezer-A-Christmas-Carol",
+   "shows": [
+    {
+     "at": "2026-12-05T13:25",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Ebenezer-A-Christmas-Carol/HO00002192-5171-54217"
+    },
+    {
+     "at": "2026-12-05T16:05",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Ebenezer-A-Christmas-Carol/HO00002192-5171-54216"
+    },
+    {
+     "at": "2026-12-05T18:45",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Ebenezer-A-Christmas-Carol/HO00002192-5171-54215"
+    },
+    {
+     "at": "2026-12-05T21:25",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Ebenezer-A-Christmas-Carol/HO00002192-5171-54218"
+    },
+    {
+     "at": "2026-12-06T13:25",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Ebenezer-A-Christmas-Carol/HO00002192-5171-54240"
+    },
+    {
+     "at": "2026-12-06T21:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Ebenezer-A-Christmas-Carol/HO00002192-5171-54255"
+    },
+    {
+     "at": "2026-12-07T11:10",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Ebenezer-A-Christmas-Carol/HO00002192-5171-54281"
+    },
+    {
+     "at": "2026-12-07T13:50",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Ebenezer-A-Christmas-Carol/HO00002192-5171-54260"
+    },
+    {
+     "at": "2026-12-07T21:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Ebenezer-A-Christmas-Carol/HO00002192-5171-54274"
+    },
+    {
+     "at": "2026-12-08T13:50",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Ebenezer-A-Christmas-Carol/HO00002192-5171-54292"
+    },
+    {
+     "at": "2026-12-08T16:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Ebenezer-A-Christmas-Carol/HO00002192-5171-54286"
+    },
+    {
+     "at": "2026-12-08T19:10",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Ebenezer-A-Christmas-Carol/HO00002192-5171-54298"
+    },
+    {
+     "at": "2026-12-08T21:50",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Ebenezer-A-Christmas-Carol/HO00002192-5171-54309"
+    },
+    {
+     "at": "2026-12-09T11:10",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Ebenezer-A-Christmas-Carol/HO00002192-5171-54336"
+    },
+    {
+     "at": "2026-12-09T13:50",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Ebenezer-A-Christmas-Carol/HO00002192-5171-54311"
+    },
+    {
+     "at": "2026-12-09T21:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Ebenezer-A-Christmas-Carol/HO00002192-5171-54331"
+    }
+   ]
+  },
+  {
+   "title": "Spider-Man: “Brand New” Brand New Day",
+   "rating": "PG-13",
+   "runtime_min": 152,
+   "url": "https://ncgmovies.com/movie/Greenville/Spider-Man-Brand-New-Brand-New-Day",
+   "shows": [
+    {
+     "at": "2026-12-05T15:10",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Spider-Man-Brand-New-Brand-New-Day/HO00002231-5171-54230"
+    },
+    {
+     "at": "2026-12-05T18:25",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Spider-Man-Brand-New-Brand-New-Day/HO00002231-5171-54229"
+    },
+    {
+     "at": "2026-12-05T21:40",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Spider-Man-Brand-New-Brand-New-Day/HO00002231-5171-54228"
+    },
+    {
+     "at": "2026-12-06T14:45",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Spider-Man-Brand-New-Brand-New-Day/HO00002231-5171-54236"
+    },
+    {
+     "at": "2026-12-06T18:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Spider-Man-Brand-New-Brand-New-Day/HO00002231-5171-54246"
+    },
+    {
+     "at": "2026-12-06T21:15",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Spider-Man-Brand-New-Brand-New-Day/HO00002231-5171-54253"
+    },
+    {
+     "at": "2026-12-07T14:45",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Spider-Man-Brand-New-Brand-New-Day/HO00002231-5171-54273"
+    },
+    {
+     "at": "2026-12-07T18:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Spider-Man-Brand-New-Brand-New-Day/HO00002231-5171-54268"
+    },
+    {
+     "at": "2026-12-07T21:15",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Spider-Man-Brand-New-Brand-New-Day/HO00002231-5171-54277"
+    },
+    {
+     "at": "2026-12-08T14:45",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Spider-Man-Brand-New-Brand-New-Day/HO00002231-5171-54288"
+    },
+    {
+     "at": "2026-12-08T18:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Spider-Man-Brand-New-Brand-New-Day/HO00002231-5171-54300"
+    },
+    {
+     "at": "2026-12-08T21:15",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Spider-Man-Brand-New-Brand-New-Day/HO00002231-5171-54307"
+    },
+    {
+     "at": "2026-12-09T14:45",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Spider-Man-Brand-New-Brand-New-Day/HO00002231-5171-54332"
+    },
+    {
+     "at": "2026-12-09T18:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Spider-Man-Brand-New-Brand-New-Day/HO00002231-5171-54317"
+    },
+    {
+     "at": "2026-12-09T21:15",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Spider-Man-Brand-New-Brand-New-Day/HO00002231-5171-54328"
+    }
+   ]
+  },
+  {
+   "title": "Elf (Holiday Free Film Fest)",
+   "rating": "PG",
+   "runtime_min": 97,
+   "url": "https://ncgmovies.com/movie/Greenville/Elf-Holiday-Free-Film-Fest",
+   "shows": [
+    {
+     "at": "2026-12-06T10:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Elf-Holiday-Free-Film-Fest/HO00002098-5171-52874"
+    }
+   ]
+  },
+  {
+   "title": "Nat'l Lampoon's Christmas Vacation(Naughty & Nice)",
+   "rating": "PG-13",
+   "runtime_min": 97,
+   "url": "https://ncgmovies.com/movie/Greenville/Natl-Lampoons-Christmas-VacationNaughty--Nice",
+   "shows": [
+    {
+     "at": "2026-12-06T16:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Natl-Lampoons-Christmas-VacationNaughty--Nice/HO00002121-5171-52173"
+    },
+    {
+     "at": "2026-12-07T16:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Natl-Lampoons-Christmas-VacationNaughty--Nice/HO00002121-5171-52176"
+    },
+    {
+     "at": "2026-12-09T16:30",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Natl-Lampoons-Christmas-VacationNaughty--Nice/HO00002121-5171-52178"
+    }
+   ]
+  },
+  {
+   "title": "Bad Santa (Naughty & Nice)",
+   "rating": "R",
+   "runtime_min": 91,
+   "url": "https://ncgmovies.com/movie/Greenville/Bad-Santa-Naughty--Nice",
+   "shows": [
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Bad-Santa-Naughty--Nice/HO00002095-5171-52174"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Bad-Santa-Naughty--Nice/HO00002095-5171-52175"
+    },
+    {
+     "at": "2026-12-09T19:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/Bad-Santa-Naughty--Nice/HO00002095-5171-52177"
+    }
+   ]
+  },
+  {
+   "title": "The Grinch (2018) (Holiday Free Film Fest)",
+   "rating": "PG",
+   "runtime_min": 90,
+   "url": "https://ncgmovies.com/movie/Greenville/The-Grinch-2018-Holiday-Free-Film-Fest",
+   "shows": [
+    {
+     "at": "2026-12-11T10:00",
+     "sold_out": false,
+     "url": "https://ncgmovies.com/movies/Greenville/The-Grinch-2018-Holiday-Free-Film-Fest/HO00001622-5171-52876"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

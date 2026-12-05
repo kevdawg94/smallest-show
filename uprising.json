@@ -1,0 +1,47 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "uprising",
+ "name": "Uprising Theater",
+ "city": "chicago",
+ "area": "Avondale",
+ "region": "North Side",
+ "url": "https://uprisingtheaterchicago.com/",
+ "films": [
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=ey4bkpqbd1nxykkbywwqjcbet0",
+   "shows": [
+    {
+     "at": "2026-12-05T15:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/477?siteToken=ey4bkpqbd1nxykkbywwqjcbet0"
+    },
+    {
+     "at": "2026-12-05T18:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/478?siteToken=ey4bkpqbd1nxykkbywwqjcbet0"
+    },
+    {
+     "at": "2026-12-06T12:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/479?siteToken=ey4bkpqbd1nxykkbywwqjcbet0"
+    },
+    {
+     "at": "2026-12-06T14:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/480?siteToken=ey4bkpqbd1nxykkbywwqjcbet0"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

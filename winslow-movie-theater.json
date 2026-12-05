@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "winslow-movie-theater",
+ "name": "Winslow Movie Theater",
+ "city": "showlow",
+ "area": "Winslow",
+ "region": "Holbrook & Winslow",
+ "url": "https://winslowmovietheater.com/",
+ "films": [
+  {
+   "title": "Focker In Law",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://winslowmovietheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://winslowmovietheater.com/"
+    },
+    {
+     "at": "2026-12-06T15:00",
+     "sold_out": false,
+     "url": "https://winslowmovietheater.com/"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://winslowmovietheater.com/"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://winslowmovietheater.com/"
+    },
+    {
+     "at": "2026-12-11T19:00",
+     "sold_out": false,
+     "url": "https://winslowmovietheater.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T02:23",
+ "error": null,
+ "warning": null
+}

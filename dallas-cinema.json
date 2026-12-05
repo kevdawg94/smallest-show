@@ -1,0 +1,75 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "dallas-cinema",
+ "name": "Dallas Cinema",
+ "city": "salem",
+ "area": "Dallas",
+ "region": "Polk County",
+ "url": "https://www.dallascinema.com/",
+ "films": [
+  {
+   "title": "A Christmas Story",
+   "rating": "PG",
+   "runtime_min": 93,
+   "url": "https://app.formovietickets.com/index.html?chain=dallas&rtn=393318&page=picktitle&showTitle=A%20CHRISTMAS%20STORY",
+   "shows": [
+    {
+     "at": "2026-12-05T13:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=dallas&rtn=393318&page=picktitle&showTitle=A%20CHRISTMAS%20STORY"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 109,
+   "url": "https://app.formovietickets.com/index.html?chain=dallas&rtn=393318&page=picktitle&showTitle=HEXED",
+   "shows": [
+    {
+     "at": "2026-12-05T15:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=dallas&rtn=393318&page=picktitle&showTitle=HEXED"
+    },
+    {
+     "at": "2026-12-05T18:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=dallas&rtn=393318&page=picktitle&showTitle=HEXED"
+    },
+    {
+     "at": "2026-12-06T13:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=dallas&rtn=393318&page=picktitle&showTitle=HEXED"
+    },
+    {
+     "at": "2026-12-06T16:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=dallas&rtn=393318&page=picktitle&showTitle=HEXED"
+    },
+    {
+     "at": "2026-12-07T18:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=dallas&rtn=393318&page=picktitle&showTitle=HEXED"
+    },
+    {
+     "at": "2026-12-08T18:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=dallas&rtn=393318&page=picktitle&showTitle=HEXED"
+    },
+    {
+     "at": "2026-12-10T18:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=dallas&rtn=393318&page=picktitle&showTitle=HEXED"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

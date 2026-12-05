@@ -1,0 +1,73 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "odeon-mason",
+ "name": "Odeon Theater",
+ "city": "austin",
+ "area": "Mason",
+ "region": "Mason",
+ "url": "https://www.theodeontheater.com/movies",
+ "films": [
+  {
+   "title": "Drummer Boy",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theodeontheater.com/movies/2026/12/7/drummer-boy",
+   "shows": [
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/5/drummer-boy"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/6/drummer-boy"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/7/drummer-boy"
+    }
+   ]
+  },
+  {
+   "title": "White Christmas",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theodeontheater.com/movies/2026/12/8/white-christmas-eascn",
+   "shows": [
+    {
+     "at": "2026-12-08T14:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/8/white-christmas"
+    },
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/8/white-christmas-eascn"
+    }
+   ]
+  },
+  {
+   "title": "Jimmy",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theodeontheater.com/movies/2026/12/14/jimmy",
+   "shows": [
+    {
+     "at": "2026-12-11T19:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/11/jimmy"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

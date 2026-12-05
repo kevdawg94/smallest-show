@@ -1,0 +1,165 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "central-cinema",
+ "name": "Central Cinema",
+ "city": "seattle",
+ "area": "Central District",
+ "region": "Capitol Hill & Downtown",
+ "url": "https://central-cinema.com/",
+ "films": [
+  {
+   "title": "The Muppet Christmas Carol",
+   "rating": "G",
+   "runtime_min": 86,
+   "url": "https://www.central-cinema.com/movie/the-muppet-christmas-carol/",
+   "shows": [
+    {
+     "at": "2026-12-05T16:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/the-muppet-christmas-carol/4248387"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": true,
+     "url": "https://www.central-cinema.com/checkout/showing/the-muppet-christmas-carol/4248388"
+    },
+    {
+     "at": "2026-12-06T16:00",
+     "sold_out": true,
+     "url": "https://www.central-cinema.com/checkout/showing/the-muppet-christmas-carol/4248389"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/the-muppet-christmas-carol/4248390"
+    },
+    {
+     "at": "2026-12-07T16:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/the-muppet-christmas-carol/4248391"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/the-muppet-christmas-carol/4248392"
+    },
+    {
+     "at": "2026-12-08T16:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/the-muppet-christmas-carol/4248393"
+    },
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/the-muppet-christmas-carol/4248394"
+    },
+    {
+     "at": "2026-12-09T16:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/the-muppet-christmas-carol/4460456"
+    }
+   ]
+  },
+  {
+   "title": "Scrooged",
+   "rating": "PG-13",
+   "runtime_min": 101,
+   "url": "https://www.central-cinema.com/movie/scrooged/",
+   "shows": [
+    {
+     "at": "2026-12-05T21:30",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/scrooged/4291176"
+    },
+    {
+     "at": "2026-12-06T21:30",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/scrooged/4291175"
+    },
+    {
+     "at": "2026-12-07T21:30",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/scrooged/4291174"
+    },
+    {
+     "at": "2026-12-08T21:30",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/scrooged/4291173"
+    }
+   ]
+  },
+  {
+   "title": "Seattle Scare Society: Blademas II",
+   "rating": "R",
+   "runtime_min": 117,
+   "url": "https://www.central-cinema.com/movie/seattle-scare-society-blademas-ii/",
+   "shows": [
+    {
+     "at": "2026-12-09T19:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/seattle-scare-society-blademas-ii/4321851"
+    }
+   ]
+  },
+  {
+   "title": "Cartoon Happy Hour",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://www.central-cinema.com/movie/cartoon-happy-hour/",
+   "shows": [
+    {
+     "at": "2026-12-10T17:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/cartoon-happy-hour/4248395"
+    }
+   ]
+  },
+  {
+   "title": "Hundreds of Beavers: Northwoods Christmas Edition",
+   "rating": null,
+   "runtime_min": 108,
+   "url": "https://www.central-cinema.com/movie/hundreds-of-beavers-with-the-grand-illusion-northwoods-christmas-edition/",
+   "shows": [
+    {
+     "at": "2026-12-10T20:00",
+     "sold_out": true,
+     "url": "https://www.central-cinema.com/checkout/showing/hundreds-of-beavers-with-the-grand-illusion-northwoods-christmas-edition/4291170"
+    }
+   ]
+  },
+  {
+   "title": "Home Alone",
+   "rating": "PG",
+   "runtime_min": 103,
+   "url": "https://www.central-cinema.com/movie/home-alone/",
+   "shows": [
+    {
+     "at": "2026-12-11T19:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/home-alone/4248443"
+    }
+   ]
+  },
+  {
+   "title": "Tokyo Godfathers",
+   "rating": null,
+   "runtime_min": 92,
+   "url": "https://www.central-cinema.com/movie/tokyo-godfathers/",
+   "shows": [
+    {
+     "at": "2026-12-11T21:30",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/tokyo-godfathers/4324027"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

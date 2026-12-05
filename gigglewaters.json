@@ -1,0 +1,83 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "gigglewaters",
+ "name": "Gigglewaters",
+ "city": "tampa",
+ "area": "Safety Harbor",
+ "region": "Pinellas & Pasco",
+ "url": "https://tickets.gigglewaters.com/movies",
+ "films": [
+  {
+   "title": "Home Alone",
+   "rating": "PG",
+   "runtime_min": 103,
+   "url": "https://tickets.gigglewaters.com/movies/home-alone",
+   "shows": [
+    {
+     "at": "2026-12-05T13:30",
+     "sold_out": false,
+     "url": "https://tickets.gigglewaters.com/movies/home-alone/st/718"
+    },
+    {
+     "at": "2026-12-05T16:00",
+     "sold_out": true,
+     "url": "https://tickets.gigglewaters.com/movies/home-alone/st/719"
+    },
+    {
+     "at": "2026-12-05T18:30",
+     "sold_out": true,
+     "url": "https://tickets.gigglewaters.com/movies/home-alone/st/721"
+    },
+    {
+     "at": "2026-12-05T21:00",
+     "sold_out": false,
+     "url": "https://tickets.gigglewaters.com/movies/home-alone/st/720"
+    }
+   ]
+  },
+  {
+   "title": "The Muppet Christmas Carol",
+   "rating": "G",
+   "runtime_min": 86,
+   "url": "https://tickets.gigglewaters.com/movies/the-muppet-christmas-carol",
+   "shows": [
+    {
+     "at": "2026-12-06T10:00",
+     "sold_out": false,
+     "url": "https://tickets.gigglewaters.com/movies/the-muppet-christmas-carol/st/724"
+    },
+    {
+     "at": "2026-12-06T17:30",
+     "sold_out": true,
+     "url": "https://tickets.gigglewaters.com/movies/the-muppet-christmas-carol/st/726"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night",
+   "rating": "R",
+   "runtime_min": 112,
+   "url": "https://tickets.gigglewaters.com/movies/violent-night",
+   "shows": [
+    {
+     "at": "2026-12-07T12:00",
+     "sold_out": false,
+     "url": "https://tickets.gigglewaters.com/movies/violent-night/st/729"
+    },
+    {
+     "at": "2026-12-07T15:00",
+     "sold_out": false,
+     "url": "https://tickets.gigglewaters.com/movies/violent-night/st/728"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

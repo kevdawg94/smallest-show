@@ -1,0 +1,568 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "mary-max-logansport",
+ "name": "Mary Max Cinemas",
+ "city": "michiana",
+ "area": "Logansport",
+ "region": "Logansport & Cass County",
+ "url": "https://marymaxcinemas.com/",
+ "films": [
+  {
+   "title": "Focker in Law",
+   "rating": "PG-13",
+   "runtime_min": 120,
+   "url": "https://www.marymaxcinemas.com/movie/28065",
+   "shows": [
+    {
+     "at": "2026-12-05T12:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154128000007"
+    },
+    {
+     "at": "2026-12-05T14:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154150000007"
+    },
+    {
+     "at": "2026-12-05T17:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154148000007"
+    },
+    {
+     "at": "2026-12-05T19:30",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154135000007"
+    },
+    {
+     "at": "2026-12-06T12:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154152000007"
+    },
+    {
+     "at": "2026-12-06T14:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154175000007"
+    },
+    {
+     "at": "2026-12-06T17:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154173000007"
+    },
+    {
+     "at": "2026-12-06T19:30",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154160000007"
+    },
+    {
+     "at": "2026-12-07T17:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154182000007"
+    },
+    {
+     "at": "2026-12-07T19:30",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154181000007"
+    },
+    {
+     "at": "2026-12-08T10:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154212000003"
+    },
+    {
+     "at": "2026-12-08T17:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154202000007"
+    },
+    {
+     "at": "2026-12-08T19:30",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154201000007"
+    },
+    {
+     "at": "2026-12-09T17:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154218000007"
+    },
+    {
+     "at": "2026-12-09T19:30",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154217000007"
+    },
+    {
+     "at": "2026-12-10T17:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154234000007"
+    },
+    {
+     "at": "2026-12-10T19:30",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154239000007"
+    }
+   ]
+  },
+  {
+   "title": "Ebenezer",
+   "rating": "PG-13",
+   "runtime_min": 125,
+   "url": "https://www.marymaxcinemas.com/movie/27875",
+   "shows": [
+    {
+     "at": "2026-12-05T13:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154130000005"
+    },
+    {
+     "at": "2026-12-05T16:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154133000005"
+    },
+    {
+     "at": "2026-12-05T18:50",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154134000005"
+    },
+    {
+     "at": "2026-12-06T13:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154155000005"
+    },
+    {
+     "at": "2026-12-06T16:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154158000005"
+    },
+    {
+     "at": "2026-12-06T18:50",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154159000005"
+    },
+    {
+     "at": "2026-12-07T16:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154179000005"
+    },
+    {
+     "at": "2026-12-07T18:50",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154180000005"
+    },
+    {
+     "at": "2026-12-08T16:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154199000005"
+    },
+    {
+     "at": "2026-12-08T18:50",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154200000005"
+    },
+    {
+     "at": "2026-12-09T16:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154215000005"
+    },
+    {
+     "at": "2026-12-09T18:50",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154216000005"
+    }
+   ]
+  },
+  {
+   "title": "Hershey",
+   "rating": "PG",
+   "runtime_min": 125,
+   "url": "https://www.marymaxcinemas.com/movie/28067",
+   "shows": [
+    {
+     "at": "2026-12-05T14:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154146000006"
+    },
+    {
+     "at": "2026-12-05T16:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154139000006"
+    },
+    {
+     "at": "2026-12-05T19:20",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154138000006"
+    },
+    {
+     "at": "2026-12-06T11:30",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154172000006"
+    },
+    {
+     "at": "2026-12-06T14:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154171000006"
+    },
+    {
+     "at": "2026-12-06T16:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154164000006"
+    },
+    {
+     "at": "2026-12-06T19:20",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154163000006"
+    },
+    {
+     "at": "2026-12-07T16:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154186000006"
+    },
+    {
+     "at": "2026-12-07T19:20",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154185000006"
+    },
+    {
+     "at": "2026-12-08T10:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154211000004"
+    },
+    {
+     "at": "2026-12-08T16:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154205000006"
+    },
+    {
+     "at": "2026-12-08T19:20",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154204000006"
+    },
+    {
+     "at": "2026-12-09T16:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154221000006"
+    },
+    {
+     "at": "2026-12-09T19:20",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154220000006"
+    },
+    {
+     "at": "2026-12-10T16:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154233000006"
+    },
+    {
+     "at": "2026-12-10T19:20",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154238000006"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 109,
+   "url": "https://www.marymaxcinemas.com/movie/28068",
+   "shows": [
+    {
+     "at": "2026-12-05T14:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154151000002"
+    },
+    {
+     "at": "2026-12-05T16:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154143000002"
+    },
+    {
+     "at": "2026-12-05T19:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154136000002"
+    },
+    {
+     "at": "2026-12-06T11:30",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154154000002"
+    },
+    {
+     "at": "2026-12-06T14:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154176000002"
+    },
+    {
+     "at": "2026-12-06T16:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154168000002"
+    },
+    {
+     "at": "2026-12-06T19:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154161000002"
+    },
+    {
+     "at": "2026-12-07T16:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154190000002"
+    },
+    {
+     "at": "2026-12-07T19:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154184000002"
+    },
+    {
+     "at": "2026-12-08T10:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154214000007"
+    },
+    {
+     "at": "2026-12-08T16:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154209000002"
+    },
+    {
+     "at": "2026-12-08T19:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154203000002"
+    },
+    {
+     "at": "2026-12-09T16:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154225000002"
+    },
+    {
+     "at": "2026-12-09T19:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154219000002"
+    },
+    {
+     "at": "2026-12-10T16:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154232000005"
+    },
+    {
+     "at": "2026-12-10T18:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154237000005"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": 120,
+   "url": "https://www.marymaxcinemas.com/movie/28250",
+   "shows": [
+    {
+     "at": "2026-12-05T14:30",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154144000004"
+    },
+    {
+     "at": "2026-12-05T17:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154142000004"
+    },
+    {
+     "at": "2026-12-05T19:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154141000004"
+    },
+    {
+     "at": "2026-12-06T12:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154170000004"
+    },
+    {
+     "at": "2026-12-06T14:30",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154169000004"
+    },
+    {
+     "at": "2026-12-06T17:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154167000004"
+    },
+    {
+     "at": "2026-12-06T19:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154166000004"
+    },
+    {
+     "at": "2026-12-07T17:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154189000004"
+    },
+    {
+     "at": "2026-12-07T19:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154188000004"
+    },
+    {
+     "at": "2026-12-08T10:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154213000002"
+    },
+    {
+     "at": "2026-12-08T17:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154208000004"
+    },
+    {
+     "at": "2026-12-08T19:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154207000004"
+    },
+    {
+     "at": "2026-12-09T17:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154224000004"
+    },
+    {
+     "at": "2026-12-09T19:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154223000004"
+    },
+    {
+     "at": "2026-12-10T17:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154241000002"
+    },
+    {
+     "at": "2026-12-10T19:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154240000002"
+    }
+   ]
+  },
+  {
+   "title": "Hunger Games Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 168,
+   "url": "https://www.marymaxcinemas.com/movie/27877",
+   "shows": [
+    {
+     "at": "2026-12-05T15:30",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154149000003"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154140000003"
+    },
+    {
+     "at": "2026-12-06T11:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154153000003"
+    },
+    {
+     "at": "2026-12-06T15:30",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154174000003"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154165000003"
+    },
+    {
+     "at": "2026-12-07T15:30",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154193000003"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154187000003"
+    },
+    {
+     "at": "2026-12-08T15:30",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154210000003"
+    },
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154206000003"
+    },
+    {
+     "at": "2026-12-09T15:30",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154226000003"
+    },
+    {
+     "at": "2026-12-09T19:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154222000003"
+    },
+    {
+     "at": "2026-12-10T15:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154236000003"
+    }
+   ]
+  },
+  {
+   "title": "Zero Ad",
+   "rating": "NR",
+   "runtime_min": 130,
+   "url": "https://www.marymaxcinemas.com/movie/28235",
+   "shows": [
+    {
+     "at": "2026-12-10T16:30",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154066000004"
+    },
+    {
+     "at": "2026-12-10T19:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154060000004"
+    },
+    {
+     "at": "2026-12-11T11:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154073000004"
+    },
+    {
+     "at": "2026-12-11T13:45",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154072000004"
+    },
+    {
+     "at": "2026-12-11T16:30",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154071000004"
+    },
+    {
+     "at": "2026-12-11T19:15",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/154070000004"
+    }
+   ]
+  },
+  {
+   "title": "Tempest",
+   "rating": "NR",
+   "runtime_min": 95,
+   "url": "https://www.marymaxcinemas.com/movie/28074",
+   "shows": [
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/153671000003"
+    },
+    {
+     "at": "2026-12-11T19:00",
+     "sold_out": false,
+     "url": "https://www.marymaxcinemas.com/tickets/153670000003"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

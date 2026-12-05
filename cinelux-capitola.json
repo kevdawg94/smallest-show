@@ -1,0 +1,890 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "cinelux-capitola",
+ "name": "CineLux Capitola",
+ "city": "santacruz",
+ "area": "Capitola",
+ "region": "Aptos & Capitola",
+ "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/",
+ "films": [
+  {
+   "title": "Met Opera Samson Et Dalila",
+   "rating": "NR",
+   "runtime_min": 234,
+   "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/movie/25601",
+   "shows": [
+    {
+     "at": "2026-12-05T09:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/148573000047"
+    }
+   ]
+  },
+  {
+   "title": "Cat in the Hat",
+   "rating": "PG",
+   "runtime_min": 125,
+   "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/movie/27516",
+   "shows": [
+    {
+     "at": "2026-12-05T11:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152333000051"
+    },
+    {
+     "at": "2026-12-06T11:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152366000051"
+    },
+    {
+     "at": "2026-12-07T12:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152399000048"
+    },
+    {
+     "at": "2026-12-08T11:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152410000051"
+    },
+    {
+     "at": "2026-12-09T12:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152436000048"
+    },
+    {
+     "at": "2026-12-10T12:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152455000048"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 109,
+   "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/movie/27616",
+   "shows": [
+    {
+     "at": "2026-12-05T11:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152308000046"
+    },
+    {
+     "at": "2026-12-05T14:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152309000046"
+    },
+    {
+     "at": "2026-12-05T15:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152317000048"
+    },
+    {
+     "at": "2026-12-05T18:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152318000048"
+    },
+    {
+     "at": "2026-12-05T22:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152331000051"
+    },
+    {
+     "at": "2026-12-06T11:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152341000046"
+    },
+    {
+     "at": "2026-12-06T12:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152349000048"
+    },
+    {
+     "at": "2026-12-06T14:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152342000046"
+    },
+    {
+     "at": "2026-12-06T15:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152350000048"
+    },
+    {
+     "at": "2026-12-06T18:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152351000048"
+    },
+    {
+     "at": "2026-12-07T12:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152454000050"
+    },
+    {
+     "at": "2026-12-07T14:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152375000046"
+    },
+    {
+     "at": "2026-12-07T15:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152383000048"
+    },
+    {
+     "at": "2026-12-07T18:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152384000048"
+    },
+    {
+     "at": "2026-12-08T11:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152417000046"
+    },
+    {
+     "at": "2026-12-08T12:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152424000048"
+    },
+    {
+     "at": "2026-12-08T14:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152418000046"
+    },
+    {
+     "at": "2026-12-08T15:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152425000048"
+    },
+    {
+     "at": "2026-12-08T18:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152426000048"
+    },
+    {
+     "at": "2026-12-09T12:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152453000050"
+    },
+    {
+     "at": "2026-12-09T14:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152444000046"
+    },
+    {
+     "at": "2026-12-09T15:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152451000048"
+    },
+    {
+     "at": "2026-12-09T18:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152452000048"
+    },
+    {
+     "at": "2026-12-10T12:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152456000050"
+    },
+    {
+     "at": "2026-12-10T15:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152476000048"
+    },
+    {
+     "at": "2026-12-10T18:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152477000048"
+    }
+   ]
+  },
+  {
+   "title": "Spider-Man: Brand New Brand New Day",
+   "rating": "PG-13",
+   "runtime_min": 170,
+   "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/movie/28367",
+   "shows": [
+    {
+     "at": "2026-12-05T11:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152304000050"
+    },
+    {
+     "at": "2026-12-05T15:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152305000050"
+    },
+    {
+     "at": "2026-12-05T18:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152306000050"
+    },
+    {
+     "at": "2026-12-05T22:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152307000050"
+    },
+    {
+     "at": "2026-12-06T11:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152337000050"
+    },
+    {
+     "at": "2026-12-06T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152339000050"
+    },
+    {
+     "at": "2026-12-07T15:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152371000050"
+    },
+    {
+     "at": "2026-12-07T18:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152372000050"
+    },
+    {
+     "at": "2026-12-08T11:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152414000050"
+    },
+    {
+     "at": "2026-12-08T15:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152415000050"
+    },
+    {
+     "at": "2026-12-08T18:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152416000050"
+    },
+    {
+     "at": "2026-12-09T15:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152441000050"
+    },
+    {
+     "at": "2026-12-09T18:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152442000050"
+    },
+    {
+     "at": "2026-12-10T15:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152469000050"
+    },
+    {
+     "at": "2026-12-10T18:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152470000050"
+    }
+   ]
+  },
+  {
+   "title": "Hunger Games Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 168,
+   "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/movie/27825",
+   "shows": [
+    {
+     "at": "2026-12-05T11:55",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152301000059"
+    },
+    {
+     "at": "2026-12-05T15:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152303000059"
+    },
+    {
+     "at": "2026-12-05T17:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152310000046"
+    },
+    {
+     "at": "2026-12-05T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152302000059"
+    },
+    {
+     "at": "2026-12-05T21:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152311000046"
+    },
+    {
+     "at": "2026-12-06T11:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152334000059"
+    },
+    {
+     "at": "2026-12-06T15:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152336000050"
+    },
+    {
+     "at": "2026-12-06T17:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152343000046"
+    },
+    {
+     "at": "2026-12-06T18:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152335000059"
+    },
+    {
+     "at": "2026-12-07T12:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152367000059"
+    },
+    {
+     "at": "2026-12-07T15:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152369000059"
+    },
+    {
+     "at": "2026-12-07T17:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152376000046"
+    },
+    {
+     "at": "2026-12-07T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152368000059"
+    },
+    {
+     "at": "2026-12-08T11:55",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152411000059"
+    },
+    {
+     "at": "2026-12-08T15:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152413000059"
+    },
+    {
+     "at": "2026-12-08T17:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152419000046"
+    },
+    {
+     "at": "2026-12-08T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152412000059"
+    },
+    {
+     "at": "2026-12-09T12:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152437000059"
+    },
+    {
+     "at": "2026-12-09T15:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152439000059"
+    },
+    {
+     "at": "2026-12-09T17:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152445000046"
+    },
+    {
+     "at": "2026-12-09T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152438000059"
+    },
+    {
+     "at": "2026-12-10T12:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152466000059"
+    },
+    {
+     "at": "2026-12-10T15:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152468000059"
+    },
+    {
+     "at": "2026-12-10T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152467000059"
+    }
+   ]
+  },
+  {
+   "title": "Focker in Law",
+   "rating": "PG-13",
+   "runtime_min": 120,
+   "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/movie/28069",
+   "shows": [
+    {
+     "at": "2026-12-05T12:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152315000048"
+    },
+    {
+     "at": "2026-12-05T13:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152314000047"
+    },
+    {
+     "at": "2026-12-05T16:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152313000047"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152312000047"
+    },
+    {
+     "at": "2026-12-05T22:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152330000052"
+    },
+    {
+     "at": "2026-12-06T11:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152348000047"
+    },
+    {
+     "at": "2026-12-06T13:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152347000047"
+    },
+    {
+     "at": "2026-12-06T16:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152346000047"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152345000047"
+    },
+    {
+     "at": "2026-12-07T13:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152380000047"
+    },
+    {
+     "at": "2026-12-07T16:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152379000047"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152378000047"
+    },
+    {
+     "at": "2026-12-08T11:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152423000047"
+    },
+    {
+     "at": "2026-12-08T13:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152422000047"
+    },
+    {
+     "at": "2026-12-08T16:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152421000047"
+    },
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152420000047"
+    },
+    {
+     "at": "2026-12-09T13:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152448000047"
+    },
+    {
+     "at": "2026-12-09T16:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152447000047"
+    },
+    {
+     "at": "2026-12-09T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152446000047"
+    },
+    {
+     "at": "2026-12-10T13:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152475000047"
+    },
+    {
+     "at": "2026-12-10T16:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152474000047"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152473000047"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": 145,
+   "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/movie/28372",
+   "shows": [
+    {
+     "at": "2026-12-05T12:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152327000052"
+    },
+    {
+     "at": "2026-12-05T15:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152328000052"
+    },
+    {
+     "at": "2026-12-05T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152329000052"
+    },
+    {
+     "at": "2026-12-05T21:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152319000048"
+    },
+    {
+     "at": "2026-12-06T12:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152360000052"
+    },
+    {
+     "at": "2026-12-06T15:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152361000052"
+    },
+    {
+     "at": "2026-12-06T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152362000052"
+    },
+    {
+     "at": "2026-12-07T12:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152393000052"
+    },
+    {
+     "at": "2026-12-07T15:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152394000052"
+    },
+    {
+     "at": "2026-12-07T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152395000052"
+    },
+    {
+     "at": "2026-12-08T12:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152406000052"
+    },
+    {
+     "at": "2026-12-08T15:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152407000052"
+    },
+    {
+     "at": "2026-12-08T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152408000052"
+    },
+    {
+     "at": "2026-12-09T12:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152432000052"
+    },
+    {
+     "at": "2026-12-09T15:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152433000052"
+    },
+    {
+     "at": "2026-12-09T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152434000052"
+    },
+    {
+     "at": "2026-12-10T12:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152457000052"
+    },
+    {
+     "at": "2026-12-10T15:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152458000052"
+    },
+    {
+     "at": "2026-12-10T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152464000052"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": 138,
+   "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/movie/28070",
+   "shows": [
+    {
+     "at": "2026-12-05T13:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152332000049"
+    },
+    {
+     "at": "2026-12-05T16:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152325000049"
+    },
+    {
+     "at": "2026-12-05T19:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152322000051"
+    },
+    {
+     "at": "2026-12-05T21:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152323000047"
+    },
+    {
+     "at": "2026-12-06T13:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152365000049"
+    },
+    {
+     "at": "2026-12-06T16:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152358000049"
+    },
+    {
+     "at": "2026-12-06T19:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152355000051"
+    },
+    {
+     "at": "2026-12-07T13:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152398000049"
+    },
+    {
+     "at": "2026-12-07T16:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152391000049"
+    },
+    {
+     "at": "2026-12-07T19:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152388000051"
+    },
+    {
+     "at": "2026-12-08T13:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152409000049"
+    },
+    {
+     "at": "2026-12-08T16:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152404000049"
+    },
+    {
+     "at": "2026-12-08T19:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152402000051"
+    },
+    {
+     "at": "2026-12-09T13:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152435000049"
+    },
+    {
+     "at": "2026-12-09T16:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152430000049"
+    },
+    {
+     "at": "2026-12-09T19:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152428000051"
+    },
+    {
+     "at": "2026-12-10T13:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152465000049"
+    },
+    {
+     "at": "2026-12-10T16:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152462000049"
+    },
+    {
+     "at": "2026-12-10T19:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152460000051"
+    }
+   ]
+  },
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": 112,
+   "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/movie/27701",
+   "shows": [
+    {
+     "at": "2026-12-05T14:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152324000051"
+    },
+    {
+     "at": "2026-12-06T14:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152357000051"
+    },
+    {
+     "at": "2026-12-07T14:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152390000051"
+    },
+    {
+     "at": "2026-12-08T14:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152403000051"
+    },
+    {
+     "at": "2026-12-09T14:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152429000051"
+    },
+    {
+     "at": "2026-12-10T14:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152461000051"
+    }
+   ]
+  },
+  {
+   "title": "Wild Horse Nine",
+   "rating": "R",
+   "runtime_min": 128,
+   "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/movie/27799",
+   "shows": [
+    {
+     "at": "2026-12-05T16:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152326000051"
+    },
+    {
+     "at": "2026-12-05T21:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152321000049"
+    },
+    {
+     "at": "2026-12-06T16:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152359000051"
+    },
+    {
+     "at": "2026-12-07T16:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152392000051"
+    },
+    {
+     "at": "2026-12-08T16:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152405000051"
+    },
+    {
+     "at": "2026-12-09T16:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152431000051"
+    },
+    {
+     "at": "2026-12-10T16:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152463000051"
+    }
+   ]
+  },
+  {
+   "title": "Paper Tiger",
+   "rating": "R",
+   "runtime_min": 130,
+   "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/movie/28288",
+   "shows": [
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152320000049"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152353000049"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152386000049"
+    },
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152401000049"
+    },
+    {
+     "at": "2026-12-09T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152427000049"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152459000049"
+    }
+   ]
+  },
+  {
+   "title": "Zero Ad",
+   "rating": "NR",
+   "runtime_min": 130,
+   "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/movie/28368",
+   "shows": [
+    {
+     "at": "2026-12-06T15:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152400000059"
+    },
+    {
+     "at": "2026-12-10T13:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152478000046"
+    },
+    {
+     "at": "2026-12-10T16:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152479000046"
+    },
+    {
+     "at": "2026-12-10T19:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-capitola-cafe-lounge/tickets/152480000046"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

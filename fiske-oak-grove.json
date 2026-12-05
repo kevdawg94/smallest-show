@@ -1,0 +1,45 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "fiske-oak-grove",
+ "name": "Fiske Theatre",
+ "city": "jacksonms",
+ "area": "Oak Grove",
+ "region": "Oak Grove",
+ "url": "https://www.fisketheatre.com/",
+ "films": [
+  {
+   "title": "Arthur Christmas",
+   "rating": "PG",
+   "runtime_min": 98,
+   "url": "https://www.fisketheatre.com/",
+   "shows": [
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://www.fisketheatre.com/"
+    }
+   ]
+  },
+  {
+   "title": "Focker In-Law",
+   "rating": "PG-13",
+   "runtime_min": 106,
+   "url": "https://www.fisketheatre.com/",
+   "shows": [
+    {
+     "at": "2026-12-11T19:00",
+     "sold_out": false,
+     "url": "https://www.fisketheatre.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

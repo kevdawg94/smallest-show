@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "backdoor-theatre",
+ "name": "Backdoor Theatre",
+ "city": "denver",
+ "area": "Nederland",
+ "region": "Boulder & Front Range",
+ "url": "https://thebackdoortheatre.org/",
+ "films": [
+  {
+   "title": "Wild Horse Nine",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://thebackdoortheatre.org/event/wild-horse-nine-2/",
+   "shows": [
+    {
+     "at": "2026-12-05T14:00",
+     "sold_out": false,
+     "url": "https://thebackdoortheatre.org/event/wild-horse-nine-2/"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://thebackdoortheatre.org/event/wild-horse-nine-3/"
+    }
+   ]
+  },
+  {
+   "title": "Ebenezer",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://thebackdoortheatre.org/event/ebenezer/",
+   "shows": [
+    {
+     "at": "2026-12-11T19:00",
+     "sold_out": false,
+     "url": "https://thebackdoortheatre.org/event/ebenezer/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T02:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,45 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "trilingua",
+ "name": "TriLingua",
+ "city": "msp",
+ "area": "East Side",
+ "region": "St. Paul",
+ "url": "https://trilinguacinema.org/",
+ "films": [
+  {
+   "title": "The 7th Voyage of Sinbad",
+   "rating": null,
+   "runtime_min": 88,
+   "url": "https://trilinguacinema.org/",
+   "shows": [
+    {
+     "at": "2026-12-05T16:00",
+     "sold_out": false,
+     "url": "https://trilinguacinema.org/purchase/7317/"
+    }
+   ]
+  },
+  {
+   "title": "Atanarjuat: The Fast Runner",
+   "rating": null,
+   "runtime_min": 172,
+   "url": "https://trilinguacinema.org/",
+   "shows": [
+    {
+     "at": "2026-12-11T19:50",
+     "sold_out": false,
+     "url": "https://trilinguacinema.org/purchase/10477/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

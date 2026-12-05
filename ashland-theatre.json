@@ -1,0 +1,58 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "ashland-theatre",
+ "name": "Ashland Theatre",
+ "city": "richmond",
+ "area": "Ashland",
+ "region": "Ashland",
+ "url": "https://www.ashlandtheatre.org/",
+ "films": [
+  {
+   "title": "The Polar Express",
+   "rating": "G",
+   "runtime_min": 100,
+   "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=667571~5314ae15-9abf-478b-934a-9eb1a9f033ad&",
+   "shows": [
+    {
+     "at": "2026-12-05T18:30",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=667572~5314ae15-9abf-478b-934a-9eb1a9f033ad&"
+    }
+   ]
+  },
+  {
+   "title": "Bridget Jones's Diary",
+   "rating": "R",
+   "runtime_min": 97,
+   "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=671052~5314ae15-9abf-478b-934a-9eb1a9f033ad&",
+   "shows": [
+    {
+     "at": "2026-12-06T18:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=671053~5314ae15-9abf-478b-934a-9eb1a9f033ad&"
+    }
+   ]
+  },
+  {
+   "title": "Dial M for Murder",
+   "rating": "PG",
+   "runtime_min": 105,
+   "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=648368~5314ae15-9abf-478b-934a-9eb1a9f033ad&",
+   "shows": [
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=648443~5314ae15-9abf-478b-934a-9eb1a9f033ad&"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

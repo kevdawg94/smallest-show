@@ -1,0 +1,93 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "state-modesto",
+ "name": "State Theatre",
+ "city": "modesto",
+ "area": "Downtown Modesto",
+ "region": "Modesto",
+ "url": "https://thestate.org/",
+ "films": [
+  {
+   "title": "Snow White and the Seven Dwarfs",
+   "rating": "G",
+   "runtime_min": 83,
+   "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=539539~4e8b4fa5-aaf4-4669-af20-791dec4fd008&",
+   "shows": [
+    {
+     "at": "2026-12-05T10:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=539540~4e8b4fa5-aaf4-4669-af20-791dec4fd008&",
+     "venue": "The State Theatre"
+    }
+   ]
+  },
+  {
+   "title": "You Can See Everything",
+   "rating": "R",
+   "runtime_min": 174,
+   "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=664774~4e8b4fa5-aaf4-4669-af20-791dec4fd008&",
+   "shows": [
+    {
+     "at": "2026-12-05T12:30",
+     "sold_out": true,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=664880~4e8b4fa5-aaf4-4669-af20-791dec4fd008&",
+     "venue": "The Jewel"
+    },
+    {
+     "at": "2026-12-05T15:30",
+     "sold_out": true,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=664881~4e8b4fa5-aaf4-4669-af20-791dec4fd008&",
+     "venue": "The Jewel"
+    },
+    {
+     "at": "2026-12-05T18:30",
+     "sold_out": true,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=664882~4e8b4fa5-aaf4-4669-af20-791dec4fd008&",
+     "venue": "The Jewel"
+    },
+    {
+     "at": "2026-12-06T10:30",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=664883~4e8b4fa5-aaf4-4669-af20-791dec4fd008&",
+     "venue": "The Jewel"
+    }
+   ]
+  },
+  {
+   "title": "Die Hard",
+   "rating": "R",
+   "runtime_min": 131,
+   "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=166804~4e8b4fa5-aaf4-4669-af20-791dec4fd008&",
+   "shows": [
+    {
+     "at": "2026-12-06T14:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=672073~4e8b4fa5-aaf4-4669-af20-791dec4fd008&",
+     "venue": "The State Theatre"
+    }
+   ]
+  },
+  {
+   "title": "Krampus Special Screening with Raven's Perch",
+   "rating": "PG-13",
+   "runtime_min": 98,
+   "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=669354~4e8b4fa5-aaf4-4669-af20-791dec4fd008&",
+   "shows": [
+    {
+     "at": "2026-12-06T18:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=669381~4e8b4fa5-aaf4-4669-af20-791dec4fd008&",
+     "venue": "The State Theatre"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

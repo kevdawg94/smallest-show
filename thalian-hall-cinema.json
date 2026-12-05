@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "thalian-hall-cinema",
+ "name": "Thalian Hall Cinema",
+ "city": "wilmington",
+ "area": "Downtown Wilmington",
+ "region": "Downtown Wilmington",
+ "url": "https://www.thalianhall.org/cinema",
+ "films": [
+  {
+   "title": "Muppet Christmas Carol, The (1992)",
+   "rating": null,
+   "runtime_min": 85,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-05T10:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/thalianhall/website/ChooseSeats.aspx?EventInstanceId=428801AHSCDBJNPGMCBBJGDKHGSTHJRHN"
+    },
+    {
+     "at": "2026-12-05T12:15",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/thalianhall/website/ChooseSeats.aspx?EventInstanceId=428802ABNCCKHDRCTTKBPRJRGLKHMBMDJ"
+    },
+    {
+     "at": "2026-12-05T14:30",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/thalianhall/website/ChooseSeats.aspx?EventInstanceId=428803ABGVHSQVRMLLSBSGHPDDNVPDCHP"
+    },
+    {
+     "at": "2026-12-05T16:45",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/thalianhall/website/ChooseSeats.aspx?EventInstanceId=428804AVMGTCCKPGSNBHCHQSRMJLBJRPR"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/thalianhall/website/ChooseSeats.aspx?EventInstanceId=428805ALLHMSMDHTGKDLSPDMHLTPJVHDK"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

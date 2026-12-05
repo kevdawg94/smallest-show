@@ -1,0 +1,88 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "central-cinema-knoxville",
+ "name": "Central Cinema",
+ "city": "knoxville",
+ "area": "Happy Holler, Knoxville",
+ "region": "North Knoxville & Downtown",
+ "url": "https://centralcinema865.com/",
+ "films": [
+  {
+   "title": "Hundreds of Beavers",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=brd5cq6qy5qwkt64vvy66s0ca8",
+   "shows": [
+    {
+     "at": "2026-12-05T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6095?siteToken=brd5cq6qy5qwkt64vvy66s0ca8"
+    },
+    {
+     "at": "2026-12-05T21:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6096?siteToken=brd5cq6qy5qwkt64vvy66s0ca8"
+    },
+    {
+     "at": "2026-12-06T16:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6097?siteToken=brd5cq6qy5qwkt64vvy66s0ca8"
+    },
+    {
+     "at": "2026-12-09T20:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6099?siteToken=brd5cq6qy5qwkt64vvy66s0ca8"
+    },
+    {
+     "at": "2026-12-10T19:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6098?siteToken=brd5cq6qy5qwkt64vvy66s0ca8"
+    }
+   ]
+  },
+  {
+   "title": "Premiere: TV Land",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=brd5cq6qy5qwkt64vvy66s0ca8",
+   "shows": [
+    {
+     "at": "2026-12-05T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6092?siteToken=brd5cq6qy5qwkt64vvy66s0ca8"
+    }
+   ]
+  },
+  {
+   "title": "You Can See Everything",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=brd5cq6qy5qwkt64vvy66s0ca8",
+   "shows": [
+    {
+     "at": "2026-12-06T19:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6130?siteToken=brd5cq6qy5qwkt64vvy66s0ca8"
+    },
+    {
+     "at": "2026-12-08T20:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6103?siteToken=brd5cq6qy5qwkt64vvy66s0ca8"
+    },
+    {
+     "at": "2026-12-11T20:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6131?siteToken=brd5cq6qy5qwkt64vvy66s0ca8"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

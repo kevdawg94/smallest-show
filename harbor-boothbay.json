@@ -1,0 +1,32 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "harbor-boothbay",
+ "name": "Harbor Theater",
+ "city": "midcoast",
+ "area": "Boothbay Harbor",
+ "region": "Boothbay & Damariscotta",
+ "url": "https://boothbaycinema.org/",
+ "films": [
+  {
+   "title": "wild horse nine",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://boothbaycinema.org/wildhorsenine/",
+   "shows": [
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://boothbaycinema.org/wildhorsenine/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-11-29T14:24",
+ "error": true,
+ "warning": null
+}

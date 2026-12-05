@@ -1,0 +1,63 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "hippodrome-cinema",
+ "name": "Hippodrome Cinema",
+ "city": "gainesville",
+ "area": "Downtown Gainesville",
+ "region": "Gainesville",
+ "url": "https://thehipp.org/cinema",
+ "films": [
+  {
+   "title": "Bitter Christmas",
+   "rating": null,
+   "runtime_min": 122,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-10T18:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/hippodromestatetheatre/website/ChooseSeats.aspx?EventInstanceId=100001AMKHKQSKSCRQTDTNDGDHBLHMNPK"
+    }
+   ]
+  },
+  {
+   "title": "The Last Picture Shows",
+   "rating": null,
+   "runtime_min": 78,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-10T20:30",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/hippodromestatetheatre/website/ChooseSeats.aspx?EventInstanceId=99803AVPPDDCNQVMCNDDLNQNDBPNSNHPP"
+    },
+    {
+     "at": "2026-12-11T18:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/hippodromestatetheatre/website/ChooseSeats.aspx?EventInstanceId=99804APLDBRQHMBTKNQGPPTLDQLKNLQCQ"
+    }
+   ]
+  },
+  {
+   "title": "Die Hard",
+   "rating": null,
+   "runtime_min": 132,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-11T20:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/hippodromestatetheatre/website/ChooseSeats.aspx?EventInstanceId=100601AKMQPBDJCPBTJJVBBTMMNBQNLTB"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

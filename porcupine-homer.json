@@ -1,0 +1,88 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "porcupine-homer",
+ "name": "The Porcupine Theater",
+ "city": "kenai",
+ "area": "Homer",
+ "region": "Homer",
+ "url": "https://porcupinetheater.com/",
+ "films": [
+  {
+   "title": "The Cat in the Hat",
+   "rating": null,
+   "runtime_min": 108,
+   "url": "https://porcupinetheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-05T15:00",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/313337/"
+    },
+    {
+     "at": "2026-12-06T15:30",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/313343/"
+    },
+    {
+     "at": "2026-12-07T17:30",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/313347/"
+    }
+   ]
+  },
+  {
+   "title": "Godzilla Minus Zero",
+   "rating": null,
+   "runtime_min": 135,
+   "url": "https://porcupinetheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-05T18:00",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/313339/"
+    },
+    {
+     "at": "2026-12-05T21:30",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/313341/"
+    },
+    {
+     "at": "2026-12-06T18:30",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/313345/"
+    },
+    {
+     "at": "2026-12-07T20:30",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/313349/"
+    }
+   ]
+  },
+  {
+   "title": "The Polar Express",
+   "rating": null,
+   "runtime_min": 100,
+   "url": "https://porcupinetheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-10T16:30",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/312207/"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/312209/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

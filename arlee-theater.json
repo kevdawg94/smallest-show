@@ -1,0 +1,55 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "arlee-theater",
+ "name": "Arlee Theater",
+ "city": "peoria",
+ "area": "Mason City",
+ "region": "Lincoln & Mason City",
+ "url": "https://arleetheater.com/",
+ "films": [
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://arleetheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://arleetheater.com/"
+    },
+    {
+     "at": "2026-12-06T14:00",
+     "sold_out": false,
+     "url": "https://arleetheater.com/"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://arleetheater.com/"
+    }
+   ]
+  },
+  {
+   "title": "Zero A.D. The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://arleetheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-11T19:00",
+     "sold_out": false,
+     "url": "https://arleetheater.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T02:23",
+ "error": null,
+ "warning": null
+}

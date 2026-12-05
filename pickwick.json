@@ -1,0 +1,610 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "pickwick",
+ "name": "Pickwick",
+ "city": "chicago",
+ "area": "Park Ridge",
+ "region": "Suburbs",
+ "url": "https://www.pickwicktheatre.com/",
+ "films": [
+  {
+   "title": "Hershey",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=nkjzf31nyb5bbbtbg06g01pq2g",
+   "shows": [
+    {
+     "at": "2026-12-05T10:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-05T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53304?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-05T15:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53309?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-06T10:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53339?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-06T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53327?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-07T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53344?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-07T15:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53348?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-08T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53361?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-08T15:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53364?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=nkjzf31nyb5bbbtbg06g01pq2g",
+   "shows": [
+    {
+     "at": "2026-12-05T10:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-05T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53307?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-05T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53311?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-05T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53315?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-05T20:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53319?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-06T10:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53340?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-06T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53320?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-06T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53325?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-06T20:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53336?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-07T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53346?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-07T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53351?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-07T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53355?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-07T20:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53357?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-08T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53363?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-08T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53366?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-08T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53370?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-08T20:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53372?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-09T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53378?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-09T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53381?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-09T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53385?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-09T20:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53387?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-10T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53393?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-10T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53396?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-10T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53400?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-10T20:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53402?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    }
+   ]
+  },
+  {
+   "title": "Focker-in-Law",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=nkjzf31nyb5bbbtbg06g01pq2g",
+   "shows": [
+    {
+     "at": "2026-12-05T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53306?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-05T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53310?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-05T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53314?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-05T20:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53317?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-06T10:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53342?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-06T13:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53323?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-06T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53331?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-06T20:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53334?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-07T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53350?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-07T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53354?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-07T20:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53358?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-08T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53365?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-08T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53369?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-08T20:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53373?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-09T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53380?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-09T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53384?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-09T20:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53388?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-10T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53395?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-10T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53399?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-10T20:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53403?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=nkjzf31nyb5bbbtbg06g01pq2g",
+   "shows": [
+    {
+     "at": "2026-12-05T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53303?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-05T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53313?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-05T20:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53318?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-06T10:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53341?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-06T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53330?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-06T20:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53335?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-07T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53343?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-07T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53353?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-07T20:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53359?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-08T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53360?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-08T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53368?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-08T20:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53374?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-09T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53375?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-09T15:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53379?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-09T20:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53389?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-10T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53390?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-10T15:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53394?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-10T20:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53404?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=nkjzf31nyb5bbbtbg06g01pq2g",
+   "shows": [
+    {
+     "at": "2026-12-05T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53305?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-05T16:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53312?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-05T19:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53316?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-06T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53322?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-06T16:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53329?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-06T19:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53333?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-07T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53345?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-07T16:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53352?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-07T19:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53356?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-08T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53362?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-08T16:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53367?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-08T19:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53371?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-09T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53377?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-09T16:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53382?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-09T19:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53386?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-10T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53392?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-10T16:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53397?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-10T19:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53401?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-11T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53418?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-11T16:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53419?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-11T19:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53420?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    }
+   ]
+  },
+  {
+   "title": "Last Call",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=nkjzf31nyb5bbbtbg06g01pq2g",
+   "shows": [
+    {
+     "at": "2026-12-09T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53376?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-09T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53383?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-10T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53391?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-10T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53398?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-11T13:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53405?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-11T15:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53406?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-11T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53407?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-11T20:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/53414?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    }
+   ]
+  },
+  {
+   "title": "ZERO A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=nkjzf31nyb5bbbtbg06g01pq2g",
+   "shows": [
+    {
+     "at": "2026-12-10T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/52455?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-10T21:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/52456?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-11T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/52423?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-11T15:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/52424?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-11T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/52425?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    },
+    {
+     "at": "2026-12-11T21:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/52426?siteToken=nkjzf31nyb5bbbtbg06g01pq2g"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

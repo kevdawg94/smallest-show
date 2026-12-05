@@ -1,0 +1,37 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "crest-superior",
+ "name": "Crest Theatre",
+ "city": "lincoln",
+ "area": "Superior",
+ "region": "Superior",
+ "url": "https://www.cresttheatre.org/showtimes/",
+ "films": [
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://www.cresttheatre.org/showtimes/",
+   "shows": [
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://www.cresttheatre.org/showtimes/"
+    },
+    {
+     "at": "2026-12-06T14:00",
+     "sold_out": false,
+     "url": "https://www.cresttheatre.org/showtimes/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T02:23",
+ "error": null,
+ "warning": null
+}

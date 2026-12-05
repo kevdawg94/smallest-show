@@ -1,0 +1,77 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "amherst",
+ "name": "Amherst Cinema",
+ "city": "cleveland",
+ "area": "Amherst",
+ "region": "West Side",
+ "url": "https://www.amherstcinema.com/",
+ "films": [
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=7yt44pcak8dj26cq9h6xcakg3w",
+   "shows": [
+    {
+     "at": "2026-12-05T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6189?siteToken=7yt44pcak8dj26cq9h6xcakg3w"
+    },
+    {
+     "at": "2026-12-05T16:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6190?siteToken=7yt44pcak8dj26cq9h6xcakg3w"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6193?siteToken=7yt44pcak8dj26cq9h6xcakg3w"
+    },
+    {
+     "at": "2026-12-06T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6191?siteToken=7yt44pcak8dj26cq9h6xcakg3w"
+    },
+    {
+     "at": "2026-12-06T16:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6192?siteToken=7yt44pcak8dj26cq9h6xcakg3w"
+    },
+    {
+     "at": "2026-12-07T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6185?siteToken=7yt44pcak8dj26cq9h6xcakg3w"
+    },
+    {
+     "at": "2026-12-08T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6186?siteToken=7yt44pcak8dj26cq9h6xcakg3w"
+    },
+    {
+     "at": "2026-12-09T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6187?siteToken=7yt44pcak8dj26cq9h6xcakg3w"
+    },
+    {
+     "at": "2026-12-10T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6188?siteToken=7yt44pcak8dj26cq9h6xcakg3w"
+    },
+    {
+     "at": "2026-12-11T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6194?siteToken=7yt44pcak8dj26cq9h6xcakg3w"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

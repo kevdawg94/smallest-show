@@ -1,0 +1,63 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "park-city-film",
+ "name": "Park City Film",
+ "city": "slc",
+ "area": "Park City",
+ "region": "Park City",
+ "url": "https://parkcityfilm.org/showtimes/",
+ "films": [
+  {
+   "title": "Wild Horse Nine",
+   "rating": null,
+   "runtime_min": 117,
+   "url": "https://parkcityfilm.eventive.org/films/6ae2b323e8d7b9e505209294",
+   "shows": [
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6aeb3e042f5f2b010a11130b"
+    },
+    {
+     "at": "2026-12-06T18:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6aeb3e042f5f2b010a111310"
+    }
+   ]
+  },
+  {
+   "title": "The Glorias",
+   "rating": null,
+   "runtime_min": 147,
+   "url": "https://parkcityfilm.eventive.org/films/6afc7975632cb3d9a27ddc47",
+   "shows": [
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6afc7990c43f42e85de4c64d"
+    }
+   ]
+  },
+  {
+   "title": "La Bola Negra",
+   "rating": null,
+   "runtime_min": 159,
+   "url": "https://parkcityfilm.eventive.org/films/6ae2b229fc5dccb99b114c22",
+   "shows": [
+    {
+     "at": "2026-12-11T19:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6ae2b45402f3059aef539329"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

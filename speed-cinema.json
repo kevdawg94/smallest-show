@@ -1,0 +1,68 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "speed-cinema",
+ "name": "Speed Cinema",
+ "city": "louisville",
+ "area": "Old Louisville, Louisville",
+ "region": "Old Louisville & Downtown",
+ "url": "https://www.speedmuseum.org/cinema/",
+ "films": [
+  {
+   "title": "Josephine",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.speedmuseum.org/event/josephine-at-speed-cinema-2/",
+   "shows": [
+    {
+     "at": "2026-12-05T15:00",
+     "sold_out": false,
+     "url": "https://9620.blackbaudhosting.com/9620/tickets?tab=2&txobjid=0f8e079d-f111-42cd-be6f-604c9509fa98"
+    },
+    {
+     "at": "2026-12-05T18:00",
+     "sold_out": false,
+     "url": "https://9620.blackbaudhosting.com/9620/tickets?tab=2&txobjid=ab6568bd-f308-417f-9ef3-4afa506e4b43"
+    },
+    {
+     "at": "2026-12-06T15:00",
+     "sold_out": false,
+     "url": "https://9620.blackbaudhosting.com/9620/tickets?tab=2&txobjid=a970caba-498a-4c84-b542-7bc31d632b33"
+    }
+   ]
+  },
+  {
+   "title": "Screwed (Nejishiki)",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.speedmuseum.org/event/screwed-nejishiki-at-speed-cinema/",
+   "shows": [
+    {
+     "at": "2026-12-09T18:00",
+     "sold_out": false,
+     "url": "https://9620.blackbaudhosting.com/9620/tickets?tab=2&txobjid=fb2606b8-02a5-4790-ae53-0b9eb074e71d"
+    }
+   ]
+  },
+  {
+   "title": "Ink",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.speedmuseum.org/event/ink-at-speed-cinema/",
+   "shows": [
+    {
+     "at": "2026-12-11T18:00",
+     "sold_out": false,
+     "url": "https://9620.blackbaudhosting.com/9620/tickets?tab=2&txobjid=2b0c5ffe-1311-4e3e-b6cd-88004b5a337a"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T02:23",
+ "error": null,
+ "warning": null
+}

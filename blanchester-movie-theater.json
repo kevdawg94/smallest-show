@@ -1,0 +1,78 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "blanchester-movie-theater",
+ "name": "Blanchester Movie Theater",
+ "city": "cincinnati",
+ "area": "Blanchester",
+ "region": "Lebanon & Wilmington",
+ "url": "https://blanchestermovietheater.com/",
+ "films": [
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 103,
+   "url": "https://www.blanchestermovietheater.com/movie/hexed/",
+   "shows": [
+    {
+     "at": "2026-12-05T18:15",
+     "sold_out": false,
+     "url": "https://www.blanchestermovietheater.com/checkout/showing/hexed/4412829"
+    },
+    {
+     "at": "2026-12-05T20:20",
+     "sold_out": false,
+     "url": "https://www.blanchestermovietheater.com/checkout/showing/hexed/4412830"
+    },
+    {
+     "at": "2026-12-06T14:30",
+     "sold_out": false,
+     "url": "https://www.blanchestermovietheater.com/checkout/showing/hexed/4412834"
+    },
+    {
+     "at": "2026-12-11T19:00",
+     "sold_out": false,
+     "url": "https://www.blanchestermovietheater.com/checkout/showing/hexed/4412914"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 158,
+   "url": "https://www.blanchestermovietheater.com/movie/the-hunger-games-sunrise-on-the-reaping/",
+   "shows": [
+    {
+     "at": "2026-12-05T19:30",
+     "sold_out": false,
+     "url": "https://www.blanchestermovietheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4412828"
+    },
+    {
+     "at": "2026-12-06T14:00",
+     "sold_out": false,
+     "url": "https://www.blanchestermovietheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4412833"
+    }
+   ]
+  },
+  {
+   "title": "zero a.d birth of christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://www.blanchestermovietheater.com/movie/zero-ad-birth-of-christ/",
+   "shows": [
+    {
+     "at": "2026-12-11T19:20",
+     "sold_out": false,
+     "url": "https://www.blanchestermovietheater.com/checkout/showing/zero-ad-birth-of-christ/4412915"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

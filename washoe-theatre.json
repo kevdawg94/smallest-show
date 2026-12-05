@@ -1,0 +1,37 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "washoe-theatre",
+ "name": "Washoe Theatre",
+ "city": "butte",
+ "area": "Anaconda",
+ "region": "Anaconda",
+ "url": "http://www.washoetheatre.com/schedule.html",
+ "films": [
+  {
+   "title": "Ebenezer",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "http://www.washoetheatre.com/schedule.html",
+   "shows": [
+    {
+     "at": "2026-12-05T17:00",
+     "sold_out": false,
+     "url": "http://www.washoetheatre.com/schedule.html"
+    },
+    {
+     "at": "2026-12-05T19:30",
+     "sold_out": false,
+     "url": "http://www.washoetheatre.com/schedule.html"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-11-29T14:24",
+ "error": true,
+ "warning": null
+}

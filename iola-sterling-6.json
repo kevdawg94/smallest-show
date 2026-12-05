@@ -1,0 +1,556 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "iola-sterling-6",
+ "name": "Iola Sterling 6 Cinemas",
+ "city": "nekansas",
+ "area": "Iola",
+ "region": "Iola",
+ "url": "https://www.iola6.com/",
+ "films": [
+  {
+   "title": "Elf (FREE Merchant Matinee)",
+   "rating": "PG",
+   "runtime_min": 97,
+   "url": "https://www.iola6.com/movie/28322",
+   "shows": [
+    {
+     "at": "2026-12-05T11:15",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118201"
+    },
+    {
+     "at": "2026-12-06T10:00",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119357"
+    },
+    {
+     "at": "2026-12-06T11:15",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119358"
+    }
+   ]
+  },
+  {
+   "title": "Spider-Man: “Brand New” Brand New Day",
+   "rating": "PG-13",
+   "runtime_min": 152,
+   "url": "https://www.iola6.com/movie/28321",
+   "shows": [
+    {
+     "at": "2026-12-05T12:30",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118878"
+    },
+    {
+     "at": "2026-12-05T15:15",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118877"
+    },
+    {
+     "at": "2026-12-05T18:50",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118889"
+    },
+    {
+     "at": "2026-12-05T21:15",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118899"
+    },
+    {
+     "at": "2026-12-06T12:30",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119360"
+    },
+    {
+     "at": "2026-12-06T15:15",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119364"
+    },
+    {
+     "at": "2026-12-06T18:50",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119372"
+    },
+    {
+     "at": "2026-12-07T15:40",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119289"
+    },
+    {
+     "at": "2026-12-07T18:50",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119295"
+    },
+    {
+     "at": "2026-12-08T15:40",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119384"
+    },
+    {
+     "at": "2026-12-08T18:50",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119390"
+    },
+    {
+     "at": "2026-12-09T15:40",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119396"
+    },
+    {
+     "at": "2026-12-09T18:50",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119402"
+    },
+    {
+     "at": "2026-12-10T15:40",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119408"
+    },
+    {
+     "at": "2026-12-10T18:50",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119414"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://www.iola6.com/movie/28086",
+   "shows": [
+    {
+     "at": "2026-12-05T12:30",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118876"
+    },
+    {
+     "at": "2026-12-05T15:50",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118882"
+    },
+    {
+     "at": "2026-12-05T18:40",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118888"
+    },
+    {
+     "at": "2026-12-05T21:30",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118894"
+    },
+    {
+     "at": "2026-12-06T12:30",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119359"
+    },
+    {
+     "at": "2026-12-06T15:50",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119365"
+    },
+    {
+     "at": "2026-12-06T18:40",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119371"
+    },
+    {
+     "at": "2026-12-07T15:50",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119288"
+    },
+    {
+     "at": "2026-12-07T18:50",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119294"
+    },
+    {
+     "at": "2026-12-08T15:50",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119383"
+    },
+    {
+     "at": "2026-12-08T18:50",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119389"
+    },
+    {
+     "at": "2026-12-09T15:50",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119395"
+    },
+    {
+     "at": "2026-12-09T18:50",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119401"
+    },
+    {
+     "at": "2026-12-10T15:50",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119407"
+    },
+    {
+     "at": "2026-12-10T18:50",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119413"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 109,
+   "url": "https://www.iola6.com/movie/28174",
+   "shows": [
+    {
+     "at": "2026-12-05T12:45",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119356"
+    },
+    {
+     "at": "2026-12-05T16:00",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118885"
+    },
+    {
+     "at": "2026-12-05T18:30",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118890"
+    },
+    {
+     "at": "2026-12-05T22:10",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118898"
+    },
+    {
+     "at": "2026-12-06T12:45",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119382"
+    },
+    {
+     "at": "2026-12-06T16:00",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119366"
+    },
+    {
+     "at": "2026-12-06T18:30",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119370"
+    },
+    {
+     "at": "2026-12-07T16:10",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119291"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119296"
+    },
+    {
+     "at": "2026-12-08T16:10",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119386"
+    },
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119391"
+    },
+    {
+     "at": "2026-12-09T16:10",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119398"
+    },
+    {
+     "at": "2026-12-09T19:00",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119403"
+    },
+    {
+     "at": "2026-12-10T16:10",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119410"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119415"
+    }
+   ]
+  },
+  {
+   "title": "Focker-in-Law",
+   "rating": "PG-13",
+   "runtime_min": 105,
+   "url": "https://www.iola6.com/movie/28173",
+   "shows": [
+    {
+     "at": "2026-12-05T13:20",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118880"
+    },
+    {
+     "at": "2026-12-05T16:20",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118887"
+    },
+    {
+     "at": "2026-12-05T19:20",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118893"
+    },
+    {
+     "at": "2026-12-05T22:00",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118897"
+    },
+    {
+     "at": "2026-12-06T13:20",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119362"
+    },
+    {
+     "at": "2026-12-06T16:20",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119369"
+    },
+    {
+     "at": "2026-12-06T19:20",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119375"
+    },
+    {
+     "at": "2026-12-07T16:25",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119293"
+    },
+    {
+     "at": "2026-12-07T19:20",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119299"
+    },
+    {
+     "at": "2026-12-08T16:25",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119388"
+    },
+    {
+     "at": "2026-12-08T19:20",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119394"
+    },
+    {
+     "at": "2026-12-09T16:25",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119400"
+    },
+    {
+     "at": "2026-12-09T19:20",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119406"
+    },
+    {
+     "at": "2026-12-10T16:25",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119412"
+    },
+    {
+     "at": "2026-12-10T19:20",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119418"
+    }
+   ]
+  },
+  {
+   "title": "The Cat in the Hat",
+   "rating": "PG",
+   "runtime_min": 91,
+   "url": "https://www.iola6.com/movie/27753",
+   "shows": [
+    {
+     "at": "2026-12-05T13:20",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118879"
+    },
+    {
+     "at": "2026-12-05T16:20",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118884"
+    },
+    {
+     "at": "2026-12-06T13:20",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119361"
+    },
+    {
+     "at": "2026-12-06T16:20",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119368"
+    },
+    {
+     "at": "2026-12-07T16:10",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119290"
+    },
+    {
+     "at": "2026-12-08T16:10",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119385"
+    },
+    {
+     "at": "2026-12-09T16:10",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119397"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": 110,
+   "url": "https://www.iola6.com/movie/28277",
+   "shows": [
+    {
+     "at": "2026-12-05T13:30",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118881"
+    },
+    {
+     "at": "2026-12-05T16:15",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118886"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118892"
+    },
+    {
+     "at": "2026-12-05T22:00",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118895"
+    },
+    {
+     "at": "2026-12-06T13:30",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119363"
+    },
+    {
+     "at": "2026-12-06T16:10",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119367"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119373"
+    },
+    {
+     "at": "2026-12-07T16:15",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119292"
+    },
+    {
+     "at": "2026-12-07T19:20",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119298"
+    },
+    {
+     "at": "2026-12-08T16:15",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119387"
+    },
+    {
+     "at": "2026-12-08T19:20",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119393"
+    },
+    {
+     "at": "2026-12-09T16:15",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119399"
+    },
+    {
+     "at": "2026-12-09T19:20",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119405"
+    },
+    {
+     "at": "2026-12-10T16:15",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119411"
+    },
+    {
+     "at": "2026-12-10T19:20",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119417"
+    }
+   ]
+  },
+  {
+   "title": "Ebenezer: A Christmas Carol",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://www.iola6.com/movie/27982",
+   "shows": [
+    {
+     "at": "2026-12-05T19:10",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118891"
+    },
+    {
+     "at": "2026-12-05T22:00",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/118896"
+    },
+    {
+     "at": "2026-12-06T19:10",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119374"
+    },
+    {
+     "at": "2026-12-07T19:10",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119297"
+    },
+    {
+     "at": "2026-12-08T19:10",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119392"
+    },
+    {
+     "at": "2026-12-09T19:10",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119404"
+    }
+   ]
+  },
+  {
+   "title": "ZERO A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://www.iola6.com/movie/28320",
+   "shows": [
+    {
+     "at": "2026-12-10T16:10",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119409"
+    },
+    {
+     "at": "2026-12-10T19:10",
+     "sold_out": false,
+     "url": "https://www.iola6.com/tickets/119416"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,45 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "showroom",
+ "name": "ShowRoom",
+ "city": "jerseyshore",
+ "area": "Asbury Park",
+ "region": "Monmouth Shore",
+ "url": "https://showroomcinemas.com/",
+ "films": [
+  {
+   "title": "Krampus",
+   "rating": null,
+   "runtime_min": 98,
+   "url": "https://showroomcinemas.com/",
+   "shows": [
+    {
+     "at": "2026-12-05T20:00",
+     "sold_out": false,
+     "url": "https://showroomcinemas.com/purchase/274688/"
+    }
+   ]
+  },
+  {
+   "title": "The Nightmare Before Christmas",
+   "rating": null,
+   "runtime_min": 76,
+   "url": "https://showroomcinemas.com/",
+   "shows": [
+    {
+     "at": "2026-12-11T19:30",
+     "sold_out": false,
+     "url": "https://showroomcinemas.com/purchase/274690/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,734 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "charles",
+ "name": "Charles",
+ "city": "baltimore",
+ "area": "Station North",
+ "region": "City",
+ "url": "https://thecharles.com/",
+ "films": [
+  {
+   "title": "King of Marvin Gardens",
+   "rating": "R",
+   "runtime_min": 103,
+   "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=KING%20OF%20MARVIN%20GARDENS",
+   "shows": [
+    {
+     "at": "2026-12-05T11:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=KING%20OF%20MARVIN%20GARDENS"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=KING%20OF%20MARVIN%20GARDENS"
+    }
+   ]
+  },
+  {
+   "title": "Munch",
+   "rating": "NR",
+   "runtime_min": 90,
+   "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=MUNCH",
+   "shows": [
+    {
+     "at": "2026-12-05T11:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=MUNCH"
+    }
+   ]
+  },
+  {
+   "title": "Met Opera: Samson Et Dalila",
+   "rating": "NR",
+   "runtime_min": 234,
+   "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=MET%20OPERA%3A%20SAMSON%20ET%20DALILA",
+   "shows": [
+    {
+     "at": "2026-12-05T12:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=MET%20OPERA%3A%20SAMSON%20ET%20DALILA"
+    }
+   ]
+  },
+  {
+   "title": "You Can See Everything",
+   "rating": "R",
+   "runtime_min": 184,
+   "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING",
+   "shows": [
+    {
+     "at": "2026-12-05T12:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-05T16:15",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-05T19:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-06T12:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-06T16:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-06T18:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-07T12:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-07T16:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-07T18:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-08T12:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-08T16:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-08T19:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-09T12:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-09T16:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-09T19:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-10T12:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-10T16:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-10T19:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-11T12:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-11T16:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    },
+    {
+     "at": "2026-12-11T19:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=YOU%20CAN%20SEE%20EVERYTHING"
+    }
+   ]
+  },
+  {
+   "title": "Wild Horse Nine",
+   "rating": "R",
+   "runtime_min": 128,
+   "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE",
+   "shows": [
+    {
+     "at": "2026-12-05T13:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-05T16:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-05T21:35",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-06T13:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-06T16:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-07T13:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-07T16:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-07T19:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-08T13:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-08T16:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-08T21:35",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-09T13:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-09T16:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-09T19:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-09T21:35",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-10T13:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-10T16:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-10T21:35",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-11T13:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-11T16:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-11T19:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    },
+    {
+     "at": "2026-12-11T21:35",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=WILD%20HORSE%20NINE"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": 134,
+   "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21",
+   "shows": [
+    {
+     "at": "2026-12-05T13:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-05T16:25",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-05T19:05",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-05T21:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-06T13:40",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-06T16:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-06T19:15",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-07T12:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-07T15:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-07T18:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-08T12:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-08T15:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-08T18:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-08T21:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-09T12:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-09T15:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-09T18:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-09T21:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-10T12:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-10T15:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-10T18:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-10T21:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-11T12:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-11T15:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-11T18:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    },
+    {
+     "at": "2026-12-11T21:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=BEHEMOTH%21"
+    }
+   ]
+  },
+  {
+   "title": "Elsinore",
+   "rating": "R",
+   "runtime_min": 121,
+   "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE",
+   "shows": [
+    {
+     "at": "2026-12-05T13:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-05T16:25",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-05T21:35",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-06T12:55",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-06T15:55",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-06T18:55",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-07T12:55",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-07T15:55",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-07T18:55",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-08T12:55",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-08T15:55",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-08T18:55",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-08T21:35",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-09T12:55",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-09T15:55",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-09T18:55",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-09T21:35",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-10T12:55",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-10T15:55",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-10T18:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-10T21:35",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-11T12:55",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-11T15:55",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-11T18:55",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    },
+    {
+     "at": "2026-12-11T21:35",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=ELSINORE"
+    }
+   ]
+  },
+  {
+   "title": "Paper Tiger",
+   "rating": "R",
+   "runtime_min": 125,
+   "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=PAPER%20TIGER",
+   "shows": [
+    {
+     "at": "2026-12-05T16:05",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=PAPER%20TIGER"
+    },
+    {
+     "at": "2026-12-06T12:50",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=PAPER%20TIGER"
+    },
+    {
+     "at": "2026-12-06T16:05",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=PAPER%20TIGER"
+    },
+    {
+     "at": "2026-12-07T16:05",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=PAPER%20TIGER"
+    },
+    {
+     "at": "2026-12-08T16:05",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=PAPER%20TIGER"
+    },
+    {
+     "at": "2026-12-08T21:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=PAPER%20TIGER"
+    },
+    {
+     "at": "2026-12-09T16:05",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=PAPER%20TIGER"
+    },
+    {
+     "at": "2026-12-09T21:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=PAPER%20TIGER"
+    },
+    {
+     "at": "2026-12-10T16:05",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=PAPER%20TIGER"
+    },
+    {
+     "at": "2026-12-11T16:05",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=PAPER%20TIGER"
+    },
+    {
+     "at": "2026-12-11T21:45",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=PAPER%20TIGER"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": "R",
+   "runtime_min": 132,
+   "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=CLUB%20KID",
+   "shows": [
+    {
+     "at": "2026-12-05T18:50",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=CLUB%20KID"
+    },
+    {
+     "at": "2026-12-05T21:40",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=CLUB%20KID"
+    },
+    {
+     "at": "2026-12-06T19:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=CLUB%20KID"
+    },
+    {
+     "at": "2026-12-07T12:50",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=CLUB%20KID"
+    },
+    {
+     "at": "2026-12-08T12:50",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=CLUB%20KID"
+    },
+    {
+     "at": "2026-12-08T18:50",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=CLUB%20KID"
+    },
+    {
+     "at": "2026-12-09T12:50",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=CLUB%20KID"
+    },
+    {
+     "at": "2026-12-09T18:50",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=CLUB%20KID"
+    },
+    {
+     "at": "2026-12-10T12:50",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=CLUB%20KID"
+    },
+    {
+     "at": "2026-12-10T18:50",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=CLUB%20KID"
+    },
+    {
+     "at": "2026-12-11T12:50",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=CLUB%20KID"
+    },
+    {
+     "at": "2026-12-11T18:50",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=CLUB%20KID"
+    }
+   ]
+  },
+  {
+   "title": "City on Fire",
+   "rating": "R",
+   "runtime_min": 101,
+   "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=CITY%20ON%20FIRE",
+   "shows": [
+    {
+     "at": "2026-12-10T21:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=thecharles&rtn=467271&page=picktitle&showTitle=CITY%20ON%20FIRE"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,82 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "avon",
+ "name": "Avon Cinema",
+ "city": "providence",
+ "area": "East Side, Providence",
+ "region": "Providence & the East Bay",
+ "url": "https://avoncinema.com/",
+ "films": [
+  {
+   "title": "Elsinore",
+   "rating": "R",
+   "runtime_min": 111,
+   "url": "https://avoncinema.com/trailers/?movie_id=662",
+   "shows": [
+    {
+     "at": "2026-12-05T16:00",
+     "sold_out": false,
+     "url": "https://avoncinema.com/now-playing.php"
+    },
+    {
+     "at": "2026-12-05T18:20",
+     "sold_out": false,
+     "url": "https://avoncinema.com/now-playing.php"
+    },
+    {
+     "at": "2026-12-06T16:00",
+     "sold_out": false,
+     "url": "https://avoncinema.com/now-playing.php"
+    },
+    {
+     "at": "2026-12-06T18:20",
+     "sold_out": false,
+     "url": "https://avoncinema.com/now-playing.php"
+    },
+    {
+     "at": "2026-12-07T16:00",
+     "sold_out": false,
+     "url": "https://avoncinema.com/now-playing.php"
+    },
+    {
+     "at": "2026-12-07T18:20",
+     "sold_out": false,
+     "url": "https://avoncinema.com/now-playing.php"
+    },
+    {
+     "at": "2026-12-08T16:00",
+     "sold_out": false,
+     "url": "https://avoncinema.com/now-playing.php"
+    },
+    {
+     "at": "2026-12-08T18:20",
+     "sold_out": false,
+     "url": "https://avoncinema.com/now-playing.php"
+    },
+    {
+     "at": "2026-12-09T16:00",
+     "sold_out": false,
+     "url": "https://avoncinema.com/now-playing.php"
+    },
+    {
+     "at": "2026-12-09T18:20",
+     "sold_out": false,
+     "url": "https://avoncinema.com/now-playing.php"
+    },
+    {
+     "at": "2026-12-10T16:00",
+     "sold_out": false,
+     "url": "https://avoncinema.com/now-playing.php"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T02:23",
+ "error": null,
+ "warning": null
+}

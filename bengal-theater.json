@@ -1,0 +1,73 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "bengal-theater",
+ "name": "Bengal Theater",
+ "city": "pocatello",
+ "area": "Idaho State University",
+ "region": "Pocatello",
+ "url": "https://www.isu.edu/bengaltheater",
+ "films": [
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://www.isu.edu/bengaltheater",
+   "shows": [
+    {
+     "at": "2026-12-05T16:00",
+     "sold_out": false,
+     "url": "https://www.isu.edu/bengaltheater"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://www.isu.edu/bengaltheater"
+    }
+   ]
+  },
+  {
+   "title": "The Dog Stars",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://www.isu.edu/bengaltheater",
+   "shows": [
+    {
+     "at": "2026-12-06T16:00",
+     "sold_out": false,
+     "url": "https://www.isu.edu/bengaltheater"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://www.isu.edu/bengaltheater"
+    }
+   ]
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://www.isu.edu/bengaltheater",
+   "shows": [
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://www.isu.edu/bengaltheater"
+    },
+    {
+     "at": "2026-12-11T19:00",
+     "sold_out": false,
+     "url": "https://www.isu.edu/bengaltheater"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T02:23",
+ "error": null,
+ "warning": null
+}

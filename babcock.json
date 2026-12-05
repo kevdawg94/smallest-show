@@ -1,0 +1,63 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "babcock",
+ "name": "Babcock Theatre",
+ "city": "billings",
+ "area": "Downtown, Billings",
+ "region": "Downtown Billings",
+ "url": "https://arthousebillings.com/babcock/",
+ "films": [
+  {
+   "title": "The Muppet Christmas Carol",
+   "rating": "G",
+   "runtime_min": 89,
+   "url": "https://arthousebillings.com/babcock/",
+   "shows": [
+    {
+     "at": "2026-12-05T15:00",
+     "sold_out": false,
+     "url": "https://arthousebillings.com/babcock/purchase/1094588/"
+    },
+    {
+     "at": "2026-12-05T18:00",
+     "sold_out": false,
+     "url": "https://arthousebillings.com/babcock/purchase/1094589/"
+    }
+   ]
+  },
+  {
+   "title": "Little Women",
+   "rating": "PG",
+   "runtime_min": 115,
+   "url": "https://arthousebillings.com/babcock/",
+   "shows": [
+    {
+     "at": "2026-12-06T18:00",
+     "sold_out": false,
+     "url": "https://arthousebillings.com/babcock/purchase/1094590/"
+    }
+   ]
+  },
+  {
+   "title": "The Princess Diaries",
+   "rating": "G",
+   "runtime_min": 115,
+   "url": "https://arthousebillings.com/babcock/",
+   "shows": [
+    {
+     "at": "2026-12-09T19:00",
+     "sold_out": false,
+     "url": "https://arthousebillings.com/babcock/purchase/1094592/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

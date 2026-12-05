@@ -1,0 +1,1283 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "galaxy-gig-harbor",
+ "name": "Galaxy Gig Harbor",
+ "city": "seattle",
+ "area": "Gig Harbor",
+ "region": "West Seattle & South",
+ "url": "https://www.galaxytheatres.com/movie-theater/gigharbor",
+ "films": [
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": 100,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/ELF",
+   "shows": [
+    {
+     "at": "2026-12-05T09:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/ELF/HO00000858-309554"
+    },
+    {
+     "at": "2026-12-06T13:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/ELF/HO00000858-305329"
+    },
+    {
+     "at": "2026-12-06T16:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/ELF/HO00000858-309462"
+    },
+    {
+     "at": "2026-12-06T18:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/ELF/HO00000858-309463"
+    },
+    {
+     "at": "2026-12-09T16:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/ELF/HO00000858-305330"
+    }
+   ]
+  },
+  {
+   "title": "The Met Opera: Samson Et Dalila (2026)",
+   "rating": "NR",
+   "runtime_min": 234,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/THE-MET-OPERA-SAMSON-ET-DALILA-2026",
+   "shows": [
+    {
+     "at": "2026-12-05T09:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-MET-OPERA-SAMSON-ET-DALILA-2026/HO00004691-300102"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 108,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/HEXED",
+   "shows": [
+    {
+     "at": "2026-12-05T09:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309372"
+    },
+    {
+     "at": "2026-12-05T12:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309373"
+    },
+    {
+     "at": "2026-12-05T15:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309374"
+    },
+    {
+     "at": "2026-12-05T18:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309375"
+    },
+    {
+     "at": "2026-12-05T20:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309376"
+    },
+    {
+     "at": "2026-12-06T10:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309447"
+    },
+    {
+     "at": "2026-12-06T12:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309448"
+    },
+    {
+     "at": "2026-12-06T15:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309449"
+    },
+    {
+     "at": "2026-12-06T18:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309450"
+    },
+    {
+     "at": "2026-12-06T21:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309451"
+    },
+    {
+     "at": "2026-12-07T10:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309500"
+    },
+    {
+     "at": "2026-12-07T12:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309501"
+    },
+    {
+     "at": "2026-12-07T15:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309502"
+    },
+    {
+     "at": "2026-12-07T18:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309503"
+    },
+    {
+     "at": "2026-12-08T10:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309516"
+    },
+    {
+     "at": "2026-12-08T12:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309517"
+    },
+    {
+     "at": "2026-12-08T15:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309518"
+    },
+    {
+     "at": "2026-12-08T18:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309519"
+    },
+    {
+     "at": "2026-12-09T10:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309549"
+    },
+    {
+     "at": "2026-12-09T12:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309550"
+    },
+    {
+     "at": "2026-12-09T15:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HEXED/HO00011373-309551"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": 128,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/I-PLAY-ROCKY",
+   "shows": [
+    {
+     "at": "2026-12-05T10:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309380"
+    },
+    {
+     "at": "2026-12-05T13:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309381"
+    },
+    {
+     "at": "2026-12-05T16:05",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309382"
+    },
+    {
+     "at": "2026-12-05T19:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309383"
+    },
+    {
+     "at": "2026-12-05T22:20",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309384"
+    },
+    {
+     "at": "2026-12-06T10:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309433"
+    },
+    {
+     "at": "2026-12-06T13:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309461"
+    },
+    {
+     "at": "2026-12-06T16:05",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309434"
+    },
+    {
+     "at": "2026-12-06T19:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309435"
+    },
+    {
+     "at": "2026-12-06T22:20",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309436"
+    },
+    {
+     "at": "2026-12-07T10:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309489"
+    },
+    {
+     "at": "2026-12-07T13:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309490"
+    },
+    {
+     "at": "2026-12-07T16:05",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309491"
+    },
+    {
+     "at": "2026-12-07T19:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309492"
+    },
+    {
+     "at": "2026-12-08T10:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309533"
+    },
+    {
+     "at": "2026-12-08T13:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309534"
+    },
+    {
+     "at": "2026-12-08T16:05",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309535"
+    },
+    {
+     "at": "2026-12-08T19:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309536"
+    },
+    {
+     "at": "2026-12-09T11:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309542"
+    },
+    {
+     "at": "2026-12-09T15:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/I-PLAY-ROCKY/HO00011233-309543"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": 110,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/VIOLENT-NIGHT-2",
+   "shows": [
+    {
+     "at": "2026-12-05T10:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309349"
+    },
+    {
+     "at": "2026-12-05T10:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309377"
+    },
+    {
+     "at": "2026-12-05T12:50",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309350"
+    },
+    {
+     "at": "2026-12-05T15:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309351"
+    },
+    {
+     "at": "2026-12-05T16:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309379"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-308109"
+    },
+    {
+     "at": "2026-12-05T21:50",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-308110"
+    },
+    {
+     "at": "2026-12-06T12:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309424"
+    },
+    {
+     "at": "2026-12-06T13:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309432"
+    },
+    {
+     "at": "2026-12-06T16:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309431"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-308107"
+    },
+    {
+     "at": "2026-12-06T21:50",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-308108"
+    },
+    {
+     "at": "2026-12-07T10:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309467"
+    },
+    {
+     "at": "2026-12-07T12:20",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309465"
+    },
+    {
+     "at": "2026-12-07T12:50",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309468"
+    },
+    {
+     "at": "2026-12-07T15:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309469"
+    },
+    {
+     "at": "2026-12-07T16:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309464"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-308112"
+    },
+    {
+     "at": "2026-12-08T10:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309475"
+    },
+    {
+     "at": "2026-12-08T10:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309526"
+    },
+    {
+     "at": "2026-12-08T12:50",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309476"
+    },
+    {
+     "at": "2026-12-08T15:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309477"
+    },
+    {
+     "at": "2026-12-08T16:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309525"
+    },
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-308113"
+    },
+    {
+     "at": "2026-12-09T10:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309483"
+    },
+    {
+     "at": "2026-12-09T12:50",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309484"
+    },
+    {
+     "at": "2026-12-09T15:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/VIOLENT-NIGHT-2/HO00011407-309485"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": 127,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/BEHEMOTH",
+   "shows": [
+    {
+     "at": "2026-12-05T10:05",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH/HO00011455-308125"
+    },
+    {
+     "at": "2026-12-05T13:10",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH/HO00011455-308126"
+    },
+    {
+     "at": "2026-12-05T16:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH/HO00011455-308127"
+    },
+    {
+     "at": "2026-12-05T19:20",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH/HO00011455-308128"
+    },
+    {
+     "at": "2026-12-05T22:25",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH/HO00011455-308129"
+    },
+    {
+     "at": "2026-12-06T10:05",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH/HO00011455-308130"
+    },
+    {
+     "at": "2026-12-06T13:10",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH/HO00011455-308131"
+    },
+    {
+     "at": "2026-12-06T16:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH/HO00011455-308132"
+    },
+    {
+     "at": "2026-12-06T19:20",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH/HO00011455-308133"
+    },
+    {
+     "at": "2026-12-06T22:25",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH/HO00011455-308134"
+    },
+    {
+     "at": "2026-12-07T10:05",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH/HO00011455-308135"
+    },
+    {
+     "at": "2026-12-07T13:10",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH/HO00011455-308136"
+    },
+    {
+     "at": "2026-12-07T19:20",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH/HO00011455-308138"
+    },
+    {
+     "at": "2026-12-08T10:05",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH/HO00011455-308140"
+    },
+    {
+     "at": "2026-12-08T13:10",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH/HO00011455-308141"
+    },
+    {
+     "at": "2026-12-08T16:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH/HO00011455-308142"
+    },
+    {
+     "at": "2026-12-08T19:20",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH/HO00011455-308143"
+    },
+    {
+     "at": "2026-12-09T12:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH/HO00011455-308145"
+    },
+    {
+     "at": "2026-12-09T15:20",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH/HO00011455-308146"
+    }
+   ]
+  },
+  {
+   "title": "Ebenezer",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/EBENEZER",
+   "shows": [
+    {
+     "at": "2026-12-05T10:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309385"
+    },
+    {
+     "at": "2026-12-05T13:35",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309386"
+    },
+    {
+     "at": "2026-12-05T16:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309387"
+    },
+    {
+     "at": "2026-12-05T19:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309388"
+    },
+    {
+     "at": "2026-12-05T22:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309389"
+    },
+    {
+     "at": "2026-12-06T10:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309459"
+    },
+    {
+     "at": "2026-12-06T13:35",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309460"
+    },
+    {
+     "at": "2026-12-06T16:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309438"
+    },
+    {
+     "at": "2026-12-06T19:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309439"
+    },
+    {
+     "at": "2026-12-06T22:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309440"
+    },
+    {
+     "at": "2026-12-07T10:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309505"
+    },
+    {
+     "at": "2026-12-07T13:35",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309506"
+    },
+    {
+     "at": "2026-12-07T16:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309507"
+    },
+    {
+     "at": "2026-12-07T19:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309508"
+    },
+    {
+     "at": "2026-12-08T10:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309520"
+    },
+    {
+     "at": "2026-12-08T13:35",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309521"
+    },
+    {
+     "at": "2026-12-08T16:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309522"
+    },
+    {
+     "at": "2026-12-08T19:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309523"
+    },
+    {
+     "at": "2026-12-09T10:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309544"
+    },
+    {
+     "at": "2026-12-09T13:05",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/EBENEZER/HO00011393-309545"
+    }
+   ]
+  },
+  {
+   "title": "Focker In-Law",
+   "rating": "PG-13",
+   "runtime_min": 105,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/FOCKER-IN-LAW",
+   "shows": [
+    {
+     "at": "2026-12-05T10:55",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309367"
+    },
+    {
+     "at": "2026-12-05T13:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309368"
+    },
+    {
+     "at": "2026-12-05T16:35",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309369"
+    },
+    {
+     "at": "2026-12-05T19:20",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309370"
+    },
+    {
+     "at": "2026-12-05T22:05",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309371"
+    },
+    {
+     "at": "2026-12-06T10:55",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309442"
+    },
+    {
+     "at": "2026-12-06T13:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309443"
+    },
+    {
+     "at": "2026-12-06T16:35",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309444"
+    },
+    {
+     "at": "2026-12-06T19:20",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309445"
+    },
+    {
+     "at": "2026-12-06T22:05",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309446"
+    },
+    {
+     "at": "2026-12-07T10:55",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309496"
+    },
+    {
+     "at": "2026-12-07T13:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309497"
+    },
+    {
+     "at": "2026-12-07T16:35",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309498"
+    },
+    {
+     "at": "2026-12-07T19:20",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309499"
+    },
+    {
+     "at": "2026-12-08T10:55",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309512"
+    },
+    {
+     "at": "2026-12-08T13:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309513"
+    },
+    {
+     "at": "2026-12-08T16:35",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309514"
+    },
+    {
+     "at": "2026-12-08T19:20",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309515"
+    },
+    {
+     "at": "2026-12-09T10:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309546"
+    },
+    {
+     "at": "2026-12-09T13:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309547"
+    },
+    {
+     "at": "2026-12-09T15:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/FOCKER-IN-LAW/HO00011405-309548"
+    }
+   ]
+  },
+  {
+   "title": "Spider-Man: (Brand New) Brand New Day",
+   "rating": "PG-13",
+   "runtime_min": 152,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/SPIDER-MAN-BRAND-NEW-BRAND-NEW-DAY",
+   "shows": [
+    {
+     "at": "2026-12-05T11:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/SPIDER-MAN-BRAND-NEW-BRAND-NEW-DAY/HO00011467-309224"
+    },
+    {
+     "at": "2026-12-05T14:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/SPIDER-MAN-BRAND-NEW-BRAND-NEW-DAY/HO00011467-309225"
+    },
+    {
+     "at": "2026-12-05T18:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/SPIDER-MAN-BRAND-NEW-BRAND-NEW-DAY/HO00011467-309226"
+    },
+    {
+     "at": "2026-12-05T22:10",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/SPIDER-MAN-BRAND-NEW-BRAND-NEW-DAY/HO00011467-309227"
+    },
+    {
+     "at": "2026-12-06T11:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/SPIDER-MAN-BRAND-NEW-BRAND-NEW-DAY/HO00011467-309228"
+    },
+    {
+     "at": "2026-12-06T14:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/SPIDER-MAN-BRAND-NEW-BRAND-NEW-DAY/HO00011467-309229"
+    },
+    {
+     "at": "2026-12-06T18:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/SPIDER-MAN-BRAND-NEW-BRAND-NEW-DAY/HO00011467-309230"
+    },
+    {
+     "at": "2026-12-06T22:10",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/SPIDER-MAN-BRAND-NEW-BRAND-NEW-DAY/HO00011467-309231"
+    },
+    {
+     "at": "2026-12-07T11:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/SPIDER-MAN-BRAND-NEW-BRAND-NEW-DAY/HO00011467-309232"
+    },
+    {
+     "at": "2026-12-07T14:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/SPIDER-MAN-BRAND-NEW-BRAND-NEW-DAY/HO00011467-309233"
+    },
+    {
+     "at": "2026-12-07T18:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/SPIDER-MAN-BRAND-NEW-BRAND-NEW-DAY/HO00011467-309234"
+    },
+    {
+     "at": "2026-12-08T11:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/SPIDER-MAN-BRAND-NEW-BRAND-NEW-DAY/HO00011467-309235"
+    },
+    {
+     "at": "2026-12-08T14:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/SPIDER-MAN-BRAND-NEW-BRAND-NEW-DAY/HO00011467-309236"
+    },
+    {
+     "at": "2026-12-08T18:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/SPIDER-MAN-BRAND-NEW-BRAND-NEW-DAY/HO00011467-309237"
+    },
+    {
+     "at": "2026-12-09T11:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/SPIDER-MAN-BRAND-NEW-BRAND-NEW-DAY/HO00011467-309238"
+    },
+    {
+     "at": "2026-12-09T14:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/SPIDER-MAN-BRAND-NEW-BRAND-NEW-DAY/HO00011467-309239"
+    }
+   ]
+  },
+  {
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "rating": "R",
+   "runtime_min": 141,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/THE-FURTHER-MIS-ADVENTURES-OF-CLIFF-BOOTH",
+   "shows": [
+    {
+     "at": "2026-12-05T11:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-FURTHER-MIS-ADVENTURES-OF-CLIFF-BOOTH/HO00011411-309359"
+    },
+    {
+     "at": "2026-12-05T15:10",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-FURTHER-MIS-ADVENTURES-OF-CLIFF-BOOTH/HO00011411-309360"
+    },
+    {
+     "at": "2026-12-05T18:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-FURTHER-MIS-ADVENTURES-OF-CLIFF-BOOTH/HO00011411-309361"
+    },
+    {
+     "at": "2026-12-05T21:55",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-FURTHER-MIS-ADVENTURES-OF-CLIFF-BOOTH/HO00011411-309362"
+    },
+    {
+     "at": "2026-12-06T13:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-FURTHER-MIS-ADVENTURES-OF-CLIFF-BOOTH/HO00011411-309456"
+    },
+    {
+     "at": "2026-12-06T16:40",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-FURTHER-MIS-ADVENTURES-OF-CLIFF-BOOTH/HO00011411-309458"
+    },
+    {
+     "at": "2026-12-06T20:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-FURTHER-MIS-ADVENTURES-OF-CLIFF-BOOTH/HO00011411-309457"
+    },
+    {
+     "at": "2026-12-07T11:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-FURTHER-MIS-ADVENTURES-OF-CLIFF-BOOTH/HO00011411-309509"
+    },
+    {
+     "at": "2026-12-07T15:10",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-FURTHER-MIS-ADVENTURES-OF-CLIFF-BOOTH/HO00011411-309510"
+    },
+    {
+     "at": "2026-12-07T18:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-FURTHER-MIS-ADVENTURES-OF-CLIFF-BOOTH/HO00011411-309511"
+    },
+    {
+     "at": "2026-12-08T11:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-FURTHER-MIS-ADVENTURES-OF-CLIFF-BOOTH/HO00011411-309527"
+    },
+    {
+     "at": "2026-12-08T15:10",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-FURTHER-MIS-ADVENTURES-OF-CLIFF-BOOTH/HO00011411-309528"
+    },
+    {
+     "at": "2026-12-08T18:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-FURTHER-MIS-ADVENTURES-OF-CLIFF-BOOTH/HO00011411-309529"
+    },
+    {
+     "at": "2026-12-09T11:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-FURTHER-MIS-ADVENTURES-OF-CLIFF-BOOTH/HO00011411-309552"
+    },
+    {
+     "at": "2026-12-09T15:10",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-FURTHER-MIS-ADVENTURES-OF-CLIFF-BOOTH/HO00011411-309553"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 158,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING",
+   "shows": [
+    {
+     "at": "2026-12-05T11:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309366"
+    },
+    {
+     "at": "2026-12-05T14:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309363"
+    },
+    {
+     "at": "2026-12-05T18:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309364"
+    },
+    {
+     "at": "2026-12-05T18:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309357"
+    },
+    {
+     "at": "2026-12-05T21:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309390"
+    },
+    {
+     "at": "2026-12-05T22:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309365"
+    },
+    {
+     "at": "2026-12-05T22:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309358"
+    },
+    {
+     "at": "2026-12-06T10:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309452"
+    },
+    {
+     "at": "2026-12-06T14:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309453"
+    },
+    {
+     "at": "2026-12-06T17:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309428"
+    },
+    {
+     "at": "2026-12-06T18:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309454"
+    },
+    {
+     "at": "2026-12-06T21:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309429"
+    },
+    {
+     "at": "2026-12-06T22:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309455"
+    },
+    {
+     "at": "2026-12-07T10:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309493"
+    },
+    {
+     "at": "2026-12-07T14:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309494"
+    },
+    {
+     "at": "2026-12-07T18:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309495"
+    },
+    {
+     "at": "2026-12-07T18:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309474"
+    },
+    {
+     "at": "2026-12-08T10:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309538"
+    },
+    {
+     "at": "2026-12-08T10:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309530"
+    },
+    {
+     "at": "2026-12-08T14:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309537"
+    },
+    {
+     "at": "2026-12-08T14:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309531"
+    },
+    {
+     "at": "2026-12-08T18:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309532"
+    },
+    {
+     "at": "2026-12-08T18:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309482"
+    },
+    {
+     "at": "2026-12-09T10:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309539"
+    },
+    {
+     "at": "2026-12-09T14:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HO00011293-309540"
+    }
+   ]
+  },
+  {
+   "title": "Hershey",
+   "rating": "PG",
+   "runtime_min": 110,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/HERSHEY",
+   "shows": [
+    {
+     "at": "2026-12-05T13:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HERSHEY/HO00011350-309378"
+    },
+    {
+     "at": "2026-12-06T10:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HERSHEY/HO00011350-309430"
+    },
+    {
+     "at": "2026-12-07T13:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HERSHEY/HO00011350-309466"
+    },
+    {
+     "at": "2026-12-08T13:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HERSHEY/HO00011350-309524"
+    },
+    {
+     "at": "2026-12-09T10:10",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/HERSHEY/HO00011350-309541"
+    }
+   ]
+  },
+  {
+   "title": "Romeo + Juliet 30th Anniversary",
+   "rating": "PG-13",
+   "runtime_min": 130,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/ROMEO--JULIET-30TH-ANNIVERSARY",
+   "shows": [
+    {
+     "at": "2026-12-05T15:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/ROMEO--JULIET-30TH-ANNIVERSARY/HO00011400-307271"
+    },
+    {
+     "at": "2026-12-05T18:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/ROMEO--JULIET-30TH-ANNIVERSARY/HO00011400-307272"
+    },
+    {
+     "at": "2026-12-07T15:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/ROMEO--JULIET-30TH-ANNIVERSARY/HO00011400-307273"
+    },
+    {
+     "at": "2026-12-07T18:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/ROMEO--JULIET-30TH-ANNIVERSARY/HO00011400-307274"
+    }
+   ]
+  },
+  {
+   "title": "The Nutcracker (2025)",
+   "rating": "NR",
+   "runtime_min": 130,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/THE-NUTCRACKER-2025",
+   "shows": [
+    {
+     "at": "2026-12-06T10:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-NUTCRACKER-2025/HO00010297-306949"
+    }
+   ]
+  },
+  {
+   "title": "Zero A.d. Early Access Event",
+   "rating": "PG-13",
+   "runtime_min": 90,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/ZERO-AD-EARLY-ACCESS-EVENT",
+   "shows": [
+    {
+     "at": "2026-12-06T15:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/ZERO-AD-EARLY-ACCESS-EVENT/HO00011358-306565"
+    }
+   ]
+  },
+  {
+   "title": "Chariots of Fire (1981)",
+   "rating": "PG",
+   "runtime_min": 123,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/CHARIOTS-OF-FIRE-1981",
+   "shows": [
+    {
+     "at": "2026-12-07T10:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/CHARIOTS-OF-FIRE-1981/HO00011285-305291"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth! (Open Caption)",
+   "rating": "R",
+   "runtime_min": 127,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/BEHEMOTH-OPEN-CAPTION",
+   "shows": [
+    {
+     "at": "2026-12-07T16:15",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/BEHEMOTH-OPEN-CAPTION/HO00011456-308137"
+    }
+   ]
+  },
+  {
+   "title": "The Met Opeta: Samson Et Dalila Encore (2026)",
+   "rating": "NR",
+   "runtime_min": 234,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/THE-MET-OPETA-SAMSON-ET-DALILA-ENCORE-2026",
+   "shows": [
+    {
+     "at": "2026-12-09T13:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-MET-OPETA-SAMSON-ET-DALILA-ENCORE-2026/HO00004692-300104"
+    }
+   ]
+  },
+  {
+   "title": "Zero A.d.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": 90,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/ZERO-AD-THE-BIRTH-OF-CHRIST",
+   "shows": [
+    {
+     "at": "2026-12-10T11:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/ZERO-AD-THE-BIRTH-OF-CHRIST/HO00011357-308814"
+    },
+    {
+     "at": "2026-12-10T13:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/ZERO-AD-THE-BIRTH-OF-CHRIST/HO00011357-308815"
+    },
+    {
+     "at": "2026-12-10T16:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/ZERO-AD-THE-BIRTH-OF-CHRIST/HO00011357-308816"
+    },
+    {
+     "at": "2026-12-11T11:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/ZERO-AD-THE-BIRTH-OF-CHRIST/HO00011357-308720"
+    },
+    {
+     "at": "2026-12-11T13:30",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/ZERO-AD-THE-BIRTH-OF-CHRIST/HO00011357-308722"
+    },
+    {
+     "at": "2026-12-11T16:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/ZERO-AD-THE-BIRTH-OF-CHRIST/HO00011357-308784"
+    }
+   ]
+  },
+  {
+   "title": "The Odyssey",
+   "rating": "R",
+   "runtime_min": 172,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/THE-ODYSSEY",
+   "shows": [
+    {
+     "at": "2026-12-11T12:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/THE-ODYSSEY/HO00010965-309199"
+    }
+   ]
+  },
+  {
+   "title": "George Michael: The Faith Tour",
+   "rating": "NR",
+   "runtime_min": 113,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/GEORGE-MICHAEL-THE-FAITH-TOUR",
+   "shows": [
+    {
+     "at": "2026-12-11T13:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/GEORGE-MICHAEL-THE-FAITH-TOUR/HO00011352-306246"
+    },
+    {
+     "at": "2026-12-11T18:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/GEORGE-MICHAEL-THE-FAITH-TOUR/HO00011352-306245"
+    },
+    {
+     "at": "2026-12-11T20:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/GEORGE-MICHAEL-THE-FAITH-TOUR/HO00011352-309206"
+    }
+   ]
+  },
+  {
+   "title": "Project Hail Mary",
+   "rating": "PG-13",
+   "runtime_min": 156,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/PROJECT-HAIL-MARY",
+   "shows": [
+    {
+     "at": "2026-12-11T16:00",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/PROJECT-HAIL-MARY/HO00010465-309207"
+    }
+   ]
+  },
+  {
+   "title": "Krampus",
+   "rating": "PG-13",
+   "runtime_min": 98,
+   "url": "https://www.galaxytheatres.com/movie/GigHarbor/KRAMPUS",
+   "shows": [
+    {
+     "at": "2026-12-11T20:45",
+     "sold_out": false,
+     "url": "https://www.galaxytheatres.com/movies/GigHarbor/KRAMPUS/HO00002917-306244"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

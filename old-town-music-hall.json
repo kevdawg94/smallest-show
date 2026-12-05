@@ -1,0 +1,71 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "old-town-music-hall",
+ "name": "Old Town Music Hall",
+ "city": "la",
+ "area": "El Segundo",
+ "region": "South Bay & Orange County",
+ "url": "https://www.oldtownmusichall.org/",
+ "films": [
+  {
+   "title": "Remember the Night",
+   "rating": null,
+   "runtime_min": 94,
+   "url": "https://oldtownmusichall.org/movie/remember-the-night/",
+   "shows": [
+    {
+     "at": "2026-12-05T14:30",
+     "sold_out": true,
+     "url": "https://oldtownmusichall.org/checkout/showing/remember-the-night/3366720"
+    }
+   ]
+  },
+  {
+   "title": "Die Hard",
+   "rating": "R",
+   "runtime_min": 132,
+   "url": "https://oldtownmusichall.org/movie/die-hard-2/",
+   "shows": [
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": true,
+     "url": "https://oldtownmusichall.org/checkout/showing/die-hard-2/3366721"
+    }
+   ]
+  },
+  {
+   "title": "It Happened on 5th Avenue",
+   "rating": null,
+   "runtime_min": 116,
+   "url": "https://oldtownmusichall.org/movie/it-happened-on-5th-avenue/",
+   "shows": [
+    {
+     "at": "2026-12-06T14:30",
+     "sold_out": true,
+     "url": "https://oldtownmusichall.org/checkout/showing/it-happened-on-5th-avenue/3366722"
+    }
+   ]
+  },
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": 97,
+   "url": "https://oldtownmusichall.org/movie/elf-2/",
+   "shows": [
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": true,
+     "url": "https://oldtownmusichall.org/checkout/showing/elf-2/3366888"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

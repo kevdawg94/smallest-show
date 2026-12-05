@@ -1,0 +1,55 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "savor-cinema",
+ "name": "Savor Cinema",
+ "city": "miami",
+ "area": "Fort Lauderdale",
+ "region": "Broward",
+ "url": "https://fliff.org/savor-cinema/",
+ "films": [
+  {
+   "title": "National Theater presents Les Liaisons Dangereuses",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://fliff.org/events/lesliaisonsdangereuses/",
+   "shows": [
+    {
+     "at": "2026-12-07T18:00",
+     "sold_out": false,
+     "url": "https://fliff.org/events/lesliaisonsdangereuses/"
+    },
+    {
+     "at": "2026-12-08T18:00",
+     "sold_out": false,
+     "url": "https://fliff.org/events/lesliaisonsdangereuses/"
+    },
+    {
+     "at": "2026-12-09T18:00",
+     "sold_out": false,
+     "url": "https://fliff.org/events/lesliaisonsdangereuses/"
+    }
+   ]
+  },
+  {
+   "title": "Grey Gardens",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://fliff.org/events/greygardens/",
+   "shows": [
+    {
+     "at": "2026-12-10T18:00",
+     "sold_out": false,
+     "url": "https://fliff.org/events/greygardens/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T02:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,325 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "brewvies",
+ "name": "Brewvies",
+ "city": "slc",
+ "area": "Downtown",
+ "region": "Salt Lake",
+ "url": "https://brewvies.com/",
+ "films": [
+  {
+   "title": "Focker in Law",
+   "rating": "PG-13",
+   "runtime_min": 120,
+   "url": "https://brewvies.com/movie/28232",
+   "shows": [
+    {
+     "at": "2026-12-05T12:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054907000005"
+    },
+    {
+     "at": "2026-12-05T14:15",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054908000005"
+    },
+    {
+     "at": "2026-12-05T21:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054911000005"
+    },
+    {
+     "at": "2026-12-06T14:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054918000005"
+    },
+    {
+     "at": "2026-12-06T21:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054919000005"
+    },
+    {
+     "at": "2026-12-07T13:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054920000005"
+    },
+    {
+     "at": "2026-12-07T16:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054921000005"
+    },
+    {
+     "at": "2026-12-08T13:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054923000005"
+    },
+    {
+     "at": "2026-12-08T16:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054924000005"
+    },
+    {
+     "at": "2026-12-08T21:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054925000005"
+    },
+    {
+     "at": "2026-12-09T12:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054926000005"
+    },
+    {
+     "at": "2026-12-09T14:45",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054927000005"
+    },
+    {
+     "at": "2026-12-09T17:15",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054928000005"
+    },
+    {
+     "at": "2026-12-09T22:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054929000005"
+    },
+    {
+     "at": "2026-12-10T12:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054930000005"
+    },
+    {
+     "at": "2026-12-10T14:45",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054931000005"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": 120,
+   "url": "https://brewvies.com/movie/28327",
+   "shows": [
+    {
+     "at": "2026-12-05T12:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054916000001"
+    },
+    {
+     "at": "2026-12-05T15:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054915000001"
+    },
+    {
+     "at": "2026-12-05T17:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054914000001"
+    },
+    {
+     "at": "2026-12-05T20:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054912000001"
+    },
+    {
+     "at": "2026-12-05T22:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054913000001"
+    },
+    {
+     "at": "2026-12-06T12:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054875000001"
+    },
+    {
+     "at": "2026-12-06T15:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054874000001"
+    },
+    {
+     "at": "2026-12-06T17:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054873000001"
+    },
+    {
+     "at": "2026-12-06T20:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054871000001"
+    },
+    {
+     "at": "2026-12-06T22:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054872000001"
+    },
+    {
+     "at": "2026-12-07T12:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054880000001"
+    },
+    {
+     "at": "2026-12-07T14:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054879000001"
+    },
+    {
+     "at": "2026-12-07T17:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054878000001"
+    },
+    {
+     "at": "2026-12-07T19:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054876000001"
+    },
+    {
+     "at": "2026-12-07T22:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054877000001"
+    },
+    {
+     "at": "2026-12-08T12:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054885000001"
+    },
+    {
+     "at": "2026-12-08T14:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054884000001"
+    },
+    {
+     "at": "2026-12-08T17:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054883000001"
+    },
+    {
+     "at": "2026-12-08T19:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054881000001"
+    },
+    {
+     "at": "2026-12-08T22:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054882000001"
+    },
+    {
+     "at": "2026-12-09T12:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054890000001"
+    },
+    {
+     "at": "2026-12-09T14:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054889000001"
+    },
+    {
+     "at": "2026-12-09T17:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054888000001"
+    },
+    {
+     "at": "2026-12-09T19:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054886000001"
+    },
+    {
+     "at": "2026-12-09T22:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054887000001"
+    },
+    {
+     "at": "2026-12-10T12:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054895000001"
+    },
+    {
+     "at": "2026-12-10T14:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054894000001"
+    },
+    {
+     "at": "2026-12-10T17:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054933000005"
+    },
+    {
+     "at": "2026-12-10T22:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054934000005"
+    }
+   ]
+  },
+  {
+   "title": "Private Event",
+   "rating": "R",
+   "runtime_min": 170,
+   "url": "https://brewvies.com/movie/2418",
+   "shows": [
+    {
+     "at": "2026-12-05T17:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054917000005"
+    }
+   ]
+  },
+  {
+   "title": "Sunday Brunch",
+   "rating": "PG-13",
+   "runtime_min": 120,
+   "url": "https://brewvies.com/movie/202",
+   "shows": [
+    {
+     "at": "2026-12-06T12:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054901000005"
+    }
+   ]
+  },
+  {
+   "title": "Film Buff Night",
+   "rating": "NR",
+   "runtime_min": 90,
+   "url": "https://brewvies.com/movie/1621",
+   "shows": [
+    {
+     "at": "2026-12-07T21:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054922000005"
+    }
+   ]
+  },
+  {
+   "title": "Hardboild Film Night",
+   "rating": "NR",
+   "runtime_min": 150,
+   "url": "https://brewvies.com/movie/1543",
+   "shows": [
+    {
+     "at": "2026-12-09T19:30",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/054787000005"
+    }
+   ]
+  },
+  {
+   "title": "Krcl Music Meets Movies",
+   "rating": "R",
+   "runtime_min": 120,
+   "url": "https://brewvies.com/movie/3940",
+   "shows": [
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://brewvies.com/tickets/052774000005"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

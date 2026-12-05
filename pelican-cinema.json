@@ -1,0 +1,912 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "pelican-cinema",
+ "name": "Pelican Cinema",
+ "city": "roguevalley",
+ "area": "Klamath Falls",
+ "region": "Klamath Falls",
+ "url": "https://catheatres.com/pelican-cinema/",
+ "films": [
+  {
+   "title": "Hexed 2D",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3371",
+   "shows": [
+    {
+     "at": "2026-12-05T11:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171693"
+    },
+    {
+     "at": "2026-12-05T16:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171695"
+    },
+    {
+     "at": "2026-12-05T18:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171696"
+    },
+    {
+     "at": "2026-12-06T11:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171729"
+    },
+    {
+     "at": "2026-12-06T16:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171731"
+    },
+    {
+     "at": "2026-12-06T18:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171732"
+    },
+    {
+     "at": "2026-12-07T16:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171766"
+    },
+    {
+     "at": "2026-12-07T18:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171767"
+    },
+    {
+     "at": "2026-12-08T16:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171800"
+    },
+    {
+     "at": "2026-12-08T18:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171801"
+    },
+    {
+     "at": "2026-12-09T16:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171820"
+    },
+    {
+     "at": "2026-12-09T18:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171821"
+    },
+    {
+     "at": "2026-12-10T16:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171859"
+    },
+    {
+     "at": "2026-12-10T18:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171860"
+    }
+   ]
+  },
+  {
+   "title": "The Cat in the Hat 2D",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3368",
+   "shows": [
+    {
+     "at": "2026-12-05T11:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171700"
+    },
+    {
+     "at": "2026-12-05T14:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171701"
+    },
+    {
+     "at": "2026-12-05T16:45",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171702"
+    },
+    {
+     "at": "2026-12-06T11:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171736"
+    },
+    {
+     "at": "2026-12-06T14:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171737"
+    },
+    {
+     "at": "2026-12-06T16:45",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171738"
+    },
+    {
+     "at": "2026-12-07T16:45",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171773"
+    },
+    {
+     "at": "2026-12-08T16:45",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171804"
+    },
+    {
+     "at": "2026-12-09T16:45",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171824"
+    },
+    {
+     "at": "2026-12-10T16:45",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171841"
+    }
+   ]
+  },
+  {
+   "title": "Focker-In-Law",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3393",
+   "shows": [
+    {
+     "at": "2026-12-05T11:35",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171717"
+    },
+    {
+     "at": "2026-12-05T14:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171718"
+    },
+    {
+     "at": "2026-12-05T16:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171719"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171720"
+    },
+    {
+     "at": "2026-12-06T11:35",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171752"
+    },
+    {
+     "at": "2026-12-06T14:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171753"
+    },
+    {
+     "at": "2026-12-06T16:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171754"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171755"
+    },
+    {
+     "at": "2026-12-07T16:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171790"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171791"
+    },
+    {
+     "at": "2026-12-08T16:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171814"
+    },
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171815"
+    },
+    {
+     "at": "2026-12-09T16:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171833"
+    },
+    {
+     "at": "2026-12-09T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171834"
+    },
+    {
+     "at": "2026-12-10T16:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171851"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171852"
+    }
+   ]
+  },
+  {
+   "title": "Ebenezer",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3389",
+   "shows": [
+    {
+     "at": "2026-12-05T11:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171704"
+    },
+    {
+     "at": "2026-12-05T14:15",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171705"
+    },
+    {
+     "at": "2026-12-05T16:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171706"
+    },
+    {
+     "at": "2026-12-05T19:25",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171707"
+    },
+    {
+     "at": "2026-12-06T11:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171740"
+    },
+    {
+     "at": "2026-12-06T14:15",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171741"
+    },
+    {
+     "at": "2026-12-06T16:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171742"
+    },
+    {
+     "at": "2026-12-06T19:25",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171743"
+    },
+    {
+     "at": "2026-12-07T16:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171777"
+    },
+    {
+     "at": "2026-12-07T19:25",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171778"
+    },
+    {
+     "at": "2026-12-08T16:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171806"
+    },
+    {
+     "at": "2026-12-08T19:25",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171807"
+    },
+    {
+     "at": "2026-12-09T16:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171826"
+    },
+    {
+     "at": "2026-12-09T19:25",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171827"
+    },
+    {
+     "at": "2026-12-10T16:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171843"
+    },
+    {
+     "at": "2026-12-10T19:25",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171844"
+    }
+   ]
+  },
+  {
+   "title": "November 1963",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3401",
+   "shows": [
+    {
+     "at": "2026-12-05T11:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171725"
+    },
+    {
+     "at": "2026-12-05T14:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171726"
+    },
+    {
+     "at": "2026-12-05T17:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171727"
+    },
+    {
+     "at": "2026-12-05T19:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171728"
+    },
+    {
+     "at": "2026-12-06T11:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171760"
+    },
+    {
+     "at": "2026-12-06T14:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171761"
+    },
+    {
+     "at": "2026-12-06T17:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171762"
+    },
+    {
+     "at": "2026-12-06T19:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171763"
+    },
+    {
+     "at": "2026-12-07T17:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171798"
+    },
+    {
+     "at": "2026-12-07T19:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171799"
+    },
+    {
+     "at": "2026-12-08T17:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171818"
+    },
+    {
+     "at": "2026-12-08T19:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171819"
+    },
+    {
+     "at": "2026-12-09T17:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171837"
+    },
+    {
+     "at": "2026-12-09T19:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171838"
+    },
+    {
+     "at": "2026-12-10T19:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171856"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping 2D",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3381",
+   "shows": [
+    {
+     "at": "2026-12-05T12:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171711"
+    },
+    {
+     "at": "2026-12-05T15:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171712"
+    },
+    {
+     "at": "2026-12-05T19:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171713"
+    },
+    {
+     "at": "2026-12-06T12:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171747"
+    },
+    {
+     "at": "2026-12-06T15:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171748"
+    },
+    {
+     "at": "2026-12-06T19:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171749"
+    },
+    {
+     "at": "2026-12-07T15:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171783"
+    },
+    {
+     "at": "2026-12-07T19:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171784"
+    },
+    {
+     "at": "2026-12-08T15:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171810"
+    },
+    {
+     "at": "2026-12-08T19:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171811"
+    },
+    {
+     "at": "2026-12-09T15:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171830"
+    },
+    {
+     "at": "2026-12-09T19:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171831"
+    },
+    {
+     "at": "2026-12-10T15:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171847"
+    },
+    {
+     "at": "2026-12-10T19:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171848"
+    }
+   ]
+  },
+  {
+   "title": "Wildwood",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3335",
+   "shows": [
+    {
+     "at": "2026-12-05T12:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171714"
+    },
+    {
+     "at": "2026-12-05T15:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171715"
+    },
+    {
+     "at": "2026-12-06T12:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171750"
+    },
+    {
+     "at": "2026-12-07T15:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171786"
+    },
+    {
+     "at": "2026-12-08T15:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171812"
+    },
+    {
+     "at": "2026-12-09T15:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171832"
+    },
+    {
+     "at": "2026-12-10T15:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171849"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3399",
+   "shows": [
+    {
+     "at": "2026-12-05T12:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171721"
+    },
+    {
+     "at": "2026-12-05T15:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171722"
+    },
+    {
+     "at": "2026-12-05T17:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171723"
+    },
+    {
+     "at": "2026-12-05T20:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171724"
+    },
+    {
+     "at": "2026-12-06T12:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171756"
+    },
+    {
+     "at": "2026-12-06T15:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171757"
+    },
+    {
+     "at": "2026-12-06T17:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171758"
+    },
+    {
+     "at": "2026-12-06T20:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171759"
+    },
+    {
+     "at": "2026-12-07T17:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171794"
+    },
+    {
+     "at": "2026-12-07T20:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171795"
+    },
+    {
+     "at": "2026-12-08T17:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171816"
+    },
+    {
+     "at": "2026-12-08T20:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171817"
+    },
+    {
+     "at": "2026-12-09T17:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171835"
+    },
+    {
+     "at": "2026-12-09T20:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171836"
+    },
+    {
+     "at": "2026-12-10T17:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171853"
+    },
+    {
+     "at": "2026-12-10T20:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171854"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3402",
+   "shows": [
+    {
+     "at": "2026-12-05T12:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171697"
+    },
+    {
+     "at": "2026-12-05T16:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171698"
+    },
+    {
+     "at": "2026-12-05T19:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171699"
+    },
+    {
+     "at": "2026-12-06T12:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171733"
+    },
+    {
+     "at": "2026-12-06T16:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171734"
+    },
+    {
+     "at": "2026-12-06T19:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171735"
+    },
+    {
+     "at": "2026-12-07T16:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171769"
+    },
+    {
+     "at": "2026-12-07T19:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171770"
+    },
+    {
+     "at": "2026-12-08T16:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171802"
+    },
+    {
+     "at": "2026-12-08T19:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171803"
+    },
+    {
+     "at": "2026-12-09T16:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171822"
+    },
+    {
+     "at": "2026-12-09T19:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171823"
+    },
+    {
+     "at": "2026-12-10T16:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171839"
+    },
+    {
+     "at": "2026-12-10T19:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171840"
+    }
+   ]
+  },
+  {
+   "title": "Spider-Man: \"Brand New\" Brand New Day",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3400",
+   "shows": [
+    {
+     "at": "2026-12-05T12:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171708"
+    },
+    {
+     "at": "2026-12-05T16:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171709"
+    },
+    {
+     "at": "2026-12-05T19:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171710"
+    },
+    {
+     "at": "2026-12-06T12:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171744"
+    },
+    {
+     "at": "2026-12-06T16:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171745"
+    },
+    {
+     "at": "2026-12-06T19:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171746"
+    },
+    {
+     "at": "2026-12-07T16:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171780"
+    },
+    {
+     "at": "2026-12-07T19:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171781"
+    },
+    {
+     "at": "2026-12-08T16:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171808"
+    },
+    {
+     "at": "2026-12-08T19:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171809"
+    },
+    {
+     "at": "2026-12-09T19:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171829"
+    },
+    {
+     "at": "2026-12-10T19:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171846"
+    }
+   ]
+  },
+  {
+   "title": "Hexed 3D",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3372",
+   "shows": [
+    {
+     "at": "2026-12-05T13:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171694"
+    },
+    {
+     "at": "2026-12-06T13:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171730"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3395",
+   "shows": [
+    {
+     "at": "2026-12-05T18:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171716"
+    },
+    {
+     "at": "2026-12-06T18:45",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171751"
+    },
+    {
+     "at": "2026-12-07T18:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171787"
+    },
+    {
+     "at": "2026-12-08T18:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171813"
+    },
+    {
+     "at": "2026-12-09T16:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171857"
+    },
+    {
+     "at": "2026-12-10T16:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171858"
+    }
+   ]
+  },
+  {
+   "title": "Hershey",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3397",
+   "shows": [
+    {
+     "at": "2026-12-05T19:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171703"
+    },
+    {
+     "at": "2026-12-06T19:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171739"
+    },
+    {
+     "at": "2026-12-07T19:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171774"
+    },
+    {
+     "at": "2026-12-08T19:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171805"
+    },
+    {
+     "at": "2026-12-09T19:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171825"
+    },
+    {
+     "at": "2026-12-10T19:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171842"
+    }
+   ]
+  },
+  {
+   "title": "The Maltese Falcon 85th Anniversary",
+   "rating": "NR",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3135",
+   "shows": [
+    {
+     "at": "2026-12-06T16:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=161520"
+    },
+    {
+     "at": "2026-12-09T19:15",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=161521"
+    }
+   ]
+  },
+  {
+   "title": "Zero A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3388",
+   "shows": [
+    {
+     "at": "2026-12-10T16:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=170921"
+    },
+    {
+     "at": "2026-12-10T19:15",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=170922"
+    }
+   ]
+  },
+  {
+   "title": "Bethlehem",
+   "rating": "NR",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3398",
+   "shows": [
+    {
+     "at": "2026-12-11T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=171348"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T02:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,65 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "majestic-hebron",
+ "name": "Majestic Theatre",
+ "city": "lincoln",
+ "area": "Hebron",
+ "region": "Fairbury & Hebron",
+ "url": "https://www.hebronmajestic.com/showtimes/",
+ "films": [
+  {
+   "title": "The Cat in the Hat",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://www.hebronmajestic.com/showtimes/",
+   "shows": [
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://www.hebronmajestic.com/showtimes/"
+    },
+    {
+     "at": "2026-12-06T14:00",
+     "sold_out": false,
+     "url": "https://www.hebronmajestic.com/showtimes/"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://www.hebronmajestic.com/showtimes/"
+    }
+   ]
+  },
+  {
+   "title": "Drummer Boy",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.hebronmajestic.com/showtimes/",
+   "shows": [
+    {
+     "at": "2026-12-05T19:30",
+     "sold_out": false,
+     "url": "https://www.hebronmajestic.com/showtimes/"
+    },
+    {
+     "at": "2026-12-06T14:30",
+     "sold_out": false,
+     "url": "https://www.hebronmajestic.com/showtimes/"
+    },
+    {
+     "at": "2026-12-06T19:30",
+     "sold_out": false,
+     "url": "https://www.hebronmajestic.com/showtimes/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T02:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,67 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "elkader-cinema",
+ "name": "Elkader Cinema",
+ "city": "madison",
+ "area": "Elkader, IA",
+ "region": "Elkader",
+ "url": "https://www.elkadercinema.com/",
+ "films": [
+  {
+   "title": "Disney's Hexed",
+   "rating": "PG",
+   "runtime_min": 106,
+   "url": "https://www.elkadercinema.com/",
+   "shows": [
+    {
+     "at": "2026-12-05T15:30",
+     "sold_out": false,
+     "url": "https://3831.formovietickets.com:2235/T.ASP?WCI=BT&Page=PickTickets&SHOWID=6089&PLACEID=1"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://3831.formovietickets.com:2235/T.ASP?WCI=BT&Page=PickTickets&SHOWID=6082&PLACEID=1"
+    },
+    {
+     "at": "2026-12-06T15:30",
+     "sold_out": false,
+     "url": "https://3831.formovietickets.com:2235/T.ASP?WCI=BT&Page=PickTickets&SHOWID=6090&PLACEID=1"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://3831.formovietickets.com:2235/T.ASP?WCI=BT&Page=PickTickets&SHOWID=6083&PLACEID=1"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://3831.formovietickets.com:2235/T.ASP?WCI=BT&Page=PickTickets&SHOWID=6084&PLACEID=1"
+    },
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://3831.formovietickets.com:2235/T.ASP?WCI=BT&Page=PickTickets&SHOWID=6085&PLACEID=1"
+    },
+    {
+     "at": "2026-12-09T19:00",
+     "sold_out": false,
+     "url": "https://3831.formovietickets.com:2235/T.ASP?WCI=BT&Page=PickTickets&SHOWID=6086&PLACEID=1"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://3831.formovietickets.com:2235/T.ASP?WCI=BT&Page=PickTickets&SHOWID=6087&PLACEID=1"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

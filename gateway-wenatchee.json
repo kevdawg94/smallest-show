@@ -1,0 +1,981 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "gateway-wenatchee",
+ "name": "Gateway Cinema",
+ "city": "wenatchee",
+ "area": "Wenatchee",
+ "region": "Wenatchee",
+ "url": "https://sbtheatres.com/gateway",
+ "films": [
+  {
+   "title": "Focker In-Law",
+   "rating": "PG-13",
+   "runtime_min": 105,
+   "url": "https://sbtheatres.com/gateway/movie/focker-in-law/",
+   "shows": [
+    {
+     "at": "2026-12-05T12:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/focker-in-law/4415512"
+    },
+    {
+     "at": "2026-12-05T14:35",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/focker-in-law/4415511"
+    },
+    {
+     "at": "2026-12-05T16:55",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/focker-in-law/4405728"
+    },
+    {
+     "at": "2026-12-05T19:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/focker-in-law/4405738"
+    },
+    {
+     "at": "2026-12-05T21:35",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/focker-in-law/4405748"
+    },
+    {
+     "at": "2026-12-06T12:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/focker-in-law/4418187"
+    },
+    {
+     "at": "2026-12-06T14:35",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/focker-in-law/4415561"
+    },
+    {
+     "at": "2026-12-06T16:55",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/focker-in-law/4415570"
+    },
+    {
+     "at": "2026-12-06T19:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/focker-in-law/4417990"
+    },
+    {
+     "at": "2026-12-07T16:55",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/focker-in-law/4415602"
+    },
+    {
+     "at": "2026-12-07T19:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/focker-in-law/4417995"
+    },
+    {
+     "at": "2026-12-08T16:55",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/focker-in-law/4418199"
+    },
+    {
+     "at": "2026-12-08T19:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/focker-in-law/4418209"
+    },
+    {
+     "at": "2026-12-09T16:55",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/focker-in-law/4418222"
+    },
+    {
+     "at": "2026-12-09T19:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/focker-in-law/4418232"
+    },
+    {
+     "at": "2026-12-10T16:55",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/focker-in-law/4418246"
+    },
+    {
+     "at": "2026-12-10T19:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/focker-in-law/4418259"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise On The Reaping",
+   "rating": "PG-13",
+   "runtime_min": 158,
+   "url": "https://sbtheatres.com/gateway/movie/the-hunger-games-sunrise-on-the-reaping/",
+   "shows": [
+    {
+     "at": "2026-12-05T12:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4415497"
+    },
+    {
+     "at": "2026-12-05T14:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4405709"
+    },
+    {
+     "at": "2026-12-05T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4405730"
+    },
+    {
+     "at": "2026-12-05T17:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4405721"
+    },
+    {
+     "at": "2026-12-05T19:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4405744"
+    },
+    {
+     "at": "2026-12-05T20:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4405741"
+    },
+    {
+     "at": "2026-12-06T12:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4415562"
+    },
+    {
+     "at": "2026-12-06T14:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4415569"
+    },
+    {
+     "at": "2026-12-06T17:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4415579"
+    },
+    {
+     "at": "2026-12-06T18:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4415587"
+    },
+    {
+     "at": "2026-12-07T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4415616"
+    },
+    {
+     "at": "2026-12-07T17:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4415603"
+    },
+    {
+     "at": "2026-12-07T19:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4415611"
+    },
+    {
+     "at": "2026-12-08T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4418191"
+    },
+    {
+     "at": "2026-12-08T17:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4418200"
+    },
+    {
+     "at": "2026-12-08T19:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4418208"
+    },
+    {
+     "at": "2026-12-09T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4418214"
+    },
+    {
+     "at": "2026-12-09T17:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4418223"
+    },
+    {
+     "at": "2026-12-09T19:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4418231"
+    },
+    {
+     "at": "2026-12-10T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4418237"
+    },
+    {
+     "at": "2026-12-10T17:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4418248"
+    },
+    {
+     "at": "2026-12-10T19:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4418258"
+    }
+   ]
+  },
+  {
+   "title": "Wildwood",
+   "rating": "PG-13",
+   "runtime_min": 132,
+   "url": "https://sbtheatres.com/gateway/movie/wildwood/",
+   "shows": [
+    {
+     "at": "2026-12-05T13:10",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/wildwood/4405712"
+    },
+    {
+     "at": "2026-12-05T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/wildwood/4405722"
+    },
+    {
+     "at": "2026-12-05T18:50",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/wildwood/4405735"
+    },
+    {
+     "at": "2026-12-05T21:40",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/wildwood/4405749"
+    },
+    {
+     "at": "2026-12-06T13:10",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/wildwood/4415563"
+    },
+    {
+     "at": "2026-12-06T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/wildwood/4415572"
+    },
+    {
+     "at": "2026-12-06T18:50",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/wildwood/4415582"
+    },
+    {
+     "at": "2026-12-07T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/wildwood/4415595"
+    },
+    {
+     "at": "2026-12-07T18:50",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/wildwood/4415606"
+    },
+    {
+     "at": "2026-12-08T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/wildwood/4418190"
+    },
+    {
+     "at": "2026-12-08T18:50",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/wildwood/4418203"
+    },
+    {
+     "at": "2026-12-09T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/wildwood/4418213"
+    },
+    {
+     "at": "2026-12-09T18:50",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/wildwood/4418226"
+    },
+    {
+     "at": "2026-12-10T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/wildwood/4418236"
+    },
+    {
+     "at": "2026-12-10T18:50",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/wildwood/4418252"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": "R",
+   "runtime_min": 122,
+   "url": "https://sbtheatres.com/gateway/movie/club-kid/",
+   "shows": [
+    {
+     "at": "2026-12-05T13:20",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/club-kid/4418269"
+    },
+    {
+     "at": "2026-12-05T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/club-kid/4418266"
+    },
+    {
+     "at": "2026-12-05T18:40",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/club-kid/4418267"
+    },
+    {
+     "at": "2026-12-05T21:20",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/club-kid/4418268"
+    },
+    {
+     "at": "2026-12-06T13:20",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/club-kid/4418186"
+    },
+    {
+     "at": "2026-12-06T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/club-kid/4418184"
+    },
+    {
+     "at": "2026-12-06T18:40",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/club-kid/4418185"
+    },
+    {
+     "at": "2026-12-07T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/club-kid/4418188"
+    },
+    {
+     "at": "2026-12-07T18:40",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/club-kid/4418189"
+    },
+    {
+     "at": "2026-12-08T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/club-kid/4418211"
+    },
+    {
+     "at": "2026-12-08T18:40",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/club-kid/4418212"
+    },
+    {
+     "at": "2026-12-09T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/club-kid/4418234"
+    },
+    {
+     "at": "2026-12-09T18:40",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/club-kid/4418235"
+    },
+    {
+     "at": "2026-12-10T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/club-kid/4418261"
+    },
+    {
+     "at": "2026-12-10T18:40",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/club-kid/4418262"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": 127,
+   "url": "https://sbtheatres.com/gateway/movie/behemoth/",
+   "shows": [
+    {
+     "at": "2026-12-05T13:25",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/behemoth/4415510"
+    },
+    {
+     "at": "2026-12-05T16:10",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/behemoth/4415507"
+    },
+    {
+     "at": "2026-12-05T18:55",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/behemoth/4415508"
+    },
+    {
+     "at": "2026-12-05T21:40",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/behemoth/4415509"
+    },
+    {
+     "at": "2026-12-06T13:25",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/behemoth/4415565"
+    },
+    {
+     "at": "2026-12-06T16:10",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/behemoth/4415573"
+    },
+    {
+     "at": "2026-12-06T18:55",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/behemoth/4415583"
+    },
+    {
+     "at": "2026-12-07T16:10",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/behemoth/4415596"
+    },
+    {
+     "at": "2026-12-07T18:55",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/behemoth/4415607"
+    },
+    {
+     "at": "2026-12-08T16:10",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/behemoth/4418193"
+    },
+    {
+     "at": "2026-12-08T18:55",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/behemoth/4418204"
+    },
+    {
+     "at": "2026-12-09T16:10",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/behemoth/4418216"
+    },
+    {
+     "at": "2026-12-09T18:55",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/behemoth/4418227"
+    },
+    {
+     "at": "2026-12-10T16:10",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/behemoth/4418239"
+    },
+    {
+     "at": "2026-12-10T18:55",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/behemoth/4418254"
+    }
+   ]
+  },
+  {
+   "title": "Ebenezer",
+   "rating": "PG-13",
+   "runtime_min": 120,
+   "url": "https://sbtheatres.com/gateway/movie/ebenezer/",
+   "shows": [
+    {
+     "at": "2026-12-05T13:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/ebenezer/4405715"
+    },
+    {
+     "at": "2026-12-05T16:25",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/ebenezer/4405727"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/ebenezer/4405737"
+    },
+    {
+     "at": "2026-12-05T21:35",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/ebenezer/4405750"
+    },
+    {
+     "at": "2026-12-06T13:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/ebenezer/4415566"
+    },
+    {
+     "at": "2026-12-06T16:25",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/ebenezer/4415576"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/ebenezer/4415584"
+    },
+    {
+     "at": "2026-12-07T16:25",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/ebenezer/4415599"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/ebenezer/4415608"
+    },
+    {
+     "at": "2026-12-08T16:25",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/ebenezer/4418196"
+    },
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/ebenezer/4418205"
+    },
+    {
+     "at": "2026-12-09T16:25",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/ebenezer/4418219"
+    },
+    {
+     "at": "2026-12-09T19:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/ebenezer/4418228"
+    },
+    {
+     "at": "2026-12-10T16:25",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/ebenezer/4418242"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/ebenezer/4418255"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 109,
+   "url": "https://sbtheatres.com/gateway/movie/hexed/",
+   "shows": [
+    {
+     "at": "2026-12-05T13:50",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/hexed/4405716"
+    },
+    {
+     "at": "2026-12-05T16:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/hexed/4405726"
+    },
+    {
+     "at": "2026-12-05T18:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/hexed/4405736"
+    },
+    {
+     "at": "2026-12-05T21:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/hexed/4405747"
+    },
+    {
+     "at": "2026-12-06T13:50",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/hexed/4415567"
+    },
+    {
+     "at": "2026-12-06T16:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/hexed/4415575"
+    },
+    {
+     "at": "2026-12-06T18:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/hexed/4415580"
+    },
+    {
+     "at": "2026-12-07T16:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/hexed/4415598"
+    },
+    {
+     "at": "2026-12-07T18:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/hexed/4415604"
+    },
+    {
+     "at": "2026-12-08T16:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/hexed/4418194"
+    },
+    {
+     "at": "2026-12-08T18:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/hexed/4418201"
+    },
+    {
+     "at": "2026-12-09T16:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/hexed/4418217"
+    },
+    {
+     "at": "2026-12-09T18:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/hexed/4418224"
+    },
+    {
+     "at": "2026-12-10T16:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/hexed/4418240"
+    },
+    {
+     "at": "2026-12-10T18:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/hexed/4418249"
+    }
+   ]
+  },
+  {
+   "title": "The Cat In The Hat",
+   "rating": "PG",
+   "runtime_min": 113,
+   "url": "https://sbtheatres.com/gateway/movie/the-cat-in-the-hat/",
+   "shows": [
+    {
+     "at": "2026-12-05T14:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-cat-in-the-hat/4415618"
+    },
+    {
+     "at": "2026-12-05T16:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-cat-in-the-hat/4415617"
+    },
+    {
+     "at": "2026-12-06T14:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-cat-in-the-hat/4415591"
+    },
+    {
+     "at": "2026-12-06T16:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-cat-in-the-hat/4415590"
+    },
+    {
+     "at": "2026-12-07T16:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-cat-in-the-hat/4415614"
+    },
+    {
+     "at": "2026-12-08T16:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-cat-in-the-hat/4418197"
+    },
+    {
+     "at": "2026-12-09T16:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-cat-in-the-hat/4418220"
+    },
+    {
+     "at": "2026-12-10T16:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/the-cat-in-the-hat/4418244"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": 110,
+   "url": "https://sbtheatres.com/gateway/movie/violent-night-2/",
+   "shows": [
+    {
+     "at": "2026-12-05T14:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/violent-night-2/4415516"
+    },
+    {
+     "at": "2026-12-05T16:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/violent-night-2/4415513"
+    },
+    {
+     "at": "2026-12-05T19:10",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/violent-night-2/4415514"
+    },
+    {
+     "at": "2026-12-05T21:35",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/violent-night-2/4415515"
+    },
+    {
+     "at": "2026-12-06T14:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/violent-night-2/4415568"
+    },
+    {
+     "at": "2026-12-06T16:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/violent-night-2/4415578"
+    },
+    {
+     "at": "2026-12-06T19:10",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/violent-night-2/4415585"
+    },
+    {
+     "at": "2026-12-07T16:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/violent-night-2/4415601"
+    },
+    {
+     "at": "2026-12-07T19:10",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/violent-night-2/4415609"
+    },
+    {
+     "at": "2026-12-08T16:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/violent-night-2/4418198"
+    },
+    {
+     "at": "2026-12-08T19:10",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/violent-night-2/4418207"
+    },
+    {
+     "at": "2026-12-09T16:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/violent-night-2/4418221"
+    },
+    {
+     "at": "2026-12-09T19:10",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/violent-night-2/4418230"
+    },
+    {
+     "at": "2026-12-10T16:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/violent-night-2/4418245"
+    },
+    {
+     "at": "2026-12-10T19:10",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/violent-night-2/4418257"
+    }
+   ]
+  },
+  {
+   "title": "VIP Behemoth!",
+   "rating": "R",
+   "runtime_min": 127,
+   "url": "https://sbtheatres.com/gateway/movie/vip-behemoth/",
+   "shows": [
+    {
+     "at": "2026-12-05T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-behemoth/4415502"
+    },
+    {
+     "at": "2026-12-06T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-behemoth/4417991"
+    },
+    {
+     "at": "2026-12-07T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-behemoth/4415659"
+    },
+    {
+     "at": "2026-12-08T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-behemoth/4418192"
+    },
+    {
+     "at": "2026-12-09T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-behemoth/4418215"
+    },
+    {
+     "at": "2026-12-10T16:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-behemoth/4418238"
+    }
+   ]
+  },
+  {
+   "title": "VIP The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 158,
+   "url": "https://sbtheatres.com/gateway/movie/vip-the-hunger-games-sunrise-on-the-reaping/",
+   "shows": [
+    {
+     "at": "2026-12-05T16:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-the-hunger-games-sunrise-on-the-reaping/4415503"
+    },
+    {
+     "at": "2026-12-05T19:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-the-hunger-games-sunrise-on-the-reaping/4417998"
+    },
+    {
+     "at": "2026-12-06T16:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-the-hunger-games-sunrise-on-the-reaping/4417994"
+    },
+    {
+     "at": "2026-12-06T18:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-the-hunger-games-sunrise-on-the-reaping/4417992"
+    },
+    {
+     "at": "2026-12-07T16:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-the-hunger-games-sunrise-on-the-reaping/4417996"
+    },
+    {
+     "at": "2026-12-07T18:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-the-hunger-games-sunrise-on-the-reaping/4415660"
+    },
+    {
+     "at": "2026-12-08T16:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-the-hunger-games-sunrise-on-the-reaping/4418195"
+    },
+    {
+     "at": "2026-12-08T18:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-the-hunger-games-sunrise-on-the-reaping/4418202"
+    },
+    {
+     "at": "2026-12-09T16:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-the-hunger-games-sunrise-on-the-reaping/4418218"
+    },
+    {
+     "at": "2026-12-09T18:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-the-hunger-games-sunrise-on-the-reaping/4418225"
+    },
+    {
+     "at": "2026-12-10T16:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-the-hunger-games-sunrise-on-the-reaping/4418241"
+    },
+    {
+     "at": "2026-12-10T18:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-the-hunger-games-sunrise-on-the-reaping/4418251"
+    }
+   ]
+  },
+  {
+   "title": "VIP Violent Night 2",
+   "rating": "R",
+   "runtime_min": 110,
+   "url": "https://sbtheatres.com/gateway/movie/vip-violent-night-2/",
+   "shows": [
+    {
+     "at": "2026-12-05T18:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-violent-night-2/4415505"
+    },
+    {
+     "at": "2026-12-05T21:15",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-violent-night-2/4415506"
+    },
+    {
+     "at": "2026-12-06T19:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-violent-night-2/4417993"
+    },
+    {
+     "at": "2026-12-07T19:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-violent-night-2/4415662"
+    },
+    {
+     "at": "2026-12-08T19:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-violent-night-2/4418210"
+    },
+    {
+     "at": "2026-12-09T19:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-violent-night-2/4418233"
+    },
+    {
+     "at": "2026-12-10T19:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/vip-violent-night-2/4418260"
+    }
+   ]
+  },
+  {
+   "title": "Paper Tiger",
+   "rating": "R",
+   "runtime_min": 115,
+   "url": "https://sbtheatres.com/gateway/movie/paper-tiger/",
+   "shows": [
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/paper-tiger/4405740"
+    },
+    {
+     "at": "2026-12-05T21:30",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/paper-tiger/4405751"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/paper-tiger/4415586"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/paper-tiger/4415610"
+    },
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/paper-tiger/4418206"
+    },
+    {
+     "at": "2026-12-09T19:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/paper-tiger/4418229"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/paper-tiger/4418256"
+    }
+   ]
+  },
+  {
+   "title": "Early Access: Zero A.D. The Birth Of Christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://sbtheatres.com/gateway/movie/early-access-zero-ad-the-birth-of-christ/",
+   "shows": [
+    {
+     "at": "2026-12-06T15:45",
+     "sold_out": false,
+     "url": "https://sbtheatres.com/gateway/checkout/showing/early-access-zero-ad-the-birth-of-christ/4415592"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

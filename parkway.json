@@ -1,0 +1,45 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "parkway",
+ "name": "Parkway",
+ "city": "msp",
+ "area": "South Minneapolis",
+ "region": "Minneapolis",
+ "url": "https://theparkwaytheater.com/",
+ "films": [
+  {
+   "title": "The Muppet Christmas Carol (1992)",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://theparkwaytheater.com/all-events/muppet-carol-26",
+   "shows": [
+    {
+     "at": "2026-12-05T13:00",
+     "sold_out": false,
+     "url": "https://www.etix.com/ticket/p/71421010/the-muppet-christmas-carol-1992-minneapolis-the-parkway-theater-minneapolismn"
+    }
+   ]
+  },
+  {
+   "title": "Scrooged (1988)",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://theparkwaytheater.com/all-events/scrooged-26",
+   "shows": [
+    {
+     "at": "2026-12-10T19:30",
+     "sold_out": false,
+     "url": "https://www.etix.com/ticket/p/58136574/scrooged-1988-minneapolis-the-parkway-theater-minneapolismn"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

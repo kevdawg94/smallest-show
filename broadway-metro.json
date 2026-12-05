@@ -1,0 +1,923 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "broadway-metro",
+ "name": "Broadway Metro",
+ "city": "eugene",
+ "area": "Downtown, Eugene",
+ "region": "Downtown",
+ "url": "https://www.metro-cinemas.com/",
+ "films": [
+  {
+   "title": "Elsinore",
+   "rating": "R",
+   "runtime_min": 111,
+   "url": "https://www.metro-cinemas.com/movie/elsinore/",
+   "shows": [
+    {
+     "at": "2026-12-05T11:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454251"
+    },
+    {
+     "at": "2026-12-05T13:35",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454256"
+    },
+    {
+     "at": "2026-12-05T16:10",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454263"
+    },
+    {
+     "at": "2026-12-05T18:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454269"
+    },
+    {
+     "at": "2026-12-05T21:10",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454276"
+    },
+    {
+     "at": "2026-12-06T11:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454282"
+    },
+    {
+     "at": "2026-12-06T14:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454287"
+    },
+    {
+     "at": "2026-12-06T16:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454294"
+    },
+    {
+     "at": "2026-12-06T19:05",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454300"
+    },
+    {
+     "at": "2026-12-06T21:40",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454307"
+    },
+    {
+     "at": "2026-12-07T16:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454833"
+    },
+    {
+     "at": "2026-12-07T18:45",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454839"
+    },
+    {
+     "at": "2026-12-07T21:25",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454843"
+    },
+    {
+     "at": "2026-12-08T13:20",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454040"
+    },
+    {
+     "at": "2026-12-08T16:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454043"
+    },
+    {
+     "at": "2026-12-08T18:45",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454041"
+    },
+    {
+     "at": "2026-12-08T21:25",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454042"
+    },
+    {
+     "at": "2026-12-09T13:20",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454368"
+    },
+    {
+     "at": "2026-12-09T16:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454375"
+    },
+    {
+     "at": "2026-12-09T18:45",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454381"
+    },
+    {
+     "at": "2026-12-09T21:25",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454386"
+    },
+    {
+     "at": "2026-12-10T16:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454402"
+    },
+    {
+     "at": "2026-12-10T18:45",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454408"
+    },
+    {
+     "at": "2026-12-10T21:25",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/elsinore/4454413"
+    }
+   ]
+  },
+  {
+   "title": "Wild Horse Nine",
+   "rating": "R",
+   "runtime_min": 118,
+   "url": "https://www.metro-cinemas.com/movie/wild-horse-nine/",
+   "shows": [
+    {
+     "at": "2026-12-05T11:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454250"
+    },
+    {
+     "at": "2026-12-05T13:40",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454257"
+    },
+    {
+     "at": "2026-12-05T16:20",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454265"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454271"
+    },
+    {
+     "at": "2026-12-05T21:40",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454278"
+    },
+    {
+     "at": "2026-12-06T11:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454281"
+    },
+    {
+     "at": "2026-12-06T13:40",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454288"
+    },
+    {
+     "at": "2026-12-06T16:20",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454296"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454302"
+    },
+    {
+     "at": "2026-12-06T21:40",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454309"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454840"
+    },
+    {
+     "at": "2026-12-07T21:45",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454846"
+    },
+    {
+     "at": "2026-12-08T13:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454055"
+    },
+    {
+     "at": "2026-12-08T15:50",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454056"
+    },
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454057"
+    },
+    {
+     "at": "2026-12-08T21:45",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454058"
+    },
+    {
+     "at": "2026-12-09T13:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454366"
+    },
+    {
+     "at": "2026-12-09T15:50",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454372"
+    },
+    {
+     "at": "2026-12-09T19:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454382"
+    },
+    {
+     "at": "2026-12-09T21:45",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454389"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454409"
+    },
+    {
+     "at": "2026-12-10T21:45",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wild-horse-nine/4454416"
+    }
+   ]
+  },
+  {
+   "title": "You Can See Everything",
+   "rating": "R",
+   "runtime_min": 175,
+   "url": "https://www.metro-cinemas.com/movie/you-can-see-everything/",
+   "shows": [
+    {
+     "at": "2026-12-05T11:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/you-can-see-everything/4454260"
+    },
+    {
+     "at": "2026-12-05T20:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/you-can-see-everything/4454274"
+    },
+    {
+     "at": "2026-12-06T14:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/you-can-see-everything/4454291"
+    },
+    {
+     "at": "2026-12-06T20:15",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/you-can-see-everything/4454305"
+    },
+    {
+     "at": "2026-12-07T15:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/you-can-see-everything/4454998"
+    },
+    {
+     "at": "2026-12-07T21:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/you-can-see-everything/4454841"
+    },
+    {
+     "at": "2026-12-08T13:45",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/you-can-see-everything/4454072"
+    },
+    {
+     "at": "2026-12-08T20:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/you-can-see-everything/4454073"
+    },
+    {
+     "at": "2026-12-09T13:45",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/you-can-see-everything/4454369"
+    },
+    {
+     "at": "2026-12-09T17:25",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/you-can-see-everything/4454999"
+    },
+    {
+     "at": "2026-12-09T20:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/you-can-see-everything/4454383"
+    },
+    {
+     "at": "2026-12-10T16:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/you-can-see-everything/4454396"
+    },
+    {
+     "at": "2026-12-10T20:15",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/you-can-see-everything/4454410"
+    }
+   ]
+  },
+  {
+   "title": "Wildwood",
+   "rating": "PG-13",
+   "runtime_min": 131,
+   "url": "https://www.metro-cinemas.com/movie/wildwood/",
+   "shows": [
+    {
+     "at": "2026-12-05T11:45",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454255"
+    },
+    {
+     "at": "2026-12-05T14:50",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454262"
+    },
+    {
+     "at": "2026-12-05T17:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454249"
+    },
+    {
+     "at": "2026-12-05T20:15",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454273"
+    },
+    {
+     "at": "2026-12-06T11:20",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454280"
+    },
+    {
+     "at": "2026-12-06T13:35",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454293"
+    },
+    {
+     "at": "2026-12-06T17:15",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454286"
+    },
+    {
+     "at": "2026-12-06T19:50",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454304"
+    },
+    {
+     "at": "2026-12-07T15:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454832"
+    },
+    {
+     "at": "2026-12-07T18:40",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454836"
+    },
+    {
+     "at": "2026-12-07T21:05",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454828"
+    },
+    {
+     "at": "2026-12-08T13:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454051"
+    },
+    {
+     "at": "2026-12-08T16:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454052"
+    },
+    {
+     "at": "2026-12-08T18:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454049"
+    },
+    {
+     "at": "2026-12-09T13:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454365"
+    },
+    {
+     "at": "2026-12-09T16:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454374"
+    },
+    {
+     "at": "2026-12-09T18:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454378"
+    },
+    {
+     "at": "2026-12-09T21:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4455000"
+    },
+    {
+     "at": "2026-12-10T16:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454401"
+    },
+    {
+     "at": "2026-12-10T18:10",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454405"
+    },
+    {
+     "at": "2026-12-10T21:15",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wildwood/4454392"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": 127,
+   "url": "https://www.metro-cinemas.com/movie/behemoth/",
+   "shows": [
+    {
+     "at": "2026-12-05T11:50",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454252"
+    },
+    {
+     "at": "2026-12-05T14:45",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454259"
+    },
+    {
+     "at": "2026-12-05T18:45",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454270"
+    },
+    {
+     "at": "2026-12-05T21:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454277"
+    },
+    {
+     "at": "2026-12-06T11:05",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454283"
+    },
+    {
+     "at": "2026-12-06T14:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454290"
+    },
+    {
+     "at": "2026-12-06T16:55",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454297"
+    },
+    {
+     "at": "2026-12-06T18:45",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454301"
+    },
+    {
+     "at": "2026-12-06T21:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454308"
+    },
+    {
+     "at": "2026-12-07T16:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454827"
+    },
+    {
+     "at": "2026-12-07T18:20",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454838"
+    },
+    {
+     "at": "2026-12-07T21:15",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454844"
+    },
+    {
+     "at": "2026-12-08T13:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454045"
+    },
+    {
+     "at": "2026-12-08T15:40",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454046"
+    },
+    {
+     "at": "2026-12-08T18:35",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454047"
+    },
+    {
+     "at": "2026-12-08T21:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454048"
+    },
+    {
+     "at": "2026-12-09T13:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454363"
+    },
+    {
+     "at": "2026-12-09T15:40",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454371"
+    },
+    {
+     "at": "2026-12-09T18:35",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454380"
+    },
+    {
+     "at": "2026-12-09T21:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454387"
+    },
+    {
+     "at": "2026-12-10T15:40",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454390"
+    },
+    {
+     "at": "2026-12-10T18:35",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454407"
+    },
+    {
+     "at": "2026-12-10T21:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/behemoth/4454414"
+    }
+   ]
+  },
+  {
+   "title": "Wicker",
+   "rating": "R",
+   "runtime_min": 105,
+   "url": "https://www.metro-cinemas.com/movie/wicker/",
+   "shows": [
+    {
+     "at": "2026-12-05T13:50",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wicker/4454258"
+    },
+    {
+     "at": "2026-12-05T17:45",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wicker/4454268"
+    },
+    {
+     "at": "2026-12-05T20:45",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wicker/4454275"
+    },
+    {
+     "at": "2026-12-06T13:50",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wicker/4454289"
+    },
+    {
+     "at": "2026-12-06T16:10",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wicker/4454299"
+    },
+    {
+     "at": "2026-12-06T21:40",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wicker/4454306"
+    },
+    {
+     "at": "2026-12-07T21:35",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wicker/4454845"
+    },
+    {
+     "at": "2026-12-08T13:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wicker/4454059"
+    },
+    {
+     "at": "2026-12-08T17:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wicker/4454060"
+    },
+    {
+     "at": "2026-12-08T21:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wicker/4454074"
+    },
+    {
+     "at": "2026-12-09T13:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wicker/4454367"
+    },
+    {
+     "at": "2026-12-09T17:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wicker/4454376"
+    },
+    {
+     "at": "2026-12-10T15:40",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wicker/4454403"
+    },
+    {
+     "at": "2026-12-10T21:20",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/wicker/4454415"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": "R",
+   "runtime_min": 126,
+   "url": "https://www.metro-cinemas.com/movie/club-kid/",
+   "shows": [
+    {
+     "at": "2026-12-05T14:55",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/club-kid/4454261"
+    },
+    {
+     "at": "2026-12-05T17:50",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/club-kid/4454267"
+    },
+    {
+     "at": "2026-12-05T21:40",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/club-kid/4454279"
+    },
+    {
+     "at": "2026-12-06T13:15",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/club-kid/4454292"
+    },
+    {
+     "at": "2026-12-06T18:40",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/club-kid/4454310"
+    },
+    {
+     "at": "2026-12-07T15:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/club-kid/4454830"
+    },
+    {
+     "at": "2026-12-07T18:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/club-kid/4454837"
+    },
+    {
+     "at": "2026-12-08T13:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/club-kid/4454066"
+    },
+    {
+     "at": "2026-12-08T15:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/club-kid/4454311"
+    },
+    {
+     "at": "2026-12-08T18:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/club-kid/4454068"
+    },
+    {
+     "at": "2026-12-08T21:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/club-kid/4454069"
+    },
+    {
+     "at": "2026-12-09T15:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/club-kid/4454370"
+    },
+    {
+     "at": "2026-12-09T21:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/club-kid/4454384"
+    },
+    {
+     "at": "2026-12-10T15:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/club-kid/4454397"
+    },
+    {
+     "at": "2026-12-10T18:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/club-kid/4454406"
+    }
+   ]
+  },
+  {
+   "title": "Paper Tiger",
+   "rating": "R",
+   "runtime_min": 115,
+   "url": "https://www.metro-cinemas.com/movie/paper-tiger/",
+   "shows": [
+    {
+     "at": "2026-12-05T16:20",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/paper-tiger/4454264"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/paper-tiger/4454272"
+    },
+    {
+     "at": "2026-12-06T11:10",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/paper-tiger/4454284"
+    },
+    {
+     "at": "2026-12-06T16:20",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/paper-tiger/4454295"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/paper-tiger/4454303"
+    },
+    {
+     "at": "2026-12-06T21:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/paper-tiger/4454847"
+    },
+    {
+     "at": "2026-12-07T15:50",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/paper-tiger/4454831"
+    },
+    {
+     "at": "2026-12-07T18:20",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/paper-tiger/4454835"
+    },
+    {
+     "at": "2026-12-07T21:20",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/paper-tiger/4454842"
+    },
+    {
+     "at": "2026-12-08T15:50",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/paper-tiger/4454063"
+    },
+    {
+     "at": "2026-12-08T18:20",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/paper-tiger/4454064"
+    },
+    {
+     "at": "2026-12-08T21:25",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/paper-tiger/4454062"
+    },
+    {
+     "at": "2026-12-09T14:45",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/paper-tiger/4454373"
+    },
+    {
+     "at": "2026-12-09T18:20",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/paper-tiger/4454377"
+    },
+    {
+     "at": "2026-12-09T21:10",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/paper-tiger/4454385"
+    },
+    {
+     "at": "2026-12-10T15:50",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/paper-tiger/4454400"
+    },
+    {
+     "at": "2026-12-10T18:20",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/paper-tiger/4454404"
+    },
+    {
+     "at": "2026-12-10T21:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/paper-tiger/4454412"
+    }
+   ]
+  },
+  {
+   "title": "Private Screening - Group of 12",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://www.metro-cinemas.com/movie/private-screening---group-of-12/",
+   "shows": [
+    {
+     "at": "2026-12-11T10:45",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/private-screening---group-of-12/4185641"
+    },
+    {
+     "at": "2026-12-11T11:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/private-screening---group-of-12/4185609"
+    },
+    {
+     "at": "2026-12-11T14:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/private-screening---group-of-12/4185611"
+    }
+   ]
+  },
+  {
+   "title": "Private Screening - Group of 25",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://www.metro-cinemas.com/movie/private-screening---group-of-25/",
+   "shows": [
+    {
+     "at": "2026-12-11T11:15",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/private-screening---group-of-25/4185642"
+    },
+    {
+     "at": "2026-12-11T11:45",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/private-screening---group-of-25/4185610"
+    },
+    {
+     "at": "2026-12-11T14:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/private-screening---group-of-25/4185612"
+    }
+   ]
+  },
+  {
+   "title": "Private Screening - Group of 80",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://www.metro-cinemas.com/movie/private-screening---group-of-80/",
+   "shows": [
+    {
+     "at": "2026-12-11T12:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/private-screening---group-of-80/4185614"
+    }
+   ]
+  },
+  {
+   "title": "Private Screening - Group of 80 (peak)",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://www.metro-cinemas.com/movie/private-screening---group-of-80-peak/",
+   "shows": [
+    {
+     "at": "2026-12-11T15:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/private-screening---group-of-80-peak/4185613"
+    },
+    {
+     "at": "2026-12-11T21:00",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/private-screening---group-of-80-peak/4185616"
+    }
+   ]
+  },
+  {
+   "title": "Private Screening - Group of 25 (peak)",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://www.metro-cinemas.com/movie/private-screening---group-of-25-peak/",
+   "shows": [
+    {
+     "at": "2026-12-11T21:30",
+     "sold_out": false,
+     "url": "https://www.metro-cinemas.com/checkout/showing/private-screening---group-of-25-peak/4185615"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

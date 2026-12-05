@@ -1,0 +1,60 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "miner-ladysmith",
+ "name": "Miner Theatre",
+ "city": "eauclaire",
+ "area": "Ladysmith",
+ "region": "Ladysmith",
+ "url": "https://minertheatre.com/now-showing/",
+ "films": [
+  {
+   "title": "Balto - FREE Admission for Winter Magic",
+   "rating": "G",
+   "runtime_min": 78,
+   "url": "https://minertheatre.com/now-showing/",
+   "shows": [
+    {
+     "at": "2026-12-05T10:00",
+     "sold_out": false,
+     "url": "https://minertheatre.com/now-showing/"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": 128,
+   "url": "https://minertheatre.com/now-showing/",
+   "shows": [
+    {
+     "at": "2026-12-05T14:00",
+     "sold_out": false,
+     "url": "https://minertheatre.com/now-showing/"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://minertheatre.com/now-showing/"
+    },
+    {
+     "at": "2026-12-06T14:00",
+     "sold_out": false,
+     "url": "https://minertheatre.com/now-showing/"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://minertheatre.com/now-showing/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T02:23",
+ "error": null,
+ "warning": null
+}

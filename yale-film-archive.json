@@ -1,0 +1,61 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "yale-film-archive",
+ "name": "Yale Film Archive",
+ "city": "centralct",
+ "area": "Yale, New Haven",
+ "region": "New Haven",
+ "url": "https://web.library.yale.edu/film/screenings",
+ "films": [
+  {
+   "title": "Peter Hujar's Day",
+   "rating": null,
+   "runtime_min": 76,
+   "url": "https://web.library.yale.edu/film/treasures",
+   "shows": [
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://web.library.yale.edu/film/treasures",
+     "venue": "53 Wall Street Auditorium"
+    }
+   ]
+  },
+  {
+   "title": "When We Were Kings",
+   "rating": null,
+   "runtime_min": 88,
+   "url": "https://web.library.yale.edu/film/sundance",
+   "shows": [
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://web.library.yale.edu/film/sundance",
+     "venue": "HQ L02, 320 York"
+    }
+   ]
+  },
+  {
+   "title": "Run Lola Run",
+   "rating": null,
+   "runtime_min": 80,
+   "url": "https://web.library.yale.edu/film/sundance",
+   "shows": [
+    {
+     "at": "2026-12-10T20:50",
+     "sold_out": false,
+     "url": "https://web.library.yale.edu/film/sundance",
+     "venue": "HQ L02, 320 York"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T02:23",
+ "error": null,
+ "warning": null
+}

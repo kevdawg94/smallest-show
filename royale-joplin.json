@@ -1,0 +1,76 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "royale-joplin",
+ "name": "Royale Cinema Lounge",
+ "city": "joplin",
+ "area": "Joplin",
+ "region": "Joplin",
+ "url": "https://royalecinemajoplin.com/",
+ "films": [
+  {
+   "title": "Bitter Christmas",
+   "rating": "R",
+   "runtime_min": 111,
+   "url": "https://royalecinemajoplin.com/showtimes",
+   "shows": [
+    {
+     "at": "2026-12-08T12:00",
+     "sold_out": false,
+     "url": "https://www.royalecinemajoplin.com/showtimes/cd54c373-f05c-4f04-9591-a940e89bf8f3"
+    }
+   ]
+  },
+  {
+   "title": "Paper Tiger",
+   "rating": "R",
+   "runtime_min": 115,
+   "url": "https://royalecinemajoplin.com/showtimes",
+   "shows": [
+    {
+     "at": "2026-12-08T14:00",
+     "sold_out": false,
+     "url": "https://www.royalecinemajoplin.com/showtimes/4c852610-8be1-41f0-bb79-301bbe296409"
+    }
+   ]
+  },
+  {
+   "title": "Best Pancakes in the County",
+   "rating": null,
+   "runtime_min": 98,
+   "url": "https://royalecinemajoplin.com/showtimes",
+   "shows": [
+    {
+     "at": "2026-12-08T16:00",
+     "sold_out": false,
+     "url": "https://www.royalecinemajoplin.com/showtimes/2aeb9d73-024a-40c9-9367-8d66e8c059ac"
+    }
+   ]
+  },
+  {
+   "title": "The Only Living Pickpocket in New York",
+   "rating": "R",
+   "runtime_min": 88,
+   "url": "https://royalecinemajoplin.com/showtimes",
+   "shows": [
+    {
+     "at": "2026-12-11T16:00",
+     "sold_out": false,
+     "url": "https://www.royalecinemajoplin.com/showtimes/335ac245-c6d5-4b32-bca1-61b11292c485"
+    },
+    {
+     "at": "2026-12-11T18:00",
+     "sold_out": false,
+     "url": "https://www.royalecinemajoplin.com/showtimes/d66a021a-5ee2-430c-8de6-a095ae498482"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T02:23",
+ "error": null,
+ "warning": null
+}

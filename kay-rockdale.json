@@ -1,0 +1,32 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "kay-rockdale",
+ "name": "The Kay Theater",
+ "city": "austin",
+ "area": "Rockdale",
+ "region": "Central Texas",
+ "url": "https://www.kaytheater.org/movies",
+ "films": [
+  {
+   "title": "Fred Claus",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.kaytheater.org/movies/fredclaus",
+   "shows": [
+    {
+     "at": "2026-12-11T19:00",
+     "sold_out": false,
+     "url": "https://www.simpletix.com/e/fred-claus-tickets-296018"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

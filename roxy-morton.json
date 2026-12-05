@@ -1,0 +1,37 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "roxy-morton",
+ "name": "Roxy Theater",
+ "city": "swwa",
+ "area": "Morton",
+ "region": "Centralia–Chehalis & Lewis County",
+ "url": "https://mortonroxy.org/movies/",
+ "films": [
+  {
+   "title": "Wildwood",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://mortonroxy.org/event/wildwood-2/2026-12-07/1/",
+   "shows": [
+    {
+     "at": "2026-12-07T16:00",
+     "sold_out": false,
+     "url": "https://mortonroxy.org/event/wildwood-2/2026-12-07/1/"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://mortonroxy.org/event/wildwood-2/2026-12-07/2/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T02:23",
+ "error": null,
+ "warning": null
+}

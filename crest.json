@@ -1,0 +1,71 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "crest",
+ "name": "Crest Theatre",
+ "city": "sacramento",
+ "area": "Downtown",
+ "region": "Downtown & Midtown",
+ "url": "https://cresttheater.com/",
+ "films": [
+  {
+   "title": "The Polar Express",
+   "rating": "G",
+   "runtime_min": 100,
+   "url": "https://cresttheater.com",
+   "shows": [
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://www.ticketmaster.com/event/1C006573D7B2CD4D"
+    }
+   ]
+  },
+  {
+   "title": "Die Hard",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://cresttheater.com",
+   "shows": [
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://www.ticketmaster.com/event/1C006573A030E13B"
+    }
+   ]
+  },
+  {
+   "title": "Its A Wonderful Life",
+   "rating": "PG",
+   "runtime_min": 130,
+   "url": "https://cresttheater.com",
+   "shows": [
+    {
+     "at": "2026-12-09T14:00",
+     "sold_out": false,
+     "url": "https://www.ticketmaster.com/event/1C006573D8F1D35F"
+    }
+   ]
+  },
+  {
+   "title": "National Lampoons Christmas Vacation",
+   "rating": "PG-13",
+   "runtime_min": 97,
+   "url": "https://cresttheater.com",
+   "shows": [
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://www.ticketmaster.com/event/1C006573D971D890"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T02:23",
+ "error": null,
+ "warning": null
+}

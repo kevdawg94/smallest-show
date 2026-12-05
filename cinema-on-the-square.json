@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "cinema-on-the-square",
+ "name": "Cinema on the Square",
+ "city": "indianapolis",
+ "area": "Greencastle",
+ "region": "Suburbs & Johnson County",
+ "url": "https://cinema.depauw.edu/",
+ "films": [
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=xbgbh2e8sjzcbmmmq4vyzy21tc",
+   "shows": [
+    {
+     "at": "2026-12-05T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/117?siteToken=xbgbh2e8sjzcbmmmq4vyzy21tc"
+    },
+    {
+     "at": "2026-12-05T16:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/118?siteToken=xbgbh2e8sjzcbmmmq4vyzy21tc"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/116?siteToken=xbgbh2e8sjzcbmmmq4vyzy21tc"
+    },
+    {
+     "at": "2026-12-06T14:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/119?siteToken=xbgbh2e8sjzcbmmmq4vyzy21tc"
+    },
+    {
+     "at": "2026-12-06T17:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/120?siteToken=xbgbh2e8sjzcbmmmq4vyzy21tc"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,94 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "campus-theatre",
+ "name": "Campus Theatre",
+ "city": "statecollege",
+ "area": "Lewisburg",
+ "region": "Lewisburg & Williamsport",
+ "url": "https://www.campustheatre.org/",
+ "films": [
+  {
+   "title": "The Muppet Christmas Carol",
+   "rating": null,
+   "runtime_min": 86,
+   "url": "https://www.campustheatre.org/movies/the-muppet-christmas-carol-3/",
+   "shows": [
+    {
+     "at": "2026-12-05T14:00",
+     "sold_out": false,
+     "url": "https://www.campustheatre.org/movies/the-muppet-christmas-carol-3/"
+    }
+   ]
+  },
+  {
+   "title": "Sense And Sensibility",
+   "rating": "PG",
+   "runtime_min": 132,
+   "url": "https://www.campustheatre.org/movies/sense-and-sensibility/",
+   "shows": [
+    {
+     "at": "2026-12-05T17:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=393070~a8d2c224-3940-468a-a418-c3647615ec55"
+    },
+    {
+     "at": "2026-12-09T13:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=393070~a8d2c224-3940-468a-a418-c3647615ec55"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=393070~a8d2c224-3940-468a-a418-c3647615ec55"
+    }
+   ]
+  },
+  {
+   "title": "The Grinch",
+   "rating": null,
+   "runtime_min": 85,
+   "url": "https://www.campustheatre.org/movies/the-grinch/",
+   "shows": [
+    {
+     "at": "2026-12-06T14:00",
+     "sold_out": false,
+     "url": "https://www.campustheatre.org/movies/the-grinch/"
+    }
+   ]
+  },
+  {
+   "title": "Bucknell Student Showcase",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.campustheatre.org/movies/bucknell-student-showcase-2/",
+   "shows": [
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://www.campustheatre.org/movies/bucknell-student-showcase-2/"
+    }
+   ]
+  },
+  {
+   "title": "Jimmy",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://www.campustheatre.org/movies/jimmy/",
+   "shows": [
+    {
+     "at": "2026-12-11T19:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=672310~a8d2c224-3940-468a-a418-c3647615ec55"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T02:23",
+ "error": null,
+ "warning": null
+}

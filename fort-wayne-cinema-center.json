@@ -1,0 +1,124 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "fort-wayne-cinema-center",
+ "name": "Cinema Center",
+ "city": "fortwayne",
+ "area": "Downtown Fort Wayne",
+ "region": "Fort Wayne",
+ "url": "https://cinemacenter.org/",
+ "films": [
+  {
+   "title": "LA BOLA NEGRA",
+   "rating": null,
+   "runtime_min": 159,
+   "url": "https://cinemacenter.eventive.org/films/6afdf4aa56746aff8972787e",
+   "shows": [
+    {
+     "at": "2026-12-05T13:00",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6afe07a505fa33172652dbde"
+    },
+    {
+     "at": "2026-12-06T16:30",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6afe088572b710485f7141f2"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b0b1d7a8568dfedeae79dc3"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": null,
+   "runtime_min": 121,
+   "url": "https://cinemacenter.eventive.org/films/6aee85e19393d264d1e81846",
+   "shows": [
+    {
+     "at": "2026-12-05T13:20",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6afdfd0a2875aa47f0fdc62d"
+    },
+    {
+     "at": "2026-12-05T16:00",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6afe03c13a6b69564e48a079"
+    },
+    {
+     "at": "2026-12-05T20:00",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6afe03d0183081fc5174bfd2"
+    },
+    {
+     "at": "2026-12-06T17:00",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6afe05054d8a34d512fc1b03"
+    }
+   ]
+  },
+  {
+   "title": "Fatherland",
+   "rating": null,
+   "runtime_min": 82,
+   "url": "https://cinemacenter.eventive.org/films/6afdf4782875aa47f0fc2b42",
+   "shows": [
+    {
+     "at": "2026-12-05T16:30",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6afdfdcf47bcd90dfbe0e6d0"
+    },
+    {
+     "at": "2026-12-05T18:15",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6afe01d4af68e420e18c52fc"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6afe12f35bc3c0a92e56d380"
+    },
+    {
+     "at": "2026-12-06T14:20",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6afdfe33707973ea13f7aad0"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid (Subtitles)",
+   "rating": null,
+   "runtime_min": 121,
+   "url": "https://cinemacenter.eventive.org/films/6aee85e19393d264d1e81846",
+   "shows": [
+    {
+     "at": "2026-12-06T14:00",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6afe048d9b5e5da3e6dc6c73"
+    }
+   ]
+  },
+  {
+   "title": "Scrooge (1935) - FREE Member Screening",
+   "rating": null,
+   "runtime_min": 78,
+   "url": "https://cinemacenter.eventive.org/films/69652cc760b5f61186495fd1",
+   "shows": [
+    {
+     "at": "2026-12-10T19:20",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/69652f5a43398cce2e8cbbf3"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

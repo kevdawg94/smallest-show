@@ -1,0 +1,83 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "aledo-opera-house",
+ "name": "Aledo Opera House",
+ "city": "quadcities",
+ "area": "Aledo",
+ "region": "Aledo & Mercer County",
+ "url": "https://www.aledooperahouse.com/",
+ "films": [
+  {
+   "title": "White Christmas",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://www.AledoOperaHouse.com/movie/white-christmas/",
+   "shows": [
+    {
+     "at": "2026-12-05T15:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/white-christmas/4133000"
+    },
+    {
+     "at": "2026-12-05T18:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/white-christmas/3291443"
+    },
+    {
+     "at": "2026-12-06T15:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/white-christmas/3685845"
+    },
+    {
+     "at": "2026-12-07T18:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/white-christmas/3685844"
+    },
+    {
+     "at": "2026-12-10T18:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/white-christmas/4132999"
+    }
+   ]
+  },
+  {
+   "title": "The Maltese Falcon 85th Anniversary",
+   "rating": null,
+   "runtime_min": 100,
+   "url": "https://www.AledoOperaHouse.com/movie/the-maltese-falcon-85th-anniversary/",
+   "shows": [
+    {
+     "at": "2026-12-06T18:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/the-maltese-falcon-85th-anniversary/3291439"
+    }
+   ]
+  },
+  {
+   "title": "National Lampoon's Christmas Vacation",
+   "rating": "PG-13",
+   "runtime_min": 97,
+   "url": "https://www.AledoOperaHouse.com/movie/national-lampoons-christmas-vacation/",
+   "shows": [
+    {
+     "at": "2026-12-11T18:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/national-lampoons-christmas-vacation/3685834"
+    },
+    {
+     "at": "2026-12-11T20:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/national-lampoons-christmas-vacation/3685836"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}

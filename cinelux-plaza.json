@@ -1,0 +1,864 @@
+{
+ "generated_at": "2026-12-05T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-05",
+  "2026-12-12"
+ ],
+ "id": "cinelux-plaza",
+ "name": "CineLux Plaza",
+ "city": "bay",
+ "area": "Campbell",
+ "region": "Peninsula & South Bay",
+ "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/",
+ "films": [
+  {
+   "title": "Met Opera Samson Et Dalila",
+   "rating": "NR",
+   "runtime_min": 234,
+   "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/movie/25601",
+   "shows": [
+    {
+     "at": "2026-12-05T09:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/110344000044"
+    }
+   ]
+  },
+  {
+   "title": "Baby and the Big Screen Focker in Law",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/movie/28153",
+   "shows": [
+    {
+     "at": "2026-12-05T11:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115048000045"
+    }
+   ]
+  },
+  {
+   "title": "Sensory Friendly Hexed",
+   "rating": "PG",
+   "runtime_min": 120,
+   "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/movie/27605",
+   "shows": [
+    {
+     "at": "2026-12-05T11:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/113841000049"
+    }
+   ]
+  },
+  {
+   "title": "Spider-Man: Brand New Brand New Day",
+   "rating": "PG-13",
+   "runtime_min": 170,
+   "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/movie/28367",
+   "shows": [
+    {
+     "at": "2026-12-05T11:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115019000048"
+    },
+    {
+     "at": "2026-12-05T15:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115018000048"
+    },
+    {
+     "at": "2026-12-05T18:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115016000048"
+    },
+    {
+     "at": "2026-12-05T21:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115046000042"
+    },
+    {
+     "at": "2026-12-06T11:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115053000048"
+    },
+    {
+     "at": "2026-12-06T15:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115052000048"
+    },
+    {
+     "at": "2026-12-06T18:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115050000048"
+    },
+    {
+     "at": "2026-12-07T15:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115085000048"
+    },
+    {
+     "at": "2026-12-07T18:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115083000048"
+    },
+    {
+     "at": "2026-12-08T13:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115137000046"
+    },
+    {
+     "at": "2026-12-08T15:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115117000048"
+    },
+    {
+     "at": "2026-12-08T18:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115116000048"
+    },
+    {
+     "at": "2026-12-09T13:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115144000046"
+    },
+    {
+     "at": "2026-12-09T15:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115148000048"
+    },
+    {
+     "at": "2026-12-09T18:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115157000048"
+    },
+    {
+     "at": "2026-12-10T13:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115186000046"
+    },
+    {
+     "at": "2026-12-10T15:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115166000048"
+    },
+    {
+     "at": "2026-12-10T18:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115189000047"
+    }
+   ]
+  },
+  {
+   "title": "Hunger Games Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 168,
+   "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/movie/27825",
+   "shows": [
+    {
+     "at": "2026-12-05T12:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115020000043"
+    },
+    {
+     "at": "2026-12-05T16:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115021000044"
+    },
+    {
+     "at": "2026-12-05T19:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115022000044"
+    },
+    {
+     "at": "2026-12-05T20:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115027000046"
+    },
+    {
+     "at": "2026-12-05T21:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115015000045"
+    },
+    {
+     "at": "2026-12-06T12:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115054000044"
+    },
+    {
+     "at": "2026-12-06T15:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115055000044"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115056000045"
+    },
+    {
+     "at": "2026-12-07T15:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115088000044"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115089000045"
+    },
+    {
+     "at": "2026-12-08T12:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115133000049"
+    },
+    {
+     "at": "2026-12-08T15:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115118000044"
+    },
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115132000045"
+    },
+    {
+     "at": "2026-12-09T12:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115141000049"
+    },
+    {
+     "at": "2026-12-09T15:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115151000044"
+    },
+    {
+     "at": "2026-12-09T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115160000046"
+    },
+    {
+     "at": "2026-12-10T12:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115182000049"
+    },
+    {
+     "at": "2026-12-10T15:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115167000044"
+    },
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115181000045"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 109,
+   "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/movie/27616",
+   "shows": [
+    {
+     "at": "2026-12-05T12:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115031000042"
+    },
+    {
+     "at": "2026-12-05T15:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115030000042"
+    },
+    {
+     "at": "2026-12-05T18:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115029000042"
+    },
+    {
+     "at": "2026-12-05T22:10",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115023000047"
+    },
+    {
+     "at": "2026-12-06T11:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115077000049"
+    },
+    {
+     "at": "2026-12-06T12:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115065000042"
+    },
+    {
+     "at": "2026-12-06T15:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115064000042"
+    },
+    {
+     "at": "2026-12-06T18:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115063000042"
+    },
+    {
+     "at": "2026-12-07T15:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115097000042"
+    },
+    {
+     "at": "2026-12-07T18:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115096000042"
+    },
+    {
+     "at": "2026-12-08T13:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115136000043"
+    },
+    {
+     "at": "2026-12-08T15:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115122000042"
+    },
+    {
+     "at": "2026-12-08T18:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115121000042"
+    },
+    {
+     "at": "2026-12-09T13:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115146000043"
+    },
+    {
+     "at": "2026-12-09T15:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115149000042"
+    },
+    {
+     "at": "2026-12-09T18:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115156000042"
+    },
+    {
+     "at": "2026-12-10T13:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115185000043"
+    },
+    {
+     "at": "2026-12-10T15:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115171000042"
+    },
+    {
+     "at": "2026-12-10T18:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115170000042"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": 138,
+   "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/movie/28070",
+   "shows": [
+    {
+     "at": "2026-12-05T13:10",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115034000047"
+    },
+    {
+     "at": "2026-12-05T16:10",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115033000047"
+    },
+    {
+     "at": "2026-12-05T19:10",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115032000047"
+    },
+    {
+     "at": "2026-12-05T21:55",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115017000048"
+    },
+    {
+     "at": "2026-12-06T13:10",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115068000047"
+    },
+    {
+     "at": "2026-12-06T16:10",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115067000047"
+    },
+    {
+     "at": "2026-12-06T19:10",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115066000047"
+    },
+    {
+     "at": "2026-12-07T15:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115100000047"
+    },
+    {
+     "at": "2026-12-07T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115099000047"
+    },
+    {
+     "at": "2026-12-08T12:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115125000047"
+    },
+    {
+     "at": "2026-12-08T15:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115124000047"
+    },
+    {
+     "at": "2026-12-08T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115123000047"
+    },
+    {
+     "at": "2026-12-09T12:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115143000047"
+    },
+    {
+     "at": "2026-12-09T15:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115150000047"
+    },
+    {
+     "at": "2026-12-09T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115162000047"
+    },
+    {
+     "at": "2026-12-10T12:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115174000047"
+    },
+    {
+     "at": "2026-12-10T15:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115173000047"
+    },
+    {
+     "at": "2026-12-10T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115172000046"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": 120,
+   "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/movie/28152",
+   "shows": [
+    {
+     "at": "2026-12-05T13:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115043000044"
+    },
+    {
+     "at": "2026-12-05T14:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115038000049"
+    },
+    {
+     "at": "2026-12-05T17:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115037000049"
+    },
+    {
+     "at": "2026-12-05T19:40",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115035000049"
+    },
+    {
+     "at": "2026-12-05T22:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115036000049"
+    },
+    {
+     "at": "2026-12-06T13:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115076000043"
+    },
+    {
+     "at": "2026-12-06T14:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115071000046"
+    },
+    {
+     "at": "2026-12-06T17:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115070000046"
+    },
+    {
+     "at": "2026-12-06T19:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115081000046"
+    },
+    {
+     "at": "2026-12-07T16:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115104000049"
+    },
+    {
+     "at": "2026-12-07T19:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115102000049"
+    },
+    {
+     "at": "2026-12-08T13:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115135000044"
+    },
+    {
+     "at": "2026-12-08T16:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115127000049"
+    },
+    {
+     "at": "2026-12-08T19:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115126000049"
+    },
+    {
+     "at": "2026-12-09T13:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115145000044"
+    },
+    {
+     "at": "2026-12-09T16:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115155000049"
+    },
+    {
+     "at": "2026-12-09T19:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115163000049"
+    },
+    {
+     "at": "2026-12-10T13:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115184000044"
+    },
+    {
+     "at": "2026-12-10T16:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115176000046"
+    },
+    {
+     "at": "2026-12-10T19:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115175000049"
+    }
+   ]
+  },
+  {
+   "title": "Focker in Law",
+   "rating": "PG-13",
+   "runtime_min": 120,
+   "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/movie/28069",
+   "shows": [
+    {
+     "at": "2026-12-05T13:40",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115026000045"
+    },
+    {
+     "at": "2026-12-05T16:20",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115028000045"
+    },
+    {
+     "at": "2026-12-05T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115024000045"
+    },
+    {
+     "at": "2026-12-05T21:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115047000043"
+    },
+    {
+     "at": "2026-12-06T11:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115059000045"
+    },
+    {
+     "at": "2026-12-06T13:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115060000045"
+    },
+    {
+     "at": "2026-12-06T16:20",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115062000045"
+    },
+    {
+     "at": "2026-12-06T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115058000044"
+    },
+    {
+     "at": "2026-12-07T16:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115095000045"
+    },
+    {
+     "at": "2026-12-07T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115091000044"
+    },
+    {
+     "at": "2026-12-08T13:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115119000045"
+    },
+    {
+     "at": "2026-12-08T16:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115120000045"
+    },
+    {
+     "at": "2026-12-08T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115131000044"
+    },
+    {
+     "at": "2026-12-09T13:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115147000045"
+    },
+    {
+     "at": "2026-12-09T16:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115154000045"
+    },
+    {
+     "at": "2026-12-09T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115161000044"
+    },
+    {
+     "at": "2026-12-10T13:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115168000045"
+    },
+    {
+     "at": "2026-12-10T16:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115169000045"
+    },
+    {
+     "at": "2026-12-10T19:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115180000044"
+    }
+   ]
+  },
+  {
+   "title": "Cat in the Hat",
+   "rating": "PG",
+   "runtime_min": 125,
+   "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/movie/27516",
+   "shows": [
+    {
+     "at": "2026-12-05T14:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115041000046"
+    },
+    {
+     "at": "2026-12-06T11:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115074000046"
+    }
+   ]
+  },
+  {
+   "title": "Wild Horse Nine",
+   "rating": "R",
+   "runtime_min": 128,
+   "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/movie/27799",
+   "shows": [
+    {
+     "at": "2026-12-05T15:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115040000043"
+    },
+    {
+     "at": "2026-12-05T18:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115039000043"
+    },
+    {
+     "at": "2026-12-06T16:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115073000043"
+    },
+    {
+     "at": "2026-12-06T18:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115072000043"
+    },
+    {
+     "at": "2026-12-07T16:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115107000043"
+    },
+    {
+     "at": "2026-12-07T18:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115106000043"
+    },
+    {
+     "at": "2026-12-08T12:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115138000048"
+    },
+    {
+     "at": "2026-12-08T16:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115129000043"
+    },
+    {
+     "at": "2026-12-08T18:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115128000043"
+    },
+    {
+     "at": "2026-12-09T12:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115140000048"
+    },
+    {
+     "at": "2026-12-09T16:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115152000043"
+    },
+    {
+     "at": "2026-12-09T18:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115158000043"
+    },
+    {
+     "at": "2026-12-10T16:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115178000043"
+    }
+   ]
+  },
+  {
+   "title": "Hershey",
+   "rating": "PG",
+   "runtime_min": 125,
+   "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/movie/28195",
+   "shows": [
+    {
+     "at": "2026-12-05T17:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115042000046"
+    },
+    {
+     "at": "2026-12-06T13:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115075000049"
+    },
+    {
+     "at": "2026-12-07T16:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115109000046"
+    },
+    {
+     "at": "2026-12-08T16:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115130000046"
+    }
+   ]
+  },
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": 112,
+   "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/movie/27701",
+   "shows": [
+    {
+     "at": "2026-12-06T16:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/114958000049"
+    },
+    {
+     "at": "2026-12-06T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/114959000049"
+    },
+    {
+     "at": "2026-12-07T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115112000046"
+    },
+    {
+     "at": "2026-12-08T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115139000046"
+    },
+    {
+     "at": "2026-12-09T16:30",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115165000046"
+    },
+    {
+     "at": "2026-12-09T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115159000045"
+    }
+   ]
+  },
+  {
+   "title": "Zero Ad",
+   "rating": "NR",
+   "runtime_min": 130,
+   "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/movie/28368",
+   "shows": [
+    {
+     "at": "2026-12-10T12:15",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115192000048"
+    },
+    {
+     "at": "2026-12-10T16:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115190000049"
+    },
+    {
+     "at": "2026-12-10T18:45",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115191000043"
+    }
+   ]
+  },
+  {
+   "title": "Brothers Karamazov",
+   "rating": "NR",
+   "runtime_min": 90,
+   "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/movie/28340",
+   "shows": [
+    {
+     "at": "2026-12-10T19:00",
+     "sold_out": false,
+     "url": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/114976000048"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-05T08:23",
+ "error": null,
+ "warning": null
+}
