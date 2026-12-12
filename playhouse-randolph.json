@@ -1,0 +1,60 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "playhouse-randolph",
+ "name": "Playhouse Movie Theatre",
+ "city": "uppervalley",
+ "area": "Randolph",
+ "region": "Randolph",
+ "url": "https://playhouseflicks.com/showtimes/",
+ "films": [
+  {
+   "title": "I Play Rocky",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://playhouseflicks.com/showtime/i-play-rocky-2/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:30",
+     "sold_out": false,
+     "url": "https://playhouseflicks.com/showtime/i-play-rocky-2/"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://playhouseflicks.com/showtime/i-play-rocky-3/"
+    },
+    {
+     "at": "2026-12-16T19:30",
+     "sold_out": false,
+     "url": "https://playhouseflicks.com/showtime/i-play-rocky-4/"
+    },
+    {
+     "at": "2026-12-17T19:30",
+     "sold_out": false,
+     "url": "https://playhouseflicks.com/showtime/i-play-rocky-5/"
+    }
+   ]
+  },
+  {
+   "title": "DUNE Part 3",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://playhouseflicks.com/showtime/dune-part-3/",
+   "shows": [
+    {
+     "at": "2026-12-18T19:30",
+     "sold_out": false,
+     "url": "https://playhouseflicks.com/showtime/dune-part-3/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

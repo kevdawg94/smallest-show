@@ -1,0 +1,662 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "mariemont",
+ "name": "Mariemont",
+ "city": "cincinnati",
+ "area": "Mariemont",
+ "region": "Eastside",
+ "url": "https://www.mariemonttheatre.org/",
+ "films": [
+  {
+   "title": "Klaus",
+   "rating": "PG",
+   "runtime_min": 97,
+   "url": "https://mariemonttheatre.org/movie/klaus-2/",
+   "shows": [
+    {
+     "at": "2026-12-12T10:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/klaus-2/4242832"
+    },
+    {
+     "at": "2026-12-13T10:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/klaus-2/4242833"
+    }
+   ]
+  },
+  {
+   "title": "White Christmas",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://mariemonttheatre.org/movie/white-christmas/",
+   "shows": [
+    {
+     "at": "2026-12-12T10:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/white-christmas/4092521"
+    },
+    {
+     "at": "2026-12-12T13:00",
+     "sold_out": true,
+     "url": "https://mariemonttheatre.org/checkout/showing/white-christmas/4092522"
+    },
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": true,
+     "url": "https://mariemonttheatre.org/checkout/showing/white-christmas/4092523"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": true,
+     "url": "https://mariemonttheatre.org/checkout/showing/white-christmas/4092524"
+    },
+    {
+     "at": "2026-12-13T10:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/white-christmas/4092517"
+    },
+    {
+     "at": "2026-12-13T13:00",
+     "sold_out": true,
+     "url": "https://mariemonttheatre.org/checkout/showing/white-christmas/4092518"
+    },
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": true,
+     "url": "https://mariemonttheatre.org/checkout/showing/white-christmas/4092519"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": true,
+     "url": "https://mariemonttheatre.org/checkout/showing/white-christmas/4092520"
+    }
+   ]
+  },
+  {
+   "title": "Elsinore",
+   "rating": "R",
+   "runtime_min": 111,
+   "url": "https://mariemonttheatre.org/movie/elsinore/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4454459"
+    },
+    {
+     "at": "2026-12-12T13:40",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414086"
+    },
+    {
+     "at": "2026-12-12T16:20",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414087"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414088"
+    },
+    {
+     "at": "2026-12-13T11:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4454457"
+    },
+    {
+     "at": "2026-12-13T13:40",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414013"
+    },
+    {
+     "at": "2026-12-13T16:20",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414014"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414015"
+    },
+    {
+     "at": "2026-12-14T11:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414024"
+    },
+    {
+     "at": "2026-12-14T13:40",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414025"
+    },
+    {
+     "at": "2026-12-14T16:20",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414026"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414027"
+    },
+    {
+     "at": "2026-12-15T11:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414036"
+    },
+    {
+     "at": "2026-12-15T13:40",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414037"
+    },
+    {
+     "at": "2026-12-15T16:20",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414038"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414039"
+    },
+    {
+     "at": "2026-12-16T11:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414056"
+    },
+    {
+     "at": "2026-12-16T13:40",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414057"
+    },
+    {
+     "at": "2026-12-16T16:20",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414058"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414059"
+    },
+    {
+     "at": "2026-12-17T11:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414060"
+    },
+    {
+     "at": "2026-12-17T13:40",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414061"
+    },
+    {
+     "at": "2026-12-17T16:20",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4414062"
+    },
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/elsinore/4454458"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": 127,
+   "url": "https://mariemonttheatre.org/movie/i-play-rocky/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414089"
+    },
+    {
+     "at": "2026-12-12T13:50",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414090"
+    },
+    {
+     "at": "2026-12-12T16:40",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414091"
+    },
+    {
+     "at": "2026-12-12T19:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414092"
+    },
+    {
+     "at": "2026-12-13T11:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414016"
+    },
+    {
+     "at": "2026-12-13T13:50",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414017"
+    },
+    {
+     "at": "2026-12-13T16:40",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414018"
+    },
+    {
+     "at": "2026-12-13T19:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414019"
+    },
+    {
+     "at": "2026-12-14T11:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414032"
+    },
+    {
+     "at": "2026-12-14T13:50",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414033"
+    },
+    {
+     "at": "2026-12-14T16:40",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414034"
+    },
+    {
+     "at": "2026-12-14T19:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414035"
+    },
+    {
+     "at": "2026-12-15T11:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414044"
+    },
+    {
+     "at": "2026-12-15T13:50",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414045"
+    },
+    {
+     "at": "2026-12-15T16:40",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414046"
+    },
+    {
+     "at": "2026-12-15T19:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414047"
+    },
+    {
+     "at": "2026-12-16T11:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414052"
+    },
+    {
+     "at": "2026-12-16T13:50",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414053"
+    },
+    {
+     "at": "2026-12-16T16:40",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414054"
+    },
+    {
+     "at": "2026-12-16T19:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414055"
+    },
+    {
+     "at": "2026-12-17T11:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414067"
+    },
+    {
+     "at": "2026-12-17T13:50",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414068"
+    },
+    {
+     "at": "2026-12-17T16:40",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414069"
+    },
+    {
+     "at": "2026-12-17T19:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/i-play-rocky/4414070"
+    }
+   ]
+  },
+  {
+   "title": "Wild Horse Nine",
+   "rating": "R",
+   "runtime_min": 117,
+   "url": "https://mariemonttheatre.org/movie/wild-horse-nine/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:10",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414093"
+    },
+    {
+     "at": "2026-12-12T13:50",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414094"
+    },
+    {
+     "at": "2026-12-12T16:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414095"
+    },
+    {
+     "at": "2026-12-12T19:10",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414096"
+    },
+    {
+     "at": "2026-12-13T11:10",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414020"
+    },
+    {
+     "at": "2026-12-13T13:50",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414021"
+    },
+    {
+     "at": "2026-12-13T16:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414022"
+    },
+    {
+     "at": "2026-12-13T19:10",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414023"
+    },
+    {
+     "at": "2026-12-14T11:10",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414028"
+    },
+    {
+     "at": "2026-12-14T13:50",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414029"
+    },
+    {
+     "at": "2026-12-14T16:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414030"
+    },
+    {
+     "at": "2026-12-14T19:10",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414031"
+    },
+    {
+     "at": "2026-12-15T11:10",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414040"
+    },
+    {
+     "at": "2026-12-15T13:50",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414041"
+    },
+    {
+     "at": "2026-12-15T16:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414042"
+    },
+    {
+     "at": "2026-12-15T19:10",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414043"
+    },
+    {
+     "at": "2026-12-16T11:10",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414048"
+    },
+    {
+     "at": "2026-12-16T13:50",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414049"
+    },
+    {
+     "at": "2026-12-16T16:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414050"
+    },
+    {
+     "at": "2026-12-16T19:10",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414051"
+    },
+    {
+     "at": "2026-12-17T11:10",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414063"
+    },
+    {
+     "at": "2026-12-17T13:50",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414064"
+    },
+    {
+     "at": "2026-12-17T16:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414065"
+    },
+    {
+     "at": "2026-12-17T19:10",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/wild-horse-nine/4414066"
+    }
+   ]
+  },
+  {
+   "title": "You Can See Everything",
+   "rating": "R",
+   "runtime_min": 174,
+   "url": "https://mariemonttheatre.org/movie/you-can-see-everything/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/you-can-see-everything/4469811"
+    },
+    {
+     "at": "2026-12-13T12:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/you-can-see-everything/4469791"
+    },
+    {
+     "at": "2026-12-14T12:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/you-can-see-everything/4469792"
+    },
+    {
+     "at": "2026-12-15T12:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/you-can-see-everything/4469798"
+    },
+    {
+     "at": "2026-12-16T12:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/you-can-see-everything/4469801"
+    },
+    {
+     "at": "2026-12-17T12:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/you-can-see-everything/4469804"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": "R",
+   "runtime_min": 126,
+   "url": "https://mariemonttheatre.org/movie/club-kid/",
+   "shows": [
+    {
+     "at": "2026-12-12T16:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/club-kid/4469812"
+    },
+    {
+     "at": "2026-12-12T19:20",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/club-kid/4469813"
+    },
+    {
+     "at": "2026-12-13T16:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/club-kid/4469789"
+    },
+    {
+     "at": "2026-12-13T19:20",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/club-kid/4469790"
+    },
+    {
+     "at": "2026-12-14T16:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/club-kid/4469793"
+    },
+    {
+     "at": "2026-12-14T19:20",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/club-kid/4469794"
+    },
+    {
+     "at": "2026-12-15T16:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/club-kid/4469799"
+    },
+    {
+     "at": "2026-12-15T19:20",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/club-kid/4469800"
+    },
+    {
+     "at": "2026-12-16T16:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/club-kid/4469802"
+    },
+    {
+     "at": "2026-12-16T19:20",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/club-kid/4469803"
+    }
+   ]
+  },
+  {
+   "title": "Jimmy",
+   "rating": "PG-13",
+   "runtime_min": 120,
+   "url": "https://mariemonttheatre.org/movie/jimmy/",
+   "shows": [
+    {
+     "at": "2026-12-14T11:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/jimmy/4469795"
+    },
+    {
+     "at": "2026-12-14T13:40",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/jimmy/4469796"
+    },
+    {
+     "at": "2026-12-14T16:20",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/jimmy/4469797"
+    },
+    {
+     "at": "2026-12-15T11:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/jimmy/4475093"
+    },
+    {
+     "at": "2026-12-15T13:40",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/jimmy/4475094"
+    },
+    {
+     "at": "2026-12-16T11:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/jimmy/4469814"
+    },
+    {
+     "at": "2026-12-16T13:40",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/jimmy/4469815"
+    },
+    {
+     "at": "2026-12-17T13:40",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/jimmy/4469805"
+    },
+    {
+     "at": "2026-12-17T16:20",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/jimmy/4469806"
+    }
+   ]
+  },
+  {
+   "title": "Mysterious Skin",
+   "rating": null,
+   "runtime_min": 105,
+   "url": "https://mariemonttheatre.org/movie/mysterious-skin/",
+   "shows": [
+    {
+     "at": "2026-12-14T19:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/mysterious-skin/4369223"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://mariemonttheatre.org/movie/dune-part-three-2/",
+   "shows": [
+    {
+     "at": "2026-12-17T16:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/dune-part-three-2/4289744"
+    },
+    {
+     "at": "2026-12-17T19:30",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/dune-part-three-2/4289745"
+    }
+   ]
+  },
+  {
+   "title": "National Lampoon's Christmas Vacation",
+   "rating": "PG-13",
+   "runtime_min": 97,
+   "url": "https://mariemonttheatre.org/movie/national-lampoons-christmas-vacation/",
+   "shows": [
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://mariemonttheatre.org/checkout/showing/national-lampoons-christmas-vacation/4368936"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

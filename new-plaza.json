@@ -1,0 +1,123 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "new-plaza",
+ "name": "New Plaza Cinema",
+ "city": "nyc",
+ "area": "Upper West Side",
+ "region": "Uptown Manhattan",
+ "url": "https://newplazacinema.org/",
+ "films": [
+  {
+   "title": "Fjord",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=sz5016jfhkjfgdfcpmh564apxm",
+   "shows": [
+    {
+     "at": "2026-12-12T12:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2834?siteToken=sz5016jfhkjfgdfcpmh564apxm"
+    }
+   ]
+  },
+  {
+   "title": "Paper Tiger",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=sz5016jfhkjfgdfcpmh564apxm",
+   "shows": [
+    {
+     "at": "2026-12-12T15:05",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2839?siteToken=sz5016jfhkjfgdfcpmh564apxm"
+    }
+   ]
+  },
+  {
+   "title": "Josephine",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=sz5016jfhkjfgdfcpmh564apxm",
+   "shows": [
+    {
+     "at": "2026-12-12T17:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2835?siteToken=sz5016jfhkjfgdfcpmh564apxm"
+    }
+   ]
+  },
+  {
+   "title": "The Only Living Pickpocket in New York",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=sz5016jfhkjfgdfcpmh564apxm",
+   "shows": [
+    {
+     "at": "2026-12-12T19:50",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2836?siteToken=sz5016jfhkjfgdfcpmh564apxm"
+    }
+   ]
+  },
+  {
+   "title": "Kramer vs. Kramer",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=sz5016jfhkjfgdfcpmh564apxm",
+   "shows": [
+    {
+     "at": "2026-12-13T12:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2727?siteToken=sz5016jfhkjfgdfcpmh564apxm"
+    }
+   ]
+  },
+  {
+   "title": "Once Upon a Time in Harlem",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=sz5016jfhkjfgdfcpmh564apxm",
+   "shows": [
+    {
+     "at": "2026-12-13T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2837?siteToken=sz5016jfhkjfgdfcpmh564apxm"
+    }
+   ]
+  },
+  {
+   "title": "New York Cat Crisis",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=sz5016jfhkjfgdfcpmh564apxm",
+   "shows": [
+    {
+     "at": "2026-12-13T17:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2840?siteToken=sz5016jfhkjfgdfcpmh564apxm"
+    }
+   ]
+  },
+  {
+   "title": "Raise The Red Lantern",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=sz5016jfhkjfgdfcpmh564apxm",
+   "shows": [
+    {
+     "at": "2026-12-13T19:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2838?siteToken=sz5016jfhkjfgdfcpmh564apxm"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

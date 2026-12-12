@@ -1,0 +1,55 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "arlee-theater",
+ "name": "Arlee Theater",
+ "city": "peoria",
+ "area": "Mason City",
+ "region": "Lincoln & Mason City",
+ "url": "https://arleetheater.com/",
+ "films": [
+  {
+   "title": "Zero A.D. The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://arleetheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://arleetheater.com/"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://arleetheater.com/"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://arleetheater.com/"
+    }
+   ]
+  },
+  {
+   "title": "The Polar Express Experience",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://arleetheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-18T19:00",
+     "sold_out": false,
+     "url": "https://arleetheater.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

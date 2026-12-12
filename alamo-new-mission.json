@@ -1,0 +1,615 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "alamo-new-mission",
+ "name": "Alamo New Mission",
+ "city": "bay",
+ "area": "Mission",
+ "region": "San Francisco",
+ "url": "https://drafthouse.com/sf/theater/new-mission",
+ "films": [
+  {
+   "title": "All of a Sudden",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/sf/show/all-of-a-sudden?cinemaId=0801",
+   "shows": [
+    {
+     "at": "2026-12-12T11:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/all-of-a-sudden/0801/84871"
+    },
+    {
+     "at": "2026-12-12T15:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/all-of-a-sudden/0801/84872"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/all-of-a-sudden/0801/84873"
+    },
+    {
+     "at": "2026-12-13T11:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/all-of-a-sudden/0801/84874"
+    },
+    {
+     "at": "2026-12-13T15:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/all-of-a-sudden/0801/84875"
+    },
+    {
+     "at": "2026-12-13T20:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/all-of-a-sudden/0801/84876"
+    },
+    {
+     "at": "2026-12-14T11:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/all-of-a-sudden/0801/84932"
+    },
+    {
+     "at": "2026-12-14T14:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/all-of-a-sudden/0801/84883"
+    },
+    {
+     "at": "2026-12-14T18:40",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/all-of-a-sudden/0801/84931"
+    },
+    {
+     "at": "2026-12-15T11:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/all-of-a-sudden/0801/84938"
+    },
+    {
+     "at": "2026-12-15T13:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/all-of-a-sudden/0801/84884"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/all-of-a-sudden/0801/84901"
+    },
+    {
+     "at": "2026-12-16T12:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/all-of-a-sudden/0801/84947"
+    },
+    {
+     "at": "2026-12-16T17:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/all-of-a-sudden/0801/84946"
+    },
+    {
+     "at": "2026-12-16T21:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/all-of-a-sudden/0801/84948"
+    },
+    {
+     "at": "2026-12-17T21:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/all-of-a-sudden/0801/84959"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/sf/show/the-hunger-games-sunrise-on-the-reaping?cinemaId=0801",
+   "shows": [
+    {
+     "at": "2026-12-12T11:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/the-hunger-games-sunrise-on-the-reaping/0801/84853"
+    },
+    {
+     "at": "2026-12-12T14:20",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/the-hunger-games-sunrise-on-the-reaping/0801/84858"
+    },
+    {
+     "at": "2026-12-12T18:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/the-hunger-games-sunrise-on-the-reaping/0801/84855"
+    },
+    {
+     "at": "2026-12-12T21:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/the-hunger-games-sunrise-on-the-reaping/0801/84860"
+    },
+    {
+     "at": "2026-12-13T11:20",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/the-hunger-games-sunrise-on-the-reaping/0801/84861"
+    },
+    {
+     "at": "2026-12-13T14:50",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/the-hunger-games-sunrise-on-the-reaping/0801/84866"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/the-hunger-games-sunrise-on-the-reaping/0801/84863"
+    },
+    {
+     "at": "2026-12-13T20:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/the-hunger-games-sunrise-on-the-reaping/0801/84867"
+    },
+    {
+     "at": "2026-12-14T11:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/the-hunger-games-sunrise-on-the-reaping/0801/84921"
+    },
+    {
+     "at": "2026-12-14T15:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/the-hunger-games-sunrise-on-the-reaping/0801/84929"
+    },
+    {
+     "at": "2026-12-15T11:20",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/the-hunger-games-sunrise-on-the-reaping/0801/84941"
+    },
+    {
+     "at": "2026-12-15T14:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/the-hunger-games-sunrise-on-the-reaping/0801/84937"
+    },
+    {
+     "at": "2026-12-15T18:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/the-hunger-games-sunrise-on-the-reaping/0801/84935"
+    },
+    {
+     "at": "2026-12-15T21:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/the-hunger-games-sunrise-on-the-reaping/0801/84942"
+    },
+    {
+     "at": "2026-12-16T11:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/the-hunger-games-sunrise-on-the-reaping/0801/84956"
+    },
+    {
+     "at": "2026-12-16T14:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/the-hunger-games-sunrise-on-the-reaping/0801/84951"
+    },
+    {
+     "at": "2026-12-17T13:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/the-hunger-games-sunrise-on-the-reaping/0801/84960"
+    }
+   ]
+  },
+  {
+   "title": "Elsinore",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/sf/show/elsinore?cinemaId=0801",
+   "shows": [
+    {
+     "at": "2026-12-12T11:20",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elsinore/0801/84857"
+    },
+    {
+     "at": "2026-12-12T15:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elsinore/0801/84854"
+    },
+    {
+     "at": "2026-12-12T18:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elsinore/0801/84859"
+    },
+    {
+     "at": "2026-12-12T21:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elsinore/0801/84856"
+    },
+    {
+     "at": "2026-12-13T11:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elsinore/0801/84899"
+    },
+    {
+     "at": "2026-12-13T15:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elsinore/0801/84862"
+    },
+    {
+     "at": "2026-12-13T18:40",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elsinore/0801/84868"
+    },
+    {
+     "at": "2026-12-13T21:50",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elsinore/0801/84864"
+    },
+    {
+     "at": "2026-12-14T13:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elsinore/0801/84923"
+    },
+    {
+     "at": "2026-12-14T16:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elsinore/0801/84922"
+    },
+    {
+     "at": "2026-12-14T18:50",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elsinore/0801/84928"
+    },
+    {
+     "at": "2026-12-14T21:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elsinore/0801/84927"
+    },
+    {
+     "at": "2026-12-15T11:40",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elsinore/0801/84943"
+    },
+    {
+     "at": "2026-12-15T15:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elsinore/0801/84940"
+    },
+    {
+     "at": "2026-12-15T18:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elsinore/0801/84939"
+    },
+    {
+     "at": "2026-12-15T21:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elsinore/0801/84933"
+    },
+    {
+     "at": "2026-12-16T11:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elsinore/0801/84955"
+    },
+    {
+     "at": "2026-12-16T14:05",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elsinore/0801/84949"
+    },
+    {
+     "at": "2026-12-16T21:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elsinore/0801/84950"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/sf/show/club-kid?cinemaId=0801",
+   "shows": [
+    {
+     "at": "2026-12-12T12:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/club-kid/0801/84893"
+    },
+    {
+     "at": "2026-12-13T11:40",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/club-kid/0801/84973"
+    },
+    {
+     "at": "2026-12-14T11:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/club-kid/0801/84894"
+    },
+    {
+     "at": "2026-12-14T15:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/club-kid/0801/84930"
+    },
+    {
+     "at": "2026-12-15T11:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/club-kid/0801/84936"
+    },
+    {
+     "at": "2026-12-16T13:50",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/club-kid/0801/84953"
+    }
+   ]
+  },
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": 102,
+   "url": "https://drafthouse.com/sf/show/elf?cinemaId=0801",
+   "shows": [
+    {
+     "at": "2026-12-12T13:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elf/0801/84972"
+    },
+    {
+     "at": "2026-12-13T12:30",
+     "sold_out": true,
+     "url": "https://drafthouse.com/sf/tickets/movie-party-elf-movie-party-sing-along/0801/83873"
+    },
+    {
+     "at": "2026-12-13T18:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/elf/0801/84970"
+    }
+   ]
+  },
+  {
+   "title": "Godzilla Minus Zero/Minus Color",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/sf/show/godzilla-minus-zero-minus-color?cinemaId=0801",
+   "shows": [
+    {
+     "at": "2026-12-12T15:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/godzilla-minus-zero-minus-color/0801/84892"
+    },
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/godzilla-minus-zero-minus-color/0801/84906"
+    },
+    {
+     "at": "2026-12-13T14:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/godzilla-minus-zero-minus-color/0801/84898"
+    },
+    {
+     "at": "2026-12-13T21:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/godzilla-minus-zero-minus-color/0801/84920"
+    },
+    {
+     "at": "2026-12-14T11:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/godzilla-minus-zero-minus-color/0801/84895"
+    },
+    {
+     "at": "2026-12-14T14:40",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/godzilla-minus-zero-minus-color/0801/84924"
+    },
+    {
+     "at": "2026-12-14T18:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/godzilla-minus-zero-minus-color/0801/84925"
+    },
+    {
+     "at": "2026-12-14T21:20",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/godzilla-minus-zero-minus-color/0801/84926"
+    },
+    {
+     "at": "2026-12-15T14:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/godzilla-minus-zero-minus-color/0801/84934"
+    },
+    {
+     "at": "2026-12-15T18:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/godzilla-minus-zero-minus-color/0801/84944"
+    },
+    {
+     "at": "2026-12-15T21:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/godzilla-minus-zero-minus-color/0801/84945"
+    },
+    {
+     "at": "2026-12-16T11:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/godzilla-minus-zero-minus-color/0801/84957"
+    },
+    {
+     "at": "2026-12-16T15:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/godzilla-minus-zero-minus-color/0801/84954"
+    },
+    {
+     "at": "2026-12-16T22:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/godzilla-minus-zero-minus-color/0801/84952"
+    }
+   ]
+  },
+  {
+   "title": "National Lampoon's Christmas Vacation",
+   "rating": "PG-13",
+   "runtime_min": 102,
+   "url": "https://drafthouse.com/sf/show/movie-party-national-lampoons-christmas-vacation?cinemaId=0801",
+   "shows": [
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/movie-party-national-lampoons-christmas-vacation/0801/83908"
+    }
+   ]
+  },
+  {
+   "title": "The Spiral",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/sf/show/the-spiral?cinemaId=0801",
+   "shows": [
+    {
+     "at": "2026-12-12T18:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/the-spiral/0801/84653"
+    },
+    {
+     "at": "2026-12-15T15:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/the-spiral/0801/84654"
+    }
+   ]
+  },
+  {
+   "title": "The Debut",
+   "rating": "R",
+   "runtime_min": 105,
+   "url": "https://drafthouse.com/sf/show/advance-screening-the-debut-early-access?cinemaId=0801",
+   "shows": [
+    {
+     "at": "2026-12-12T20:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/advance-screening-the-debut-early-access/0801/84887"
+    }
+   ]
+  },
+  {
+   "title": "Little Women (2019)",
+   "rating": "PG",
+   "runtime_min": 140,
+   "url": "https://drafthouse.com/sf/show/sad-girl-cinema-club-little-women-2019?cinemaId=0801",
+   "shows": [
+    {
+     "at": "2026-12-13T15:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/sad-girl-cinema-club-little-women-2019/0801/83874"
+    }
+   ]
+  },
+  {
+   "title": "Eyes Wide Shut",
+   "rating": "R",
+   "runtime_min": 164,
+   "url": "https://drafthouse.com/sf/show/queer-film-theory-101-eyes-wide-shut?cinemaId=0801",
+   "shows": [
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/queer-film-theory-101-eyes-wide-shut/0801/83909"
+    }
+   ]
+  },
+  {
+   "title": "Crunchyroll Anime Nights Sneak Peek (12/14/2026)",
+   "rating": "NR",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/sf/show/crunchyroll-anime-nights-sneak-peek-12-14-2026?cinemaId=0801",
+   "shows": [
+    {
+     "at": "2026-12-14T19:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/crunchyroll-anime-nights-sneak-peek-12-14-2026/0801/84140"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://drafthouse.com/sf/show/advance-screening-dune-part-three-hdr-by-barco-insider-screening?cinemaId=0801",
+   "shows": [
+    {
+     "at": "2026-12-15T18:00",
+     "sold_out": true,
+     "url": "https://drafthouse.com/sf/tickets/advance-screening-dune-part-three-hdr-by-barco-insider-screening/0801/82534"
+    },
+    {
+     "at": "2026-12-17T14:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/dune-part-three/0801/82533"
+    },
+    {
+     "at": "2026-12-17T22:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/dune-part-three/0801/82506"
+    }
+   ]
+  },
+  {
+   "title": "Black Christmas (1974)",
+   "rating": "R",
+   "runtime_min": 98,
+   "url": "https://drafthouse.com/sf/show/terror-tuesday-black-christmas?cinemaId=0801",
+   "shows": [
+    {
+     "at": "2026-12-15T21:50",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/terror-tuesday-black-christmas/0801/84783"
+    }
+   ]
+  },
+  {
+   "title": "Red Snow",
+   "rating": "NR",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/sf/show/red-snow?cinemaId=0801",
+   "shows": [
+    {
+     "at": "2026-12-16T11:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/red-snow/0801/84958"
+    }
+   ]
+  },
+  {
+   "title": "Birth",
+   "rating": "R",
+   "runtime_min": 100,
+   "url": "https://drafthouse.com/sf/show/weird-wednesday-birth?cinemaId=0801",
+   "shows": [
+    {
+     "at": "2026-12-16T21:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/weird-wednesday-birth/0801/83911"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/sf/show/avengers-doomsday?cinemaId=0801",
+   "shows": [
+    {
+     "at": "2026-12-17T14:00",
+     "sold_out": true,
+     "url": "https://drafthouse.com/sf/tickets/avengers-doomsday/0801/82502"
+    },
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": true,
+     "url": "https://drafthouse.com/sf/tickets/avengers-doomsday/0801/82507"
+    },
+    {
+     "at": "2026-12-17T21:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/avengers-doomsday/0801/84980"
+    },
+    {
+     "at": "2026-12-17T22:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/sf/tickets/avengers-doomsday/0801/82503"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

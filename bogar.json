@@ -1,0 +1,75 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "bogar",
+ "name": "Bogar Theatre",
+ "city": "kalamazoo",
+ "area": "Marshall",
+ "region": "Battle Creek & Marshall",
+ "url": "https://www.marshallmovies.com/",
+ "films": [
+  {
+   "title": "Focker-in-Law",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=4xn7002xerv3psqtnkqa4xqjc0",
+   "shows": [
+    {
+     "at": "2026-12-12T16:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7997?siteToken=4xn7002xerv3psqtnkqa4xqjc0"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/8001?siteToken=4xn7002xerv3psqtnkqa4xqjc0"
+    },
+    {
+     "at": "2026-12-13T16:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7998?siteToken=4xn7002xerv3psqtnkqa4xqjc0"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/8002?siteToken=4xn7002xerv3psqtnkqa4xqjc0"
+    },
+    {
+     "at": "2026-12-14T16:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7999?siteToken=4xn7002xerv3psqtnkqa4xqjc0"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/8003?siteToken=4xn7002xerv3psqtnkqa4xqjc0"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=4xn7002xerv3psqtnkqa4xqjc0",
+   "shows": [
+    {
+     "at": "2026-12-17T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/8004?siteToken=4xn7002xerv3psqtnkqa4xqjc0"
+    },
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/8005?siteToken=4xn7002xerv3psqtnkqa4xqjc0"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

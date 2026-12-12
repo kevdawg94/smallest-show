@@ -1,0 +1,37 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "rose-audubon",
+ "name": "Rose Theatre",
+ "city": "omaha",
+ "area": "Audubon, IA",
+ "region": "Audubon",
+ "url": "https://www.rosemovietheater.com/",
+ "films": [
+  {
+   "title": "Hershey",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=ap997e0dqg1ramf7fh0a5g6mzw",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1225?siteToken=ap997e0dqg1ramf7fh0a5g6mzw"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1226?siteToken=ap997e0dqg1ramf7fh0a5g6mzw"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

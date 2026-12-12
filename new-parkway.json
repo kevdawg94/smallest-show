@@ -1,0 +1,333 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "new-parkway",
+ "name": "New Parkway",
+ "city": "bay",
+ "area": "Oakland",
+ "region": "East Bay",
+ "url": "https://thenewparkway.com/",
+ "films": [
+  {
+   "title": "Cereal Cinema",
+   "rating": "RATED FOR CHILDREN",
+   "runtime_min": 95,
+   "url": "https://thenewparkway.com/movie/cereal-cinema/",
+   "shows": [
+    {
+     "at": "2026-12-12T10:20",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/cereal-cinema/3554670"
+    }
+   ]
+  },
+  {
+   "title": "You Can See Everything",
+   "rating": "R",
+   "runtime_min": 174,
+   "url": "https://thenewparkway.com/movie/you-can-see-everything/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:00",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/you-can-see-everything/4502743"
+    },
+    {
+     "at": "2026-12-13T20:35",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/you-can-see-everything/4502753"
+    },
+    {
+     "at": "2026-12-15T20:10",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/you-can-see-everything/4502814"
+    }
+   ]
+  },
+  {
+   "title": "The Cat in the Hat",
+   "rating": null,
+   "runtime_min": 108,
+   "url": "https://thenewparkway.com/movie/the-cat-in-the-hat/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:30",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/the-cat-in-the-hat/4502740"
+    },
+    {
+     "at": "2026-12-13T11:30",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/the-cat-in-the-hat/4502749"
+    }
+   ]
+  },
+  {
+   "title": "Constellation of Sound: Local Music Videos, co-presented by the Planetarium",
+   "rating": null,
+   "runtime_min": 90,
+   "url": "https://thenewparkway.com/movie/constellation-of-sound-local-music-videos-co-presenbted-by-dogbotic/",
+   "shows": [
+    {
+     "at": "2026-12-12T15:00",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/constellation-of-sound-local-music-videos-co-presenbted-by-dogbotic/4408426"
+    }
+   ]
+  },
+  {
+   "title": "Wildwood",
+   "rating": "PG-13",
+   "runtime_min": 132,
+   "url": "https://thenewparkway.com/movie/wildwood/",
+   "shows": [
+    {
+     "at": "2026-12-12T15:25",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/wildwood/4502744"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/wildwood/4502750"
+    },
+    {
+     "at": "2026-12-14T18:15",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/wildwood/4502756"
+    },
+    {
+     "at": "2026-12-16T17:45",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/wildwood/4502880"
+    }
+   ]
+  },
+  {
+   "title": "Once Upon a Time in Harlem",
+   "rating": null,
+   "runtime_min": 100,
+   "url": "https://thenewparkway.com/movie/once-upon-a-time-in-harlem/",
+   "shows": [
+    {
+     "at": "2026-12-12T17:00",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/once-upon-a-time-in-harlem/4502729"
+    },
+    {
+     "at": "2026-12-17T17:00",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/once-upon-a-time-in-harlem/4502889"
+    }
+   ]
+  },
+  {
+   "title": "Josephine",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://thenewparkway.com/movie/josephine/",
+   "shows": [
+    {
+     "at": "2026-12-12T18:10",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/josephine/4502745"
+    },
+    {
+     "at": "2026-12-14T20:55",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/josephine/4502757"
+    },
+    {
+     "at": "2026-12-17T21:10",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/josephine/4502888"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": null,
+   "runtime_min": 122,
+   "url": "https://thenewparkway.com/movie/club-kid/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:10",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/club-kid/4502741"
+    },
+    {
+     "at": "2026-12-13T18:50",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/club-kid/4502751"
+    },
+    {
+     "at": "2026-12-15T20:45",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/club-kid/4502816"
+    },
+    {
+     "at": "2026-12-16T18:15",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/club-kid/4502878"
+    }
+   ]
+  },
+  {
+   "title": "La Bola Negra",
+   "rating": "R",
+   "runtime_min": 159,
+   "url": "https://thenewparkway.com/movie/la-bola-negra/",
+   "shows": [
+    {
+     "at": "2026-12-12T20:45",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/la-bola-negra/4502746"
+    },
+    {
+     "at": "2026-12-13T17:20",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/la-bola-negra/4502752"
+    },
+    {
+     "at": "2026-12-14T20:35",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/la-bola-negra/4502758"
+    }
+   ]
+  },
+  {
+   "title": "Clayface",
+   "rating": null,
+   "runtime_min": 109,
+   "url": "https://thenewparkway.com/movie/clayface/",
+   "shows": [
+    {
+     "at": "2026-12-12T21:50",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/clayface/4502742"
+    },
+    {
+     "at": "2026-12-15T17:45",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/clayface/4502813"
+    },
+    {
+     "at": "2026-12-16T20:55",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/clayface/4502879"
+    }
+   ]
+  },
+  {
+   "title": "Clue",
+   "rating": "PG",
+   "runtime_min": 94,
+   "url": "https://thenewparkway.com/movie/clue/",
+   "shows": [
+    {
+     "at": "2026-12-13T16:45",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/clue/4046037"
+    }
+   ]
+  },
+  {
+   "title": "Twilight (Party at the Parkway)",
+   "rating": "PG-13",
+   "runtime_min": 122,
+   "url": "https://thenewparkway.com/movie/twilight-party-at-the-parkway/",
+   "shows": [
+    {
+     "at": "2026-12-13T21:30",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/twilight-party-at-the-parkway/4353631"
+    }
+   ]
+  },
+  {
+   "title": "Mr. Nobody Against Putin",
+   "rating": null,
+   "runtime_min": 90,
+   "url": "https://thenewparkway.com/movie/mr-nobody-against-putin/",
+   "shows": [
+    {
+     "at": "2026-12-14T18:30",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/mr-nobody-against-putin/4280003"
+    }
+   ]
+  },
+  {
+   "title": "Once Upon a Time in Harlem (Doc Night)",
+   "rating": null,
+   "runtime_min": 100,
+   "url": "https://thenewparkway.com/movie/once-upon-a-time-in-harlem-doc-night/",
+   "shows": [
+    {
+     "at": "2026-12-15T18:30",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/once-upon-a-time-in-harlem-doc-night/4502815"
+    }
+   ]
+  },
+  {
+   "title": "The Cat in the Hat (Baby Brigade)",
+   "rating": null,
+   "runtime_min": 108,
+   "url": "https://thenewparkway.com/movie/the-cat-in-the-hat-baby-brigade/",
+   "shows": [
+    {
+     "at": "2026-12-17T16:00",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/the-cat-in-the-hat-baby-brigade/4502887"
+    }
+   ]
+  },
+  {
+   "title": "Scream, co-presented by Womb House Books (Feminist Horror)",
+   "rating": "R",
+   "runtime_min": 112,
+   "url": "https://thenewparkway.com/movie/scream-co-presented-by-womb-house-books-feminist-horror/",
+   "shows": [
+    {
+     "at": "2026-12-17T18:30",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/scream-co-presented-by-womb-house-books-feminist-horror/4003071"
+    }
+   ]
+  },
+  {
+   "title": "Shrek the Third (Popcorn Picture Party)",
+   "rating": "PG",
+   "runtime_min": 93,
+   "url": "https://thenewparkway.com/movie/shrek-the-third/",
+   "shows": [
+    {
+     "at": "2026-12-17T19:15",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/shrek-the-third/4461566"
+    }
+   ]
+  },
+  {
+   "title": "Pee-Wee's Big Adventure",
+   "rating": "PG",
+   "runtime_min": 91,
+   "url": "https://thenewparkway.com/movie/pee-wees-big-adventure/",
+   "shows": [
+    {
+     "at": "2026-12-17T21:30",
+     "sold_out": false,
+     "url": "https://thenewparkway.com/checkout/showing/pee-wees-big-adventure/4044161"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

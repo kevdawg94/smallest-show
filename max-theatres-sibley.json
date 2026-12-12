@@ -1,0 +1,68 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "max-theatres-sibley",
+ "name": "Max Theatres",
+ "city": "siouxcity",
+ "area": "Sibley",
+ "region": "Sibley",
+ "url": "https://www.maxtheatres.com/",
+ "films": [
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": 97,
+   "url": "https://www.imdb.com/title/tt0319343/?ref_=fn_t_1",
+   "shows": [
+    {
+     "at": "2026-12-12T10:30",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/12"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": 110,
+   "url": "https://www.violentnightmovie.com",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/12"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/13"
+    }
+   ]
+  },
+  {
+   "title": "Zero A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://www.angel.com/movies/zero-ad",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/12"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/13"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

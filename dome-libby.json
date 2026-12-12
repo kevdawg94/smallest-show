@@ -1,0 +1,55 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "dome-libby",
+ "name": "Dome Theater",
+ "city": "spokane",
+ "area": "Libby",
+ "region": "Libby",
+ "url": "https://www.dometheaterproject.com/",
+ "films": [
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": 128,
+   "url": "https://www.dometheaterproject.com/component/k2/item/810-i-play-rocky",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://www.dometheaterproject.com/component/k2/item/810-i-play-rocky"
+    },
+    {
+     "at": "2026-12-13T15:00",
+     "sold_out": false,
+     "url": "https://www.dometheaterproject.com/component/k2/item/810-i-play-rocky"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://www.dometheaterproject.com/component/k2/item/810-i-play-rocky"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 165,
+   "url": "https://www.dometheaterproject.com/component/k2/item/806-avengers-doomsday",
+   "shows": [
+    {
+     "at": "2026-12-18T19:00",
+     "sold_out": false,
+     "url": "https://www.dometheaterproject.com/component/k2/item/806-avengers-doomsday"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

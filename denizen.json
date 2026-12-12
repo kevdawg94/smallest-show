@@ -1,0 +1,55 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "denizen",
+ "name": "DENIZEN Theatre",
+ "city": "hudsonvalley",
+ "area": "New Paltz",
+ "region": "Kingston, Woodstock & New Paltz",
+ "url": "https://www.denizentheatre.com/",
+ "films": [
+  {
+   "title": "Queen at Sea",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.tix.com/ticket-sales/NOWPLAYING/7080/event/1485162",
+   "shows": [
+    {
+     "at": "2026-12-12T19:30",
+     "sold_out": false,
+     "url": "https://www.tix.com/ticket-sales/NOWPLAYING/7080/event/1485162"
+    }
+   ]
+  },
+  {
+   "title": "Orfeo",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.tix.com/ticket-sales/NOWPLAYING/7080/event/1486796",
+   "shows": [
+    {
+     "at": "2026-12-16T19:30",
+     "sold_out": false,
+     "url": "https://www.tix.com/ticket-sales/NOWPLAYING/7080/event/1486796"
+    },
+    {
+     "at": "2026-12-17T19:30",
+     "sold_out": false,
+     "url": "https://www.tix.com/ticket-sales/NOWPLAYING/7080/event/1486797"
+    },
+    {
+     "at": "2026-12-18T19:30",
+     "sold_out": false,
+     "url": "https://www.tix.com/ticket-sales/NOWPLAYING/7080/event/1486798"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

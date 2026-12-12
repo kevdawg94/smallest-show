@@ -1,0 +1,47 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "harbor-boothbay",
+ "name": "Harbor Theater",
+ "city": "midcoast",
+ "area": "Boothbay Harbor",
+ "region": "Boothbay & Damariscotta",
+ "url": "https://boothbaycinema.org/",
+ "films": [
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://boothbaycinema.org/hungergames/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://boothbaycinema.org/hungergames/"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://boothbaycinema.org/hungergames/"
+    },
+    {
+     "at": "2026-12-16T14:00",
+     "sold_out": false,
+     "url": "https://boothbaycinema.org/hungergames/"
+    },
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://boothbaycinema.org/hungergames/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T14:24",
+ "error": true,
+ "warning": null
+}

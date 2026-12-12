@@ -1,0 +1,68 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "twin-city-opera-house",
+ "name": "Twin City Opera House",
+ "city": "athensoh",
+ "area": "McConnelsville",
+ "region": "McConnelsville & Marietta",
+ "url": "https://twincityoperahouse.com/",
+ "films": [
+  {
+   "title": "The Polar Express",
+   "rating": "G",
+   "runtime_min": null,
+   "url": "https://twincityoperahouse.com/movies",
+   "shows": [
+    {
+     "at": "2026-12-12T18:30",
+     "sold_out": false,
+     "url": "https://twincityoperahouse.com/movies/the-polar-express/showtimes/20261212T233000Z-71ec158f5b19"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://twincityoperahouse.com/movies",
+   "shows": [
+    {
+     "at": "2026-12-13T14:30",
+     "sold_out": false,
+     "url": "https://twincityoperahouse.com/movies/the-hunger-games-sunrise-on-the-reaping/showtimes/20261213T193000Z-497d91dcf9fc"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://twincityoperahouse.com/movies/the-hunger-games-sunrise-on-the-reaping/showtimes/20261214T000000Z-1bef4ad3d7b7"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://twincityoperahouse.com/movies/the-hunger-games-sunrise-on-the-reaping/showtimes/20261215T000000Z-dd66c91fc44e"
+    }
+   ]
+  },
+  {
+   "title": "A Christmas Story",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://twincityoperahouse.com/movies",
+   "shows": [
+    {
+     "at": "2026-12-18T19:00",
+     "sold_out": false,
+     "url": "https://twincityoperahouse.com/movies/a-christmas-story/showtimes/20261219T000000Z-ba2c04afb9eb"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,83 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "gigglewaters",
+ "name": "Gigglewaters",
+ "city": "tampa",
+ "area": "Safety Harbor",
+ "region": "Pinellas & Pasco",
+ "url": "https://tickets.gigglewaters.com/movies",
+ "films": [
+  {
+   "title": "National Lampoon's Christmas Vacation",
+   "rating": "PG-13",
+   "runtime_min": 97,
+   "url": "https://tickets.gigglewaters.com/movies/national-lampoon-s-christmas-vacation",
+   "shows": [
+    {
+     "at": "2026-12-12T10:30",
+     "sold_out": true,
+     "url": "https://tickets.gigglewaters.com/movies/national-lampoon-s-christmas-vacation/st/731"
+    },
+    {
+     "at": "2026-12-12T17:00",
+     "sold_out": true,
+     "url": "https://tickets.gigglewaters.com/movies/national-lampoon-s-christmas-vacation/st/732"
+    },
+    {
+     "at": "2026-12-12T19:30",
+     "sold_out": true,
+     "url": "https://tickets.gigglewaters.com/movies/national-lampoon-s-christmas-vacation/st/733"
+    }
+   ]
+  },
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": 97,
+   "url": "https://tickets.gigglewaters.com/movies/elf",
+   "shows": [
+    {
+     "at": "2026-12-13T09:15",
+     "sold_out": false,
+     "url": "https://tickets.gigglewaters.com/movies/elf/st/735"
+    },
+    {
+     "at": "2026-12-13T15:30",
+     "sold_out": false,
+     "url": "https://tickets.gigglewaters.com/movies/elf/st/734"
+    },
+    {
+     "at": "2026-12-13T18:00",
+     "sold_out": true,
+     "url": "https://tickets.gigglewaters.com/movies/elf/st/736"
+    }
+   ]
+  },
+  {
+   "title": "Krampus",
+   "rating": "PG-13",
+   "runtime_min": 98,
+   "url": "https://tickets.gigglewaters.com/movies/krampus",
+   "shows": [
+    {
+     "at": "2026-12-17T12:00",
+     "sold_out": false,
+     "url": "https://tickets.gigglewaters.com/movies/krampus/st/737"
+    },
+    {
+     "at": "2026-12-17T15:00",
+     "sold_out": false,
+     "url": "https://tickets.gigglewaters.com/movies/krampus/st/738"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

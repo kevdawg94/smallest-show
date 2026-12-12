@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "bellows-falls-opera-house",
+ "name": "Bellows Falls Opera House",
+ "city": "southernvt",
+ "area": "Bellows Falls",
+ "region": "Bellows Falls",
+ "url": "https://www.bellowsfallsoperahouse.com/",
+ "films": [
+  {
+   "title": "Ebenezer",
+   "rating": null,
+   "runtime_min": null,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/bellowsfallsoperahouse/website/ChooseSeats.aspx?EventInstanceId=220404AMGJCSBVJVRPGLTLBJQCQPDGKJN"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/bellowsfallsoperahouse/website/ChooseSeats.aspx?EventInstanceId=220405ADSVGHGLQHLMVKBVVTJSTJTDCJH"
+    }
+   ]
+  },
+  {
+   "title": "It's a Wonderful Life",
+   "rating": null,
+   "runtime_min": null,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/bellowsfallsoperahouse/website/ChooseSeats.aspx?EventInstanceId=217601ABBGKHDGGNRHVVDGPVGVGPDLLHR"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

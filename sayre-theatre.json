@@ -1,0 +1,55 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "sayre-theatre",
+ "name": "Sayre Theatre",
+ "city": "nepa",
+ "area": "Sayre",
+ "region": "Sayre",
+ "url": "https://www.bradfordcountymovies.com/sayre-theatre/",
+ "films": [
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=xm9r7y8029ttaj1g0xd1y2xyz0",
+   "shows": [
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/29318?siteToken=xm9r7y8029ttaj1g0xd1y2xyz0"
+    },
+    {
+     "at": "2026-12-13T16:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/29319?siteToken=xm9r7y8029ttaj1g0xd1y2xyz0"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=xm9r7y8029ttaj1g0xd1y2xyz0",
+   "shows": [
+    {
+     "at": "2026-12-13T14:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/29324?siteToken=xm9r7y8029ttaj1g0xd1y2xyz0"
+    },
+    {
+     "at": "2026-12-13T16:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/29325?siteToken=xm9r7y8029ttaj1g0xd1y2xyz0"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

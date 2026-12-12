@@ -1,0 +1,2458 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "harkins-mountain-grove",
+ "name": "Harkins Mountain Grove 16",
+ "city": "palmsprings",
+ "area": "Redlands",
+ "region": "Inland Empire",
+ "url": "https://www.harkins.com/theatres",
+ "films": [
+  {
+   "title": "Project Hail Mary",
+   "rating": "PG-13",
+   "runtime_min": 156,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T11:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016616/session/336126/date/2026-12-12%2011:00"
+    },
+    {
+     "at": "2026-12-12T15:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016615/session/336154/date/2026-12-12%2015:25"
+    },
+    {
+     "at": "2026-12-12T21:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016615/session/336175/date/2026-12-12%2021:50"
+    },
+    {
+     "at": "2026-12-13T11:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016616/session/336177/date/2026-12-13%2011:00"
+    },
+    {
+     "at": "2026-12-13T15:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016615/session/336201/date/2026-12-13%2015:25"
+    },
+    {
+     "at": "2026-12-13T21:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016615/session/336225/date/2026-12-13%2021:50"
+    },
+    {
+     "at": "2026-12-14T11:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016616/session/336229/date/2026-12-14%2011:00"
+    },
+    {
+     "at": "2026-12-14T12:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016615/session/336286/date/2026-12-14%2012:30"
+    },
+    {
+     "at": "2026-12-14T21:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016615/session/336267/date/2026-12-14%2021:40"
+    },
+    {
+     "at": "2026-12-15T11:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016616/session/336235/date/2026-12-15%2011:00"
+    },
+    {
+     "at": "2026-12-15T12:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016615/session/336321/date/2026-12-15%2012:30"
+    },
+    {
+     "at": "2026-12-15T21:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016615/session/336301/date/2026-12-15%2021:25"
+    },
+    {
+     "at": "2026-12-16T11:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016616/session/336238/date/2026-12-16%2011:00"
+    },
+    {
+     "at": "2026-12-16T12:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016615/session/336373/date/2026-12-16%2012:30"
+    },
+    {
+     "at": "2026-12-16T21:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016615/session/336348/date/2026-12-16%2021:40"
+    }
+   ]
+  },
+  {
+   "title": "ZERO A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T11:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331310/date/2026-12-12%2011:00"
+    },
+    {
+     "at": "2026-12-12T12:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016389/session/335566/date/2026-12-12%2012:00"
+    },
+    {
+     "at": "2026-12-12T13:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331311/date/2026-12-12%2013:45"
+    },
+    {
+     "at": "2026-12-12T14:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016389/session/335567/date/2026-12-12%2014:40"
+    },
+    {
+     "at": "2026-12-12T16:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331312/date/2026-12-12%2016:30"
+    },
+    {
+     "at": "2026-12-12T17:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016389/session/335568/date/2026-12-12%2017:20"
+    },
+    {
+     "at": "2026-12-12T19:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331313/date/2026-12-12%2019:15"
+    },
+    {
+     "at": "2026-12-12T20:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016389/session/335569/date/2026-12-12%2020:00"
+    },
+    {
+     "at": "2026-12-12T22:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331314/date/2026-12-12%2022:00"
+    },
+    {
+     "at": "2026-12-13T11:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331315/date/2026-12-13%2011:00"
+    },
+    {
+     "at": "2026-12-13T12:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016389/session/335570/date/2026-12-13%2012:00"
+    },
+    {
+     "at": "2026-12-13T13:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331316/date/2026-12-13%2013:45"
+    },
+    {
+     "at": "2026-12-13T14:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016389/session/335571/date/2026-12-13%2014:40"
+    },
+    {
+     "at": "2026-12-13T16:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331317/date/2026-12-13%2016:30"
+    },
+    {
+     "at": "2026-12-13T17:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016389/session/335572/date/2026-12-13%2017:20"
+    },
+    {
+     "at": "2026-12-13T19:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331318/date/2026-12-13%2019:15"
+    },
+    {
+     "at": "2026-12-13T20:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016389/session/335573/date/2026-12-13%2020:00"
+    },
+    {
+     "at": "2026-12-13T22:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331319/date/2026-12-13%2022:00"
+    },
+    {
+     "at": "2026-12-14T11:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331320/date/2026-12-14%2011:00"
+    },
+    {
+     "at": "2026-12-14T12:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016389/session/335574/date/2026-12-14%2012:45"
+    },
+    {
+     "at": "2026-12-14T13:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331321/date/2026-12-14%2013:45"
+    },
+    {
+     "at": "2026-12-14T15:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016389/session/335575/date/2026-12-14%2015:30"
+    },
+    {
+     "at": "2026-12-14T16:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331322/date/2026-12-14%2016:30"
+    },
+    {
+     "at": "2026-12-14T18:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016389/session/335576/date/2026-12-14%2018:15"
+    },
+    {
+     "at": "2026-12-14T19:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331323/date/2026-12-14%2019:15"
+    },
+    {
+     "at": "2026-12-14T21:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016389/session/336233/date/2026-12-14%2021:00"
+    },
+    {
+     "at": "2026-12-14T22:05",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331324/date/2026-12-14%2022:05"
+    },
+    {
+     "at": "2026-12-15T11:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331325/date/2026-12-15%2011:00"
+    },
+    {
+     "at": "2026-12-15T12:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016389/session/335734/date/2026-12-15%2012:45"
+    },
+    {
+     "at": "2026-12-15T13:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331326/date/2026-12-15%2013:45"
+    },
+    {
+     "at": "2026-12-15T15:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016389/session/335735/date/2026-12-15%2015:45"
+    },
+    {
+     "at": "2026-12-15T16:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331327/date/2026-12-15%2016:30"
+    },
+    {
+     "at": "2026-12-15T19:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331328/date/2026-12-15%2019:15"
+    },
+    {
+     "at": "2026-12-15T22:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331329/date/2026-12-15%2022:00"
+    },
+    {
+     "at": "2026-12-16T11:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331330/date/2026-12-16%2011:00"
+    },
+    {
+     "at": "2026-12-16T12:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016389/session/335737/date/2026-12-16%2012:45"
+    },
+    {
+     "at": "2026-12-16T13:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331331/date/2026-12-16%2013:45"
+    },
+    {
+     "at": "2026-12-16T15:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016389/session/335738/date/2026-12-16%2015:30"
+    },
+    {
+     "at": "2026-12-16T16:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331332/date/2026-12-16%2016:30"
+    },
+    {
+     "at": "2026-12-16T18:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016389/session/335739/date/2026-12-16%2018:15"
+    },
+    {
+     "at": "2026-12-16T19:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331333/date/2026-12-16%2019:15"
+    },
+    {
+     "at": "2026-12-16T21:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016389/session/336242/date/2026-12-16%2021:00"
+    },
+    {
+     "at": "2026-12-16T22:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331334/date/2026-12-16%2022:00"
+    },
+    {
+     "at": "2026-12-17T11:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016389/session/335565/date/2026-12-17%2011:25"
+    },
+    {
+     "at": "2026-12-17T11:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331339/date/2026-12-17%2011:45"
+    },
+    {
+     "at": "2026-12-17T13:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331335/date/2026-12-17%2013:25"
+    },
+    {
+     "at": "2026-12-17T16:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331338/date/2026-12-17%2016:30"
+    },
+    {
+     "at": "2026-12-17T18:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331336/date/2026-12-17%2018:45"
+    },
+    {
+     "at": "2026-12-17T21:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015933/session/331337/date/2026-12-17%2021:25"
+    }
+   ]
+  },
+  {
+   "title": "The Only Living Pickpocket in New York",
+   "rating": "R",
+   "runtime_min": 88,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T11:05",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016391/session/336166/date/2026-12-12%2011:05"
+    },
+    {
+     "at": "2026-12-12T16:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016391/session/336165/date/2026-12-12%2016:40"
+    },
+    {
+     "at": "2026-12-13T11:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016391/session/336223/date/2026-12-13%2011:10"
+    },
+    {
+     "at": "2026-12-13T16:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016391/session/336212/date/2026-12-13%2016:10"
+    },
+    {
+     "at": "2026-12-13T22:05",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016391/session/336228/date/2026-12-13%2022:05"
+    },
+    {
+     "at": "2026-12-14T11:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016391/session/336279/date/2026-12-14%2011:20"
+    },
+    {
+     "at": "2026-12-14T16:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016391/session/336278/date/2026-12-14%2016:10"
+    },
+    {
+     "at": "2026-12-15T11:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016391/session/336297/date/2026-12-15%2011:20"
+    },
+    {
+     "at": "2026-12-15T15:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016391/session/336335/date/2026-12-15%2015:25"
+    },
+    {
+     "at": "2026-12-16T11:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016391/session/336345/date/2026-12-16%2011:10"
+    },
+    {
+     "at": "2026-12-16T22:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016391/session/336389/date/2026-12-16%2022:50"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 109,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T11:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336145/date/2026-12-12%2011:10"
+    },
+    {
+     "at": "2026-12-12T13:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336146/date/2026-12-12%2013:45"
+    },
+    {
+     "at": "2026-12-12T16:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336147/date/2026-12-12%2016:20"
+    },
+    {
+     "at": "2026-12-12T18:55",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336148/date/2026-12-12%2018:55"
+    },
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336149/date/2026-12-12%2021:30"
+    },
+    {
+     "at": "2026-12-13T11:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336192/date/2026-12-13%2011:10"
+    },
+    {
+     "at": "2026-12-13T13:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336193/date/2026-12-13%2013:45"
+    },
+    {
+     "at": "2026-12-13T16:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336194/date/2026-12-13%2016:20"
+    },
+    {
+     "at": "2026-12-13T18:55",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336195/date/2026-12-13%2018:55"
+    },
+    {
+     "at": "2026-12-13T21:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336196/date/2026-12-13%2021:30"
+    },
+    {
+     "at": "2026-12-14T11:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336258/date/2026-12-14%2011:10"
+    },
+    {
+     "at": "2026-12-14T13:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336259/date/2026-12-14%2013:45"
+    },
+    {
+     "at": "2026-12-14T16:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336260/date/2026-12-14%2016:20"
+    },
+    {
+     "at": "2026-12-14T19:05",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336261/date/2026-12-14%2019:05"
+    },
+    {
+     "at": "2026-12-14T21:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336262/date/2026-12-14%2021:45"
+    },
+    {
+     "at": "2026-12-15T11:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336302/date/2026-12-15%2011:10"
+    },
+    {
+     "at": "2026-12-15T13:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336303/date/2026-12-15%2013:45"
+    },
+    {
+     "at": "2026-12-15T16:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336304/date/2026-12-15%2016:20"
+    },
+    {
+     "at": "2026-12-15T17:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336338/date/2026-12-15%2017:15"
+    },
+    {
+     "at": "2026-12-15T21:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336305/date/2026-12-15%2021:45"
+    },
+    {
+     "at": "2026-12-16T11:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336349/date/2026-12-16%2011:20"
+    },
+    {
+     "at": "2026-12-16T13:55",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336350/date/2026-12-16%2013:55"
+    },
+    {
+     "at": "2026-12-16T16:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336351/date/2026-12-16%2016:30"
+    },
+    {
+     "at": "2026-12-16T19:05",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336352/date/2026-12-16%2019:05"
+    },
+    {
+     "at": "2026-12-16T21:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015829/session/336353/date/2026-12-16%2021:45"
+    }
+   ]
+  },
+  {
+   "title": "Hershey",
+   "rating": "PG",
+   "runtime_min": 110,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T11:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015936/session/336172/date/2026-12-12%2011:15"
+    },
+    {
+     "at": "2026-12-13T11:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015936/session/336191/date/2026-12-13%2011:15"
+    },
+    {
+     "at": "2026-12-14T12:05",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015936/session/336257/date/2026-12-14%2012:05"
+    },
+    {
+     "at": "2026-12-14T16:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015936/session/336393/date/2026-12-14%2016:15"
+    },
+    {
+     "at": "2026-12-15T12:05",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015936/session/336294/date/2026-12-15%2012:05"
+    },
+    {
+     "at": "2026-12-16T11:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015936/session/336387/date/2026-12-16%2011:40"
+    }
+   ]
+  },
+  {
+   "title": "The Cat in the Hat",
+   "rating": "PG",
+   "runtime_min": 114,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T11:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015935/session/336160/date/2026-12-12%2011:20"
+    },
+    {
+     "at": "2026-12-12T14:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015935/session/336159/date/2026-12-12%2014:10"
+    },
+    {
+     "at": "2026-12-13T11:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015935/session/336208/date/2026-12-13%2011:00"
+    },
+    {
+     "at": "2026-12-13T12:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015935/session/336406/date/2026-12-13%2012:00"
+    },
+    {
+     "at": "2026-12-13T14:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015935/session/336206/date/2026-12-13%2014:45"
+    },
+    {
+     "at": "2026-12-14T13:35",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015935/session/336392/date/2026-12-14%2013:35"
+    },
+    {
+     "at": "2026-12-14T16:05",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015935/session/336290/date/2026-12-14%2016:05"
+    },
+    {
+     "at": "2026-12-15T11:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015935/session/336407/date/2026-12-15%2011:00"
+    },
+    {
+     "at": "2026-12-15T14:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015935/session/336309/date/2026-12-15%2014:30"
+    },
+    {
+     "at": "2026-12-15T16:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015935/session/336299/date/2026-12-15%2016:10"
+    },
+    {
+     "at": "2026-12-16T12:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015935/session/336369/date/2026-12-16%2012:00"
+    },
+    {
+     "at": "2026-12-16T14:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015935/session/336388/date/2026-12-16%2014:40"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": 110,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T11:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336171/date/2026-12-12%2011:25"
+    },
+    {
+     "at": "2026-12-12T13:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336176/date/2026-12-12%2013:20"
+    },
+    {
+     "at": "2026-12-12T15:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336167/date/2026-12-12%2015:40"
+    },
+    {
+     "at": "2026-12-12T19:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336168/date/2026-12-12%2019:30"
+    },
+    {
+     "at": "2026-12-12T22:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336169/date/2026-12-12%2022:10"
+    },
+    {
+     "at": "2026-12-13T11:05",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336217/date/2026-12-13%2011:05"
+    },
+    {
+     "at": "2026-12-13T13:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336216/date/2026-12-13%2013:40"
+    },
+    {
+     "at": "2026-12-13T16:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336214/date/2026-12-13%2016:25"
+    },
+    {
+     "at": "2026-12-13T19:05",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336213/date/2026-12-13%2019:05"
+    },
+    {
+     "at": "2026-12-13T22:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336226/date/2026-12-13%2022:15"
+    },
+    {
+     "at": "2026-12-14T11:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336251/date/2026-12-14%2011:25"
+    },
+    {
+     "at": "2026-12-14T15:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336280/date/2026-12-14%2015:50"
+    },
+    {
+     "at": "2026-12-14T18:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336284/date/2026-12-14%2018:45"
+    },
+    {
+     "at": "2026-12-14T22:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336283/date/2026-12-14%2022:15"
+    },
+    {
+     "at": "2026-12-15T12:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336291/date/2026-12-15%2012:50"
+    },
+    {
+     "at": "2026-12-15T15:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336292/date/2026-12-15%2015:50"
+    },
+    {
+     "at": "2026-12-15T18:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336316/date/2026-12-15%2018:45"
+    },
+    {
+     "at": "2026-12-15T22:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336323/date/2026-12-15%2022:20"
+    },
+    {
+     "at": "2026-12-16T14:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336339/date/2026-12-16%2014:40"
+    },
+    {
+     "at": "2026-12-16T15:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336340/date/2026-12-16%2015:30"
+    },
+    {
+     "at": "2026-12-16T17:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336390/date/2026-12-16%2017:20"
+    },
+    {
+     "at": "2026-12-16T18:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336366/date/2026-12-16%2018:25"
+    },
+    {
+     "at": "2026-12-16T22:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016267/session/336372/date/2026-12-16%2022:00"
+    }
+   ]
+  },
+  {
+   "title": "Focker In-Law",
+   "rating": "PG-13",
+   "runtime_min": 105,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T11:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336137/date/2026-12-12%2011:30"
+    },
+    {
+     "at": "2026-12-12T13:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336143/date/2026-12-12%2013:10"
+    },
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336138/date/2026-12-12%2014:00"
+    },
+    {
+     "at": "2026-12-12T16:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336139/date/2026-12-12%2016:40"
+    },
+    {
+     "at": "2026-12-12T18:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336142/date/2026-12-12%2018:20"
+    },
+    {
+     "at": "2026-12-12T19:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336140/date/2026-12-12%2019:15"
+    },
+    {
+     "at": "2026-12-12T21:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336141/date/2026-12-12%2021:45"
+    },
+    {
+     "at": "2026-12-13T11:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336185/date/2026-12-13%2011:30"
+    },
+    {
+     "at": "2026-12-13T13:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336189/date/2026-12-13%2013:25"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336186/date/2026-12-13%2014:00"
+    },
+    {
+     "at": "2026-12-13T16:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336187/date/2026-12-13%2016:40"
+    },
+    {
+     "at": "2026-12-13T18:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336190/date/2026-12-13%2018:00"
+    },
+    {
+     "at": "2026-12-13T19:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336188/date/2026-12-13%2019:15"
+    },
+    {
+     "at": "2026-12-13T21:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336227/date/2026-12-13%2021:45"
+    },
+    {
+     "at": "2026-12-14T11:05",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336272/date/2026-12-14%2011:05"
+    },
+    {
+     "at": "2026-12-14T14:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336252/date/2026-12-14%2014:00"
+    },
+    {
+     "at": "2026-12-14T15:55",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336288/date/2026-12-14%2015:55"
+    },
+    {
+     "at": "2026-12-14T16:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336253/date/2026-12-14%2016:40"
+    },
+    {
+     "at": "2026-12-14T19:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336254/date/2026-12-14%2019:20"
+    },
+    {
+     "at": "2026-12-14T22:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336255/date/2026-12-14%2022:00"
+    },
+    {
+     "at": "2026-12-15T11:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336311/date/2026-12-15%2011:45"
+    },
+    {
+     "at": "2026-12-15T13:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336314/date/2026-12-15%2013:40"
+    },
+    {
+     "at": "2026-12-15T14:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336312/date/2026-12-15%2014:15"
+    },
+    {
+     "at": "2026-12-15T16:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336315/date/2026-12-15%2016:15"
+    },
+    {
+     "at": "2026-12-15T16:55",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336313/date/2026-12-15%2016:55"
+    },
+    {
+     "at": "2026-12-15T22:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336310/date/2026-12-15%2022:00"
+    },
+    {
+     "at": "2026-12-16T12:05",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336359/date/2026-12-16%2012:05"
+    },
+    {
+     "at": "2026-12-16T14:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336360/date/2026-12-16%2014:15"
+    },
+    {
+     "at": "2026-12-16T15:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336365/date/2026-12-16%2015:50"
+    },
+    {
+     "at": "2026-12-16T16:55",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336361/date/2026-12-16%2016:55"
+    },
+    {
+     "at": "2026-12-16T19:35",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336362/date/2026-12-16%2019:35"
+    },
+    {
+     "at": "2026-12-16T22:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015937/session/336363/date/2026-12-16%2022:15"
+    }
+   ]
+  },
+  {
+   "title": "The Odyssey",
+   "rating": "R",
+   "runtime_min": 172,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T11:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016512/session/334395/date/2026-12-12%2011:30"
+    },
+    {
+     "at": "2026-12-12T14:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016617/session/336129/date/2026-12-12%2014:30"
+    },
+    {
+     "at": "2026-12-12T21:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016512/session/336164/date/2026-12-12%2021:10"
+    },
+    {
+     "at": "2026-12-13T12:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016512/session/334396/date/2026-12-13%2012:00"
+    },
+    {
+     "at": "2026-12-13T14:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016617/session/336178/date/2026-12-13%2014:30"
+    },
+    {
+     "at": "2026-12-13T20:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016512/session/336211/date/2026-12-13%2020:40"
+    },
+    {
+     "at": "2026-12-14T12:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016512/session/334397/date/2026-12-14%2012:00"
+    },
+    {
+     "at": "2026-12-14T14:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016617/session/336230/date/2026-12-14%2014:30"
+    },
+    {
+     "at": "2026-12-14T21:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016512/session/336277/date/2026-12-14%2021:15"
+    },
+    {
+     "at": "2026-12-15T11:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016512/session/334398/date/2026-12-15%2011:30"
+    },
+    {
+     "at": "2026-12-15T14:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016617/session/336236/date/2026-12-15%2014:20"
+    },
+    {
+     "at": "2026-12-15T21:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016512/session/336333/date/2026-12-15%2021:00"
+    },
+    {
+     "at": "2026-12-16T11:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016512/session/334399/date/2026-12-16%2011:30"
+    },
+    {
+     "at": "2026-12-16T14:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016617/session/336239/date/2026-12-16%2014:30"
+    },
+    {
+     "at": "2026-12-16T21:05",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016512/session/336344/date/2026-12-16%2021:05"
+    }
+   ]
+  },
+  {
+   "title": "Ebenezer",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T11:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336131/date/2026-12-12%2011:50"
+    },
+    {
+     "at": "2026-12-12T14:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336132/date/2026-12-12%2014:30"
+    },
+    {
+     "at": "2026-12-12T17:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336133/date/2026-12-12%2017:10"
+    },
+    {
+     "at": "2026-12-12T19:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336134/date/2026-12-12%2019:50"
+    },
+    {
+     "at": "2026-12-12T22:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336135/date/2026-12-12%2022:30"
+    },
+    {
+     "at": "2026-12-13T11:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336222/date/2026-12-13%2011:20"
+    },
+    {
+     "at": "2026-12-13T14:05",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336219/date/2026-12-13%2014:05"
+    },
+    {
+     "at": "2026-12-13T16:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336220/date/2026-12-13%2016:45"
+    },
+    {
+     "at": "2026-12-13T19:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336221/date/2026-12-13%2019:30"
+    },
+    {
+     "at": "2026-12-14T11:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336244/date/2026-12-14%2011:20"
+    },
+    {
+     "at": "2026-12-14T14:05",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336245/date/2026-12-14%2014:05"
+    },
+    {
+     "at": "2026-12-14T16:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336246/date/2026-12-14%2016:45"
+    },
+    {
+     "at": "2026-12-14T19:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336247/date/2026-12-14%2019:30"
+    },
+    {
+     "at": "2026-12-14T22:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336248/date/2026-12-14%2022:15"
+    },
+    {
+     "at": "2026-12-15T11:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336324/date/2026-12-15%2011:25"
+    },
+    {
+     "at": "2026-12-15T14:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336325/date/2026-12-15%2014:10"
+    },
+    {
+     "at": "2026-12-15T16:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336326/date/2026-12-15%2016:50"
+    },
+    {
+     "at": "2026-12-15T19:35",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336327/date/2026-12-15%2019:35"
+    },
+    {
+     "at": "2026-12-15T22:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336328/date/2026-12-15%2022:20"
+    },
+    {
+     "at": "2026-12-16T11:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336377/date/2026-12-16%2011:25"
+    },
+    {
+     "at": "2026-12-16T14:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336378/date/2026-12-16%2014:10"
+    },
+    {
+     "at": "2026-12-16T16:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336379/date/2026-12-16%2016:50"
+    },
+    {
+     "at": "2026-12-16T19:35",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336380/date/2026-12-16%2019:35"
+    },
+    {
+     "at": "2026-12-16T22:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016263/session/336381/date/2026-12-16%2022:20"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": 128,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T12:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336153/date/2026-12-12%2012:10"
+    },
+    {
+     "at": "2026-12-12T15:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336150/date/2026-12-12%2015:10"
+    },
+    {
+     "at": "2026-12-12T18:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336151/date/2026-12-12%2018:10"
+    },
+    {
+     "at": "2026-12-12T21:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336152/date/2026-12-12%2021:10"
+    },
+    {
+     "at": "2026-12-13T12:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336197/date/2026-12-13%2012:10"
+    },
+    {
+     "at": "2026-12-13T15:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336198/date/2026-12-13%2015:10"
+    },
+    {
+     "at": "2026-12-13T18:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336199/date/2026-12-13%2018:10"
+    },
+    {
+     "at": "2026-12-13T21:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336200/date/2026-12-13%2021:10"
+    },
+    {
+     "at": "2026-12-14T12:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336263/date/2026-12-14%2012:10"
+    },
+    {
+     "at": "2026-12-14T15:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336264/date/2026-12-14%2015:10"
+    },
+    {
+     "at": "2026-12-14T18:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336265/date/2026-12-14%2018:10"
+    },
+    {
+     "at": "2026-12-14T21:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336266/date/2026-12-14%2021:10"
+    },
+    {
+     "at": "2026-12-15T12:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336329/date/2026-12-15%2012:10"
+    },
+    {
+     "at": "2026-12-15T15:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336330/date/2026-12-15%2015:10"
+    },
+    {
+     "at": "2026-12-15T18:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336331/date/2026-12-15%2018:10"
+    },
+    {
+     "at": "2026-12-15T21:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336332/date/2026-12-15%2021:10"
+    },
+    {
+     "at": "2026-12-16T12:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336382/date/2026-12-16%2012:10"
+    },
+    {
+     "at": "2026-12-16T15:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336383/date/2026-12-16%2015:10"
+    },
+    {
+     "at": "2026-12-16T18:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336384/date/2026-12-16%2018:10"
+    },
+    {
+     "at": "2026-12-16T21:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016193/session/336385/date/2026-12-16%2021:10"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 158,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T12:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336170/date/2026-12-12%2012:20"
+    },
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336161/date/2026-12-12%2016:00"
+    },
+    {
+     "at": "2026-12-12T17:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336162/date/2026-12-12%2017:00"
+    },
+    {
+     "at": "2026-12-12T18:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016096/session/336127/date/2026-12-12%2018:30"
+    },
+    {
+     "at": "2026-12-12T20:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336163/date/2026-12-12%2020:30"
+    },
+    {
+     "at": "2026-12-12T22:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016096/session/336128/date/2026-12-12%2022:00"
+    },
+    {
+     "at": "2026-12-13T12:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336218/date/2026-12-13%2012:45"
+    },
+    {
+     "at": "2026-12-13T13:35",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336207/date/2026-12-13%2013:35"
+    },
+    {
+     "at": "2026-12-13T17:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336209/date/2026-12-13%2017:30"
+    },
+    {
+     "at": "2026-12-13T18:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016096/session/336179/date/2026-12-13%2018:30"
+    },
+    {
+     "at": "2026-12-13T20:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336215/date/2026-12-13%2020:10"
+    },
+    {
+     "at": "2026-12-13T21:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336210/date/2026-12-13%2021:15"
+    },
+    {
+     "at": "2026-12-13T22:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016096/session/336180/date/2026-12-13%2022:00"
+    },
+    {
+     "at": "2026-12-14T12:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336273/date/2026-12-14%2012:20"
+    },
+    {
+     "at": "2026-12-14T15:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336276/date/2026-12-14%2015:50"
+    },
+    {
+     "at": "2026-12-14T18:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016096/session/336231/date/2026-12-14%2018:30"
+    },
+    {
+     "at": "2026-12-14T19:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336274/date/2026-12-14%2019:25"
+    },
+    {
+     "at": "2026-12-14T21:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336275/date/2026-12-14%2021:20"
+    },
+    {
+     "at": "2026-12-14T22:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016096/session/336232/date/2026-12-14%2022:00"
+    },
+    {
+     "at": "2026-12-15T12:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336306/date/2026-12-15%2012:20"
+    },
+    {
+     "at": "2026-12-15T15:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336307/date/2026-12-15%2015:50"
+    },
+    {
+     "at": "2026-12-15T19:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336308/date/2026-12-15%2019:25"
+    },
+    {
+     "at": "2026-12-15T21:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336317/date/2026-12-15%2021:20"
+    },
+    {
+     "at": "2026-12-15T21:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016096/session/336237/date/2026-12-15%2021:30"
+    },
+    {
+     "at": "2026-12-16T12:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336354/date/2026-12-16%2012:20"
+    },
+    {
+     "at": "2026-12-16T15:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336355/date/2026-12-16%2015:50"
+    },
+    {
+     "at": "2026-12-16T18:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016096/session/336240/date/2026-12-16%2018:30"
+    },
+    {
+     "at": "2026-12-16T19:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336356/date/2026-12-16%2019:25"
+    },
+    {
+     "at": "2026-12-16T21:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336367/date/2026-12-16%2021:10"
+    },
+    {
+     "at": "2026-12-16T22:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016096/session/336241/date/2026-12-16%2022:00"
+    },
+    {
+     "at": "2026-12-17T12:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336401/date/2026-12-17%2012:15"
+    },
+    {
+     "at": "2026-12-17T14:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336410/date/2026-12-17%2014:30"
+    },
+    {
+     "at": "2026-12-17T19:05",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336402/date/2026-12-17%2019:05"
+    },
+    {
+     "at": "2026-12-17T22:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015554/session/336403/date/2026-12-17%2022:30"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": 127,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T12:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016425/session/336125/date/2026-12-12%2012:30"
+    },
+    {
+     "at": "2026-12-12T18:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016425/session/336124/date/2026-12-12%2018:50"
+    },
+    {
+     "at": "2026-12-13T12:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016425/session/336181/date/2026-12-13%2012:30"
+    },
+    {
+     "at": "2026-12-13T18:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016425/session/336182/date/2026-12-13%2018:50"
+    },
+    {
+     "at": "2026-12-14T14:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016425/session/336287/date/2026-12-14%2014:50"
+    },
+    {
+     "at": "2026-12-14T18:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016425/session/336285/date/2026-12-14%2018:00"
+    },
+    {
+     "at": "2026-12-15T14:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016425/session/336295/date/2026-12-15%2014:50"
+    },
+    {
+     "at": "2026-12-15T18:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016425/session/336296/date/2026-12-15%2018:00"
+    },
+    {
+     "at": "2026-12-16T15:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016425/session/336342/date/2026-12-16%2015:00"
+    },
+    {
+     "at": "2026-12-16T18:05",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016425/session/336343/date/2026-12-16%2018:05"
+    }
+   ]
+  },
+  {
+   "title": "Spider-Man: “Brand New” Brand New Day",
+   "rating": "PG-13",
+   "runtime_min": 152,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T12:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336155/date/2026-12-12%2012:30"
+    },
+    {
+     "at": "2026-12-12T14:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336156/date/2026-12-12%2014:20"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336157/date/2026-12-12%2019:00"
+    },
+    {
+     "at": "2026-12-12T21:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336158/date/2026-12-12%2021:00"
+    },
+    {
+     "at": "2026-12-13T11:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336203/date/2026-12-13%2011:20"
+    },
+    {
+     "at": "2026-12-13T14:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336202/date/2026-12-13%2014:40"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336204/date/2026-12-13%2019:00"
+    },
+    {
+     "at": "2026-12-13T21:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336205/date/2026-12-13%2021:45"
+    },
+    {
+     "at": "2026-12-14T11:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336268/date/2026-12-14%2011:50"
+    },
+    {
+     "at": "2026-12-14T15:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336269/date/2026-12-14%2015:10"
+    },
+    {
+     "at": "2026-12-14T18:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336270/date/2026-12-14%2018:30"
+    },
+    {
+     "at": "2026-12-14T21:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336271/date/2026-12-14%2021:50"
+    },
+    {
+     "at": "2026-12-15T11:05",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336318/date/2026-12-15%2011:05"
+    },
+    {
+     "at": "2026-12-15T15:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336319/date/2026-12-15%2015:15"
+    },
+    {
+     "at": "2026-12-15T19:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336322/date/2026-12-15%2019:10"
+    },
+    {
+     "at": "2026-12-15T21:35",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336320/date/2026-12-15%2021:35"
+    },
+    {
+     "at": "2026-12-16T12:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336368/date/2026-12-16%2012:20"
+    },
+    {
+     "at": "2026-12-16T15:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336357/date/2026-12-16%2015:15"
+    },
+    {
+     "at": "2026-12-16T19:55",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336371/date/2026-12-16%2019:55"
+    },
+    {
+     "at": "2026-12-16T21:35",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016535/session/336358/date/2026-12-16%2021:35"
+    }
+   ]
+  },
+  {
+   "title": "George Michael: The Faith Tour",
+   "rating": "NR",
+   "runtime_min": 114,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T13:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016342/session/330337/date/2026-12-12%2013:50"
+    },
+    {
+     "at": "2026-12-12T19:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016342/session/330338/date/2026-12-12%2019:10"
+    },
+    {
+     "at": "2026-12-13T13:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016342/session/330339/date/2026-12-13%2013:50"
+    },
+    {
+     "at": "2026-12-13T19:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016342/session/330340/date/2026-12-13%2019:10"
+    },
+    {
+     "at": "2026-12-14T13:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016342/session/336281/date/2026-12-14%2013:10"
+    },
+    {
+     "at": "2026-12-14T18:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016342/session/336282/date/2026-12-14%2018:25"
+    },
+    {
+     "at": "2026-12-15T13:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016342/session/336336/date/2026-12-15%2013:00"
+    },
+    {
+     "at": "2026-12-16T12:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016342/session/336374/date/2026-12-16%2012:15"
+    },
+    {
+     "at": "2026-12-16T18:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016342/session/336386/date/2026-12-16%2018:40"
+    }
+   ]
+  },
+  {
+   "title": "The Holiday - 20th Anniversary",
+   "rating": "PG-13",
+   "runtime_min": 136,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T15:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016472/session/333688/date/2026-12-12%2015:15"
+    },
+    {
+     "at": "2026-12-13T18:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016472/session/333690/date/2026-12-13%2018:15"
+    },
+    {
+     "at": "2026-12-14T18:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016472/session/333882/date/2026-12-14%2018:30"
+    },
+    {
+     "at": "2026-12-15T18:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016472/session/333883/date/2026-12-15%2018:30"
+    },
+    {
+     "at": "2026-12-16T18:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016472/session/333884/date/2026-12-16%2018:30"
+    }
+   ]
+  },
+  {
+   "title": "Godzilla Minus Zero/Minus Color [Japanese]",
+   "rating": "R",
+   "runtime_min": 135,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016614/session/336060/date/2026-12-12%2016:00"
+    },
+    {
+     "at": "2026-12-12T22:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016614/session/336144/date/2026-12-12%2022:20"
+    },
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016614/session/336061/date/2026-12-13%2016:00"
+    },
+    {
+     "at": "2026-12-13T21:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016614/session/336054/date/2026-12-13%2021:25"
+    },
+    {
+     "at": "2026-12-14T16:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016614/session/336057/date/2026-12-14%2016:00"
+    },
+    {
+     "at": "2026-12-14T21:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016614/session/336256/date/2026-12-14%2021:40"
+    },
+    {
+     "at": "2026-12-15T16:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016614/session/336063/date/2026-12-15%2016:00"
+    },
+    {
+     "at": "2026-12-15T21:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016614/session/336293/date/2026-12-15%2021:40"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016614/session/336064/date/2026-12-16%2016:00"
+    },
+    {
+     "at": "2026-12-16T21:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016614/session/336341/date/2026-12-16%2021:25"
+    }
+   ]
+  },
+  {
+   "title": "On-Screen Captions: ZERO A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016491/session/333788/date/2026-12-12%2016:00"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016491/session/333789/date/2026-12-16%2016:00"
+    }
+   ]
+  },
+  {
+   "title": "UFC 335: Oliveira vs. Lopes",
+   "rating": "NR",
+   "runtime_min": 180,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T18:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016547/session/334769/date/2026-12-12%2018:00"
+    }
+   ]
+  },
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": 97,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T18:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016454/session/333687/date/2026-12-12%2018:15"
+    },
+    {
+     "at": "2026-12-13T15:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016454/session/333689/date/2026-12-13%2015:45"
+    }
+   ]
+  },
+  {
+   "title": "Elsinore",
+   "rating": "R",
+   "runtime_min": 111,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T18:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016347/session/336136/date/2026-12-12%2018:40"
+    },
+    {
+     "at": "2026-12-12T21:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016347/session/336173/date/2026-12-12%2021:20"
+    },
+    {
+     "at": "2026-12-13T18:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016347/session/336183/date/2026-12-13%2018:25"
+    },
+    {
+     "at": "2026-12-13T21:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016347/session/336184/date/2026-12-13%2021:00"
+    },
+    {
+     "at": "2026-12-14T13:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016347/session/336250/date/2026-12-14%2013:30"
+    },
+    {
+     "at": "2026-12-14T18:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016347/session/336249/date/2026-12-14%2018:50"
+    },
+    {
+     "at": "2026-12-15T13:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016347/session/336298/date/2026-12-15%2013:30"
+    },
+    {
+     "at": "2026-12-15T18:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016347/session/336300/date/2026-12-15%2018:50"
+    },
+    {
+     "at": "2026-12-16T13:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016347/session/336346/date/2026-12-16%2013:20"
+    },
+    {
+     "at": "2026-12-16T18:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016347/session/336347/date/2026-12-16%2018:50"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": "R",
+   "runtime_min": 122,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-12T21:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016436/session/336130/date/2026-12-12%2021:45"
+    },
+    {
+     "at": "2026-12-13T21:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016436/session/336224/date/2026-12-13%2021:40"
+    },
+    {
+     "at": "2026-12-14T20:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016436/session/336243/date/2026-12-14%2020:50"
+    },
+    {
+     "at": "2026-12-15T21:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016436/session/336334/date/2026-12-15%2021:50"
+    },
+    {
+     "at": "2026-12-16T21:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016436/session/336376/date/2026-12-16%2021:30"
+    }
+   ]
+  },
+  {
+   "title": "End of the Century: The Story of the Ramones",
+   "rating": "NR",
+   "runtime_min": 110,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-13T16:35",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016540/session/335929/date/2026-12-13%2016:35"
+    },
+    {
+     "at": "2026-12-16T19:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016540/session/335930/date/2026-12-16%2019:20"
+    }
+   ]
+  },
+  {
+   "title": "THIS SYMPHONY MAY CONTAIN HOPE.",
+   "rating": "NR",
+   "runtime_min": 135,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-13T17:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016546/session/334768/date/2026-12-13%2017:00"
+    }
+   ]
+  },
+  {
+   "title": "Crunchyroll Anime Nights Sneak Peeks [Japanese]",
+   "rating": "NR",
+   "runtime_min": 144,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016489/session/333790/date/2026-12-14%2019:00"
+    }
+   ]
+  },
+  {
+   "title": "SECRET CINEMA: December 14th",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016508/session/334393/date/2026-12-14%2019:00"
+    }
+   ]
+  },
+  {
+   "title": "DUNE: Part Three - Insider Screenings",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-15T18:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016045/session/325732/date/2026-12-15%2018:00"
+    }
+   ]
+  },
+  {
+   "title": "TNC: How the Grinch Stole Christmas",
+   "rating": "PG",
+   "runtime_min": 104,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016134/session/326989/date/2026-12-15%2019:00"
+    },
+    {
+     "at": "2026-12-15T19:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016134/session/334862/date/2026-12-15%2019:10"
+    },
+    {
+     "at": "2026-12-15T19:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016135/session/335928/date/2026-12-15%2019:20"
+    },
+    {
+     "at": "2026-12-15T19:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016134/session/333886/date/2026-12-15%2019:30"
+    },
+    {
+     "at": "2026-12-15T19:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016134/session/335405/date/2026-12-15%2019:50"
+    },
+    {
+     "at": "2026-12-16T13:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016134/session/326990/date/2026-12-16%2013:00"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-17T13:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015915/session/322396/date/2026-12-17%2013:00"
+    },
+    {
+     "at": "2026-12-17T13:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/331435/date/2026-12-17%2013:30"
+    },
+    {
+     "at": "2026-12-17T13:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/336397/date/2026-12-17%2013:45"
+    },
+    {
+     "at": "2026-12-17T14:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/333881/date/2026-12-17%2014:10"
+    },
+    {
+     "at": "2026-12-17T14:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325229/date/2026-12-17%2014:20"
+    },
+    {
+     "at": "2026-12-17T15:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325233/date/2026-12-17%2015:10"
+    },
+    {
+     "at": "2026-12-17T15:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325237/date/2026-12-17%2015:50"
+    },
+    {
+     "at": "2026-12-17T16:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325803/date/2026-12-17%2016:15"
+    },
+    {
+     "at": "2026-12-17T16:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015915/session/322397/date/2026-12-17%2016:40"
+    },
+    {
+     "at": "2026-12-17T17:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/336408/date/2026-12-17%2017:00"
+    },
+    {
+     "at": "2026-12-17T17:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325807/date/2026-12-17%2017:15"
+    },
+    {
+     "at": "2026-12-17T17:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325811/date/2026-12-17%2017:30"
+    },
+    {
+     "at": "2026-12-17T18:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325230/date/2026-12-17%2018:10"
+    },
+    {
+     "at": "2026-12-17T18:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325234/date/2026-12-17%2018:50"
+    },
+    {
+     "at": "2026-12-17T19:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325236/date/2026-12-17%2019:30"
+    },
+    {
+     "at": "2026-12-17T20:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325804/date/2026-12-17%2020:00"
+    },
+    {
+     "at": "2026-12-17T20:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/335452/date/2026-12-17%2020:15"
+    },
+    {
+     "at": "2026-12-17T20:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015915/session/322398/date/2026-12-17%2020:30"
+    },
+    {
+     "at": "2026-12-17T20:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325812/date/2026-12-17%2020:45"
+    },
+    {
+     "at": "2026-12-17T21:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325808/date/2026-12-17%2021:00"
+    },
+    {
+     "at": "2026-12-17T22:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325231/date/2026-12-17%2022:00"
+    },
+    {
+     "at": "2026-12-17T22:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325235/date/2026-12-17%2022:40"
+    },
+    {
+     "at": "2026-12-17T23:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325328/date/2026-12-17%2023:10"
+    },
+    {
+     "at": "2026-12-17T23:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/336409/date/2026-12-17%2023:30"
+    },
+    {
+     "at": "2026-12-17T23:35",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015915/session/325315/date/2026-12-17%2023:35"
+    },
+    {
+     "at": "2026-12-17T23:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325805/date/2026-12-17%2023:40"
+    },
+    {
+     "at": "2026-12-18T00:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325813/date/2026-12-18%2000:00"
+    },
+    {
+     "at": "2026-12-18T00:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015915/session/322399/date/2026-12-18%2000:10"
+    },
+    {
+     "at": "2026-12-18T00:25",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325329/date/2026-12-18%2000:25"
+    },
+    {
+     "at": "2026-12-18T00:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325809/date/2026-12-18%2000:40"
+    },
+    {
+     "at": "2026-12-18T07:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/336415/date/2026-12-18%2007:50"
+    },
+    {
+     "at": "2026-12-18T08:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325279/date/2026-12-18%2008:00"
+    },
+    {
+     "at": "2026-12-18T08:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015915/session/322404/date/2026-12-18%2008:30"
+    },
+    {
+     "at": "2026-12-18T09:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325244/date/2026-12-18%2009:40"
+    },
+    {
+     "at": "2026-12-18T10:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325263/date/2026-12-18%2010:00"
+    },
+    {
+     "at": "2026-12-18T10:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016051/session/325249/date/2026-12-18%2010:45"
+    },
+    {
+     "at": "2026-12-18T11:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325243/date/2026-12-18%2011:10"
+    },
+    {
+     "at": "2026-12-18T11:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325275/date/2026-12-18%2011:40"
+    },
+    {
+     "at": "2026-12-18T12:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015915/session/322400/date/2026-12-18%2012:10"
+    },
+    {
+     "at": "2026-12-18T13:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325245/date/2026-12-18%2013:20"
+    },
+    {
+     "at": "2026-12-18T13:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325264/date/2026-12-18%2013:40"
+    },
+    {
+     "at": "2026-12-18T14:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016051/session/325272/date/2026-12-18%2014:15"
+    },
+    {
+     "at": "2026-12-18T14:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325239/date/2026-12-18%2014:50"
+    },
+    {
+     "at": "2026-12-18T15:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325276/date/2026-12-18%2015:20"
+    },
+    {
+     "at": "2026-12-18T15:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015915/session/322401/date/2026-12-18%2015:50"
+    },
+    {
+     "at": "2026-12-18T17:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325246/date/2026-12-18%2017:00"
+    },
+    {
+     "at": "2026-12-18T17:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325265/date/2026-12-18%2017:20"
+    },
+    {
+     "at": "2026-12-18T17:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016051/session/325250/date/2026-12-18%2017:45"
+    },
+    {
+     "at": "2026-12-18T18:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325240/date/2026-12-18%2018:30"
+    },
+    {
+     "at": "2026-12-18T19:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325277/date/2026-12-18%2019:00"
+    },
+    {
+     "at": "2026-12-18T19:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015915/session/322402/date/2026-12-18%2019:30"
+    },
+    {
+     "at": "2026-12-18T20:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325247/date/2026-12-18%2020:40"
+    },
+    {
+     "at": "2026-12-18T21:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325266/date/2026-12-18%2021:00"
+    },
+    {
+     "at": "2026-12-18T21:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016051/session/325273/date/2026-12-18%2021:15"
+    },
+    {
+     "at": "2026-12-18T22:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325241/date/2026-12-18%2022:10"
+    },
+    {
+     "at": "2026-12-18T22:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325278/date/2026-12-18%2022:40"
+    },
+    {
+     "at": "2026-12-18T23:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015915/session/322403/date/2026-12-18%2023:10"
+    },
+    {
+     "at": "2026-12-18T23:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016050/session/325271/date/2026-12-18%2023:40"
+    }
+   ]
+  },
+  {
+   "title": "DUNE: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-17T14:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015894/session/325312/date/2026-12-17%2014:00"
+    },
+    {
+     "at": "2026-12-17T14:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015893/session/325321/date/2026-12-17%2014:40"
+    },
+    {
+     "at": "2026-12-17T15:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015893/session/325317/date/2026-12-17%2015:40"
+    },
+    {
+     "at": "2026-12-17T17:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015894/session/325313/date/2026-12-17%2017:10"
+    },
+    {
+     "at": "2026-12-17T18:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015893/session/325322/date/2026-12-17%2018:00"
+    },
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015893/session/325318/date/2026-12-17%2019:00"
+    },
+    {
+     "at": "2026-12-17T20:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015894/session/325314/date/2026-12-17%2020:20"
+    },
+    {
+     "at": "2026-12-17T21:15",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015893/session/325323/date/2026-12-17%2021:15"
+    },
+    {
+     "at": "2026-12-17T22:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015893/session/325319/date/2026-12-17%2022:20"
+    },
+    {
+     "at": "2026-12-18T08:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015894/session/325296/date/2026-12-18%2008:10"
+    },
+    {
+     "at": "2026-12-18T08:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015893/session/325281/date/2026-12-18%2008:50"
+    },
+    {
+     "at": "2026-12-18T11:20",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015894/session/325293/date/2026-12-18%2011:20"
+    },
+    {
+     "at": "2026-12-18T12:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015893/session/325282/date/2026-12-18%2012:10"
+    },
+    {
+     "at": "2026-12-18T13:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015893/session/325288/date/2026-12-18%2013:10"
+    },
+    {
+     "at": "2026-12-18T14:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015894/session/325295/date/2026-12-18%2014:30"
+    },
+    {
+     "at": "2026-12-18T15:30",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015893/session/325283/date/2026-12-18%2015:30"
+    },
+    {
+     "at": "2026-12-18T17:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015894/session/325294/date/2026-12-18%2017:40"
+    },
+    {
+     "at": "2026-12-18T18:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015893/session/325284/date/2026-12-18%2018:50"
+    },
+    {
+     "at": "2026-12-18T19:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015893/session/325290/date/2026-12-18%2019:50"
+    },
+    {
+     "at": "2026-12-18T20:50",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015894/session/325297/date/2026-12-18%2020:50"
+    },
+    {
+     "at": "2026-12-18T22:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00015893/session/325285/date/2026-12-18%2022:10"
+    }
+   ]
+  },
+  {
+   "title": "A Christmas Story",
+   "rating": "PG",
+   "runtime_min": 94,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-18T14:45",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016455/session/333679/date/2026-12-18%2014:45"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday [doblado en Español]",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-18T16:40",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016053/session/325251/date/2026-12-18%2016:40"
+    },
+    {
+     "at": "2026-12-18T22:35",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016053/session/330363/date/2026-12-18%2022:35"
+    }
+   ]
+  },
+  {
+   "title": "How the Grinch Stole Christmas",
+   "rating": "PG",
+   "runtime_min": 104,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-18T17:10",
+     "sold_out": false,
+     "url": "https://harkins.com/ticketing/theatre/62/movie/HO00016453/session/333680/date/2026-12-18%2017:10"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,47 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "coudersport-theatre",
+ "name": "Coudersport Theatre",
+ "city": "southerntier",
+ "area": "Coudersport",
+ "region": "Coudersport",
+ "url": "http://www.coudersporttheatre.com",
+ "films": [
+  {
+   "title": "Drummer Boy",
+   "rating": "PG-13",
+   "runtime_min": 128,
+   "url": "http://www.coudersporttheatre.com",
+   "shows": [
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": false,
+     "url": "http://www.coudersporttheatre.com"
+    },
+    {
+     "at": "2026-12-12T19:30",
+     "sold_out": false,
+     "url": "http://www.coudersporttheatre.com"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "http://www.coudersporttheatre.com"
+    },
+    {
+     "at": "2026-12-13T19:30",
+     "sold_out": false,
+     "url": "http://www.coudersporttheatre.com"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

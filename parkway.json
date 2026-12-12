@@ -1,0 +1,45 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "parkway",
+ "name": "Parkway",
+ "city": "msp",
+ "area": "South Minneapolis",
+ "region": "Minneapolis",
+ "url": "https://theparkwaytheater.com/",
+ "films": [
+  {
+   "title": "The Santa Clause (1994)",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://theparkwaytheater.com/all-events/santa-clause-26",
+   "shows": [
+    {
+     "at": "2026-12-12T13:00",
+     "sold_out": false,
+     "url": "https://www.etix.com/ticket/p/37346393/the-santa-clause-1994-minneapolis-the-parkway-theater-minneapolismn"
+    }
+   ]
+  },
+  {
+   "title": "National Lampoon’s Christmas Vacation (1989)",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://theparkwaytheater.com/all-events/christmas-vacation-26",
+   "shows": [
+    {
+     "at": "2026-12-17T19:30",
+     "sold_out": false,
+     "url": "https://www.etix.com/ticket/p/44684741/national-lampoons-christmas-vacation-1989-minneapolis-the-parkway-theater-minneapolismn"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

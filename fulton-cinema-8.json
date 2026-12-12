@@ -1,0 +1,673 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "fulton-cinema-8",
+ "name": "Fulton Cinema 8",
+ "city": "columbiamo",
+ "area": "Fulton",
+ "region": "Mexico, Moberly & Fulton",
+ "url": "https://www.fulton8.com/",
+ "films": [
+  {
+   "title": "Shrek (FREE Merchant Matinee)",
+   "rating": "PG",
+   "runtime_min": 90,
+   "url": "https://www.fulton8.com/movie/28293",
+   "shows": [
+    {
+     "at": "2026-12-12T11:15",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/118181"
+    },
+    {
+     "at": "2026-12-12T12:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/119982"
+    },
+    {
+     "at": "2026-12-13T11:15",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120046"
+    },
+    {
+     "at": "2026-12-13T12:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120047"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://www.fulton8.com/movie/28102",
+   "shows": [
+    {
+     "at": "2026-12-12T12:50",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/119983"
+    },
+    {
+     "at": "2026-12-12T15:45",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/119991"
+    },
+    {
+     "at": "2026-12-12T18:40",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/119999"
+    },
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120007"
+    },
+    {
+     "at": "2026-12-13T12:50",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120048"
+    },
+    {
+     "at": "2026-12-13T15:45",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120056"
+    },
+    {
+     "at": "2026-12-13T18:40",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120063"
+    },
+    {
+     "at": "2026-12-14T15:45",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120080"
+    },
+    {
+     "at": "2026-12-14T18:40",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120088"
+    },
+    {
+     "at": "2026-12-15T15:45",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120096"
+    },
+    {
+     "at": "2026-12-15T18:40",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120104"
+    },
+    {
+     "at": "2026-12-16T15:45",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120112"
+    },
+    {
+     "at": "2026-12-16T18:40",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120120"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": 128,
+   "url": "https://www.fulton8.com/movie/28263",
+   "shows": [
+    {
+     "at": "2026-12-12T13:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/119985"
+    },
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/119992"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120001"
+    },
+    {
+     "at": "2026-12-12T21:50",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120010"
+    },
+    {
+     "at": "2026-12-13T13:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120050"
+    },
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120057"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120065"
+    },
+    {
+     "at": "2026-12-14T16:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120081"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120089"
+    },
+    {
+     "at": "2026-12-15T16:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120097"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120105"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120113"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120121"
+    }
+   ]
+  },
+  {
+   "title": "The Cat in the Hat",
+   "rating": "PG",
+   "runtime_min": 91,
+   "url": "https://www.fulton8.com/movie/27741",
+   "shows": [
+    {
+     "at": "2026-12-12T13:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/119984"
+    },
+    {
+     "at": "2026-12-12T16:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/119994"
+    },
+    {
+     "at": "2026-12-13T13:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120049"
+    },
+    {
+     "at": "2026-12-13T16:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120058"
+    },
+    {
+     "at": "2026-12-14T16:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120082"
+    },
+    {
+     "at": "2026-12-15T16:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120098"
+    },
+    {
+     "at": "2026-12-16T16:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120114"
+    }
+   ]
+  },
+  {
+   "title": "ZERO A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://www.fulton8.com/movie/28317",
+   "shows": [
+    {
+     "at": "2026-12-12T13:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/119989"
+    },
+    {
+     "at": "2026-12-12T16:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/119997"
+    },
+    {
+     "at": "2026-12-12T19:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120005"
+    },
+    {
+     "at": "2026-12-12T21:50",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120013"
+    },
+    {
+     "at": "2026-12-13T13:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120054"
+    },
+    {
+     "at": "2026-12-13T16:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120061"
+    },
+    {
+     "at": "2026-12-13T19:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120069"
+    },
+    {
+     "at": "2026-12-14T16:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120084"
+    },
+    {
+     "at": "2026-12-14T19:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120092"
+    },
+    {
+     "at": "2026-12-15T16:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120100"
+    },
+    {
+     "at": "2026-12-15T19:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120108"
+    },
+    {
+     "at": "2026-12-16T16:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120116"
+    },
+    {
+     "at": "2026-12-16T19:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120124"
+    }
+   ]
+  },
+  {
+   "title": "Focker-in-Law",
+   "rating": "PG-13",
+   "runtime_min": 105,
+   "url": "https://www.fulton8.com/movie/28171",
+   "shows": [
+    {
+     "at": "2026-12-12T13:15",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/119987"
+    },
+    {
+     "at": "2026-12-12T16:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/119995"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120002"
+    },
+    {
+     "at": "2026-12-12T22:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120012"
+    },
+    {
+     "at": "2026-12-13T13:15",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120052"
+    },
+    {
+     "at": "2026-12-13T16:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120059"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120066"
+    },
+    {
+     "at": "2026-12-14T16:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120083"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120090"
+    },
+    {
+     "at": "2026-12-15T16:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120099"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120106"
+    },
+    {
+     "at": "2026-12-16T16:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120115"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120122"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": 110,
+   "url": "https://www.fulton8.com/movie/28274",
+   "shows": [
+    {
+     "at": "2026-12-12T13:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/119986"
+    },
+    {
+     "at": "2026-12-12T16:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/119996"
+    },
+    {
+     "at": "2026-12-12T19:20",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120004"
+    },
+    {
+     "at": "2026-12-12T22:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120011"
+    },
+    {
+     "at": "2026-12-13T13:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120051"
+    },
+    {
+     "at": "2026-12-13T16:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120060"
+    },
+    {
+     "at": "2026-12-13T19:20",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120068"
+    },
+    {
+     "at": "2026-12-14T16:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120085"
+    },
+    {
+     "at": "2026-12-14T19:20",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120093"
+    },
+    {
+     "at": "2026-12-15T16:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120101"
+    },
+    {
+     "at": "2026-12-15T19:20",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120109"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120117"
+    },
+    {
+     "at": "2026-12-16T19:20",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120125"
+    }
+   ]
+  },
+  {
+   "title": "Project Hail Mary (Re-Release)",
+   "rating": "PG-13",
+   "runtime_min": 156,
+   "url": "https://www.fulton8.com/movie/28454",
+   "shows": [
+    {
+     "at": "2026-12-12T14:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/119988"
+    },
+    {
+     "at": "2026-12-12T18:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120000"
+    },
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120006"
+    },
+    {
+     "at": "2026-12-13T14:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120053"
+    },
+    {
+     "at": "2026-12-13T18:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120064"
+    },
+    {
+     "at": "2026-12-14T16:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120078"
+    },
+    {
+     "at": "2026-12-14T18:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120087"
+    },
+    {
+     "at": "2026-12-15T16:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120094"
+    },
+    {
+     "at": "2026-12-15T18:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120103"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120110"
+    },
+    {
+     "at": "2026-12-16T18:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120119"
+    }
+   ]
+  },
+  {
+   "title": "Spider-Man: “Brand New” Brand New Day",
+   "rating": "PG-13",
+   "runtime_min": 152,
+   "url": "https://www.fulton8.com/movie/28319",
+   "shows": [
+    {
+     "at": "2026-12-12T15:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/119990"
+    },
+    {
+     "at": "2026-12-12T18:15",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/119998"
+    },
+    {
+     "at": "2026-12-13T15:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120055"
+    },
+    {
+     "at": "2026-12-14T18:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120086"
+    },
+    {
+     "at": "2026-12-15T18:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120102"
+    },
+    {
+     "at": "2026-12-16T18:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120118"
+    }
+   ]
+  },
+  {
+   "title": "Ebenezer: A Christmas Carol",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://www.fulton8.com/movie/27986",
+   "shows": [
+    {
+     "at": "2026-12-12T19:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120003"
+    },
+    {
+     "at": "2026-12-12T21:50",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120009"
+    },
+    {
+     "at": "2026-12-13T19:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120067"
+    },
+    {
+     "at": "2026-12-14T19:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120091"
+    },
+    {
+     "at": "2026-12-15T19:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120107"
+    },
+    {
+     "at": "2026-12-16T19:10",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120123"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": 124,
+   "url": "https://www.fulton8.com/movie/28318",
+   "shows": [
+    {
+     "at": "2026-12-12T21:50",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120008"
+    },
+    {
+     "at": "2026-12-13T18:15",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120062"
+    },
+    {
+     "at": "2026-12-14T15:45",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120079"
+    },
+    {
+     "at": "2026-12-15T15:45",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120095"
+    },
+    {
+     "at": "2026-12-16T15:45",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120111"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://www.fulton8.com/movie/28482",
+   "shows": [
+    {
+     "at": "2026-12-17T14:00",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120457"
+    },
+    {
+     "at": "2026-12-17T17:15",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120458"
+    },
+    {
+     "at": "2026-12-17T20:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120459"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://www.fulton8.com/movie/28483",
+   "shows": [
+    {
+     "at": "2026-12-17T14:15",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120460"
+    },
+    {
+     "at": "2026-12-17T17:30",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120461"
+    },
+    {
+     "at": "2026-12-17T20:50",
+     "sold_out": false,
+     "url": "https://www.fulton8.com/tickets/120462"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

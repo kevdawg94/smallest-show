@@ -1,0 +1,939 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "lot-city-center",
+ "name": "Lot City Center",
+ "city": "bay",
+ "area": "San Ramon",
+ "region": "East Bay",
+ "url": "https://www.thelotent.com/movie-theater/citycenter",
+ "films": [
+  {
+   "title": "Breakfast with Santa & a Movie: The Polar Express",
+   "rating": "G",
+   "runtime_min": 100,
+   "url": "https://www.thelotent.com/movie/CityCenter/Breakfast-with-Santa--a-Movie-The-Polar-Express",
+   "shows": [
+    {
+     "at": "2026-12-12T10:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Breakfast-with-Santa--a-Movie-The-Polar-Express/HO00002016-114672"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": 128,
+   "url": "https://www.thelotent.com/movie/CityCenter/I-Play-Rocky",
+   "shows": [
+    {
+     "at": "2026-12-12T11:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/I-Play-Rocky/HO00002225-114879"
+    },
+    {
+     "at": "2026-12-12T14:50",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/I-Play-Rocky/HO00002225-114856"
+    },
+    {
+     "at": "2026-12-12T18:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/I-Play-Rocky/HO00002225-114857"
+    },
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/I-Play-Rocky/HO00002225-114858"
+    },
+    {
+     "at": "2026-12-13T11:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/I-Play-Rocky/HO00002225-114889"
+    },
+    {
+     "at": "2026-12-13T14:50",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/I-Play-Rocky/HO00002225-114893"
+    },
+    {
+     "at": "2026-12-13T18:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/I-Play-Rocky/HO00002225-114894"
+    },
+    {
+     "at": "2026-12-13T21:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/I-Play-Rocky/HO00002225-114895"
+    },
+    {
+     "at": "2026-12-14T17:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/I-Play-Rocky/HO00002225-114939"
+    },
+    {
+     "at": "2026-12-14T20:20",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/I-Play-Rocky/HO00002225-114926"
+    },
+    {
+     "at": "2026-12-15T17:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/I-Play-Rocky/HO00002225-114949"
+    },
+    {
+     "at": "2026-12-15T20:20",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/I-Play-Rocky/HO00002225-114950"
+    },
+    {
+     "at": "2026-12-16T17:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/I-Play-Rocky/HO00002225-114969"
+    },
+    {
+     "at": "2026-12-16T20:20",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/I-Play-Rocky/HO00002225-114970"
+    }
+   ]
+  },
+  {
+   "title": "Focker-in-Law",
+   "rating": "PG-13",
+   "runtime_min": 105,
+   "url": "https://www.thelotent.com/movie/CityCenter/Focker-in-Law",
+   "shows": [
+    {
+     "at": "2026-12-12T11:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Focker-in-Law/HO00002237-114884"
+    },
+    {
+     "at": "2026-12-12T13:55",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Focker-in-Law/HO00002237-114872"
+    },
+    {
+     "at": "2026-12-12T16:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Focker-in-Law/HO00002237-114873"
+    },
+    {
+     "at": "2026-12-12T19:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Focker-in-Law/HO00002237-114874"
+    },
+    {
+     "at": "2026-12-12T22:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Focker-in-Law/HO00002237-114875"
+    },
+    {
+     "at": "2026-12-13T11:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Focker-in-Law/HO00002237-114916"
+    },
+    {
+     "at": "2026-12-13T13:55",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Focker-in-Law/HO00002237-114913"
+    },
+    {
+     "at": "2026-12-13T16:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Focker-in-Law/HO00002237-114914"
+    },
+    {
+     "at": "2026-12-13T19:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Focker-in-Law/HO00002237-114915"
+    },
+    {
+     "at": "2026-12-13T20:35",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Focker-in-Law/HO00002237-114919"
+    },
+    {
+     "at": "2026-12-14T17:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Focker-in-Law/HO00002237-114934"
+    },
+    {
+     "at": "2026-12-14T19:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Focker-in-Law/HO00002237-114933"
+    },
+    {
+     "at": "2026-12-15T17:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Focker-in-Law/HO00002237-114961"
+    },
+    {
+     "at": "2026-12-15T19:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Focker-in-Law/HO00002237-114962"
+    },
+    {
+     "at": "2026-12-16T17:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Focker-in-Law/HO00002237-114981"
+    },
+    {
+     "at": "2026-12-16T19:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Focker-in-Law/HO00002237-114982"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 158,
+   "url": "https://www.thelotent.com/movie/CityCenter/The-Hunger-Games-Sunrise-on-the-Reaping",
+   "shows": [
+    {
+     "at": "2026-12-12T11:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002222-114878"
+    },
+    {
+     "at": "2026-12-12T14:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002222-114847"
+    },
+    {
+     "at": "2026-12-12T18:10",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002222-114848"
+    },
+    {
+     "at": "2026-12-12T21:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002222-114849"
+    },
+    {
+     "at": "2026-12-13T11:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002222-114896"
+    },
+    {
+     "at": "2026-12-13T14:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002222-114885"
+    },
+    {
+     "at": "2026-12-13T18:10",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002222-114886"
+    },
+    {
+     "at": "2026-12-13T21:10",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002222-114921"
+    },
+    {
+     "at": "2026-12-14T16:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002222-114942"
+    },
+    {
+     "at": "2026-12-14T20:20",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002222-114923"
+    },
+    {
+     "at": "2026-12-15T16:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002222-114943"
+    },
+    {
+     "at": "2026-12-15T20:20",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002222-114944"
+    },
+    {
+     "at": "2026-12-16T16:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002222-114963"
+    },
+    {
+     "at": "2026-12-16T20:20",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002222-114964"
+    }
+   ]
+  },
+  {
+   "title": "The Cat in the Hat",
+   "rating": "PG",
+   "runtime_min": 114,
+   "url": "https://www.thelotent.com/movie/CityCenter/The-Cat-in-the-Hat",
+   "shows": [
+    {
+     "at": "2026-12-12T11:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Cat-in-the-Hat/HO00002215-114882"
+    },
+    {
+     "at": "2026-12-12T14:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Cat-in-the-Hat/HO00002215-114864"
+    },
+    {
+     "at": "2026-12-13T11:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Cat-in-the-Hat/HO00002215-114905"
+    },
+    {
+     "at": "2026-12-13T14:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Cat-in-the-Hat/HO00002215-114903"
+    },
+    {
+     "at": "2026-12-14T17:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Cat-in-the-Hat/HO00002215-114929"
+    },
+    {
+     "at": "2026-12-15T17:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Cat-in-the-Hat/HO00002215-114955"
+    },
+    {
+     "at": "2026-12-16T17:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Cat-in-the-Hat/HO00002215-114975"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": 110,
+   "url": "https://www.thelotent.com/movie/CityCenter/Violent-Night-2",
+   "shows": [
+    {
+     "at": "2026-12-12T12:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Violent-Night-2/HO00002241-114883"
+    },
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Violent-Night-2/HO00002241-114869"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Violent-Night-2/HO00002241-114870"
+    },
+    {
+     "at": "2026-12-12T21:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Violent-Night-2/HO00002241-114871"
+    },
+    {
+     "at": "2026-12-13T12:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Violent-Night-2/HO00002241-114912"
+    },
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Violent-Night-2/HO00002241-114909"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Violent-Night-2/HO00002241-114910"
+    },
+    {
+     "at": "2026-12-13T21:40",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Violent-Night-2/HO00002241-114911"
+    },
+    {
+     "at": "2026-12-14T18:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Violent-Night-2/HO00002241-114932"
+    },
+    {
+     "at": "2026-12-14T20:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Violent-Night-2/HO00002241-114935"
+    },
+    {
+     "at": "2026-12-15T18:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Violent-Night-2/HO00002241-114959"
+    },
+    {
+     "at": "2026-12-15T20:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Violent-Night-2/HO00002241-114960"
+    },
+    {
+     "at": "2026-12-16T18:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Violent-Night-2/HO00002241-114979"
+    },
+    {
+     "at": "2026-12-16T20:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Violent-Night-2/HO00002241-114980"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG-13",
+   "runtime_min": 110,
+   "url": "https://www.thelotent.com/movie/CityCenter/Hexed",
+   "shows": [
+    {
+     "at": "2026-12-12T12:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Hexed/HO00002216-114880"
+    },
+    {
+     "at": "2026-12-12T15:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Hexed/HO00002216-114859"
+    },
+    {
+     "at": "2026-12-12T18:20",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Hexed/HO00002216-114860"
+    },
+    {
+     "at": "2026-12-12T21:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Hexed/HO00002216-114861"
+    },
+    {
+     "at": "2026-12-13T11:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Hexed/HO00002216-114918"
+    },
+    {
+     "at": "2026-12-13T12:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Hexed/HO00002216-114899"
+    },
+    {
+     "at": "2026-12-13T15:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Hexed/HO00002216-114897"
+    },
+    {
+     "at": "2026-12-13T18:20",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Hexed/HO00002216-114898"
+    },
+    {
+     "at": "2026-12-14T16:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Hexed/HO00002216-114927"
+    },
+    {
+     "at": "2026-12-14T19:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Hexed/HO00002216-114938"
+    },
+    {
+     "at": "2026-12-15T16:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Hexed/HO00002216-114951"
+    },
+    {
+     "at": "2026-12-15T19:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Hexed/HO00002216-114952"
+    },
+    {
+     "at": "2026-12-16T16:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Hexed/HO00002216-114971"
+    },
+    {
+     "at": "2026-12-16T19:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Hexed/HO00002216-114972"
+    }
+   ]
+  },
+  {
+   "title": "Spider-Man: Brand New Day",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://www.thelotent.com/movie/CityCenter/Spider-Man-Brand-New-Day",
+   "shows": [
+    {
+     "at": "2026-12-12T13:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Spider-Man-Brand-New-Day/HO00002133-114881"
+    },
+    {
+     "at": "2026-12-12T16:40",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Spider-Man-Brand-New-Day/HO00002133-114862"
+    },
+    {
+     "at": "2026-12-12T20:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Spider-Man-Brand-New-Day/HO00002133-114863"
+    },
+    {
+     "at": "2026-12-13T13:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Spider-Man-Brand-New-Day/HO00002133-114902"
+    },
+    {
+     "at": "2026-12-13T16:40",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Spider-Man-Brand-New-Day/HO00002133-114900"
+    },
+    {
+     "at": "2026-12-13T20:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Spider-Man-Brand-New-Day/HO00002133-114901"
+    },
+    {
+     "at": "2026-12-14T16:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Spider-Man-Brand-New-Day/HO00002133-114928"
+    },
+    {
+     "at": "2026-12-14T19:35",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Spider-Man-Brand-New-Day/HO00002133-114937"
+    },
+    {
+     "at": "2026-12-15T16:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Spider-Man-Brand-New-Day/HO00002133-114953"
+    },
+    {
+     "at": "2026-12-15T19:35",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Spider-Man-Brand-New-Day/HO00002133-114954"
+    },
+    {
+     "at": "2026-12-16T16:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Spider-Man-Brand-New-Day/HO00002133-114973"
+    },
+    {
+     "at": "2026-12-16T19:35",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Spider-Man-Brand-New-Day/HO00002133-114974"
+    }
+   ]
+  },
+  {
+   "title": "Elsinore",
+   "rating": "R",
+   "runtime_min": 104,
+   "url": "https://www.thelotent.com/movie/CityCenter/Elsinore",
+   "shows": [
+    {
+     "at": "2026-12-12T13:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Elsinore/HO00002242-114867"
+    },
+    {
+     "at": "2026-12-12T14:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Elsinore/HO00002242-114876"
+    },
+    {
+     "at": "2026-12-12T18:35",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Elsinore/HO00002242-114877"
+    },
+    {
+     "at": "2026-12-12T21:05",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Elsinore/HO00002242-114868"
+    },
+    {
+     "at": "2026-12-13T12:10",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Elsinore/HO00002242-114917"
+    },
+    {
+     "at": "2026-12-13T14:55",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Elsinore/HO00002242-114906"
+    },
+    {
+     "at": "2026-12-13T17:50",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Elsinore/HO00002242-114908"
+    },
+    {
+     "at": "2026-12-13T21:05",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Elsinore/HO00002242-114907"
+    },
+    {
+     "at": "2026-12-14T16:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Elsinore/HO00002242-114931"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Elsinore/HO00002242-114936"
+    },
+    {
+     "at": "2026-12-15T16:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Elsinore/HO00002242-114957"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Elsinore/HO00002242-114958"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Elsinore/HO00002242-114977"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Elsinore/HO00002242-114978"
+    }
+   ]
+  },
+  {
+   "title": "ZERO A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://www.thelotent.com/movie/CityCenter/ZERO-AD-The-Birth-of-Christ",
+   "shows": [
+    {
+     "at": "2026-12-12T13:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/ZERO-AD-The-Birth-of-Christ/HO00002243-114852"
+    },
+    {
+     "at": "2026-12-12T17:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/ZERO-AD-The-Birth-of-Christ/HO00002243-114853"
+    },
+    {
+     "at": "2026-12-12T19:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/ZERO-AD-The-Birth-of-Christ/HO00002243-114854"
+    },
+    {
+     "at": "2026-12-12T22:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/ZERO-AD-The-Birth-of-Christ/HO00002243-114855"
+    },
+    {
+     "at": "2026-12-13T13:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/ZERO-AD-The-Birth-of-Christ/HO00002243-114890"
+    },
+    {
+     "at": "2026-12-13T17:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/ZERO-AD-The-Birth-of-Christ/HO00002243-114891"
+    },
+    {
+     "at": "2026-12-13T19:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/ZERO-AD-The-Birth-of-Christ/HO00002243-114892"
+    },
+    {
+     "at": "2026-12-13T21:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/ZERO-AD-The-Birth-of-Christ/HO00002243-114920"
+    },
+    {
+     "at": "2026-12-14T18:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/ZERO-AD-The-Birth-of-Christ/HO00002243-114940"
+    },
+    {
+     "at": "2026-12-14T21:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/ZERO-AD-The-Birth-of-Christ/HO00002243-114925"
+    },
+    {
+     "at": "2026-12-15T18:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/ZERO-AD-The-Birth-of-Christ/HO00002243-114947"
+    },
+    {
+     "at": "2026-12-15T21:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/ZERO-AD-The-Birth-of-Christ/HO00002243-114948"
+    },
+    {
+     "at": "2026-12-16T18:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/ZERO-AD-The-Birth-of-Christ/HO00002243-114967"
+    },
+    {
+     "at": "2026-12-16T21:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/ZERO-AD-The-Birth-of-Christ/HO00002243-114968"
+    }
+   ]
+  },
+  {
+   "title": "Ebenezer: A Christmas Carol",
+   "rating": "PG-13",
+   "runtime_min": 120,
+   "url": "https://www.thelotent.com/movie/CityCenter/Ebenezer-A-Christmas-Carol",
+   "shows": [
+    {
+     "at": "2026-12-12T17:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Ebenezer-A-Christmas-Carol/HO00002223-114850"
+    },
+    {
+     "at": "2026-12-13T14:05",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Ebenezer-A-Christmas-Carol/HO00002223-114922"
+    },
+    {
+     "at": "2026-12-14T20:05",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Ebenezer-A-Christmas-Carol/HO00002223-114941"
+    },
+    {
+     "at": "2026-12-15T20:05",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Ebenezer-A-Christmas-Carol/HO00002223-114946"
+    },
+    {
+     "at": "2026-12-16T20:05",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Ebenezer-A-Christmas-Carol/HO00002223-114966"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": 127,
+   "url": "https://www.thelotent.com/movie/CityCenter/Behemoth",
+   "shows": [
+    {
+     "at": "2026-12-12T17:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Behemoth/HO00002240-114865"
+    },
+    {
+     "at": "2026-12-12T20:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Behemoth/HO00002240-114866"
+    },
+    {
+     "at": "2026-12-13T17:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Behemoth/HO00002240-114904"
+    },
+    {
+     "at": "2026-12-14T20:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Behemoth/HO00002240-114930"
+    },
+    {
+     "at": "2026-12-15T20:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Behemoth/HO00002240-114956"
+    },
+    {
+     "at": "2026-12-16T20:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Behemoth/HO00002240-114976"
+    }
+   ]
+  },
+  {
+   "title": "The Odyssey",
+   "rating": "R",
+   "runtime_min": 172,
+   "url": "https://www.thelotent.com/movie/CityCenter/The-Odyssey",
+   "shows": [
+    {
+     "at": "2026-12-12T20:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Odyssey/HO00002132-114851"
+    },
+    {
+     "at": "2026-12-13T17:25",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Odyssey/HO00002132-114888"
+    },
+    {
+     "at": "2026-12-14T16:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Odyssey/HO00002132-114924"
+    },
+    {
+     "at": "2026-12-15T16:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Odyssey/HO00002132-114945"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/The-Odyssey/HO00002132-114965"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "NR",
+   "runtime_min": 165,
+   "url": "https://www.thelotent.com/movie/CityCenter/Avengers-Doomsday",
+   "shows": [
+    {
+     "at": "2026-12-17T13:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Avengers-Doomsday/HO00002167-110673"
+    },
+    {
+     "at": "2026-12-17T13:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Avengers-Doomsday/HO00002167-115088"
+    },
+    {
+     "at": "2026-12-17T13:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Avengers-Doomsday/HO00002167-114549"
+    },
+    {
+     "at": "2026-12-17T14:15",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Avengers-Doomsday/HO00002167-115048"
+    },
+    {
+     "at": "2026-12-17T15:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Avengers-Doomsday/HO00002167-112983"
+    },
+    {
+     "at": "2026-12-17T15:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Avengers-Doomsday/HO00002167-114544"
+    },
+    {
+     "at": "2026-12-17T16:35",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Avengers-Doomsday/HO00002167-110674"
+    },
+    {
+     "at": "2026-12-17T17:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Avengers-Doomsday/HO00002167-115087"
+    },
+    {
+     "at": "2026-12-17T18:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Avengers-Doomsday/HO00002167-114548"
+    },
+    {
+     "at": "2026-12-17T18:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Avengers-Doomsday/HO00002167-112984"
+    },
+    {
+     "at": "2026-12-17T19:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Avengers-Doomsday/HO00002167-114545"
+    },
+    {
+     "at": "2026-12-17T20:10",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Avengers-Doomsday/HO00002167-110675"
+    },
+    {
+     "at": "2026-12-17T20:35",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Avengers-Doomsday/HO00002167-115086"
+    },
+    {
+     "at": "2026-12-17T20:55",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Avengers-Doomsday/HO00002167-115047"
+    },
+    {
+     "at": "2026-12-17T21:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Avengers-Doomsday/HO00002167-115046"
+    },
+    {
+     "at": "2026-12-17T22:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Avengers-Doomsday/HO00002167-114547"
+    },
+    {
+     "at": "2026-12-17T22:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Avengers-Doomsday/HO00002167-112985"
+    },
+    {
+     "at": "2026-12-17T23:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Avengers-Doomsday/HO00002167-114546"
+    },
+    {
+     "at": "2026-12-17T23:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Avengers-Doomsday/HO00002167-110676"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 140,
+   "url": "https://www.thelotent.com/movie/CityCenter/Dune-Part-Three",
+   "shows": [
+    {
+     "at": "2026-12-17T14:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Dune-Part-Three/HO00002173-112980"
+    },
+    {
+     "at": "2026-12-17T14:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Dune-Part-Three/HO00002173-115050"
+    },
+    {
+     "at": "2026-12-17T17:30",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Dune-Part-Three/HO00002173-112981"
+    },
+    {
+     "at": "2026-12-17T21:00",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Dune-Part-Three/HO00002173-112982"
+    },
+    {
+     "at": "2026-12-17T21:45",
+     "sold_out": false,
+     "url": "https://www.thelotent.com/movies/CityCenter/Dune-Part-Three/HO00002173-115049"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,934 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "alamo-winchester",
+ "name": "Alamo Winchester",
+ "city": "dc",
+ "area": "Winchester",
+ "region": "Winchester & Front Royal",
+ "url": "https://drafthouse.com/winchester/theater/winchester",
+ "films": [
+  {
+   "title": "Hershey",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/winchester/show/hershey?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-12T11:05",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hershey/0301/224792"
+    },
+    {
+     "at": "2026-12-14T18:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hershey/0301/225042"
+    },
+    {
+     "at": "2026-12-15T12:40",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hershey/0301/224650"
+    },
+    {
+     "at": "2026-12-17T11:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hershey/0301/224651"
+    }
+   ]
+  },
+  {
+   "title": "Bell Book and Candle",
+   "rating": "NR",
+   "runtime_min": 106,
+   "url": "https://drafthouse.com/winchester/show/psycho-cinema-bell-book-and-candle-cereal-party?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-12T11:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/psycho-cinema-bell-book-and-candle-cereal-party/0301/223803"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/winchester/show/the-hunger-games-sunrise-on-the-reaping?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-12T11:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-hunger-games-sunrise-on-the-reaping/0301/224522"
+    },
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-hunger-games-sunrise-on-the-reaping/0301/224520"
+    },
+    {
+     "at": "2026-12-12T18:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-hunger-games-sunrise-on-the-reaping/0301/224505"
+    },
+    {
+     "at": "2026-12-12T21:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-hunger-games-sunrise-on-the-reaping/0301/224511"
+    },
+    {
+     "at": "2026-12-13T11:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-hunger-games-sunrise-on-the-reaping/0301/224550"
+    },
+    {
+     "at": "2026-12-13T14:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-hunger-games-sunrise-on-the-reaping/0301/224546"
+    },
+    {
+     "at": "2026-12-13T18:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-hunger-games-sunrise-on-the-reaping/0301/224537"
+    },
+    {
+     "at": "2026-12-14T11:50",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-hunger-games-sunrise-on-the-reaping/0301/224568"
+    },
+    {
+     "at": "2026-12-14T15:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-hunger-games-sunrise-on-the-reaping/0301/224564"
+    },
+    {
+     "at": "2026-12-14T18:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-hunger-games-sunrise-on-the-reaping/0301/224556"
+    },
+    {
+     "at": "2026-12-15T11:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-hunger-games-sunrise-on-the-reaping/0301/224587"
+    },
+    {
+     "at": "2026-12-15T15:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-hunger-games-sunrise-on-the-reaping/0301/224596"
+    },
+    {
+     "at": "2026-12-15T19:20",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-hunger-games-sunrise-on-the-reaping/0301/224589"
+    },
+    {
+     "at": "2026-12-16T11:55",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-hunger-games-sunrise-on-the-reaping/0301/224626"
+    },
+    {
+     "at": "2026-12-16T15:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-hunger-games-sunrise-on-the-reaping/0301/224618"
+    },
+    {
+     "at": "2026-12-16T18:40",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-hunger-games-sunrise-on-the-reaping/0301/224622"
+    },
+    {
+     "at": "2026-12-17T12:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-hunger-games-sunrise-on-the-reaping/0301/224645"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/winchester/show/hexed?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-12T11:50",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hexed/0301/224526"
+    },
+    {
+     "at": "2026-12-12T15:20",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hexed/0301/224519"
+    },
+    {
+     "at": "2026-12-12T18:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hexed/0301/224504"
+    },
+    {
+     "at": "2026-12-12T21:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hexed/0301/224513"
+    },
+    {
+     "at": "2026-12-13T11:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hexed/0301/224541"
+    },
+    {
+     "at": "2026-12-13T15:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hexed/0301/224543"
+    },
+    {
+     "at": "2026-12-13T18:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hexed/0301/224539"
+    },
+    {
+     "at": "2026-12-14T12:25",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hexed/0301/224566"
+    },
+    {
+     "at": "2026-12-14T15:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hexed/0301/224569"
+    },
+    {
+     "at": "2026-12-14T18:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hexed/0301/224560"
+    },
+    {
+     "at": "2026-12-15T13:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hexed/0301/224584"
+    },
+    {
+     "at": "2026-12-15T15:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hexed/0301/224580"
+    },
+    {
+     "at": "2026-12-15T18:20",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hexed/0301/224590"
+    },
+    {
+     "at": "2026-12-16T12:25",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hexed/0301/224629"
+    },
+    {
+     "at": "2026-12-16T15:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hexed/0301/224624"
+    },
+    {
+     "at": "2026-12-16T18:05",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hexed/0301/224616"
+    },
+    {
+     "at": "2026-12-17T14:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/hexed/0301/224644"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/winchester/show/behemoth?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-12T12:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/behemoth/0301/224530"
+    },
+    {
+     "at": "2026-12-12T15:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/behemoth/0301/224529"
+    },
+    {
+     "at": "2026-12-12T18:40",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/behemoth/0301/224501"
+    },
+    {
+     "at": "2026-12-12T21:25",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/behemoth/0301/224512"
+    },
+    {
+     "at": "2026-12-13T12:55",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/behemoth/0301/224548"
+    },
+    {
+     "at": "2026-12-13T15:20",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/behemoth/0301/224545"
+    },
+    {
+     "at": "2026-12-13T18:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/behemoth/0301/224536"
+    },
+    {
+     "at": "2026-12-14T11:55",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/behemoth/0301/224578"
+    },
+    {
+     "at": "2026-12-14T12:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/behemoth/0301/224572"
+    },
+    {
+     "at": "2026-12-14T15:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/behemoth/0301/224563"
+    },
+    {
+     "at": "2026-12-14T18:50",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/behemoth/0301/224555"
+    },
+    {
+     "at": "2026-12-15T13:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/behemoth/0301/224585"
+    },
+    {
+     "at": "2026-12-15T16:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/behemoth/0301/224595"
+    },
+    {
+     "at": "2026-12-15T19:40",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/behemoth/0301/224599"
+    },
+    {
+     "at": "2026-12-16T12:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/behemoth/0301/224625"
+    },
+    {
+     "at": "2026-12-16T15:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/behemoth/0301/224617"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/behemoth/0301/224621"
+    },
+    {
+     "at": "2026-12-17T12:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/behemoth/0301/225041"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/winchester/show/violent-night-2?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-12T12:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/violent-night-2/0301/224521"
+    },
+    {
+     "at": "2026-12-12T15:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/violent-night-2/0301/224527"
+    },
+    {
+     "at": "2026-12-12T18:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/violent-night-2/0301/224500"
+    },
+    {
+     "at": "2026-12-12T21:55",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/violent-night-2/0301/224510"
+    },
+    {
+     "at": "2026-12-13T12:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/violent-night-2/0301/224549"
+    },
+    {
+     "at": "2026-12-13T16:05",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/violent-night-2/0301/224547"
+    },
+    {
+     "at": "2026-12-13T19:20",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/violent-night-2/0301/224535"
+    },
+    {
+     "at": "2026-12-14T12:50",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/violent-night-2/0301/224562"
+    },
+    {
+     "at": "2026-12-14T15:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/violent-night-2/0301/224573"
+    },
+    {
+     "at": "2026-12-14T18:55",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/violent-night-2/0301/224558"
+    },
+    {
+     "at": "2026-12-15T12:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/violent-night-2/0301/224577"
+    },
+    {
+     "at": "2026-12-15T16:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/violent-night-2/0301/225039"
+    },
+    {
+     "at": "2026-12-15T20:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/violent-night-2/0301/224588"
+    },
+    {
+     "at": "2026-12-16T12:40",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/violent-night-2/0301/224608"
+    },
+    {
+     "at": "2026-12-16T15:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/violent-night-2/0301/224606"
+    },
+    {
+     "at": "2026-12-16T19:25",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/violent-night-2/0301/224614"
+    },
+    {
+     "at": "2026-12-17T12:35",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/violent-night-2/0301/224653"
+    }
+   ]
+  },
+  {
+   "title": "Focker In-Law",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/winchester/show/focker-in-law?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-12T12:55",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/focker-in-law/0301/224523"
+    },
+    {
+     "at": "2026-12-12T14:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/focker-in-law/0301/224518"
+    },
+    {
+     "at": "2026-12-12T18:55",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/focker-in-law/0301/224502"
+    },
+    {
+     "at": "2026-12-12T21:50",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/focker-in-law/0301/224508"
+    },
+    {
+     "at": "2026-12-13T12:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/focker-in-law/0301/224544"
+    },
+    {
+     "at": "2026-12-13T15:40",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/focker-in-law/0301/224542"
+    },
+    {
+     "at": "2026-12-13T18:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/focker-in-law/0301/224540"
+    },
+    {
+     "at": "2026-12-14T12:05",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/focker-in-law/0301/224570"
+    },
+    {
+     "at": "2026-12-14T15:40",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/focker-in-law/0301/224565"
+    },
+    {
+     "at": "2026-12-14T19:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/focker-in-law/0301/224557"
+    },
+    {
+     "at": "2026-12-15T12:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/focker-in-law/0301/224586"
+    },
+    {
+     "at": "2026-12-15T15:05",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/focker-in-law/0301/224594"
+    },
+    {
+     "at": "2026-12-15T20:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/focker-in-law/0301/224598"
+    },
+    {
+     "at": "2026-12-16T12:55",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/focker-in-law/0301/224627"
+    },
+    {
+     "at": "2026-12-16T15:50",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/focker-in-law/0301/224628"
+    },
+    {
+     "at": "2026-12-16T19:35",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/focker-in-law/0301/224620"
+    },
+    {
+     "at": "2026-12-17T11:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/focker-in-law/0301/224646"
+    }
+   ]
+  },
+  {
+   "title": "The Holiday 20th Anniversary",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/winchester/show/the-holiday-20th-anniversary?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-holiday-20th-anniversary/0301/223811"
+    },
+    {
+     "at": "2026-12-12T21:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-holiday-20th-anniversary/0301/224793"
+    },
+    {
+     "at": "2026-12-13T18:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-holiday-20th-anniversary/0301/223812"
+    },
+    {
+     "at": "2026-12-14T15:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-holiday-20th-anniversary/0301/223814"
+    },
+    {
+     "at": "2026-12-15T15:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-holiday-20th-anniversary/0301/224581"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-holiday-20th-anniversary/0301/224631"
+    },
+    {
+     "at": "2026-12-17T12:55",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-holiday-20th-anniversary/0301/224632"
+    }
+   ]
+  },
+  {
+   "title": "Zero A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/winchester/show/zero-a-d-the-birth-of-christ?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-12T14:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/zero-a-d-the-birth-of-christ/0301/224531"
+    },
+    {
+     "at": "2026-12-12T17:55",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/zero-a-d-the-birth-of-christ/0301/224506"
+    },
+    {
+     "at": "2026-12-13T11:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/zero-a-d-the-birth-of-christ/0301/224534"
+    },
+    {
+     "at": "2026-12-14T16:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/zero-a-d-the-birth-of-christ/0301/224567"
+    },
+    {
+     "at": "2026-12-15T12:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/zero-a-d-the-birth-of-christ/0301/224592"
+    },
+    {
+     "at": "2026-12-16T15:50",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/zero-a-d-the-birth-of-christ/0301/224623"
+    },
+    {
+     "at": "2026-12-16T18:55",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/zero-a-d-the-birth-of-christ/0301/224769"
+    }
+   ]
+  },
+  {
+   "title": "Dr. Seuss' How the Grinch Stole Christmas (2000): 25th Anniversary",
+   "rating": "PG",
+   "runtime_min": 105,
+   "url": "https://drafthouse.com/winchester/show/benefit-screening-dr-seuss-how-the-grinch-stole-christmas-2000-25th-anniversary?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/benefit-screening-dr-seuss-how-the-grinch-stole-christmas-2000-25th-anniversary/0301/223722"
+    }
+   ]
+  },
+  {
+   "title": "Ebenezer",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/winchester/show/ebenezer?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-12T18:40",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/ebenezer/0301/224794"
+    },
+    {
+     "at": "2026-12-12T21:55",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/ebenezer/0301/224509"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/ebenezer/0301/224538"
+    },
+    {
+     "at": "2026-12-14T12:55",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/ebenezer/0301/224561"
+    },
+    {
+     "at": "2026-12-14T15:50",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/ebenezer/0301/224571"
+    },
+    {
+     "at": "2026-12-15T13:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/ebenezer/0301/224582"
+    }
+   ]
+  },
+  {
+   "title": "National Lampoon's Christmas Vacation",
+   "rating": "PG-13",
+   "runtime_min": 102,
+   "url": "https://drafthouse.com/winchester/show/movie-party-national-lampoons-christmas-vacation?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/movie-party-national-lampoons-christmas-vacation/0301/223806"
+    }
+   ]
+  },
+  {
+   "title": "Godzilla Minus Zero/Minus Color",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/winchester/show/godzilla-minus-zero-minus-color?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-12T21:40",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/godzilla-minus-zero-minus-color/0301/224791"
+    }
+   ]
+  },
+  {
+   "title": "La Bola Negra",
+   "rating": "R",
+   "runtime_min": 160,
+   "url": "https://drafthouse.com/winchester/show/film-club-la-bola-negra?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-13T11:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/film-club-la-bola-negra/0301/223813"
+    },
+    {
+     "at": "2026-12-14T11:55",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/la-bola-negra/0301/224797"
+    }
+   ]
+  },
+  {
+   "title": "The Polar Express",
+   "rating": "G",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/winchester/show/the-polar-express?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-13T12:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/the-polar-express/0301/224763"
+    }
+   ]
+  },
+  {
+   "title": "How the Grinch Stole Christmas",
+   "rating": "PG",
+   "runtime_min": 110,
+   "url": "https://drafthouse.com/winchester/show/movie-party-dr-seuss-how-the-grinch-stole-christmas-2000?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": true,
+     "url": "https://drafthouse.com/winchester/tickets/movie-party-dr-seuss-how-the-grinch-stole-christmas-2000/0301/223724"
+    },
+    {
+     "at": "2026-12-14T18:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/movie-party-dr-seuss-how-the-grinch-stole-christmas-2000/0301/223723"
+    }
+   ]
+  },
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": 102,
+   "url": "https://drafthouse.com/winchester/show/movie-party-elf-movie-party-sing-along?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-13T16:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/movie-party-elf-movie-party-sing-along/0301/224761"
+    }
+   ]
+  },
+  {
+   "title": "Batman Returns",
+   "rating": "PG-13",
+   "runtime_min": 126,
+   "url": "https://drafthouse.com/winchester/show/film-club-batman-returns?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-13T17:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/film-club-batman-returns/0301/223403"
+    }
+   ]
+  },
+  {
+   "title": "Paper Tiger",
+   "rating": "R",
+   "runtime_min": 114,
+   "url": "https://drafthouse.com/winchester/show/film-club-paper-tiger?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/film-club-paper-tiger/0301/224086"
+    },
+    {
+     "at": "2026-12-16T12:50",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/paper-tiger/0301/224767"
+    }
+   ]
+  },
+  {
+   "title": "Fjord",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/winchester/show/fjord?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-15T16:35",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/fjord/0301/224796"
+    }
+   ]
+  },
+  {
+   "title": "White Christmas",
+   "rating": "NR",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/winchester/show/white-christmas?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-15T16:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/white-christmas/0301/224798"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/white-christmas/0301/225076"
+    },
+    {
+     "at": "2026-12-16T12:25",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/white-christmas/0301/225077"
+    }
+   ]
+  },
+  {
+   "title": "Psycho Cinema Presents: Holiday Meat",
+   "rating": "NR",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/winchester/show/psycho-cinema-presents-mystery-meat?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-15T20:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/psycho-cinema-presents-mystery-meat/0301/223404"
+    }
+   ]
+  },
+  {
+   "title": "Film Club's Holiday Surprise",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://drafthouse.com/winchester/show/film-club-film-clubs-holiday-surprise?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-16T20:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/film-club-film-clubs-holiday-surprise/0301/224087"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/winchester/show/avengers-doomsday?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-17T14:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/avengers-doomsday/0301/219710"
+    },
+    {
+     "at": "2026-12-17T14:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/avengers-doomsday/0301/224648"
+    },
+    {
+     "at": "2026-12-17T15:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/avengers-doomsday/0301/225054"
+    },
+    {
+     "at": "2026-12-17T16:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/avengers-doomsday/0301/224656"
+    },
+    {
+     "at": "2026-12-17T17:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/avengers-doomsday/0301/224347"
+    },
+    {
+     "at": "2026-12-17T18:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/avengers-doomsday/0301/219711"
+    },
+    {
+     "at": "2026-12-17T18:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/avengers-doomsday/0301/225055"
+    },
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/avengers-doomsday/0301/224640"
+    },
+    {
+     "at": "2026-12-17T21:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/avengers-doomsday/0301/224348"
+    },
+    {
+     "at": "2026-12-17T22:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/avengers-doomsday/0301/219712"
+    },
+    {
+     "at": "2026-12-17T22:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/avengers-doomsday/0301/224657"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 155,
+   "url": "https://drafthouse.com/winchester/show/dress-up-screening-dune-part-three?cinemaId=0301",
+   "shows": [
+    {
+     "at": "2026-12-17T16:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/dune-part-three/0301/222403"
+    },
+    {
+     "at": "2026-12-17T19:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/dune-part-three/0301/222404"
+    },
+    {
+     "at": "2026-12-17T21:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/winchester/tickets/dune-part-three/0301/222405"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

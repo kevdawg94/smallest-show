@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "slab-cinema",
+ "name": "Slab Cinema ArtHouse",
+ "city": "sanantonio",
+ "area": "Blue Star, Southtown",
+ "region": "Southtown & Downtown",
+ "url": "https://www.slabcinemaarthouse.com/",
+ "films": [
+  {
+   "title": "To All the Books",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.slabcinemaarthouse.com/event-details/12-13-to-all-the-books",
+   "shows": [
+    {
+     "at": "2026-12-13T20:00",
+     "sold_out": false,
+     "url": "https://www.slabcinemaarthouse.com/event-details/12-13-to-all-the-books"
+    }
+   ]
+  },
+  {
+   "title": "Dune",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.slabcinemaarthouse.com/event-details/12-14-dune-1984",
+   "shows": [
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://www.slabcinemaarthouse.com/event-details/12-14-dune-1984"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://www.slabcinemaarthouse.com/event-details/12-15-dune-1985"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

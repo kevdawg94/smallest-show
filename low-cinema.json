@@ -1,0 +1,125 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "low-cinema",
+ "name": "Low Cinema",
+ "city": "nyc",
+ "area": "Ridgewood",
+ "region": "Queens & beyond",
+ "url": "https://lowcinema.com/tickets/",
+ "films": [
+  {
+   "title": "The History of Concrete",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lowcinema.com/tickets/",
+   "shows": [
+    {
+     "at": "2026-12-12T18:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/78a4fbad-f60b-4ba2-b57a-c4ca0244ecea/"
+    },
+    {
+     "at": "2026-12-14T18:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/8abbb0d6-1d3e-48f7-bb98-1ddfd2981bc6/"
+    },
+    {
+     "at": "2026-12-15T18:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/36d1bdc2-3246-4e75-8162-6353349be100/"
+    }
+   ]
+  },
+  {
+   "title": "The Postman Always Rings Twice (1981)",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lowcinema.com/tickets/",
+   "shows": [
+    {
+     "at": "2026-12-12T20:15",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/457c3eac-6163-4ac9-9abf-cd4a07e6abcd/"
+    }
+   ]
+  },
+  {
+   "title": "The Postman Always Rings Twice (1946)",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lowcinema.com/tickets/",
+   "shows": [
+    {
+     "at": "2026-12-13T20:15",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/991e644d-4f36-4b4a-85e8-02565e13c40c/"
+    },
+    {
+     "at": "2026-12-14T20:15",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/550ce6e4-9fc5-4b29-9f51-fdb2d8f193dc/"
+    }
+   ]
+  },
+  {
+   "title": "A Walking Tour with Bobby Puleo & Brown Bag",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lowcinema.com/tickets/",
+   "shows": [
+    {
+     "at": "2026-12-15T20:15",
+     "sold_out": true,
+     "url": "https://lowcinema.com/tickets/"
+    }
+   ]
+  },
+  {
+   "title": "The Lord of the Rings: The Fellowship of the Ring",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lowcinema.com/tickets/",
+   "shows": [
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/b288bfee-59f1-4a83-a54b-46e853369f8a/"
+    }
+   ]
+  },
+  {
+   "title": "The Lord of the Rings: The Two Towers",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lowcinema.com/tickets/",
+   "shows": [
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/7c1dc98d-f7b0-4e34-a113-3c33f7076734/"
+    }
+   ]
+  },
+  {
+   "title": "The Lord of the Rings: The Return of the King",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lowcinema.com/tickets/",
+   "shows": [
+    {
+     "at": "2026-12-18T19:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/f2ec3824-2335-4712-8264-5e1b5a37c3b1/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

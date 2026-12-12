@@ -1,0 +1,70 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "ideal-theatre-clare",
+ "name": "Ideal Theatre",
+ "city": "saginaw",
+ "area": "Clare",
+ "region": "Clare & Gladwin",
+ "url": "https://idealtheatre.com/",
+ "films": [
+  {
+   "title": "Zero A.D. The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/IDECLA/start?film=142",
+   "shows": [
+    {
+     "at": "2026-12-12T15:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/IDECLA/book?perfcode=1431"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/IDECLA/book?perfcode=1432"
+    },
+    {
+     "at": "2026-12-13T15:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/IDECLA/book?perfcode=1433"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/IDECLA/book?perfcode=1434"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/IDECLA/book?perfcode=1435"
+    }
+   ]
+  },
+  {
+   "title": "Avengers Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/IDECLA/start?film=141",
+   "shows": [
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/IDECLA/book?perfcode=1412"
+    },
+    {
+     "at": "2026-12-18T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/IDECLA/book?perfcode=1413"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

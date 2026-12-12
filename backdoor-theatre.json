@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "backdoor-theatre",
+ "name": "Backdoor Theatre",
+ "city": "denver",
+ "area": "Nederland",
+ "region": "Boulder & Front Range",
+ "url": "https://thebackdoortheatre.org/",
+ "films": [
+  {
+   "title": "Ebenezer",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://thebackdoortheatre.org/event/ebenezer-2/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": false,
+     "url": "https://thebackdoortheatre.org/event/ebenezer-2/"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://thebackdoortheatre.org/event/ebenezer-3/"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://thebackdoortheatre.org/event/dune-part-three/",
+   "shows": [
+    {
+     "at": "2026-12-18T19:00",
+     "sold_out": false,
+     "url": "https://thebackdoortheatre.org/event/dune-part-three/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

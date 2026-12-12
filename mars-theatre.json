@@ -1,0 +1,58 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "mars-theatre",
+ "name": "Mars Theatre",
+ "city": "savannah",
+ "area": "Springfield",
+ "region": "Springfield",
+ "url": "https://marstheatre.com/",
+ "films": [
+  {
+   "title": "Ebenezer",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://marstheatre.com/movie/ebenezer/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:00",
+     "sold_out": false,
+     "url": "https://marstheatre.com/checkout/showing/ebenezer/4353194"
+    }
+   ]
+  },
+  {
+   "title": "The Goshen Travelers Christmas Concert",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://marstheatre.com/movie/the-goshen-travelers/",
+   "shows": [
+    {
+     "at": "2026-12-12T18:00",
+     "sold_out": false,
+     "url": "https://marstheatre.com/checkout/showing/the-goshen-travelers/4132870"
+    }
+   ]
+  },
+  {
+   "title": "Echs and Sehs Benefit Concert",
+   "rating": null,
+   "runtime_min": 60,
+   "url": "https://marstheatre.com/movie/echs-and-sehs-benefit-concert/",
+   "shows": [
+    {
+     "at": "2026-12-13T15:00",
+     "sold_out": false,
+     "url": "https://marstheatre.com/checkout/showing/echs-and-sehs-benefit-concert/4402248"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

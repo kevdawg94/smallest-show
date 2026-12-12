@@ -1,0 +1,42 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "majestic-eastland",
+ "name": "Majestic Theatre",
+ "city": "abilene",
+ "area": "Eastland",
+ "region": "Eastland County",
+ "url": "https://www.majesticeastland.com/",
+ "films": [
+  {
+   "title": "ZERO A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=zzzyt7ta8zjf7h38y6nwmg8zhw",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2273?siteToken=zzzyt7ta8zjf7h38y6nwmg8zhw"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2274?siteToken=zzzyt7ta8zjf7h38y6nwmg8zhw"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2275?siteToken=zzzyt7ta8zjf7h38y6nwmg8zhw"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

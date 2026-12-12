@@ -1,0 +1,60 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "trail-theatre-stjoseph",
+ "name": "Trail Theatre",
+ "city": "nekansas",
+ "area": "St. Joseph, MO",
+ "region": "St. Joseph & Maryville",
+ "url": "https://www.thetrailtheatre.com/",
+ "films": [
+  {
+   "title": "A Christmas Story",
+   "rating": "PG",
+   "runtime_min": 93,
+   "url": "https://www.thetrailtheatre.com/movie/a-christmas-story/",
+   "shows": [
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://www.thetrailtheatre.com/checkout/showing/a-christmas-story/4413783"
+    },
+    {
+     "at": "2026-12-13T13:00",
+     "sold_out": false,
+     "url": "https://www.thetrailtheatre.com/checkout/showing/a-christmas-story/4413782"
+    },
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://www.thetrailtheatre.com/checkout/showing/a-christmas-story/4514839"
+    }
+   ]
+  },
+  {
+   "title": "Love Actually",
+   "rating": "R",
+   "runtime_min": 135,
+   "url": "https://www.thetrailtheatre.com/movie/love-actually/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://www.thetrailtheatre.com/checkout/showing/love-actually/4413781"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://www.thetrailtheatre.com/checkout/showing/love-actually/4413784"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

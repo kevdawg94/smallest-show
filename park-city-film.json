@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "park-city-film",
+ "name": "Park City Film",
+ "city": "slc",
+ "area": "Park City",
+ "region": "Park City",
+ "url": "https://parkcityfilm.org/showtimes/",
+ "films": [
+  {
+   "title": "Wallace & Gromit: The Curse of the Were-Rabbit",
+   "rating": null,
+   "runtime_min": 85,
+   "url": "https://parkcityfilm.eventive.org/films/6ae2b38bbc41bd914a5dbbb0",
+   "shows": [
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6aece9bc466d747c316e4c9b"
+    }
+   ]
+  },
+  {
+   "title": "La Bola Negra",
+   "rating": null,
+   "runtime_min": 159,
+   "url": "https://parkcityfilm.eventive.org/films/6ae2b229fc5dccb99b114c22",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6ae2b47b4322974fa4aeefb1"
+    },
+    {
+     "at": "2026-12-13T18:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6ae2b47b4322974fa4aeefb6"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

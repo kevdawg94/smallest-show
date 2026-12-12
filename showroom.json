@@ -1,0 +1,45 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "showroom",
+ "name": "ShowRoom",
+ "city": "jerseyshore",
+ "area": "Asbury Park",
+ "region": "Monmouth Shore",
+ "url": "https://showroomcinemas.com/",
+ "films": [
+  {
+   "title": "The Nightmare Before Christmas",
+   "rating": null,
+   "runtime_min": 76,
+   "url": "https://showroomcinemas.com/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:30",
+     "sold_out": false,
+     "url": "https://showroomcinemas.com/purchase/274692/"
+    }
+   ]
+  },
+  {
+   "title": "Love Actually",
+   "rating": null,
+   "runtime_min": 135,
+   "url": "https://showroomcinemas.com/",
+   "shows": [
+    {
+     "at": "2026-12-17T19:30",
+     "sold_out": false,
+     "url": "https://showroomcinemas.com/purchase/274694/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,150 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "central-cinema",
+ "name": "Central Cinema",
+ "city": "seattle",
+ "area": "Central District",
+ "region": "Capitol Hill & Downtown",
+ "url": "https://central-cinema.com/",
+ "films": [
+  {
+   "title": "Home Alone",
+   "rating": "PG",
+   "runtime_min": 103,
+   "url": "https://www.central-cinema.com/movie/home-alone/",
+   "shows": [
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/home-alone/4248444"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/home-alone/4248445"
+    },
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/home-alone/4248446"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/home-alone/4248447"
+    },
+    {
+     "at": "2026-12-14T16:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/home-alone/4289230"
+    },
+    {
+     "at": "2026-12-15T16:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/home-alone/4289231"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/home-alone/4248448"
+    }
+   ]
+  },
+  {
+   "title": "Tokyo Godfathers",
+   "rating": null,
+   "runtime_min": 92,
+   "url": "https://www.central-cinema.com/movie/tokyo-godfathers/",
+   "shows": [
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/tokyo-godfathers/4324028"
+    },
+    {
+     "at": "2026-12-13T21:30",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/tokyo-godfathers/4324029"
+    },
+    {
+     "at": "2026-12-14T21:30",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/tokyo-godfathers/4324030"
+    }
+   ]
+  },
+  {
+   "title": "Garfield Jazz Jam Session",
+   "rating": "G",
+   "runtime_min": 120,
+   "url": "https://www.central-cinema.com/movie/garfield-jazz-jam-session/",
+   "shows": [
+    {
+     "at": "2026-12-14T18:30",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/garfield-jazz-jam-session/3901684"
+    }
+   ]
+  },
+  {
+   "title": "CInemancy: The Green Knight",
+   "rating": "R",
+   "runtime_min": 130,
+   "url": "https://www.central-cinema.com/movie/cinemancy-the-green-knight/",
+   "shows": [
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/cinemancy-the-green-knight/4363593"
+    }
+   ]
+  },
+  {
+   "title": "Moviecat Trivia",
+   "rating": null,
+   "runtime_min": 130,
+   "url": "https://www.central-cinema.com/movie/moviecat-trivia/",
+   "shows": [
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/moviecat-trivia/4248449"
+    }
+   ]
+  },
+  {
+   "title": "Cartoon Happy Hour",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://www.central-cinema.com/movie/cartoon-happy-hour/",
+   "shows": [
+    {
+     "at": "2026-12-17T17:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/cartoon-happy-hour/4289224"
+    }
+   ]
+  },
+  {
+   "title": "Baron Von Terror presents: Rare Exports",
+   "rating": "R",
+   "runtime_min": 120,
+   "url": "https://www.central-cinema.com/movie/baron-von-terror-presents-rare-exports/",
+   "shows": [
+    {
+     "at": "2026-12-17T20:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/baron-von-terror-presents-rare-exports/4322388"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

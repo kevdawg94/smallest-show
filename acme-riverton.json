@@ -1,0 +1,55 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "acme-riverton",
+ "name": "Acme Theatre",
+ "city": "riverton",
+ "area": "Riverton",
+ "region": "Riverton",
+ "url": "https://barrycinemas.com/acme-theater-riverton",
+ "films": [
+  {
+   "title": "The Star",
+   "rating": "PG",
+   "runtime_min": 86,
+   "url": "https://barrycinemas.com/acme-theater-riverton/movie/28480",
+   "shows": [
+    {
+     "at": "2026-12-12T13:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/acme-theater-riverton/tickets/8327243d-77f3-f111-91f2-0022487beb11"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": 0,
+   "url": "https://barrycinemas.com/acme-theater-riverton/movie/28380",
+   "shows": [
+    {
+     "at": "2026-12-12T18:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/acme-theater-riverton/tickets/8227243d-77f3-f111-91f2-0022487beb11"
+    },
+    {
+     "at": "2026-12-13T18:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/acme-theater-riverton/tickets/8527243d-77f3-f111-91f2-0022487beb11"
+    },
+    {
+     "at": "2026-12-15T18:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/acme-theater-riverton/tickets/0b56777a-25f5-f111-91f2-0022487beb11"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

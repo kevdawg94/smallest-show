@@ -1,0 +1,60 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "big-picture",
+ "name": "Big Picture Theater & Café",
+ "city": "burlington",
+ "area": "Waitsfield",
+ "region": "Mad River Valley & Stowe",
+ "url": "https://www.bigpicturetheater.info/movies",
+ "films": [
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13 2026",
+   "runtime_min": 128,
+   "url": "https://www.bigpicturetheater.info/event-details/i-play-rocky-2026-12-10-19-00",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://www.bigpicturetheater.info/event-details/i-play-rocky-2026-12-10-19-00"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://www.bigpicturetheater.info/event-details/i-play-rocky-2026-12-10-19-00"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://www.bigpicturetheater.info/event-details/i-play-rocky-2026-12-10-19-00"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": "R 2026",
+   "runtime_min": 127,
+   "url": "https://www.bigpicturetheater.info/event-details/behemoth-2026-12-10-18-30",
+   "shows": [
+    {
+     "at": "2026-12-13T18:30",
+     "sold_out": false,
+     "url": "https://www.bigpicturetheater.info/event-details/behemoth-2026-12-10-18-30"
+    },
+    {
+     "at": "2026-12-14T18:30",
+     "sold_out": false,
+     "url": "https://www.bigpicturetheater.info/event-details/behemoth-2026-12-10-18-30"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,102 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "waynesboro-theatre",
+ "name": "Waynesboro Theatre",
+ "city": "hagerstown",
+ "area": "Waynesboro",
+ "region": "Hagerstown & Waynesboro",
+ "url": "https://www.waynesborotheatre.org/",
+ "films": [
+  {
+   "title": "Zero A.d.:",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://www.waynesborotheatre.org/now-showing",
+   "shows": [
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://www.zeffy.com/en-US/ticketing/zero-ad-the-birth-of-christ-saturday"
+    },
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://www.zeffy.com/en-US/ticketing/zero-ad-the-birth-of-christ-sunday"
+    }
+   ]
+  },
+  {
+   "title": "Eight Crazy Nights",
+   "rating": "PG-13",
+   "runtime_min": 116,
+   "url": "https://www.waynesborotheatre.org/now-showing",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://www.zeffy.com/en-US/ticketing/eight-crazy-nights"
+    }
+   ]
+  },
+  {
+   "title": "Die Hard",
+   "rating": "R",
+   "runtime_min": 132,
+   "url": "https://www.waynesborotheatre.org/now-showing",
+   "shows": [
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://www.zeffy.com/en-US/ticketing/die-hard-4"
+    }
+   ]
+  },
+  {
+   "title": "The Nightmare Before Christmas",
+   "rating": "PG",
+   "runtime_min": 76,
+   "url": "https://www.waynesborotheatre.org/coming-soon",
+   "shows": [
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://www.zeffy.com/en-US/ticketing/the-nightmare-before-christmas-3"
+    }
+   ]
+  },
+  {
+   "title": "How the Grinch Stole Christmas",
+   "rating": "PG",
+   "runtime_min": 105,
+   "url": "https://www.waynesborotheatre.org/coming-soon",
+   "shows": [
+    {
+     "at": "2026-12-18T16:00",
+     "sold_out": false,
+     "url": "https://www.zeffy.com/en-US/ticketing/how-the-grinch-stole-christmas-friday"
+    }
+   ]
+  },
+  {
+   "title": "Home Alone",
+   "rating": "PG",
+   "runtime_min": 93,
+   "url": "https://www.waynesborotheatre.org/coming-soon",
+   "shows": [
+    {
+     "at": "2026-12-18T19:00",
+     "sold_out": false,
+     "url": "https://www.waynesborotheatre.org/coming-soon"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

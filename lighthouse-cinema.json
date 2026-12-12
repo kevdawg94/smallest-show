@@ -1,0 +1,60 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "lighthouse-cinema",
+ "name": "Lighthouse Cinema",
+ "city": "monterey",
+ "area": "Pacific Grove",
+ "region": "Monterey Peninsula",
+ "url": "https://www.lighthousepgcinema.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 165,
+   "url": "https://www.lighthousepgcinema.com/movie/avengers-doomsday/",
+   "shows": [
+    {
+     "at": "2026-12-17T14:00",
+     "sold_out": false,
+     "url": "https://www.lighthousepgcinema.com/checkout/showing/avengers-doomsday/4460417"
+    },
+    {
+     "at": "2026-12-17T18:30",
+     "sold_out": false,
+     "url": "https://www.lighthousepgcinema.com/checkout/showing/avengers-doomsday/4460418"
+    }
+   ]
+  },
+  {
+   "title": "Fatherland",
+   "rating": "R",
+   "runtime_min": 82,
+   "url": "https://www.lighthousepgcinema.com/movie/fatherland/",
+   "shows": [
+    {
+     "at": "2026-12-17T14:30",
+     "sold_out": false,
+     "url": "https://www.lighthousepgcinema.com/checkout/showing/fatherland/4467433"
+    },
+    {
+     "at": "2026-12-17T16:30",
+     "sold_out": false,
+     "url": "https://www.lighthousepgcinema.com/checkout/showing/fatherland/4467434"
+    },
+    {
+     "at": "2026-12-17T18:30",
+     "sold_out": false,
+     "url": "https://www.lighthousepgcinema.com/checkout/showing/fatherland/4467435"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "bigtime-bethany",
+ "name": "BigTime Cinema",
+ "city": "fairfieldia",
+ "area": "Bethany",
+ "region": "Bethany",
+ "url": "https://www.bigtimecinema.com/",
+ "films": [
+  {
+   "title": "ZERO A.D.: The Birth of Christ",
+   "rating": "TBC",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=1gsvgrdvgn087k4bx8ww07p2hg",
+   "shows": [
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2709?siteToken=1gsvgrdvgn087k4bx8ww07p2hg"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2706?siteToken=1gsvgrdvgn087k4bx8ww07p2hg"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2710?siteToken=1gsvgrdvgn087k4bx8ww07p2hg"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2707?siteToken=1gsvgrdvgn087k4bx8ww07p2hg"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2708?siteToken=1gsvgrdvgn087k4bx8ww07p2hg"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

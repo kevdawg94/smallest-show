@@ -1,0 +1,45 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "roslyn-theatre",
+ "name": "Roslyn Theatre",
+ "city": "yakima",
+ "area": "Roslyn",
+ "region": "Kittitas Valley",
+ "url": "https://www.roslyntheatre.com/",
+ "films": [
+  {
+   "title": "Hexed",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.simpletix.com/e/hexed-tickets-303888",
+   "shows": [
+    {
+     "at": "2026-12-12T15:00",
+     "sold_out": false,
+     "url": "https://www.simpletix.com/e/hexed-tickets-303888"
+    }
+   ]
+  },
+  {
+   "title": "Avengers Doomsday",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.simpletix.com/e/avengers-doomsday-tickets-293230",
+   "shows": [
+    {
+     "at": "2026-12-17T18:00",
+     "sold_out": false,
+     "url": "https://www.simpletix.com/e/avengers-doomsday-tickets-293230"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

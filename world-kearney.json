@@ -1,0 +1,63 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "world-kearney",
+ "name": "The World Theatre",
+ "city": "kearney",
+ "area": "Downtown Kearney",
+ "region": "Kearney",
+ "url": "https://www.theworldtheatre.org/",
+ "films": [
+  {
+   "title": "National Lampoon’s Christmas Vacation",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theworldtheatre.org/movies/national-lampoons-christmas-vacation-2/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:30",
+     "sold_out": false,
+     "url": "https://theworldtheatre.square.site/tickets-to-national-lampoons-christmas-vacation"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://theworldtheatre.square.site/tickets-to-national-lampoons-christmas-vacation"
+    }
+   ]
+  },
+  {
+   "title": "Journey to Bethlehem",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theworldtheatre.org/movies/journey-to-bethlehem/",
+   "shows": [
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://www.theworldtheatre.org/movies/journey-to-bethlehem/"
+    }
+   ]
+  },
+  {
+   "title": "The Santa Clause",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theworldtheatre.org/movies/the-santa-clause/",
+   "shows": [
+    {
+     "at": "2026-12-18T19:30",
+     "sold_out": false,
+     "url": "https://theworldtheatre.square.site/tickets-to-the-santa-clause"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

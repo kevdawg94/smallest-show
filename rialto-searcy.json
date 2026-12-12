@@ -1,0 +1,75 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "rialto-searcy",
+ "name": "Rialto Theater",
+ "city": "searcy",
+ "area": "Searcy",
+ "region": "Searcy & White County",
+ "url": "https://searcyrialtotheater.com/",
+ "films": [
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": 97,
+   "url": "https://searcyrialtotheater.com/amy_movie/elf/",
+   "shows": [
+    {
+     "at": "2026-12-12T18:30",
+     "sold_out": false,
+     "url": "https://searcyrialtotheater.com/amy_movie/elf/"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://searcyrialtotheater.com/amy_movie/elf/"
+    },
+    {
+     "at": "2026-12-13T18:30",
+     "sold_out": false,
+     "url": "https://searcyrialtotheater.com/amy_movie/elf/"
+    },
+    {
+     "at": "2026-12-14T18:30",
+     "sold_out": false,
+     "url": "https://searcyrialtotheater.com/amy_movie/elf/"
+    },
+    {
+     "at": "2026-12-15T18:30",
+     "sold_out": false,
+     "url": "https://searcyrialtotheater.com/amy_movie/elf/"
+    },
+    {
+     "at": "2026-12-16T18:30",
+     "sold_out": false,
+     "url": "https://searcyrialtotheater.com/amy_movie/elf/"
+    },
+    {
+     "at": "2026-12-17T18:30",
+     "sold_out": false,
+     "url": "https://searcyrialtotheater.com/amy_movie/elf/"
+    }
+   ]
+  },
+  {
+   "title": "The Polar Express",
+   "rating": "G",
+   "runtime_min": 100,
+   "url": "https://searcyrialtotheater.com/amy_movie/the-polar-express/",
+   "shows": [
+    {
+     "at": "2026-12-18T18:30",
+     "sold_out": false,
+     "url": "https://searcyrialtotheater.com/amy_movie/the-polar-express/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

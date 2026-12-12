@@ -1,0 +1,42 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "clarion-theatre",
+ "name": "Clarion Theatre",
+ "city": "desmoines",
+ "area": "Clarion",
+ "region": "Clarion",
+ "url": "http://www.clariontheater.com/",
+ "films": [
+  {
+   "title": "Zero Ad: The Birth Of Christ",
+   "rating": null,
+   "runtime_min": 110,
+   "url": "http://www.clariontheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "http://www.clariontheater.com/"
+    },
+    {
+     "at": "2026-12-13T14:30",
+     "sold_out": false,
+     "url": "http://www.clariontheater.com/"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "http://www.clariontheater.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

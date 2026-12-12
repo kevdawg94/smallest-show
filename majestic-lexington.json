@@ -1,0 +1,73 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "majestic-lexington",
+ "name": "Majestic Theatre",
+ "city": "kearney",
+ "area": "Lexington",
+ "region": "Lexington, Cozad & Gothenburg",
+ "url": "https://lexmajestic.org/",
+ "films": [
+  {
+   "title": "Arthur Christmas",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=zyph7acw9zh8pjz42scke8g7a8",
+   "shows": [
+    {
+     "at": "2026-12-12T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2413?siteToken=zyph7acw9zh8pjz42scke8g7a8"
+    },
+    {
+     "at": "2026-12-13T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2429?siteToken=zyph7acw9zh8pjz42scke8g7a8"
+    }
+   ]
+  },
+  {
+   "title": "ZERO A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=zyph7acw9zh8pjz42scke8g7a8",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2407?siteToken=zyph7acw9zh8pjz42scke8g7a8"
+    },
+    {
+     "at": "2026-12-13T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2409?siteToken=zyph7acw9zh8pjz42scke8g7a8"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2408?siteToken=zyph7acw9zh8pjz42scke8g7a8"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "TBC",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=zyph7acw9zh8pjz42scke8g7a8",
+   "shows": [
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2414?siteToken=zyph7acw9zh8pjz42scke8g7a8"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

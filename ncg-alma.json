@@ -1,0 +1,852 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "ncg-alma",
+ "name": "NCG Alma Cinemas",
+ "city": "saginaw",
+ "area": "Alma",
+ "region": "Clare & Gladwin",
+ "url": "https://www.ncgmovies.com/movie-theater/Alma",
+ "films": [
+  {
+   "title": "The Grinch (2018) (Sensory Friendly HFFF)",
+   "rating": "PG",
+   "runtime_min": 90,
+   "url": "https://www.ncgmovies.com/movie/Alma/The-Grinch-2018-Sensory-Friendly-HFFF",
+   "shows": [
+    {
+     "at": "2026-12-12T09:30",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Grinch-2018-Sensory-Friendly-HFFF/HO00001623-3895-44595"
+    }
+   ]
+  },
+  {
+   "title": "The Grinch (2018) (Holiday Free Film Fest)",
+   "rating": "PG",
+   "runtime_min": 90,
+   "url": "https://www.ncgmovies.com/movie/Alma/The-Grinch-2018-Holiday-Free-Film-Fest",
+   "shows": [
+    {
+     "at": "2026-12-12T10:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Grinch-2018-Holiday-Free-Film-Fest/HO00001622-3895-44593"
+    },
+    {
+     "at": "2026-12-13T10:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Grinch-2018-Holiday-Free-Film-Fest/HO00001622-3895-44594"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 109,
+   "url": "https://www.ncgmovies.com/movie/Alma/Hexed",
+   "shows": [
+    {
+     "at": "2026-12-12T10:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46089"
+    },
+    {
+     "at": "2026-12-12T13:25",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46094"
+    },
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46093"
+    },
+    {
+     "at": "2026-12-12T18:35",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46092"
+    },
+    {
+     "at": "2026-12-12T21:10",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46091"
+    },
+    {
+     "at": "2026-12-13T10:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46059"
+    },
+    {
+     "at": "2026-12-13T13:25",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46077"
+    },
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46076"
+    },
+    {
+     "at": "2026-12-13T18:35",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46075"
+    },
+    {
+     "at": "2026-12-13T21:10",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46074"
+    },
+    {
+     "at": "2026-12-14T10:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46139"
+    },
+    {
+     "at": "2026-12-14T13:25",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46156"
+    },
+    {
+     "at": "2026-12-14T16:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46157"
+    },
+    {
+     "at": "2026-12-14T18:35",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46158"
+    },
+    {
+     "at": "2026-12-14T21:10",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46159"
+    },
+    {
+     "at": "2026-12-15T10:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46113"
+    },
+    {
+     "at": "2026-12-15T13:25",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46115"
+    },
+    {
+     "at": "2026-12-15T16:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46132"
+    },
+    {
+     "at": "2026-12-15T18:35",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46131"
+    },
+    {
+     "at": "2026-12-15T21:10",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46130"
+    },
+    {
+     "at": "2026-12-16T10:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46160"
+    },
+    {
+     "at": "2026-12-16T13:25",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46179"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46178"
+    },
+    {
+     "at": "2026-12-16T18:35",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46177"
+    },
+    {
+     "at": "2026-12-16T21:10",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Hexed/HO00002179-3895-46176"
+    }
+   ]
+  },
+  {
+   "title": "ZERO A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://www.ncgmovies.com/movie/Alma/ZERO-AD-The-Birth-of-Christ",
+   "shows": [
+    {
+     "at": "2026-12-12T10:50",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46087"
+    },
+    {
+     "at": "2026-12-12T13:30",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46085"
+    },
+    {
+     "at": "2026-12-12T15:05",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46101"
+    },
+    {
+     "at": "2026-12-12T16:10",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46084"
+    },
+    {
+     "at": "2026-12-12T18:50",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46083"
+    },
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46082"
+    },
+    {
+     "at": "2026-12-13T10:50",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46057"
+    },
+    {
+     "at": "2026-12-13T13:30",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46068"
+    },
+    {
+     "at": "2026-12-13T13:50",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46133"
+    },
+    {
+     "at": "2026-12-13T16:10",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46067"
+    },
+    {
+     "at": "2026-12-13T18:50",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46066"
+    },
+    {
+     "at": "2026-12-13T21:30",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46065"
+    },
+    {
+     "at": "2026-12-14T10:50",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46141"
+    },
+    {
+     "at": "2026-12-14T13:30",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46150"
+    },
+    {
+     "at": "2026-12-14T13:50",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46134"
+    },
+    {
+     "at": "2026-12-14T16:10",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46151"
+    },
+    {
+     "at": "2026-12-14T18:50",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46152"
+    },
+    {
+     "at": "2026-12-14T21:30",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46153"
+    },
+    {
+     "at": "2026-12-15T10:50",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46111"
+    },
+    {
+     "at": "2026-12-15T13:30",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46109"
+    },
+    {
+     "at": "2026-12-15T15:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46125"
+    },
+    {
+     "at": "2026-12-15T16:10",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46124"
+    },
+    {
+     "at": "2026-12-15T18:50",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46123"
+    },
+    {
+     "at": "2026-12-15T21:30",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46122"
+    },
+    {
+     "at": "2026-12-16T10:50",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46174"
+    },
+    {
+     "at": "2026-12-16T13:30",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46185"
+    },
+    {
+     "at": "2026-12-16T13:50",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46165"
+    },
+    {
+     "at": "2026-12-16T16:10",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46184"
+    },
+    {
+     "at": "2026-12-16T18:50",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46183"
+    },
+    {
+     "at": "2026-12-16T21:30",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/ZERO-AD-The-Birth-of-Christ/HO00002185-3895-46182"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": 110,
+   "url": "https://www.ncgmovies.com/movie/Alma/Violent-Night-2",
+   "shows": [
+    {
+     "at": "2026-12-12T11:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46088"
+    },
+    {
+     "at": "2026-12-12T13:40",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46105"
+    },
+    {
+     "at": "2026-12-12T16:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46104"
+    },
+    {
+     "at": "2026-12-12T18:50",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46103"
+    },
+    {
+     "at": "2026-12-12T21:25",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46102"
+    },
+    {
+     "at": "2026-12-13T11:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46058"
+    },
+    {
+     "at": "2026-12-13T13:40",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46073"
+    },
+    {
+     "at": "2026-12-13T16:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46072"
+    },
+    {
+     "at": "2026-12-13T18:50",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46071"
+    },
+    {
+     "at": "2026-12-13T21:35",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46070"
+    },
+    {
+     "at": "2026-12-14T11:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46140"
+    },
+    {
+     "at": "2026-12-14T13:40",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46145"
+    },
+    {
+     "at": "2026-12-14T16:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46146"
+    },
+    {
+     "at": "2026-12-14T18:50",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46147"
+    },
+    {
+     "at": "2026-12-14T21:35",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46148"
+    },
+    {
+     "at": "2026-12-15T11:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46112"
+    },
+    {
+     "at": "2026-12-15T13:40",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46129"
+    },
+    {
+     "at": "2026-12-15T16:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46128"
+    },
+    {
+     "at": "2026-12-15T18:50",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46127"
+    },
+    {
+     "at": "2026-12-15T21:25",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46126"
+    },
+    {
+     "at": "2026-12-16T11:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46175"
+    },
+    {
+     "at": "2026-12-16T13:40",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46170"
+    },
+    {
+     "at": "2026-12-16T16:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46169"
+    },
+    {
+     "at": "2026-12-16T18:50",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46168"
+    },
+    {
+     "at": "2026-12-16T21:35",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Violent-Night-2/HO00002181-3895-46167"
+    }
+   ]
+  },
+  {
+   "title": "Focker-in-Law",
+   "rating": "PG-13",
+   "runtime_min": 105,
+   "url": "https://www.ncgmovies.com/movie/Alma/Focker-in-Law",
+   "shows": [
+    {
+     "at": "2026-12-12T11:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46090"
+    },
+    {
+     "at": "2026-12-12T14:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46098"
+    },
+    {
+     "at": "2026-12-12T16:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46097"
+    },
+    {
+     "at": "2026-12-12T19:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46096"
+    },
+    {
+     "at": "2026-12-12T21:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46095"
+    },
+    {
+     "at": "2026-12-13T11:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46060"
+    },
+    {
+     "at": "2026-12-13T14:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46063"
+    },
+    {
+     "at": "2026-12-13T16:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46062"
+    },
+    {
+     "at": "2026-12-13T19:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46061"
+    },
+    {
+     "at": "2026-12-13T21:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46078"
+    },
+    {
+     "at": "2026-12-14T11:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46138"
+    },
+    {
+     "at": "2026-12-14T14:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46135"
+    },
+    {
+     "at": "2026-12-14T16:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46136"
+    },
+    {
+     "at": "2026-12-14T19:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46137"
+    },
+    {
+     "at": "2026-12-14T21:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46155"
+    },
+    {
+     "at": "2026-12-15T11:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46114"
+    },
+    {
+     "at": "2026-12-15T14:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46119"
+    },
+    {
+     "at": "2026-12-15T16:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46118"
+    },
+    {
+     "at": "2026-12-15T19:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46117"
+    },
+    {
+     "at": "2026-12-15T21:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46116"
+    },
+    {
+     "at": "2026-12-16T11:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46161"
+    },
+    {
+     "at": "2026-12-16T14:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46164"
+    },
+    {
+     "at": "2026-12-16T16:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46163"
+    },
+    {
+     "at": "2026-12-16T19:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46162"
+    },
+    {
+     "at": "2026-12-16T21:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Focker-in-Law/HO00002178-3895-46180"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://www.ncgmovies.com/movie/Alma/The-Hunger-Games-Sunrise-on-the-Reaping",
+   "shows": [
+    {
+     "at": "2026-12-12T11:50",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46086"
+    },
+    {
+     "at": "2026-12-12T12:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46081"
+    },
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46080"
+    },
+    {
+     "at": "2026-12-12T17:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46100"
+    },
+    {
+     "at": "2026-12-12T19:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46079"
+    },
+    {
+     "at": "2026-12-12T21:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46099"
+    },
+    {
+     "at": "2026-12-13T10:35",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46069"
+    },
+    {
+     "at": "2026-12-13T12:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46056"
+    },
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46055"
+    },
+    {
+     "at": "2026-12-13T19:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46054"
+    },
+    {
+     "at": "2026-12-13T21:25",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46064"
+    },
+    {
+     "at": "2026-12-14T10:35",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46149"
+    },
+    {
+     "at": "2026-12-14T12:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46142"
+    },
+    {
+     "at": "2026-12-14T16:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46143"
+    },
+    {
+     "at": "2026-12-14T19:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46144"
+    },
+    {
+     "at": "2026-12-14T21:25",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46154"
+    },
+    {
+     "at": "2026-12-15T11:35",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46110"
+    },
+    {
+     "at": "2026-12-15T12:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46108"
+    },
+    {
+     "at": "2026-12-15T16:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46107"
+    },
+    {
+     "at": "2026-12-15T17:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46121"
+    },
+    {
+     "at": "2026-12-15T19:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46106"
+    },
+    {
+     "at": "2026-12-15T21:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46120"
+    },
+    {
+     "at": "2026-12-16T10:35",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46166"
+    },
+    {
+     "at": "2026-12-16T12:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46173"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46172"
+    },
+    {
+     "at": "2026-12-16T19:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46171"
+    },
+    {
+     "at": "2026-12-16T21:25",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/The-Hunger-Games-Sunrise-on-the-Reaping/HO00002073-3895-46181"
+    }
+   ]
+  },
+  {
+   "title": "A Christmas Story (Naughty & Nice)",
+   "rating": "PG",
+   "runtime_min": 94,
+   "url": "https://www.ncgmovies.com/movie/Alma/A-Christmas-Story-Naughty--Nice",
+   "shows": [
+    {
+     "at": "2026-12-13T16:30",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/A-Christmas-Story-Naughty--Nice/HO00002122-3895-43867"
+    },
+    {
+     "at": "2026-12-14T16:30",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/A-Christmas-Story-Naughty--Nice/HO00002122-3895-43870"
+    },
+    {
+     "at": "2026-12-16T16:30",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/A-Christmas-Story-Naughty--Nice/HO00002122-3895-43872"
+    }
+   ]
+  },
+  {
+   "title": "Gremlins (Naughty & Nice)",
+   "rating": "PG",
+   "runtime_min": 106,
+   "url": "https://www.ncgmovies.com/movie/Alma/Gremlins-Naughty--Nice",
+   "shows": [
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Gremlins-Naughty--Nice/HO00002119-3895-43868"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Gremlins-Naughty--Nice/HO00002119-3895-43869"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Gremlins-Naughty--Nice/HO00002119-3895-43871"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://www.ncgmovies.com/movie/Alma/Avengers-Doomsday",
+   "shows": [
+    {
+     "at": "2026-12-17T14:25",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Avengers-Doomsday/HO00001983-3895-42568"
+    },
+    {
+     "at": "2026-12-17T17:55",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Avengers-Doomsday/HO00001983-3895-42569"
+    },
+    {
+     "at": "2026-12-17T19:20",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Avengers-Doomsday/HO00001983-3895-46223"
+    },
+    {
+     "at": "2026-12-17T21:15",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Avengers-Doomsday/HO00001983-3895-42570"
+    },
+    {
+     "at": "2026-12-17T23:55",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Avengers-Doomsday/HO00001983-3895-42841"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://www.ncgmovies.com/movie/Alma/Dune-Part-Three",
+   "shows": [
+    {
+     "at": "2026-12-17T14:45",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Dune-Part-Three/HO00001992-3895-44555"
+    },
+    {
+     "at": "2026-12-17T18:05",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Dune-Part-Three/HO00001992-3895-42571"
+    },
+    {
+     "at": "2026-12-17T21:35",
+     "sold_out": false,
+     "url": "https://www.ncgmovies.com/movies/Alma/Dune-Part-Three/HO00001992-3895-42572"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

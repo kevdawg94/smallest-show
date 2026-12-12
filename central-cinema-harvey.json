@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "central-cinema-harvey",
+ "name": "Central Cinema",
+ "city": "fargo",
+ "area": "Harvey, ND",
+ "region": "Harvey",
+ "url": "https://www.harveycentralcinema.com/",
+ "films": [
+  {
+   "title": "Ebenezer",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.harveycentralcinema.com/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:30",
+     "sold_out": false,
+     "url": "https://www.harveycentralcinema.com/"
+    },
+    {
+     "at": "2026-12-13T19:30",
+     "sold_out": false,
+     "url": "https://www.harveycentralcinema.com/"
+    }
+   ]
+  },
+  {
+   "title": "Focker-In-Law",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.harveycentralcinema.com/",
+   "shows": [
+    {
+     "at": "2026-12-18T19:30",
+     "sold_out": false,
+     "url": "https://www.harveycentralcinema.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,60 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "tca",
+ "name": "Taos Center for the Arts",
+ "city": "taos",
+ "area": "Taos",
+ "region": "Taos",
+ "url": "https://tcataos.org/",
+ "films": [
+  {
+   "title": "Ballet Taos Presents: The Snow Maiden",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=3xr3tktns20fq4r0vpce3v18bc",
+   "shows": [
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2330?siteToken=3xr3tktns20fq4r0vpce3v18bc"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2331?siteToken=3xr3tktns20fq4r0vpce3v18bc"
+    }
+   ]
+  },
+  {
+   "title": "The Only Living Pickpocket in New York",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=3xr3tktns20fq4r0vpce3v18bc",
+   "shows": [
+    {
+     "at": "2026-12-13T17:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2343?siteToken=3xr3tktns20fq4r0vpce3v18bc"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2344?siteToken=3xr3tktns20fq4r0vpce3v18bc"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2345?siteToken=3xr3tktns20fq4r0vpce3v18bc"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

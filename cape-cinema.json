@@ -1,0 +1,126 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "cape-cinema",
+ "name": "Cape Cinema",
+ "city": "capecod",
+ "area": "Dennis",
+ "region": "Upper & Mid Cape",
+ "url": "https://capecinema.org/",
+ "films": [
+  {
+   "title": "Elsinore",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=3p7s5y6w34p4sc5asbxrz5hf40",
+   "shows": [
+    {
+     "at": "2026-12-12T12:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9076?siteToken=3p7s5y6w34p4sc5asbxrz5hf40"
+    },
+    {
+     "at": "2026-12-12T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9077?siteToken=3p7s5y6w34p4sc5asbxrz5hf40"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9078?siteToken=3p7s5y6w34p4sc5asbxrz5hf40"
+    },
+    {
+     "at": "2026-12-13T15:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9079?siteToken=3p7s5y6w34p4sc5asbxrz5hf40"
+    },
+    {
+     "at": "2026-12-14T16:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9081?siteToken=3p7s5y6w34p4sc5asbxrz5hf40"
+    },
+    {
+     "at": "2026-12-15T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9105?siteToken=3p7s5y6w34p4sc5asbxrz5hf40"
+    },
+    {
+     "at": "2026-12-15T16:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9106?siteToken=3p7s5y6w34p4sc5asbxrz5hf40"
+    },
+    {
+     "at": "2026-12-16T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9109?siteToken=3p7s5y6w34p4sc5asbxrz5hf40"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9107?siteToken=3p7s5y6w34p4sc5asbxrz5hf40"
+    },
+    {
+     "at": "2026-12-17T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9166?siteToken=3p7s5y6w34p4sc5asbxrz5hf40"
+    },
+    {
+     "at": "2026-12-17T16:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9167?siteToken=3p7s5y6w34p4sc5asbxrz5hf40"
+    }
+   ]
+  },
+  {
+   "title": "Noelle",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=3p7s5y6w34p4sc5asbxrz5hf40",
+   "shows": [
+    {
+     "at": "2026-12-13T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9104?siteToken=3p7s5y6w34p4sc5asbxrz5hf40"
+    },
+    {
+     "at": "2026-12-14T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9080?siteToken=3p7s5y6w34p4sc5asbxrz5hf40"
+    }
+   ]
+  },
+  {
+   "title": "Jimi Plays Berkeley",
+   "rating": "NR",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=3p7s5y6w34p4sc5asbxrz5hf40",
+   "shows": [
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9108?siteToken=3p7s5y6w34p4sc5asbxrz5hf40"
+    }
+   ]
+  },
+  {
+   "title": "Everest: The Other Side",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=3p7s5y6w34p4sc5asbxrz5hf40",
+   "shows": [
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9097?siteToken=3p7s5y6w34p4sc5asbxrz5hf40"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

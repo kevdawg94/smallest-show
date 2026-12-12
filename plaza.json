@@ -1,0 +1,377 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "plaza",
+ "name": "Plaza Theatre",
+ "city": "atlanta",
+ "area": "Poncey-Highland",
+ "region": "Intown",
+ "url": "https://www.plazaatlanta.com/",
+ "films": [
+  {
+   "title": "Club Kid (35mm + Digital)",
+   "rating": "R",
+   "runtime_min": 122,
+   "url": "https://www.plazaatlanta.com/movie/club-kid-35mm-digital/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:30",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/club-kid-35mm-digital/4476296"
+    },
+    {
+     "at": "2026-12-12T16:15",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/club-kid-35mm-digital/4476292"
+    },
+    {
+     "at": "2026-12-12T21:45",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/club-kid-35mm-digital/4476293"
+    },
+    {
+     "at": "2026-12-13T11:00",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/club-kid-35mm-digital/4476381"
+    },
+    {
+     "at": "2026-12-13T21:45",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/club-kid-35mm-digital/4476534"
+    },
+    {
+     "at": "2026-12-14T16:00",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/club-kid-35mm-digital/4476673"
+    },
+    {
+     "at": "2026-12-14T17:15",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/club-kid-35mm-digital/4476670"
+    },
+    {
+     "at": "2026-12-14T20:30",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/club-kid-35mm-digital/4476675"
+    },
+    {
+     "at": "2026-12-15T13:00",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/club-kid-35mm-digital/4476937"
+    },
+    {
+     "at": "2026-12-15T15:45",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/club-kid-35mm-digital/4476936"
+    },
+    {
+     "at": "2026-12-15T18:15",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/club-kid-35mm-digital/4476938"
+    },
+    {
+     "at": "2026-12-16T13:00",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/club-kid-35mm-digital/4476947"
+    },
+    {
+     "at": "2026-12-16T15:45",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/club-kid-35mm-digital/4476946"
+    },
+    {
+     "at": "2026-12-17T14:45",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/club-kid-35mm-digital/4476954"
+    },
+    {
+     "at": "2026-12-17T20:15",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/club-kid-35mm-digital/4476955"
+    }
+   ]
+  },
+  {
+   "title": "Nirvanna the Band the Show Marathon",
+   "rating": "TV-MA",
+   "runtime_min": 360,
+   "url": "https://www.plazaatlanta.com/movie/nirvanna-the-band-the-show-marathon/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:00",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/nirvanna-the-band-the-show-marathon/4261297"
+    }
+   ]
+  },
+  {
+   "title": "Moulin Rouge! 25th Anniversary",
+   "rating": "PG-13",
+   "runtime_min": 128,
+   "url": "https://www.plazaatlanta.com/movie/moulin-rouge-25th-anniversary/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:30",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/moulin-rouge-25th-anniversary/4276542"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": true,
+     "url": "https://www.plazaatlanta.com/checkout/showing/moulin-rouge-25th-anniversary/4276543"
+    },
+    {
+     "at": "2026-12-13T11:30",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/moulin-rouge-25th-anniversary/4276544"
+    },
+    {
+     "at": "2026-12-13T20:00",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/moulin-rouge-25th-anniversary/4276545"
+    }
+   ]
+  },
+  {
+   "title": "The Muppet Christmas Carol",
+   "rating": "G",
+   "runtime_min": 86,
+   "url": "https://www.plazaatlanta.com/movie/the-muppet-christmas-carol-2/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": true,
+     "url": "https://www.plazaatlanta.com/checkout/showing/the-muppet-christmas-carol-2/4453868"
+    },
+    {
+     "at": "2026-12-12T18:45",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/the-muppet-christmas-carol-2/4453857"
+    },
+    {
+     "at": "2026-12-13T16:30",
+     "sold_out": true,
+     "url": "https://www.plazaatlanta.com/checkout/showing/the-muppet-christmas-carol-2/4453858"
+    },
+    {
+     "at": "2026-12-17T17:30",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/the-muppet-christmas-carol-2/4476958"
+    }
+   ]
+  },
+  {
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "rating": "R",
+   "runtime_min": 141,
+   "url": "https://www.plazaatlanta.com/movie/the-further-mis-adventures-of-cliff-booth/",
+   "shows": [
+    {
+     "at": "2026-12-12T15:30",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/the-further-mis-adventures-of-cliff-booth/4476287"
+    },
+    {
+     "at": "2026-12-12T18:45",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/the-further-mis-adventures-of-cliff-booth/4476289"
+    },
+    {
+     "at": "2026-12-12T21:00",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/the-further-mis-adventures-of-cliff-booth/4476285"
+    },
+    {
+     "at": "2026-12-13T18:45",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/the-further-mis-adventures-of-cliff-booth/4476375"
+    },
+    {
+     "at": "2026-12-13T21:45",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/the-further-mis-adventures-of-cliff-booth/4476376"
+    },
+    {
+     "at": "2026-12-14T14:00",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/the-further-mis-adventures-of-cliff-booth/4476666"
+    },
+    {
+     "at": "2026-12-14T20:00",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/the-further-mis-adventures-of-cliff-booth/4476667"
+    },
+    {
+     "at": "2026-12-15T14:00",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/the-further-mis-adventures-of-cliff-booth/4476934"
+    },
+    {
+     "at": "2026-12-15T21:00",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/the-further-mis-adventures-of-cliff-booth/4476935"
+    },
+    {
+     "at": "2026-12-16T13:30",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/the-further-mis-adventures-of-cliff-booth/4476944"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/the-further-mis-adventures-of-cliff-booth/4476945"
+    },
+    {
+     "at": "2026-12-17T14:15",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/the-further-mis-adventures-of-cliff-booth/4476951"
+    },
+    {
+     "at": "2026-12-17T17:15",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/the-further-mis-adventures-of-cliff-booth/4476952"
+    },
+    {
+     "at": "2026-12-17T19:45",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/the-further-mis-adventures-of-cliff-booth/4476953"
+    }
+   ]
+  },
+  {
+   "title": "Ginger Snaps",
+   "rating": null,
+   "runtime_min": 108,
+   "url": "https://www.plazaatlanta.com/movie/ginger-snaps/",
+   "shows": [
+    {
+     "at": "2026-12-12T22:00",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/ginger-snaps/4459496"
+    },
+    {
+     "at": "2026-12-15T21:30",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/ginger-snaps/4476939"
+    }
+   ]
+  },
+  {
+   "title": "Ray Gunn",
+   "rating": "PG",
+   "runtime_min": 120,
+   "url": "https://www.plazaatlanta.com/movie/ray-gunn/",
+   "shows": [
+    {
+     "at": "2026-12-13T14:30",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/ray-gunn/4476379"
+    },
+    {
+     "at": "2026-12-14T13:30",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/ray-gunn/4476683"
+    },
+    {
+     "at": "2026-12-14T18:00",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/ray-gunn/4476678"
+    },
+    {
+     "at": "2026-12-15T13:15",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/ray-gunn/4476941"
+    },
+    {
+     "at": "2026-12-15T17:00",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/ray-gunn/4476940"
+    },
+    {
+     "at": "2026-12-16T13:15",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/ray-gunn/4476949"
+    },
+    {
+     "at": "2026-12-16T16:30",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/ray-gunn/4476948"
+    },
+    {
+     "at": "2026-12-17T14:00",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/ray-gunn/4476957"
+    },
+    {
+     "at": "2026-12-17T16:30",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/ray-gunn/4476956"
+    }
+   ]
+  },
+  {
+   "title": "Soul Cinema Sunday: The Wiz",
+   "rating": "G",
+   "runtime_min": 134,
+   "url": "https://www.plazaatlanta.com/movie/soul-cinema-sunday-the-wiz/",
+   "shows": [
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/soul-cinema-sunday-the-wiz/4337468"
+    }
+   ]
+  },
+  {
+   "title": "Nirvanna The Band The Show The Movie The Commentary Track",
+   "rating": null,
+   "runtime_min": 100,
+   "url": "https://www.plazaatlanta.com/movie/nirvanna-the-band-the-show-the-movie-the-commentary-track/",
+   "shows": [
+    {
+     "at": "2026-12-13T19:30",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/nirvanna-the-band-the-show-the-movie-the-commentary-track/4236417"
+    }
+   ]
+  },
+  {
+   "title": "Rex: A Dinosaur's Story",
+   "rating": null,
+   "runtime_min": 106,
+   "url": "https://www.plazaatlanta.com/movie/rex-a-dinosaurs-story/",
+   "shows": [
+    {
+     "at": "2026-12-14T15:30",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/rex-a-dinosaurs-story/4476681"
+    },
+    {
+     "at": "2026-12-15T15:45",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/rex-a-dinosaurs-story/4476942"
+    }
+   ]
+  },
+  {
+   "title": "Classics of Erotica: Naked Came the Stranger",
+   "rating": "NC-17",
+   "runtime_min": 89,
+   "url": "https://www.plazaatlanta.com/movie/classics-of-erotica-naked-came-the-stranger/",
+   "shows": [
+    {
+     "at": "2026-12-15T19:30",
+     "sold_out": false,
+     "url": "https://www.plazaatlanta.com/checkout/showing/classics-of-erotica-naked-came-the-stranger/4407242"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,58 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "crest",
+ "name": "Crest Theatre",
+ "city": "sacramento",
+ "area": "Downtown",
+ "region": "Downtown & Midtown",
+ "url": "https://cresttheater.com/",
+ "films": [
+  {
+   "title": "A Christmas Story",
+   "rating": "PG",
+   "runtime_min": 98,
+   "url": "https://cresttheater.com",
+   "shows": [
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://www.ticketmaster.com/event/1C006573DA93DEF0"
+    }
+   ]
+  },
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": 97,
+   "url": "https://cresttheater.com",
+   "shows": [
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://www.ticketmaster.com/event/1C006573DB16E0B3"
+    }
+   ]
+  },
+  {
+   "title": "Tokyo Godfathers",
+   "rating": "PG-13",
+   "runtime_min": 92,
+   "url": "https://cresttheater.com",
+   "shows": [
+    {
+     "at": "2026-12-18T19:00",
+     "sold_out": false,
+     "url": "https://www.ticketmaster.com/event/1C006573E83D1F05"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,911 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "terrace-theater",
+ "name": "Terrace Theater",
+ "city": "charleston",
+ "area": "James Island",
+ "region": "James Island",
+ "url": "https://www.terracetheater.com/",
+ "films": [
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": 127,
+   "url": "https://www.terracetheater.com/movie/behemoth/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/behemoth/4499310"
+    },
+    {
+     "at": "2026-12-13T11:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/behemoth/4499166"
+    },
+    {
+     "at": "2026-12-13T14:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/behemoth/4499175"
+    },
+    {
+     "at": "2026-12-13T21:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/behemoth/4499182"
+    },
+    {
+     "at": "2026-12-14T11:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/behemoth/4499194"
+    },
+    {
+     "at": "2026-12-14T14:00",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/behemoth/4499203"
+    },
+    {
+     "at": "2026-12-14T21:20",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/behemoth/4499210"
+    },
+    {
+     "at": "2026-12-15T11:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/behemoth/4499222"
+    },
+    {
+     "at": "2026-12-15T21:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/behemoth/4499238"
+    },
+    {
+     "at": "2026-12-16T11:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/behemoth/4499250"
+    },
+    {
+     "at": "2026-12-16T14:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/behemoth/4499259"
+    },
+    {
+     "at": "2026-12-16T21:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/behemoth/4499266"
+    },
+    {
+     "at": "2026-12-17T11:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/behemoth/4499278"
+    }
+   ]
+  },
+  {
+   "title": "The Holiday 20th Anniversary",
+   "rating": "PG-13",
+   "runtime_min": 136,
+   "url": "https://www.terracetheater.com/movie/the-holiday-20th-anniversary/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-holiday-20th-anniversary/4499306"
+    },
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-holiday-20th-anniversary/4499332"
+    },
+    {
+     "at": "2026-12-12T18:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-holiday-20th-anniversary/4499321"
+    },
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-holiday-20th-anniversary/4515177"
+    },
+    {
+     "at": "2026-12-13T11:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-holiday-20th-anniversary/4499162"
+    },
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-holiday-20th-anniversary/4499188"
+    },
+    {
+     "at": "2026-12-13T18:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-holiday-20th-anniversary/4499177"
+    },
+    {
+     "at": "2026-12-14T11:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-holiday-20th-anniversary/4499190"
+    },
+    {
+     "at": "2026-12-14T16:00",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-holiday-20th-anniversary/4499216"
+    },
+    {
+     "at": "2026-12-14T19:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-holiday-20th-anniversary/4499205"
+    },
+    {
+     "at": "2026-12-15T11:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-holiday-20th-anniversary/4499218"
+    },
+    {
+     "at": "2026-12-15T16:00",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-holiday-20th-anniversary/4499244"
+    },
+    {
+     "at": "2026-12-15T19:05",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-holiday-20th-anniversary/4499233"
+    },
+    {
+     "at": "2026-12-16T11:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-holiday-20th-anniversary/4499246"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-holiday-20th-anniversary/4499272"
+    },
+    {
+     "at": "2026-12-16T18:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-holiday-20th-anniversary/4499261"
+    },
+    {
+     "at": "2026-12-17T12:05",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-holiday-20th-anniversary/4499274"
+    },
+    {
+     "at": "2026-12-17T16:00",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-holiday-20th-anniversary/4499300"
+    },
+    {
+     "at": "2026-12-17T19:05",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-holiday-20th-anniversary/4499289"
+    }
+   ]
+  },
+  {
+   "title": "Wild Horse Nine",
+   "rating": "R",
+   "runtime_min": 117,
+   "url": "https://www.terracetheater.com/movie/wild-horse-nine/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:55",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4516292"
+    },
+    {
+     "at": "2026-12-12T18:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499331"
+    },
+    {
+     "at": "2026-12-12T21:05",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499325"
+    },
+    {
+     "at": "2026-12-13T12:15",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499164"
+    },
+    {
+     "at": "2026-12-13T16:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499172"
+    },
+    {
+     "at": "2026-12-13T18:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499187"
+    },
+    {
+     "at": "2026-12-13T21:05",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499181"
+    },
+    {
+     "at": "2026-12-14T12:15",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499192"
+    },
+    {
+     "at": "2026-12-14T16:30",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499200"
+    },
+    {
+     "at": "2026-12-14T18:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499215"
+    },
+    {
+     "at": "2026-12-14T21:05",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499209"
+    },
+    {
+     "at": "2026-12-15T12:15",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499220"
+    },
+    {
+     "at": "2026-12-15T14:15",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499243"
+    },
+    {
+     "at": "2026-12-15T16:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499228"
+    },
+    {
+     "at": "2026-12-15T18:30",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499237"
+    },
+    {
+     "at": "2026-12-15T21:15",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4500468"
+    },
+    {
+     "at": "2026-12-16T12:15",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499248"
+    },
+    {
+     "at": "2026-12-16T16:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499256"
+    },
+    {
+     "at": "2026-12-16T18:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499271"
+    },
+    {
+     "at": "2026-12-16T21:05",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499265"
+    },
+    {
+     "at": "2026-12-17T12:15",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499276"
+    },
+    {
+     "at": "2026-12-17T18:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499299"
+    },
+    {
+     "at": "2026-12-17T21:05",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/wild-horse-nine/4499293"
+    }
+   ]
+  },
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": 97,
+   "url": "https://www.terracetheater.com/movie/elf/",
+   "shows": [
+    {
+     "at": "2026-12-12T13:00",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/elf/4201573"
+    }
+   ]
+  },
+  {
+   "title": "The Only Living Pickpocket In New York",
+   "rating": "R",
+   "runtime_min": 88,
+   "url": "https://www.terracetheater.com/movie/the-only-living-pickpocket-in-new-york/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-only-living-pickpocket-in-new-york/4499333"
+    },
+    {
+     "at": "2026-12-13T12:20",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-only-living-pickpocket-in-new-york/4499186"
+    },
+    {
+     "at": "2026-12-13T14:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-only-living-pickpocket-in-new-york/4499189"
+    },
+    {
+     "at": "2026-12-14T12:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-only-living-pickpocket-in-new-york/4499214"
+    },
+    {
+     "at": "2026-12-14T14:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-only-living-pickpocket-in-new-york/4499217"
+    },
+    {
+     "at": "2026-12-15T12:20",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-only-living-pickpocket-in-new-york/4499242"
+    },
+    {
+     "at": "2026-12-15T14:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-only-living-pickpocket-in-new-york/4499245"
+    },
+    {
+     "at": "2026-12-16T12:20",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-only-living-pickpocket-in-new-york/4499270"
+    },
+    {
+     "at": "2026-12-16T14:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-only-living-pickpocket-in-new-york/4499273"
+    },
+    {
+     "at": "2026-12-17T12:00",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-only-living-pickpocket-in-new-york/4499298"
+    },
+    {
+     "at": "2026-12-17T14:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-only-living-pickpocket-in-new-york/4499301"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": 129,
+   "url": "https://www.terracetheater.com/movie/i-play-rocky/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:15",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/i-play-rocky/4499311"
+    },
+    {
+     "at": "2026-12-12T19:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/i-play-rocky/4499323"
+    },
+    {
+     "at": "2026-12-13T14:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/i-play-rocky/4499167"
+    },
+    {
+     "at": "2026-12-13T19:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/i-play-rocky/4499179"
+    },
+    {
+     "at": "2026-12-13T21:30",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/i-play-rocky/4499183"
+    },
+    {
+     "at": "2026-12-14T14:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/i-play-rocky/4499195"
+    },
+    {
+     "at": "2026-12-14T20:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/i-play-rocky/4499211"
+    },
+    {
+     "at": "2026-12-15T14:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/i-play-rocky/4499223"
+    },
+    {
+     "at": "2026-12-15T21:30",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/i-play-rocky/4499239"
+    },
+    {
+     "at": "2026-12-16T14:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/i-play-rocky/4499251"
+    },
+    {
+     "at": "2026-12-16T19:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/i-play-rocky/4499263"
+    },
+    {
+     "at": "2026-12-16T21:30",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/i-play-rocky/4499267"
+    },
+    {
+     "at": "2026-12-17T14:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/i-play-rocky/4499279"
+    }
+   ]
+  },
+  {
+   "title": "Focker In-Law",
+   "rating": "PG-13",
+   "runtime_min": 105,
+   "url": "https://www.terracetheater.com/movie/focker-in-law/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:30",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/focker-in-law/4499312"
+    },
+    {
+     "at": "2026-12-12T16:35",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/focker-in-law/4499315"
+    },
+    {
+     "at": "2026-12-12T21:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/focker-in-law/4499329"
+    },
+    {
+     "at": "2026-12-13T14:30",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/focker-in-law/4499168"
+    },
+    {
+     "at": "2026-12-13T16:35",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/focker-in-law/4499171"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/focker-in-law/4499178"
+    },
+    {
+     "at": "2026-12-13T21:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/focker-in-law/4499185"
+    },
+    {
+     "at": "2026-12-14T14:30",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/focker-in-law/4499196"
+    },
+    {
+     "at": "2026-12-15T14:30",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/focker-in-law/4499224"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/focker-in-law/4499234"
+    },
+    {
+     "at": "2026-12-15T21:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/focker-in-law/4499241"
+    },
+    {
+     "at": "2026-12-16T14:30",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/focker-in-law/4499252"
+    },
+    {
+     "at": "2026-12-16T16:35",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/focker-in-law/4499255"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/focker-in-law/4499262"
+    },
+    {
+     "at": "2026-12-16T21:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/focker-in-law/4499269"
+    },
+    {
+     "at": "2026-12-17T17:00",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/focker-in-law/4499283"
+    },
+    {
+     "at": "2026-12-17T21:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/focker-in-law/4499297"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 159,
+   "url": "https://www.terracetheater.com/movie/the-hunger-games-sunrise-on-the-reaping/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499313"
+    },
+    {
+     "at": "2026-12-12T15:30",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499314"
+    },
+    {
+     "at": "2026-12-12T17:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499318"
+    },
+    {
+     "at": "2026-12-12T18:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499320"
+    },
+    {
+     "at": "2026-12-12T20:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499324"
+    },
+    {
+     "at": "2026-12-13T14:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499169"
+    },
+    {
+     "at": "2026-12-13T15:30",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499170"
+    },
+    {
+     "at": "2026-12-13T17:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499174"
+    },
+    {
+     "at": "2026-12-13T18:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499176"
+    },
+    {
+     "at": "2026-12-13T20:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499180"
+    },
+    {
+     "at": "2026-12-14T12:25",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499193"
+    },
+    {
+     "at": "2026-12-14T14:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499197"
+    },
+    {
+     "at": "2026-12-14T15:30",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499198"
+    },
+    {
+     "at": "2026-12-14T17:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499202"
+    },
+    {
+     "at": "2026-12-14T20:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499208"
+    },
+    {
+     "at": "2026-12-15T12:25",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499221"
+    },
+    {
+     "at": "2026-12-15T14:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499225"
+    },
+    {
+     "at": "2026-12-15T15:30",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499226"
+    },
+    {
+     "at": "2026-12-15T18:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499230"
+    },
+    {
+     "at": "2026-12-15T20:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499236"
+    },
+    {
+     "at": "2026-12-16T12:25",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499249"
+    },
+    {
+     "at": "2026-12-16T14:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499253"
+    },
+    {
+     "at": "2026-12-16T15:30",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499254"
+    },
+    {
+     "at": "2026-12-16T17:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499258"
+    },
+    {
+     "at": "2026-12-16T18:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499260"
+    },
+    {
+     "at": "2026-12-16T20:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499264"
+    },
+    {
+     "at": "2026-12-17T12:25",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499277"
+    },
+    {
+     "at": "2026-12-17T14:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499281"
+    },
+    {
+     "at": "2026-12-17T17:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4499286"
+    }
+   ]
+  },
+  {
+   "title": "Elsinore",
+   "rating": "R",
+   "runtime_min": 111,
+   "url": "https://www.terracetheater.com/movie/elsinore/",
+   "shows": [
+    {
+     "at": "2026-12-12T16:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/elsinore/4499317"
+    },
+    {
+     "at": "2026-12-12T21:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/elsinore/4499328"
+    },
+    {
+     "at": "2026-12-13T11:55",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/elsinore/4499163"
+    },
+    {
+     "at": "2026-12-13T16:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/elsinore/4499173"
+    },
+    {
+     "at": "2026-12-13T21:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/elsinore/4499184"
+    },
+    {
+     "at": "2026-12-14T11:55",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/elsinore/4499191"
+    },
+    {
+     "at": "2026-12-14T16:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/elsinore/4499201"
+    },
+    {
+     "at": "2026-12-14T21:55",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/elsinore/4499212"
+    },
+    {
+     "at": "2026-12-15T11:55",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/elsinore/4499219"
+    },
+    {
+     "at": "2026-12-15T16:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/elsinore/4499229"
+    },
+    {
+     "at": "2026-12-15T21:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/elsinore/4499240"
+    },
+    {
+     "at": "2026-12-16T11:55",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/elsinore/4499247"
+    },
+    {
+     "at": "2026-12-16T16:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/elsinore/4499257"
+    },
+    {
+     "at": "2026-12-16T21:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/elsinore/4499268"
+    },
+    {
+     "at": "2026-12-17T11:55",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/elsinore/4499275"
+    },
+    {
+     "at": "2026-12-17T16:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/elsinore/4499285"
+    },
+    {
+     "at": "2026-12-17T21:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/elsinore/4499296"
+    }
+   ]
+  },
+  {
+   "title": "A Christmas Story",
+   "rating": "PG",
+   "runtime_min": 94,
+   "url": "https://www.terracetheater.com/movie/a-christmas-story/",
+   "shows": [
+    {
+     "at": "2026-12-13T13:00",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/a-christmas-story/4485911"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/a-christmas-story/4485912"
+    }
+   ]
+  },
+  {
+   "title": "$5 Mystery Movie 12/14/26",
+   "rating": "PG-13",
+   "runtime_min": 125,
+   "url": "https://www.terracetheater.com/movie/5-mystery-movie-121426/",
+   "shows": [
+    {
+     "at": "2026-12-14T18:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/5-mystery-movie-121426/4478305"
+    }
+   ]
+  },
+  {
+   "title": "National Lampoon's Christmas Vacation",
+   "rating": "PG-13",
+   "runtime_min": 97,
+   "url": "https://www.terracetheater.com/movie/national-lampoons-christmas-vacation/",
+   "shows": [
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": true,
+     "url": "https://www.terracetheater.com/checkout/showing/national-lampoons-christmas-vacation/4185240"
+    },
+    {
+     "at": "2026-12-14T21:10",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/national-lampoons-christmas-vacation/4185241"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://www.terracetheater.com/movie/avengers-doomsday/",
+   "shows": [
+    {
+     "at": "2026-12-17T14:00",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/avengers-doomsday/3714517"
+    },
+    {
+     "at": "2026-12-17T15:30",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/avengers-doomsday/3714516"
+    },
+    {
+     "at": "2026-12-17T18:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/avengers-doomsday/3714514"
+    },
+    {
+     "at": "2026-12-17T20:40",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/avengers-doomsday/3714515"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://www.terracetheater.com/movie/dune-part-three/",
+   "shows": [
+    {
+     "at": "2026-12-17T14:50",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/dune-part-three/4166100"
+    },
+    {
+     "at": "2026-12-17T17:45",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/dune-part-three/4166101"
+    },
+    {
+     "at": "2026-12-17T19:20",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/dune-part-three/4166102"
+    },
+    {
+     "at": "2026-12-17T21:00",
+     "sold_out": false,
+     "url": "https://www.terracetheater.com/checkout/showing/dune-part-three/4166131"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

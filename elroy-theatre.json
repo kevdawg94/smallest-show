@@ -1,0 +1,42 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "elroy-theatre",
+ "name": "Elroy Theatre",
+ "city": "madison",
+ "area": "Elroy",
+ "region": "Southwest Wisconsin",
+ "url": "https://www.elroytheatre.com/",
+ "films": [
+  {
+   "title": "Focker-in-Law",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.elroytheatre.com/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://www.elroytheatre.com/"
+    },
+    {
+     "at": "2026-12-13T13:30",
+     "sold_out": false,
+     "url": "https://www.elroytheatre.com/"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://www.elroytheatre.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

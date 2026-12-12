@@ -1,0 +1,370 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "sag-harbor-cinema",
+ "name": "Sag Harbor Cinema",
+ "city": "longisland",
+ "area": "Sag Harbor",
+ "region": "East End",
+ "url": "https://sagharborcinema.org/",
+ "films": [
+  {
+   "title": "The Santa Clause",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://sagharborcinema.org/films/the-santa-clause/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:00",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673764~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-13T12:00",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673661~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    }
+   ]
+  },
+  {
+   "title": "Paper Tiger",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://sagharborcinema.org/films/paper-tiger/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:30",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673767~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-12T21:00",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673768~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-13T17:00",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673649~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-13T19:45",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673650~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-14T14:45",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673651~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-14T20:00",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673652~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-15T14:45",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673653~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-15T17:15",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673654~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-16T20:15",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673655~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://sagharborcinema.org/films/behemoth/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:45",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673820~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-12T15:30",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673821~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-12T18:00",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673823~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-12T20:30",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673822~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-13T14:30",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673687~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-13T17:30",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673688~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-13T20:00",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673683~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-14T14:30",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673684~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-14T17:00",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673689~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-14T19:45",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673690~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-15T15:00",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673691~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-15T17:30",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673685~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-15T20:00",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673692~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-16T14:45",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673693~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-16T17:45",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673694~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-16T20:00",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673686~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-17T14:45",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673696~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-17T17:45",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673695~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-17T20:15",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673697~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    }
+   ]
+  },
+  {
+   "title": "Fatherland",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://sagharborcinema.org/films/fatherland/",
+   "shows": [
+    {
+     "at": "2026-12-12T13:15",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673817~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-12T18:15",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673815~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-13T17:45",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673662~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-13T20:15",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673665~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-14T15:00",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673666~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-14T20:15",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673663~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-15T15:15",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673664~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-15T17:45",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673667~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-16T20:30",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673668~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-17T18:00",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673670~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-17T20:45",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673669~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://sagharborcinema.org/films/i-play-rocky/",
+   "shows": [
+    {
+     "at": "2026-12-12T15:00",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673812~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-12T17:45",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673813~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673656~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-14T17:15",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673657~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-15T19:45",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673658~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-16T14:30",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673659~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-16T17:15",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673660~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    }
+   ]
+  },
+  {
+   "title": "Ink",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://sagharborcinema.org/films/ink/",
+   "shows": [
+    {
+     "at": "2026-12-12T15:15",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673771~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-12T20:45",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673809~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-13T15:00",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673676~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-14T17:30",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673678~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-15T20:15",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673679~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-16T15:00",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673680~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-16T17:30",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673681~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-17T15:00",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673682~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://sagharborcinema.org/films/dune-part-three/",
+   "shows": [
+    {
+     "at": "2026-12-17T14:30",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673671~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-17T17:30",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673672~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    },
+    {
+     "at": "2026-12-17T20:30",
+     "sold_out": false,
+     "url": "https://tickets.sagharborcinema.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=673673~bd26ead1-7722-4224-a8b5-ec4b638bcf23"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

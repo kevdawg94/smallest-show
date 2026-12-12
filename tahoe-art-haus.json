@@ -1,0 +1,121 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "tahoe-art-haus",
+ "name": "Tahoe Art Haus & Cinema",
+ "city": "reno",
+ "area": "Tahoe City",
+ "region": "Lake Tahoe",
+ "url": "https://www.tahoearthauscinema.com/",
+ "films": [
+  {
+   "title": "You Can See Everything",
+   "rating": null,
+   "runtime_min": 174,
+   "url": "https://tahoearthauscinema.com/movie/you-can-see-everything/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:30",
+     "sold_out": false,
+     "url": "https://tahoearthauscinema.com/checkout/showing/you-can-see-everything/4474198"
+    },
+    {
+     "at": "2026-12-12T19:30",
+     "sold_out": false,
+     "url": "https://tahoearthauscinema.com/checkout/showing/you-can-see-everything/4474194"
+    },
+    {
+     "at": "2026-12-13T12:30",
+     "sold_out": false,
+     "url": "https://tahoearthauscinema.com/checkout/showing/you-can-see-everything/4474199"
+    },
+    {
+     "at": "2026-12-13T19:30",
+     "sold_out": false,
+     "url": "https://tahoearthauscinema.com/checkout/showing/you-can-see-everything/4474195"
+    },
+    {
+     "at": "2026-12-14T16:15",
+     "sold_out": false,
+     "url": "https://tahoearthauscinema.com/checkout/showing/you-can-see-everything/4474190"
+    },
+    {
+     "at": "2026-12-14T20:00",
+     "sold_out": false,
+     "url": "https://tahoearthauscinema.com/checkout/showing/you-can-see-everything/4474197"
+    },
+    {
+     "at": "2026-12-15T16:15",
+     "sold_out": false,
+     "url": "https://tahoearthauscinema.com/checkout/showing/you-can-see-everything/4474191"
+    },
+    {
+     "at": "2026-12-15T20:00",
+     "sold_out": false,
+     "url": "https://tahoearthauscinema.com/checkout/showing/you-can-see-everything/4474196"
+    },
+    {
+     "at": "2026-12-16T16:15",
+     "sold_out": false,
+     "url": "https://tahoearthauscinema.com/checkout/showing/you-can-see-everything/4474192"
+    },
+    {
+     "at": "2026-12-17T16:15",
+     "sold_out": false,
+     "url": "https://tahoearthauscinema.com/checkout/showing/you-can-see-everything/4474193"
+    }
+   ]
+  },
+  {
+   "title": "Warren Miller's Days Off",
+   "rating": null,
+   "runtime_min": 90,
+   "url": "https://tahoearthauscinema.com/movie/warren-millers-days-off/",
+   "shows": [
+    {
+     "at": "2026-12-12T17:00",
+     "sold_out": false,
+     "url": "https://tahoearthauscinema.com/checkout/showing/warren-millers-days-off/4065408"
+    },
+    {
+     "at": "2026-12-13T17:00",
+     "sold_out": true,
+     "url": "https://tahoearthauscinema.com/checkout/showing/warren-millers-days-off/4065409"
+    }
+   ]
+  },
+  {
+   "title": "Freeride: No Second Run",
+   "rating": null,
+   "runtime_min": 60,
+   "url": "https://tahoearthauscinema.com/movie/freeride-no-second-run/",
+   "shows": [
+    {
+     "at": "2026-12-16T20:00",
+     "sold_out": false,
+     "url": "https://tahoearthauscinema.com/checkout/showing/freeride-no-second-run/4339842"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://tahoearthauscinema.com/movie/dune-part-three/",
+   "shows": [
+    {
+     "at": "2026-12-17T20:00",
+     "sold_out": false,
+     "url": "https://tahoearthauscinema.com/checkout/showing/dune-part-three/4183895"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,63 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "pierres-victor",
+ "name": "Pierre's Theatre",
+ "city": "idahofalls",
+ "area": "Victor",
+ "region": "Teton Valley",
+ "url": "https://pierrestheatre.com",
+ "films": [
+  {
+   "title": "Ebenezer: A Christmas Carol",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=z0tkk47nezsg3hkhx4d4t9he2w",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/267?siteToken=z0tkk47nezsg3hkhx4d4t9he2w"
+    },
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/268?siteToken=z0tkk47nezsg3hkhx4d4t9he2w"
+    }
+   ]
+  },
+  {
+   "title": "Family Christmas Story Hour",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=z0tkk47nezsg3hkhx4d4t9he2w",
+   "shows": [
+    {
+     "at": "2026-12-14T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/283?siteToken=z0tkk47nezsg3hkhx4d4t9he2w"
+    }
+   ]
+  },
+  {
+   "title": "Interfaith Community Choir: Christmas Concert",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=z0tkk47nezsg3hkhx4d4t9he2w",
+   "shows": [
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/271?siteToken=z0tkk47nezsg3hkhx4d4t9he2w"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

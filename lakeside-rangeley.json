@@ -1,0 +1,65 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "lakeside-rangeley",
+ "name": "Lakeside Theater",
+ "city": "centralme",
+ "area": "Rangeley",
+ "region": "Farmington",
+ "url": "https://rangeleyarts.org/events/category/movies/",
+ "films": [
+  {
+   "title": "Wild Horse",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://rangeleyarts.org/event/movie-wild-horse/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": false,
+     "url": "https://rangeleyarts.org/event/movie-wild-horse/"
+    },
+    {
+     "at": "2026-12-12T17:00",
+     "sold_out": false,
+     "url": "https://rangeleyarts.org/event/movie-wild-horse/"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://rangeleyarts.org/event/movie-wild-horse/"
+    },
+    {
+     "at": "2026-12-13T17:00",
+     "sold_out": false,
+     "url": "https://rangeleyarts.org/event/movie-wild-horse/"
+    }
+   ]
+  },
+  {
+   "title": "Drummer Boy",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://rangeleyarts.org/event/re-drummer-boy/",
+   "shows": [
+    {
+     "at": "2026-12-18T17:00",
+     "sold_out": false,
+     "url": "https://rangeleyarts.org/event/re-drummer-boy/"
+    },
+    {
+     "at": "2026-12-18T20:00",
+     "sold_out": false,
+     "url": "https://rangeleyarts.org/event/re-drummer-boy/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

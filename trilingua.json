@@ -1,0 +1,45 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "trilingua",
+ "name": "TriLingua",
+ "city": "msp",
+ "area": "East Side",
+ "region": "St. Paul",
+ "url": "https://trilinguacinema.org/",
+ "films": [
+  {
+   "title": "Atanarjuat: The Fast Runner",
+   "rating": null,
+   "runtime_min": 172,
+   "url": "https://trilinguacinema.org/",
+   "shows": [
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://trilinguacinema.org/purchase/10479/"
+    }
+   ]
+  },
+  {
+   "title": "The Ballad of Narayama",
+   "rating": null,
+   "runtime_min": 130,
+   "url": "https://trilinguacinema.org/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:25",
+     "sold_out": false,
+     "url": "https://trilinguacinema.org/purchase/10531/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

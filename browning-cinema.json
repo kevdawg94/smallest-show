@@ -1,0 +1,76 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "browning-cinema",
+ "name": "Browning Cinema",
+ "city": "michiana",
+ "area": "Notre Dame",
+ "region": "South Bend & Notre Dame",
+ "url": "https://performingarts.nd.edu/film-series/",
+ "films": [
+  {
+   "title": "The Magic Flute (Mozart)",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://performingarts.nd.edu/event/19727/the-magic-flute-mozart/",
+   "shows": [
+    {
+     "at": "2026-12-12T13:00",
+     "sold_out": false,
+     "url": "https://dpactickets.nd.edu/19727/19728"
+    }
+   ]
+  },
+  {
+   "title": "Edward Scissorhands (1990)",
+   "rating": "PG-13",
+   "runtime_min": 105,
+   "url": "https://performingarts.nd.edu/event/20330/edward-scissorhands-1990/",
+   "shows": [
+    {
+     "at": "2026-12-12T18:30",
+     "sold_out": false,
+     "url": "https://dpactickets.nd.edu/20330/20331"
+    },
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://dpactickets.nd.edu/20330/20332"
+    }
+   ]
+  },
+  {
+   "title": "The Polar Express (2004)",
+   "rating": "G",
+   "runtime_min": 100,
+   "url": "https://performingarts.nd.edu/event/19844/the-polar-express-2004/",
+   "shows": [
+    {
+     "at": "2026-12-13T13:00",
+     "sold_out": false,
+     "url": "https://dpactickets.nd.edu/19844/19845"
+    }
+   ]
+  },
+  {
+   "title": "The Store (1983)",
+   "rating": null,
+   "runtime_min": 118,
+   "url": "https://performingarts.nd.edu/event/20333/the-store-1983/",
+   "shows": [
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://dpactickets.nd.edu/20333/20334"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": true
+}

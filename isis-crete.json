@@ -1,0 +1,37 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "isis-crete",
+ "name": "Isis Theatre",
+ "city": "lincoln",
+ "area": "Crete",
+ "region": "Lincoln",
+ "url": "https://creteisistheatre.com/",
+ "films": [
+  {
+   "title": "Zero A.D.",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://creteisistheatre.com/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://creteisistheatre.com/"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://creteisistheatre.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T02:23",
+ "error": true,
+ "warning": null
+}

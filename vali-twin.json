@@ -1,0 +1,65 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "vali-twin",
+ "name": "Vali Twin Cinema",
+ "city": "cody",
+ "area": "Powell",
+ "region": "Powell",
+ "url": "https://www.valitwincinema.com/",
+ "films": [
+  {
+   "title": "Zero Ad: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": 98,
+   "url": "https://8579.formovietickets.com/T.ASP?WCI=BT&Page=schedule&SelectedDate=20261212",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://8579.formovietickets.com/T.ASP?WCI=BT&Page=schedule&SelectedDate=20261212"
+    },
+    {
+     "at": "2026-12-13T15:00",
+     "sold_out": false,
+     "url": "https://8579.formovietickets.com/T.ASP?WCI=BT&Page=schedule&SelectedDate=20261213"
+    },
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://8579.formovietickets.com/T.ASP?WCI=BT&Page=schedule&SelectedDate=20261217"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": 120,
+   "url": "https://8579.formovietickets.com/T.ASP?WCI=BT&Page=schedule&SelectedDate=20261212",
+   "shows": [
+    {
+     "at": "2026-12-12T19:15",
+     "sold_out": false,
+     "url": "https://8579.formovietickets.com/T.ASP?WCI=BT&Page=schedule&SelectedDate=20261212"
+    },
+    {
+     "at": "2026-12-13T15:15",
+     "sold_out": false,
+     "url": "https://8579.formovietickets.com/T.ASP?WCI=BT&Page=schedule&SelectedDate=20261213"
+    },
+    {
+     "at": "2026-12-17T19:15",
+     "sold_out": false,
+     "url": "https://8579.formovietickets.com/T.ASP?WCI=BT&Page=schedule&SelectedDate=20261217"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

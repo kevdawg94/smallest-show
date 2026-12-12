@@ -1,0 +1,83 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "independence-cinemas",
+ "name": "Independence Cinemas",
+ "city": "joplin",
+ "area": "Independence",
+ "region": "Parsons & Independence",
+ "url": "https://independencecinemas.com/",
+ "films": [
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 158,
+   "url": "https://independencecinemas.com/",
+   "shows": [
+    {
+     "at": "2026-12-12T15:00",
+     "sold_out": false,
+     "url": "https://independencecinemas.com/"
+    },
+    {
+     "at": "2026-12-12T18:30",
+     "sold_out": false,
+     "url": "https://independencecinemas.com/"
+    }
+   ]
+  },
+  {
+   "title": "Zero A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://independencecinemas.com/",
+   "shows": [
+    {
+     "at": "2026-12-12T15:00",
+     "sold_out": false,
+     "url": "https://independencecinemas.com/"
+    },
+    {
+     "at": "2026-12-12T18:00",
+     "sold_out": false,
+     "url": "https://independencecinemas.com/"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://independencecinemas.com/",
+   "shows": [
+    {
+     "at": "2026-12-17T15:30",
+     "sold_out": false,
+     "url": "https://independencecinemas.com/"
+    },
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://independencecinemas.com/"
+    },
+    {
+     "at": "2026-12-18T15:30",
+     "sold_out": false,
+     "url": "https://independencecinemas.com/"
+    },
+    {
+     "at": "2026-12-18T19:00",
+     "sold_out": false,
+     "url": "https://independencecinemas.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

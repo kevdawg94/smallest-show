@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "west-point-community-theatre",
+ "name": "West Point Community Theatre",
+ "city": "omaha",
+ "area": "West Point",
+ "region": "West Point",
+ "url": "https://www.westpointcommunitytheatre.com/movies.html",
+ "films": [
+  {
+   "title": "Jimmy",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.westpointcommunitytheatre.com/movies.html",
+   "shows": [
+    {
+     "at": "2026-12-12T19:30",
+     "sold_out": false,
+     "url": "https://www.westpointcommunitytheatre.com/movies.html"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://www.westpointcommunitytheatre.com/movies.html"
+    }
+   ]
+  },
+  {
+   "title": "Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.westpointcommunitytheatre.com/movies.html",
+   "shows": [
+    {
+     "at": "2026-12-18T19:30",
+     "sold_out": false,
+     "url": "https://www.westpointcommunitytheatre.com/movies.html"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

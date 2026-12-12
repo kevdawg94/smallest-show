@@ -1,0 +1,859 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "alamo-seaport",
+ "name": "Alamo Seaport",
+ "city": "boston",
+ "area": "Seaport",
+ "region": "Brookline & Boston",
+ "url": "https://drafthouse.com/boston/theater/seaport",
+ "films": [
+  {
+   "title": "Project Hail Mary",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/boston/show/project-hail-mary?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-12T10:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/project-hail-mary/2901/39078"
+    },
+    {
+     "at": "2026-12-13T11:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/project-hail-mary/2901/39156"
+    },
+    {
+     "at": "2026-12-14T18:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/project-hail-mary/2901/39573"
+    },
+    {
+     "at": "2026-12-15T10:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/project-hail-mary/2901/39599"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/boston/show/the-hunger-games-sunrise-on-the-reaping?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-12T11:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-hunger-games-sunrise-on-the-reaping/2901/38878"
+    },
+    {
+     "at": "2026-12-12T11:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-hunger-games-sunrise-on-the-reaping/2901/39525"
+    },
+    {
+     "at": "2026-12-12T15:40",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-hunger-games-sunrise-on-the-reaping/2901/39526"
+    },
+    {
+     "at": "2026-12-12T18:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-hunger-games-sunrise-on-the-reaping/2901/38874"
+    },
+    {
+     "at": "2026-12-12T19:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-hunger-games-sunrise-on-the-reaping/2901/39527"
+    },
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-hunger-games-sunrise-on-the-reaping/2901/39529"
+    },
+    {
+     "at": "2026-12-12T22:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-hunger-games-sunrise-on-the-reaping/2901/38875"
+    },
+    {
+     "at": "2026-12-13T11:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-hunger-games-sunrise-on-the-reaping/2901/39082"
+    },
+    {
+     "at": "2026-12-13T14:50",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-hunger-games-sunrise-on-the-reaping/2901/39549"
+    },
+    {
+     "at": "2026-12-13T18:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-hunger-games-sunrise-on-the-reaping/2901/39561"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-hunger-games-sunrise-on-the-reaping/2901/39155"
+    },
+    {
+     "at": "2026-12-14T11:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-hunger-games-sunrise-on-the-reaping/2901/39566"
+    },
+    {
+     "at": "2026-12-14T14:50",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-hunger-games-sunrise-on-the-reaping/2901/39565"
+    },
+    {
+     "at": "2026-12-14T18:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-hunger-games-sunrise-on-the-reaping/2901/39567"
+    },
+    {
+     "at": "2026-12-15T11:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-hunger-games-sunrise-on-the-reaping/2901/39592"
+    },
+    {
+     "at": "2026-12-15T11:50",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-hunger-games-sunrise-on-the-reaping/2901/39613"
+    },
+    {
+     "at": "2026-12-15T14:50",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-hunger-games-sunrise-on-the-reaping/2901/39593"
+    },
+    {
+     "at": "2026-12-15T18:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-hunger-games-sunrise-on-the-reaping/2901/39594"
+    }
+   ]
+  },
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": 102,
+   "url": "https://drafthouse.com/boston/show/elf?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-12T12:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/movie-party-elf-movie-party-sing-along/2901/37892"
+    },
+    {
+     "at": "2026-12-12T15:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/movie-party-elf-movie-party-sing-along/2901/37893"
+    },
+    {
+     "at": "2026-12-14T18:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/elf/2901/39588"
+    },
+    {
+     "at": "2026-12-15T18:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/elf/2901/39617"
+    }
+   ]
+  },
+  {
+   "title": "Focker In-Law",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/boston/show/focker-in-law?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-12T12:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/focker-in-law/2901/39540"
+    },
+    {
+     "at": "2026-12-12T15:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/focker-in-law/2901/39541"
+    },
+    {
+     "at": "2026-12-12T18:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/focker-in-law/2901/39539"
+    },
+    {
+     "at": "2026-12-12T21:05",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/focker-in-law/2901/39538"
+    },
+    {
+     "at": "2026-12-13T12:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/focker-in-law/2901/39558"
+    },
+    {
+     "at": "2026-12-13T15:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/focker-in-law/2901/39557"
+    },
+    {
+     "at": "2026-12-13T18:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/focker-in-law/2901/39559"
+    },
+    {
+     "at": "2026-12-14T12:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/focker-in-law/2901/39582"
+    },
+    {
+     "at": "2026-12-14T15:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/focker-in-law/2901/39583"
+    },
+    {
+     "at": "2026-12-14T18:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/focker-in-law/2901/39581"
+    },
+    {
+     "at": "2026-12-15T12:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/focker-in-law/2901/39606"
+    },
+    {
+     "at": "2026-12-15T15:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/focker-in-law/2901/39609"
+    },
+    {
+     "at": "2026-12-15T18:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/focker-in-law/2901/39611"
+    }
+   ]
+  },
+  {
+   "title": "Paper Tiger",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/boston/show/paper-tiger?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-12T12:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/paper-tiger/2901/39523"
+    },
+    {
+     "at": "2026-12-12T16:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/paper-tiger/2901/39543"
+    },
+    {
+     "at": "2026-12-13T12:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/paper-tiger/2901/39545"
+    },
+    {
+     "at": "2026-12-13T19:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/paper-tiger/2901/39547"
+    },
+    {
+     "at": "2026-12-14T13:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/paper-tiger/2901/39564"
+    },
+    {
+     "at": "2026-12-14T15:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/paper-tiger/2901/39568"
+    },
+    {
+     "at": "2026-12-15T12:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/paper-tiger/2901/39589"
+    },
+    {
+     "at": "2026-12-15T18:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/paper-tiger/2901/39591"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/boston/show/behemoth?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-12T12:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/behemoth/2901/39532"
+    },
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/behemoth/2901/39533"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/behemoth/2901/39530"
+    },
+    {
+     "at": "2026-12-12T22:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/behemoth/2901/39531"
+    },
+    {
+     "at": "2026-12-13T12:25",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/behemoth/2901/39550"
+    },
+    {
+     "at": "2026-12-13T15:05",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/behemoth/2901/39551"
+    },
+    {
+     "at": "2026-12-13T18:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/behemoth/2901/39554"
+    },
+    {
+     "at": "2026-12-14T11:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/behemoth/2901/39570"
+    },
+    {
+     "at": "2026-12-14T15:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/behemoth/2901/39571"
+    },
+    {
+     "at": "2026-12-14T18:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/behemoth/2901/39572"
+    },
+    {
+     "at": "2026-12-15T11:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/behemoth/2901/39595"
+    },
+    {
+     "at": "2026-12-15T15:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/behemoth/2901/39596"
+    },
+    {
+     "at": "2026-12-15T18:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/behemoth/2901/39597"
+    }
+   ]
+  },
+  {
+   "title": "Elsinore",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/boston/show/elsinore?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-12T12:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/elsinore/2901/38141"
+    },
+    {
+     "at": "2026-12-12T15:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/elsinore/2901/38144"
+    },
+    {
+     "at": "2026-12-12T18:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/elsinore/2901/38142"
+    },
+    {
+     "at": "2026-12-12T21:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/elsinore/2901/38143"
+    },
+    {
+     "at": "2026-12-13T12:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/elsinore/2901/38147"
+    },
+    {
+     "at": "2026-12-13T15:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/elsinore/2901/38145"
+    },
+    {
+     "at": "2026-12-13T18:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/elsinore/2901/38146"
+    },
+    {
+     "at": "2026-12-14T12:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/elsinore/2901/39576"
+    },
+    {
+     "at": "2026-12-14T15:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/elsinore/2901/39575"
+    },
+    {
+     "at": "2026-12-14T18:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/elsinore/2901/39577"
+    },
+    {
+     "at": "2026-12-15T12:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/elsinore/2901/39600"
+    },
+    {
+     "at": "2026-12-15T15:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/elsinore/2901/39601"
+    },
+    {
+     "at": "2026-12-15T18:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/elsinore/2901/39602"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/boston/show/violent-night-2?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-12T13:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/violent-night-2/2901/39534"
+    },
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/violent-night-2/2901/39535"
+    },
+    {
+     "at": "2026-12-12T19:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/violent-night-2/2901/39536"
+    },
+    {
+     "at": "2026-12-12T22:20",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/violent-night-2/2901/39537"
+    },
+    {
+     "at": "2026-12-13T13:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/violent-night-2/2901/39553"
+    },
+    {
+     "at": "2026-12-13T16:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/violent-night-2/2901/39555"
+    },
+    {
+     "at": "2026-12-13T19:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/violent-night-2/2901/39552"
+    },
+    {
+     "at": "2026-12-14T13:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/violent-night-2/2901/39579"
+    },
+    {
+     "at": "2026-12-14T16:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/violent-night-2/2901/39578"
+    },
+    {
+     "at": "2026-12-14T19:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/violent-night-2/2901/39580"
+    },
+    {
+     "at": "2026-12-15T13:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/violent-night-2/2901/39603"
+    },
+    {
+     "at": "2026-12-15T16:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/violent-night-2/2901/39604"
+    },
+    {
+     "at": "2026-12-15T19:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/violent-night-2/2901/39605"
+    }
+   ]
+  },
+  {
+   "title": "The Holiday 20th Anniversary",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/boston/show/the-holiday-20th-anniversary?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-12T13:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-holiday-20th-anniversary/2901/39542"
+    },
+    {
+     "at": "2026-12-12T15:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-holiday-20th-anniversary/2901/38877"
+    },
+    {
+     "at": "2026-12-12T18:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-holiday-20th-anniversary/2901/39528"
+    },
+    {
+     "at": "2026-12-12T18:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-holiday-20th-anniversary/2901/39473"
+    },
+    {
+     "at": "2026-12-13T11:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-holiday-20th-anniversary/2901/39556"
+    },
+    {
+     "at": "2026-12-13T14:40",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-holiday-20th-anniversary/2901/39626"
+    },
+    {
+     "at": "2026-12-13T15:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-holiday-20th-anniversary/2901/39614"
+    },
+    {
+     "at": "2026-12-13T18:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-holiday-20th-anniversary/2901/39083"
+    },
+    {
+     "at": "2026-12-14T11:35",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-holiday-20th-anniversary/2901/39584"
+    },
+    {
+     "at": "2026-12-14T14:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-holiday-20th-anniversary/2901/39615"
+    },
+    {
+     "at": "2026-12-14T18:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-holiday-20th-anniversary/2901/39586"
+    },
+    {
+     "at": "2026-12-15T11:35",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-holiday-20th-anniversary/2901/39607"
+    },
+    {
+     "at": "2026-12-15T14:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-holiday-20th-anniversary/2901/39618"
+    },
+    {
+     "at": "2026-12-15T15:40",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-holiday-20th-anniversary/2901/39612"
+    },
+    {
+     "at": "2026-12-15T18:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-holiday-20th-anniversary/2901/39610"
+    }
+   ]
+  },
+  {
+   "title": "The Odyssey",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/boston/show/the-odyssey?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-odyssey/2901/39079"
+    },
+    {
+     "at": "2026-12-13T18:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-odyssey/2901/39157"
+    },
+    {
+     "at": "2026-12-14T14:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-odyssey/2901/39574"
+    },
+    {
+     "at": "2026-12-15T14:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-odyssey/2901/39598"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/boston/show/i-play-rocky?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-12T15:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/i-play-rocky/2901/39524"
+    },
+    {
+     "at": "2026-12-12T20:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/i-play-rocky/2901/39544"
+    },
+    {
+     "at": "2026-12-13T15:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/i-play-rocky/2901/39546"
+    },
+    {
+     "at": "2026-12-13T18:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/i-play-rocky/2901/39548"
+    },
+    {
+     "at": "2026-12-14T12:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/i-play-rocky/2901/39569"
+    },
+    {
+     "at": "2026-12-14T16:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/i-play-rocky/2901/39563"
+    },
+    {
+     "at": "2026-12-15T15:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/i-play-rocky/2901/39590"
+    }
+   ]
+  },
+  {
+   "title": "UFC 335: Oliveira vs. Lopes",
+   "rating": "NR",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/boston/show/ufc-335-oliveira-vs-lopes?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-12T21:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/ufc-335-oliveira-vs-lopes/2901/39159"
+    }
+   ]
+  },
+  {
+   "title": "The Spiral",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/boston/show/the-spiral?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-12T21:55",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-spiral/2901/38880"
+    },
+    {
+     "at": "2026-12-14T15:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-spiral/2901/39585"
+    },
+    {
+     "at": "2026-12-15T15:10",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/the-spiral/2901/39608"
+    }
+   ]
+  },
+  {
+   "title": "How the Grinch Stole Christmas",
+   "rating": "PG",
+   "runtime_min": 110,
+   "url": "https://drafthouse.com/boston/show/movie-party-dr-seuss-how-the-grinch-stole-christmas-2000?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-13T12:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/movie-party-dr-seuss-how-the-grinch-stole-christmas-2000/2901/37894"
+    }
+   ]
+  },
+  {
+   "title": "Little Women (2019)",
+   "rating": "PG",
+   "runtime_min": 140,
+   "url": "https://drafthouse.com/boston/show/sad-girl-cinema-club-little-women-2019?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-13T15:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/sad-girl-cinema-club-little-women-2019/2901/37895"
+    },
+    {
+     "at": "2026-12-14T11:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/sad-girl-cinema-club-little-women-2019/2901/39587"
+    },
+    {
+     "at": "2026-12-15T11:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/sad-girl-cinema-club-little-women-2019/2901/39616"
+    }
+   ]
+  },
+  {
+   "title": "National Lampoon's Christmas Vacation",
+   "rating": "PG-13",
+   "runtime_min": 102,
+   "url": "https://drafthouse.com/boston/show/movie-party-national-lampoons-christmas-vacation?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/movie-party-national-lampoons-christmas-vacation/2901/37896"
+    }
+   ]
+  },
+  {
+   "title": "Crunchyroll Anime Nights Sneak Peek (12/14/2026)",
+   "rating": "NR",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/boston/show/crunchyroll-anime-nights-sneak-peek-12-14-2026?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-14T19:15",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/crunchyroll-anime-nights-sneak-peek-12-14-2026/2901/38367"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://drafthouse.com/boston/show/advance-screening-dune-part-three-hdr-by-barco-insider-screening?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-15T18:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/advance-screening-dune-part-three-hdr-by-barco-insider-screening/2901/38348"
+    },
+    {
+     "at": "2026-12-17T16:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/dune-part-three/2901/37465"
+    },
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/dune-part-three/2901/35098"
+    },
+    {
+     "at": "2026-12-17T22:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/dune-part-three/2901/34803"
+    }
+   ]
+  },
+  {
+   "title": "Eyes Wide Shut",
+   "rating": "R",
+   "runtime_min": 164,
+   "url": "https://drafthouse.com/boston/show/queer-film-theory-101-eyes-wide-shut?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/queer-film-theory-101-eyes-wide-shut/2901/37897"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://drafthouse.com/boston/show/avengers-doomsday?cinemaId=2901",
+   "shows": [
+    {
+     "at": "2026-12-17T13:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/avengers-doomsday/2901/39378"
+    },
+    {
+     "at": "2026-12-17T14:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/avengers-doomsday/2901/38575"
+    },
+    {
+     "at": "2026-12-17T15:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/avengers-doomsday/2901/35096"
+    },
+    {
+     "at": "2026-12-17T16:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/avengers-doomsday/2901/39379"
+    },
+    {
+     "at": "2026-12-17T18:00",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/avengers-doomsday/2901/35095"
+    },
+    {
+     "at": "2026-12-17T18:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/avengers-doomsday/2901/38576"
+    },
+    {
+     "at": "2026-12-17T20:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/avengers-doomsday/2901/39380"
+    },
+    {
+     "at": "2026-12-17T22:30",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/avengers-doomsday/2901/38577"
+    },
+    {
+     "at": "2026-12-17T22:45",
+     "sold_out": false,
+     "url": "https://drafthouse.com/boston/tickets/avengers-doomsday/2901/35097"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

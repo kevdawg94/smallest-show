@@ -1,0 +1,85 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "indigo-las-vegas",
+ "name": "Indigo Theater",
+ "city": "abq",
+ "area": "Las Vegas",
+ "region": "Las Vegas",
+ "url": "https://www.indigotheater.rocks/",
+ "films": [
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=crpbd49gbz2hhrea57hemf69y8",
+   "shows": [
+    {
+     "at": "2026-12-12T12:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7396?siteToken=crpbd49gbz2hhrea57hemf69y8"
+    },
+    {
+     "at": "2026-12-12T14:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7398?siteToken=crpbd49gbz2hhrea57hemf69y8"
+    },
+    {
+     "at": "2026-12-12T17:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7400?siteToken=crpbd49gbz2hhrea57hemf69y8"
+    },
+    {
+     "at": "2026-12-13T12:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7397?siteToken=crpbd49gbz2hhrea57hemf69y8"
+    },
+    {
+     "at": "2026-12-13T14:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7399?siteToken=crpbd49gbz2hhrea57hemf69y8"
+    },
+    {
+     "at": "2026-12-13T17:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7401?siteToken=crpbd49gbz2hhrea57hemf69y8"
+    },
+    {
+     "at": "2026-12-14T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7402?siteToken=crpbd49gbz2hhrea57hemf69y8"
+    },
+    {
+     "at": "2026-12-15T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7403?siteToken=crpbd49gbz2hhrea57hemf69y8"
+    },
+    {
+     "at": "2026-12-16T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7404?siteToken=crpbd49gbz2hhrea57hemf69y8"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=crpbd49gbz2hhrea57hemf69y8",
+   "shows": [
+    {
+     "at": "2026-12-17T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7405?siteToken=crpbd49gbz2hhrea57hemf69y8"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

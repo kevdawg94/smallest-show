@@ -1,0 +1,65 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "alex",
+ "name": "Alex Theatre",
+ "city": "la",
+ "area": "Glendale",
+ "region": "Valley & Pasadena",
+ "url": "https://cinema.thealex.com/",
+ "films": [
+  {
+   "title": "Ray Gunn",
+   "rating": "PG",
+   "runtime_min": 119,
+   "url": "https://cinema.thealex.com/movie/ray-gunn/",
+   "shows": [
+    {
+     "at": "2026-12-14T10:00",
+     "sold_out": false,
+     "url": "https://cinema.thealex.com/checkout/showing/ray-gunn/4293071"
+    },
+    {
+     "at": "2026-12-15T10:00",
+     "sold_out": false,
+     "url": "https://cinema.thealex.com/checkout/showing/ray-gunn/4293072"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://cinema.thealex.com/movie/dune-part-three/",
+   "shows": [
+    {
+     "at": "2026-12-17T14:00",
+     "sold_out": false,
+     "url": "https://cinema.thealex.com/checkout/showing/dune-part-three/3734551"
+    },
+    {
+     "at": "2026-12-17T17:10",
+     "sold_out": false,
+     "url": "https://cinema.thealex.com/checkout/showing/dune-part-three/3734552"
+    },
+    {
+     "at": "2026-12-17T20:20",
+     "sold_out": false,
+     "url": "https://cinema.thealex.com/checkout/showing/dune-part-three/3734553"
+    },
+    {
+     "at": "2026-12-17T23:30",
+     "sold_out": false,
+     "url": "https://cinema.thealex.com/checkout/showing/dune-part-three/3734554"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

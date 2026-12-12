@@ -1,0 +1,161 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "greenbelt-cinema",
+ "name": "Greenbelt Cinema",
+ "city": "dc",
+ "area": "Greenbelt",
+ "region": "Maryland",
+ "url": "https://www.greenbeltcinema.org/",
+ "films": [
+  {
+   "title": "The Polar Express",
+   "rating": "G",
+   "runtime_min": 99,
+   "url": "https://greenbeltcinema.org/movie/the-polar-express/",
+   "shows": [
+    {
+     "at": "2026-12-12T13:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-polar-express/4365841"
+    }
+   ]
+  },
+  {
+   "title": "Elsinore",
+   "rating": "R",
+   "runtime_min": 111,
+   "url": "https://greenbeltcinema.org/movie/elsinore/",
+   "shows": [
+    {
+     "at": "2026-12-12T13:30",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/elsinore/4500775"
+    },
+    {
+     "at": "2026-12-12T20:20",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/elsinore/4501905"
+    },
+    {
+     "at": "2026-12-13T17:30",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/elsinore/4500776"
+    },
+    {
+     "at": "2026-12-14T13:50",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/elsinore/4500777"
+    },
+    {
+     "at": "2026-12-14T17:30",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/elsinore/4500926"
+    },
+    {
+     "at": "2026-12-15T17:30",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/elsinore/4500778"
+    },
+    {
+     "at": "2026-12-16T19:20",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/elsinore/4500779"
+    },
+    {
+     "at": "2026-12-17T17:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/elsinore/4500780"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": "R",
+   "runtime_min": 126,
+   "url": "https://greenbeltcinema.org/movie/club-kid/",
+   "shows": [
+    {
+     "at": "2026-12-12T17:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/club-kid/4500783"
+    },
+    {
+     "at": "2026-12-12T20:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/club-kid/4501906"
+    },
+    {
+     "at": "2026-12-13T13:50",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/club-kid/4500784"
+    },
+    {
+     "at": "2026-12-14T13:30",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/club-kid/4500788"
+    },
+    {
+     "at": "2026-12-15T19:40",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/club-kid/4500787"
+    },
+    {
+     "at": "2026-12-16T19:40",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/club-kid/4500786"
+    },
+    {
+     "at": "2026-12-17T19:40",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/club-kid/4500785"
+    }
+   ]
+  },
+  {
+   "title": "Fatherland",
+   "rating": null,
+   "runtime_min": 82,
+   "url": "https://greenbeltcinema.org/movie/fatherland/",
+   "shows": [
+    {
+     "at": "2026-12-12T17:20",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/fatherland/4500790"
+    },
+    {
+     "at": "2026-12-13T13:30",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/fatherland/4500791"
+    },
+    {
+     "at": "2026-12-14T17:50",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/fatherland/4500794"
+    },
+    {
+     "at": "2026-12-15T20:05",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/fatherland/4500795"
+    },
+    {
+     "at": "2026-12-16T17:30",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/fatherland/4500796"
+    },
+    {
+     "at": "2026-12-17T19:20",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/fatherland/4500797"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

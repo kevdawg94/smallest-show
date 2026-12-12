@@ -1,0 +1,60 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "uw-cinematheque",
+ "name": "UW Cinematheque",
+ "city": "madison",
+ "area": "Campus",
+ "region": "Campus & Downtown",
+ "url": "https://cinema.wisc.edu/",
+ "films": [
+  {
+   "title": "Fanny and Alexander",
+   "rating": null,
+   "runtime_min": 188,
+   "url": "https://cinema.wisc.edu/new-restorations-and-special-presentations-2/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": false,
+     "url": "https://today.wisc.edu/events/view/223635"
+    }
+   ]
+  },
+  {
+   "title": "Communication Arts Showcase - Fall 2026",
+   "rating": null,
+   "runtime_min": 90,
+   "url": "https://cinema.wisc.edu/new-restorations-and-special-presentations-2/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://today.wisc.edu/events/view/223646",
+     "venue": "Marquee"
+    }
+   ]
+  },
+  {
+   "title": "Blue",
+   "rating": null,
+   "runtime_min": 76,
+   "url": "https://cinema.wisc.edu/at-the-chazen-the-spirit-of-zeitgeist/",
+   "shows": [
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://today.wisc.edu/events/view/223586",
+     "venue": "Chazen"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

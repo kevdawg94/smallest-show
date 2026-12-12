@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "arena-theater",
+ "name": "Arena Theater",
+ "city": "mendocino",
+ "area": "Point Arena",
+ "region": "Mendocino Coast",
+ "url": "https://arenatheater.org/",
+ "films": [
+  {
+   "title": "Arthur Christmas",
+   "rating": null,
+   "runtime_min": 97,
+   "url": "https://arenatheater.eventive.org/films/6b033b2d7fc5ec84ef2f72d2",
+   "shows": [
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://arenatheater.eventive.org/schedule /6b033b8d7ea2f968a1e436ee"
+    }
+   ]
+  },
+  {
+   "title": "Wild Horse Nine",
+   "rating": null,
+   "runtime_min": 117,
+   "url": "https://arenatheater.eventive.org/films/6b0de4b75dfa7ff32d364e57",
+   "shows": [
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://arenatheater.eventive.org/schedule /6b17131ba6fe2d6b6c2a8fb8"
+    },
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://arenatheater.eventive.org/schedule /6b17135da9ffc7160811b38c"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

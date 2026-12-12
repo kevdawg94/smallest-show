@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "tahqua-land-theatre",
+ "name": "Tahqua Land Theatre",
+ "city": "upmichigan",
+ "area": "Newberry",
+ "region": "Escanaba & Manistique",
+ "url": "https://tahquatheater.com/",
+ "films": [
+  {
+   "title": "Ebeneezer",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://tahquatheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://tahquatheater.com/"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://tahquatheater.com/"
+    }
+   ]
+  },
+  {
+   "title": "Avengers Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://tahquatheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-18T19:00",
+     "sold_out": false,
+     "url": "https://tahquatheater.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,95 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "cameo",
+ "name": "Cameo",
+ "city": "bay",
+ "area": "St. Helena",
+ "region": "North Bay",
+ "url": "https://www.cameocinema.com/",
+ "films": [
+  {
+   "title": "Hershey",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=ngdcybs2pe7aqsn3zewdgzctjm",
+   "shows": [
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6960?siteToken=ngdcybs2pe7aqsn3zewdgzctjm"
+    },
+    {
+     "at": "2026-12-12T19:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6961?siteToken=ngdcybs2pe7aqsn3zewdgzctjm"
+    },
+    {
+     "at": "2026-12-13T17:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6963?siteToken=ngdcybs2pe7aqsn3zewdgzctjm"
+    },
+    {
+     "at": "2026-12-15T19:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6967?siteToken=ngdcybs2pe7aqsn3zewdgzctjm"
+    },
+    {
+     "at": "2026-12-16T17:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6969?siteToken=ngdcybs2pe7aqsn3zewdgzctjm"
+    },
+    {
+     "at": "2026-12-17T19:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6972?siteToken=ngdcybs2pe7aqsn3zewdgzctjm"
+    }
+   ]
+  },
+  {
+   "title": "The Only Living Pickpocket in New York",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=ngdcybs2pe7aqsn3zewdgzctjm",
+   "shows": [
+    {
+     "at": "2026-12-12T17:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6965?siteToken=ngdcybs2pe7aqsn3zewdgzctjm"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6962?siteToken=ngdcybs2pe7aqsn3zewdgzctjm"
+    },
+    {
+     "at": "2026-12-15T17:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6966?siteToken=ngdcybs2pe7aqsn3zewdgzctjm"
+    },
+    {
+     "at": "2026-12-16T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6968?siteToken=ngdcybs2pe7aqsn3zewdgzctjm"
+    },
+    {
+     "at": "2026-12-16T19:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6970?siteToken=ngdcybs2pe7aqsn3zewdgzctjm"
+    },
+    {
+     "at": "2026-12-17T17:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6971?siteToken=ngdcybs2pe7aqsn3zewdgzctjm"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

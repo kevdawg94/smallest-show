@@ -1,0 +1,607 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "the-main",
+ "name": "The Main",
+ "city": "msp",
+ "area": "St. Anthony Main",
+ "region": "Minneapolis",
+ "url": "https://mspfilm.org/showtimes/",
+ "films": [
+  {
+   "title": "Bitter Christmas",
+   "rating": "R",
+   "runtime_min": 111,
+   "url": "https://mspfilm.org/show/bitter-christmas/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/bitter-christmas/"
+    },
+    {
+     "at": "2026-12-12T16:15",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/bitter-christmas/"
+    },
+    {
+     "at": "2026-12-12T21:40",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/bitter-christmas/"
+    },
+    {
+     "at": "2026-12-13T11:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/bitter-christmas/"
+    },
+    {
+     "at": "2026-12-13T16:15",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/bitter-christmas/"
+    },
+    {
+     "at": "2026-12-13T19:10",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/bitter-christmas/"
+    },
+    {
+     "at": "2026-12-15T12:50",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/bitter-christmas/"
+    },
+    {
+     "at": "2026-12-15T16:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/bitter-christmas/"
+    },
+    {
+     "at": "2026-12-15T19:10",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/bitter-christmas/"
+    },
+    {
+     "at": "2026-12-16T12:50",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/bitter-christmas/"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/bitter-christmas/"
+    },
+    {
+     "at": "2026-12-16T19:10",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/bitter-christmas/"
+    },
+    {
+     "at": "2026-12-17T12:50",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/bitter-christmas/"
+    }
+   ]
+  },
+  {
+   "title": "Cinema Club: A Month in Minnesota",
+   "rating": null,
+   "runtime_min": 40,
+   "url": "https://mspfilm.org/show/cinema-club-a-month-in-minnesota/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/cinema-club-a-month-in-minnesota/"
+    },
+    {
+     "at": "2026-12-12T13:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/cinema-club-a-month-in-minnesota/"
+    }
+   ]
+  },
+  {
+   "title": "Rex: A Dinosaur’s Story",
+   "rating": "8+",
+   "runtime_min": 106,
+   "url": "https://mspfilm.org/show/rex-a-dinosaurs-story/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/rex-a-dinosaurs-story/"
+    },
+    {
+     "at": "2026-12-13T11:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/rex-a-dinosaurs-story/"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": 124,
+   "url": "https://mspfilm.org/show/behemoth/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/behemoth/"
+    },
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/behemoth/"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/behemoth/"
+    },
+    {
+     "at": "2026-12-12T21:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/behemoth/"
+    },
+    {
+     "at": "2026-12-13T12:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/behemoth/"
+    },
+    {
+     "at": "2026-12-13T16:10",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/behemoth/"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/behemoth/"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/behemoth/"
+    },
+    {
+     "at": "2026-12-15T12:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/behemoth/"
+    },
+    {
+     "at": "2026-12-15T15:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/behemoth/"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/behemoth/"
+    },
+    {
+     "at": "2026-12-16T12:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/behemoth/"
+    },
+    {
+     "at": "2026-12-16T15:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/behemoth/"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/behemoth/"
+    },
+    {
+     "at": "2026-12-17T12:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/behemoth/"
+    },
+    {
+     "at": "2026-12-17T15:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/behemoth/"
+    },
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/behemoth/"
+    },
+    {
+     "at": "2026-12-17T21:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/behemoth/"
+    }
+   ]
+  },
+  {
+   "title": "Minotaur",
+   "rating": "R",
+   "runtime_min": 141,
+   "url": "https://mspfilm.org/show/minotaur/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/minotaur/"
+    },
+    {
+     "at": "2026-12-12T15:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/minotaur/"
+    },
+    {
+     "at": "2026-12-12T18:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/minotaur/"
+    },
+    {
+     "at": "2026-12-12T21:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/minotaur/"
+    },
+    {
+     "at": "2026-12-13T12:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/minotaur/"
+    },
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/minotaur/"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/minotaur/"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/minotaur/"
+    },
+    {
+     "at": "2026-12-15T12:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/minotaur/"
+    },
+    {
+     "at": "2026-12-15T15:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/minotaur/"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/minotaur/"
+    },
+    {
+     "at": "2026-12-16T12:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/minotaur/"
+    },
+    {
+     "at": "2026-12-16T15:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/minotaur/"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/minotaur/"
+    },
+    {
+     "at": "2026-12-17T15:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/minotaur/"
+    },
+    {
+     "at": "2026-12-17T18:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/minotaur/"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": "R",
+   "runtime_min": 122,
+   "url": "https://mspfilm.org/show/club-kid/",
+   "shows": [
+    {
+     "at": "2026-12-12T13:30",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/club-kid/"
+    },
+    {
+     "at": "2026-12-12T16:05",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/club-kid/"
+    },
+    {
+     "at": "2026-12-12T19:05",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/club-kid/"
+    },
+    {
+     "at": "2026-12-12T21:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/club-kid/"
+    },
+    {
+     "at": "2026-12-13T16:20",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/club-kid/"
+    },
+    {
+     "at": "2026-12-13T19:05",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/club-kid/"
+    },
+    {
+     "at": "2026-12-14T19:05",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/club-kid/"
+    },
+    {
+     "at": "2026-12-15T15:50",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/club-kid/"
+    },
+    {
+     "at": "2026-12-15T19:05",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/club-kid/"
+    },
+    {
+     "at": "2026-12-16T15:50",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/club-kid/"
+    },
+    {
+     "at": "2026-12-16T19:05",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/club-kid/"
+    },
+    {
+     "at": "2026-12-17T15:50",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/club-kid/"
+    },
+    {
+     "at": "2026-12-17T19:05",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/club-kid/"
+    },
+    {
+     "at": "2026-12-17T21:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/club-kid/"
+    }
+   ]
+  },
+  {
+   "title": "Elsinore",
+   "rating": "R",
+   "runtime_min": 111,
+   "url": "https://mspfilm.org/show/elsinore/",
+   "shows": [
+    {
+     "at": "2026-12-12T13:30",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/elsinore/"
+    },
+    {
+     "at": "2026-12-12T18:50",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/elsinore/"
+    },
+    {
+     "at": "2026-12-13T13:30",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/elsinore/"
+    },
+    {
+     "at": "2026-12-13T16:20",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/elsinore/"
+    },
+    {
+     "at": "2026-12-14T19:10",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/elsinore/"
+    },
+    {
+     "at": "2026-12-15T13:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/elsinore/"
+    },
+    {
+     "at": "2026-12-15T16:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/elsinore/"
+    },
+    {
+     "at": "2026-12-16T13:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/elsinore/"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/elsinore/"
+    },
+    {
+     "at": "2026-12-17T13:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/elsinore/"
+    },
+    {
+     "at": "2026-12-17T16:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/elsinore/"
+    }
+   ]
+  },
+  {
+   "title": "Wild Horse Nine",
+   "rating": "R",
+   "runtime_min": 119,
+   "url": "https://mspfilm.org/show/wild-horse-nine/",
+   "shows": [
+    {
+     "at": "2026-12-12T16:10",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-12T19:10",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-12T21:50",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-13T13:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-13T19:10",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-14T19:10",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-15T13:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-15T19:10",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-16T13:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-16T19:10",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-17T13:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-17T21:50",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/wild-horse-nine/"
+    }
+   ]
+  },
+  {
+   "title": "Prince 3121 Las Vegas Live",
+   "rating": null,
+   "runtime_min": 115,
+   "url": "https://mspfilm.org/show/prince-3121-las-vegas-live/",
+   "shows": [
+    {
+     "at": "2026-12-13T13:30",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/prince-3121-las-vegas-live/"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": null,
+   "runtime_min": 150,
+   "url": "https://mspfilm.org/show/dune-part-three/",
+   "shows": [
+    {
+     "at": "2026-12-17T14:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/dune-part-three/"
+    },
+    {
+     "at": "2026-12-17T18:30",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/dune-part-three/"
+    },
+    {
+     "at": "2026-12-17T21:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/dune-part-three/"
+    },
+    {
+     "at": "2026-12-18T12:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/dune-part-three/"
+    },
+    {
+     "at": "2026-12-18T15:15",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/dune-part-three/"
+    },
+    {
+     "at": "2026-12-18T18:30",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/dune-part-three/"
+    },
+    {
+     "at": "2026-12-18T21:45",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/dune-part-three/"
+    }
+   ]
+  },
+  {
+   "title": "All of a Sudden",
+   "rating": "PG-13",
+   "runtime_min": 196,
+   "url": "https://mspfilm.org/show/all-of-a-sudden/",
+   "shows": [
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/all-of-a-sudden/"
+    },
+    {
+     "at": "2026-12-18T11:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/all-of-a-sudden/"
+    },
+    {
+     "at": "2026-12-18T15:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/all-of-a-sudden/"
+    },
+    {
+     "at": "2026-12-18T19:00",
+     "sold_out": false,
+     "url": "https://mspfilm.org/show/all-of-a-sudden/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,42 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "traer-theater",
+ "name": "Traer Theater",
+ "city": "desmoines",
+ "area": "Traer",
+ "region": "Traer",
+ "url": "https://thetraertheater.com/",
+ "films": [
+  {
+   "title": "Focker In-Law",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://thetraertheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://thetraertheater.com/"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://thetraertheater.com/"
+    },
+    {
+     "at": "2026-12-13T18:00",
+     "sold_out": false,
+     "url": "https://thetraertheater.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,71 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "acme-screening-room",
+ "name": "ACME Screening Room",
+ "city": "philly",
+ "area": "Lambertville, NJ",
+ "region": "Suburbs",
+ "url": "https://acmescreeningroom.org/",
+ "films": [
+  {
+   "title": "The Odyssey",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.acmescreeningroom.org/now-playing/the-odyssey",
+   "shows": [
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://ci.ovationtix.com/35991/production/1298909"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.acmescreeningroom.org/now-playing/club-kid",
+   "shows": [
+    {
+     "at": "2026-12-12T19:05",
+     "sold_out": false,
+     "url": "https://ci.ovationtix.com/35991/production/1298352"
+    }
+   ]
+  },
+  {
+   "title": "The Only Living Pickpocket in New York",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.acmescreeningroom.org/now-playing/the-only-living-pickpocket-in-new-york-zpf6p-ww6p7-sl4rx",
+   "shows": [
+    {
+     "at": "2026-12-13T14:45",
+     "sold_out": false,
+     "url": "https://ci.ovationtix.com/35991/production/1296262"
+    }
+   ]
+  },
+  {
+   "title": "Bitter Christmas",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.acmescreeningroom.org/now-playing/bitter-christmas",
+   "shows": [
+    {
+     "at": "2026-12-13T16:25",
+     "sold_out": false,
+     "url": "https://ci.ovationtix.com/35991/production/1298354"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

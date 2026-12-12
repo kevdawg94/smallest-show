@@ -1,0 +1,42 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "midway-burlington",
+ "name": "Midway Theater",
+ "city": "burlingtonco",
+ "area": "Burlington",
+ "region": "Burlington",
+ "url": "https://www.themidwaytheater.org/",
+ "films": [
+  {
+   "title": "Drummer Boy",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=6jabdtcwrj9fgx3x1dtnjnmxa0",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2201?siteToken=6jabdtcwrj9fgx3x1dtnjnmxa0"
+    },
+    {
+     "at": "2026-12-13T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2202?siteToken=6jabdtcwrj9fgx3x1dtnjnmxa0"
+    },
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2203?siteToken=6jabdtcwrj9fgx3x1dtnjnmxa0"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

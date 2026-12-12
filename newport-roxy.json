@@ -1,0 +1,63 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "newport-roxy",
+ "name": "Newport Roxy Theater",
+ "city": "spokane",
+ "area": "Newport",
+ "region": "Newport",
+ "url": "https://www.newportroxy.com/",
+ "films": [
+  {
+   "title": "Free Christmas Movie Marathon",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://newportroxy.com/tickets/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:15",
+     "sold_out": false,
+     "url": "https://newportroxy.com/showings/free-christmas-movie-marathon-2026/"
+    }
+   ]
+  },
+  {
+   "title": "Ebenezer",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://newportroxy.com/tickets/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:30",
+     "sold_out": false,
+     "url": "https://newportroxy.com/showings/ebenezer-2/"
+    },
+    {
+     "at": "2026-12-13T14:30",
+     "sold_out": false,
+     "url": "https://newportroxy.com/showings/ebenezer-3/"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://newportroxy.com/tickets/",
+   "shows": [
+    {
+     "at": "2026-12-18T19:30",
+     "sold_out": false,
+     "url": "https://newportroxy.com/showings/avengers-doomsday/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

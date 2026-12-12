@@ -1,0 +1,951 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "sun-ray",
+ "name": "Sun-Ray Cinema",
+ "city": "tampa",
+ "area": "University Mall",
+ "region": "Tampa",
+ "url": "https://sunraycinema.com/",
+ "films": [
+  {
+   "title": "La Bola Negra",
+   "rating": "R",
+   "runtime_min": 155,
+   "url": "https://sunraycinema.com/movie/la-bola-negra/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/la-bola-negra/4496606"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/la-bola-negra/4496617"
+    },
+    {
+     "at": "2026-12-13T11:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/la-bola-negra/4496861"
+    },
+    {
+     "at": "2026-12-13T18:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/la-bola-negra/4496862"
+    },
+    {
+     "at": "2026-12-14T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/la-bola-negra/4497052"
+    },
+    {
+     "at": "2026-12-15T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/la-bola-negra/4497067"
+    },
+    {
+     "at": "2026-12-16T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/la-bola-negra/4497093"
+    }
+   ]
+  },
+  {
+   "title": "Paper Tiger",
+   "rating": "R",
+   "runtime_min": 115,
+   "url": "https://sunraycinema.com/movie/paper-tiger/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/paper-tiger/4496627"
+    },
+    {
+     "at": "2026-12-12T21:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/paper-tiger/4496628"
+    },
+    {
+     "at": "2026-12-14T16:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/paper-tiger/4497217"
+    },
+    {
+     "at": "2026-12-15T16:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/paper-tiger/4497218"
+    },
+    {
+     "at": "2026-12-16T16:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/paper-tiger/4497219"
+    }
+   ]
+  },
+  {
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "rating": "R",
+   "runtime_min": 141,
+   "url": "https://sunraycinema.com/movie/the-misadventures-of-cliff-booth/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-misadventures-of-cliff-booth/4464483"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-misadventures-of-cliff-booth/4464482"
+    },
+    {
+     "at": "2026-12-13T11:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-misadventures-of-cliff-booth/4464484"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-misadventures-of-cliff-booth/4464485"
+    },
+    {
+     "at": "2026-12-14T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-misadventures-of-cliff-booth/4497042"
+    },
+    {
+     "at": "2026-12-14T19:20",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-misadventures-of-cliff-booth/4497041"
+    },
+    {
+     "at": "2026-12-15T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-misadventures-of-cliff-booth/4497063"
+    },
+    {
+     "at": "2026-12-15T19:20",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-misadventures-of-cliff-booth/4497082"
+    },
+    {
+     "at": "2026-12-16T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-misadventures-of-cliff-booth/4497089"
+    },
+    {
+     "at": "2026-12-16T19:10",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-misadventures-of-cliff-booth/4497107"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 109,
+   "url": "https://sunraycinema.com/movie/hexed/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:10",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/hexed/4496626"
+    },
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/hexed/4496601"
+    },
+    {
+     "at": "2026-12-12T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/hexed/4496611"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/hexed/4496616"
+    },
+    {
+     "at": "2026-12-13T11:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/hexed/4496857"
+    },
+    {
+     "at": "2026-12-13T13:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/hexed/4496858"
+    },
+    {
+     "at": "2026-12-13T18:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/hexed/4496810"
+    },
+    {
+     "at": "2026-12-14T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/hexed/4497046"
+    },
+    {
+     "at": "2026-12-14T16:35",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/hexed/4497047"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/hexed/4497048"
+    },
+    {
+     "at": "2026-12-15T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/hexed/4497065"
+    },
+    {
+     "at": "2026-12-15T16:35",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/hexed/4497071"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/hexed/4497077"
+    },
+    {
+     "at": "2026-12-16T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/hexed/4497091"
+    },
+    {
+     "at": "2026-12-16T16:35",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/hexed/4497097"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/hexed/4497103"
+    }
+   ]
+  },
+  {
+   "title": "Focker In-Law",
+   "rating": "PG-13",
+   "runtime_min": 105,
+   "url": "https://sunraycinema.com/movie/focker-in-law/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/focker-in-law/4496600"
+    },
+    {
+     "at": "2026-12-12T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/focker-in-law/4496607"
+    },
+    {
+     "at": "2026-12-12T19:10",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/focker-in-law/4496619"
+    },
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/focker-in-law/4496623"
+    },
+    {
+     "at": "2026-12-13T11:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/focker-in-law/4496805"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/focker-in-law/4496863"
+    },
+    {
+     "at": "2026-12-13T16:25",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/focker-in-law/4496864"
+    },
+    {
+     "at": "2026-12-13T19:10",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/focker-in-law/4496803"
+    },
+    {
+     "at": "2026-12-14T13:40",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/focker-in-law/4497059"
+    },
+    {
+     "at": "2026-12-14T19:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/focker-in-law/4497039"
+    },
+    {
+     "at": "2026-12-15T13:40",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/focker-in-law/4497061"
+    },
+    {
+     "at": "2026-12-15T19:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/focker-in-law/4497080"
+    },
+    {
+     "at": "2026-12-16T13:40",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/focker-in-law/4497087"
+    },
+    {
+     "at": "2026-12-16T19:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/focker-in-law/4497105"
+    }
+   ]
+  },
+  {
+   "title": "Dune Part 1 and 2",
+   "rating": null,
+   "runtime_min": 322,
+   "url": "https://sunraycinema.com/movie/dune-part-1-and-2/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-1-and-2/4448979"
+    },
+    {
+     "at": "2026-12-13T12:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-1-and-2/4448982"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part One",
+   "rating": "PG-13",
+   "runtime_min": 155,
+   "url": "https://sunraycinema.com/movie/dune-part-one/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-one/4448980"
+    },
+    {
+     "at": "2026-12-13T12:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-one/4448983"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise On The Reaping",
+   "rating": "PG-13",
+   "runtime_min": 158,
+   "url": "https://sunraycinema.com/movie/the-hunger-games-sunrise-on-the-reaping/",
+   "shows": [
+    {
+     "at": "2026-12-12T13:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4496599"
+    },
+    {
+     "at": "2026-12-12T16:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4496613"
+    },
+    {
+     "at": "2026-12-12T18:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4496614"
+    },
+    {
+     "at": "2026-12-12T20:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4496620"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4496865"
+    },
+    {
+     "at": "2026-12-13T17:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4496866"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4496867"
+    },
+    {
+     "at": "2026-12-14T13:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4497055"
+    },
+    {
+     "at": "2026-12-14T16:05",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4497056"
+    },
+    {
+     "at": "2026-12-14T19:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4497057"
+    },
+    {
+     "at": "2026-12-15T13:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4497060"
+    },
+    {
+     "at": "2026-12-15T16:05",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4497068"
+    },
+    {
+     "at": "2026-12-15T19:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4497083"
+    },
+    {
+     "at": "2026-12-16T13:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4497086"
+    },
+    {
+     "at": "2026-12-16T16:05",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4497094"
+    },
+    {
+     "at": "2026-12-16T19:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4497106"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": 127,
+   "url": "https://sunraycinema.com/movie/behemoth/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/behemoth/4496604"
+    },
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/behemoth/4496622"
+    },
+    {
+     "at": "2026-12-13T11:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/behemoth/4496804"
+    },
+    {
+     "at": "2026-12-14T16:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/behemoth/4497054"
+    },
+    {
+     "at": "2026-12-15T16:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/behemoth/4497073"
+    },
+    {
+     "at": "2026-12-16T16:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/behemoth/4497099"
+    }
+   ]
+  },
+  {
+   "title": "The History Of Concrete",
+   "rating": null,
+   "runtime_min": 101,
+   "url": "https://sunraycinema.com/movie/the-history-of-concrete/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-history-of-concrete/4496603"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-history-of-concrete/4496801"
+    },
+    {
+     "at": "2026-12-14T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-history-of-concrete/4497040"
+    },
+    {
+     "at": "2026-12-15T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-history-of-concrete/4497062"
+    },
+    {
+     "at": "2026-12-16T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-history-of-concrete/4497088"
+    }
+   ]
+  },
+  {
+   "title": "The Shop Around the Corner",
+   "rating": null,
+   "runtime_min": 99,
+   "url": "https://sunraycinema.com/movie/the-shop-around-the-corner/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-shop-around-the-corner/4421426"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": 110,
+   "url": "https://sunraycinema.com/movie/violent-night-2/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/violent-night-2/4496602"
+    },
+    {
+     "at": "2026-12-12T16:25",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/violent-night-2/4496608"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/violent-night-2/4496615"
+    },
+    {
+     "at": "2026-12-12T21:20",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/violent-night-2/4496621"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/violent-night-2/4496806"
+    },
+    {
+     "at": "2026-12-13T16:25",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/violent-night-2/4496807"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/violent-night-2/4496808"
+    },
+    {
+     "at": "2026-12-14T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/violent-night-2/4497043"
+    },
+    {
+     "at": "2026-12-14T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/violent-night-2/4497044"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/violent-night-2/4497045"
+    },
+    {
+     "at": "2026-12-15T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/violent-night-2/4497064"
+    },
+    {
+     "at": "2026-12-15T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/violent-night-2/4497070"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/violent-night-2/4497076"
+    },
+    {
+     "at": "2026-12-16T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/violent-night-2/4497090"
+    },
+    {
+     "at": "2026-12-16T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/violent-night-2/4497096"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/violent-night-2/4497102"
+    }
+   ]
+  },
+  {
+   "title": "Ray Gunn",
+   "rating": "PG",
+   "runtime_min": 119,
+   "url": "https://sunraycinema.com/movie/ray-gunn/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:05",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/ray-gunn/4496605"
+    },
+    {
+     "at": "2026-12-12T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/ray-gunn/4496610"
+    },
+    {
+     "at": "2026-12-12T19:05",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/ray-gunn/4496618"
+    },
+    {
+     "at": "2026-12-12T21:35",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/ray-gunn/4496624"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/ray-gunn/4496868"
+    },
+    {
+     "at": "2026-12-13T16:40",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/ray-gunn/4496869"
+    },
+    {
+     "at": "2026-12-13T17:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/ray-gunn/4496859"
+    },
+    {
+     "at": "2026-12-13T20:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/ray-gunn/4496860"
+    },
+    {
+     "at": "2026-12-14T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/ray-gunn/4497049"
+    },
+    {
+     "at": "2026-12-14T16:35",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/ray-gunn/4497050"
+    },
+    {
+     "at": "2026-12-14T19:10",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/ray-gunn/4497051"
+    },
+    {
+     "at": "2026-12-15T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/ray-gunn/4497066"
+    },
+    {
+     "at": "2026-12-15T16:35",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/ray-gunn/4497072"
+    },
+    {
+     "at": "2026-12-15T19:10",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/ray-gunn/4497078"
+    },
+    {
+     "at": "2026-12-16T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/ray-gunn/4497092"
+    },
+    {
+     "at": "2026-12-16T16:35",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/ray-gunn/4497098"
+    },
+    {
+     "at": "2026-12-16T19:10",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/ray-gunn/4497104"
+    }
+   ]
+  },
+  {
+   "title": "Dune Part Two (70MM)",
+   "rating": "PG-13",
+   "runtime_min": 167,
+   "url": "https://sunraycinema.com/movie/dune-part-two-70mm/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-two-70mm/4448981"
+    },
+    {
+     "at": "2026-12-13T14:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-two-70mm/4448984"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": "R",
+   "runtime_min": 126,
+   "url": "https://sunraycinema.com/movie/club-kid/",
+   "shows": [
+    {
+     "at": "2026-12-12T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/club-kid/4496609"
+    },
+    {
+     "at": "2026-12-12T21:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/club-kid/4496625"
+    },
+    {
+     "at": "2026-12-13T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/club-kid/4496802"
+    },
+    {
+     "at": "2026-12-14T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/club-kid/4497038"
+    },
+    {
+     "at": "2026-12-15T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/club-kid/4497069"
+    },
+    {
+     "at": "2026-12-15T19:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/club-kid/4497085"
+    },
+    {
+     "at": "2026-12-16T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/club-kid/4497095"
+    }
+   ]
+  },
+  {
+   "title": "Josephine",
+   "rating": "R",
+   "runtime_min": 119,
+   "url": "https://sunraycinema.com/movie/josephine/",
+   "shows": [
+    {
+     "at": "2026-12-12T16:40",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/josephine/4496612"
+    },
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/josephine/4496809"
+    },
+    {
+     "at": "2026-12-14T17:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/josephine/4497053"
+    },
+    {
+     "at": "2026-12-15T17:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/josephine/4497075"
+    },
+    {
+     "at": "2026-12-16T17:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/josephine/4497101"
+    }
+   ]
+  },
+  {
+   "title": "Crazy Christmas",
+   "rating": null,
+   "runtime_min": 90,
+   "url": "https://sunraycinema.com/movie/crazy-christmas/",
+   "shows": [
+    {
+     "at": "2026-12-13T12:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/crazy-christmas/4323533"
+    }
+   ]
+  },
+  {
+   "title": "Bucaneers vs Ravens",
+   "rating": null,
+   "runtime_min": 210,
+   "url": "https://sunraycinema.com/movie/bucaneers-vs-ravens/",
+   "shows": [
+    {
+     "at": "2026-12-13T13:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/bucaneers-vs-ravens/3952042"
+    }
+   ]
+  },
+  {
+   "title": "Rebelle",
+   "rating": null,
+   "runtime_min": 65,
+   "url": "https://sunraycinema.com/movie/rebelle/",
+   "shows": [
+    {
+     "at": "2026-12-14T19:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/rebelle/4357342"
+    }
+   ]
+  },
+  {
+   "title": "No Clubs Presents: Nova 78",
+   "rating": null,
+   "runtime_min": 78,
+   "url": "https://sunraycinema.com/movie/nova-78/",
+   "shows": [
+    {
+     "at": "2026-12-14T19:20",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/nova-78/4317553"
+    },
+    {
+     "at": "2026-12-15T21:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/nova-78/4509020"
+    },
+    {
+     "at": "2026-12-16T21:25",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/nova-78/4509021"
+    }
+   ]
+  },
+  {
+   "title": "La Bola Negra  (35MM)",
+   "rating": "R",
+   "runtime_min": 155,
+   "url": "https://sunraycinema.com/movie/la-bola-negra-35mm/",
+   "shows": [
+    {
+     "at": "2026-12-15T19:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/la-bola-negra-35mm/4497084"
+    },
+    {
+     "at": "2026-12-16T19:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/la-bola-negra-35mm/4497108"
+    }
+   ]
+  },
+  {
+   "title": "Christmas Vacation",
+   "rating": "PG-13",
+   "runtime_min": 97,
+   "url": "https://sunraycinema.com/movie/christmas-vacation/",
+   "shows": [
+    {
+     "at": "2026-12-16T19:20",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/christmas-vacation/4412349"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://sunraycinema.com/movie/avengers-doomsday-2/",
+   "shows": [
+    {
+     "at": "2026-12-17T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4236683"
+    },
+    {
+     "at": "2026-12-17T15:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4236684"
+    },
+    {
+     "at": "2026-12-17T17:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4450168"
+    },
+    {
+     "at": "2026-12-17T19:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4236685"
+    },
+    {
+     "at": "2026-12-17T21:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4450171"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://sunraycinema.com/movie/dune-part-three/",
+   "shows": [
+    {
+     "at": "2026-12-17T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4167907"
+    },
+    {
+     "at": "2026-12-17T17:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4167908"
+    },
+    {
+     "at": "2026-12-17T20:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4167909"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

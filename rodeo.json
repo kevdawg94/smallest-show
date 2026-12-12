@@ -1,0 +1,76 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "rodeo",
+ "name": "Rodeo Cinema",
+ "city": "okc",
+ "area": "Stockyards City",
+ "region": "Downtown & Midtown",
+ "url": "https://rodeocinema.org/cinema/",
+ "films": [
+  {
+   "title": "A Charlie Brown Christmas",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://rodeocinema.org/events/a-charlie-brown-christmas/",
+   "shows": [
+    {
+     "at": "2026-12-12T13:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/a-charlie-brown-christmas/"
+    }
+   ]
+  },
+  {
+   "title": "White Christmas",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://rodeocinema.org/events/white-christmas/",
+   "shows": [
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/white-christmas/"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/white-christmas/"
+    }
+   ]
+  },
+  {
+   "title": "Krampus",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://rodeocinema.org/events/krampus/",
+   "shows": [
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/krampus/"
+    }
+   ]
+  },
+  {
+   "title": "Eyes Wide Shut",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://rodeocinema.org/events/eyes-wide-shut/",
+   "shows": [
+    {
+     "at": "2026-12-18T19:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/eyes-wide-shut/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

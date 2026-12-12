@@ -1,0 +1,42 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "window-rock-cinema",
+ "name": "Window Rock Cinema",
+ "city": "showlow",
+ "area": "Window Rock",
+ "region": "Navajo Nation",
+ "url": "https://wrcinema.com/",
+ "films": [
+  {
+   "title": "Violent Night 2",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://wrcinema.com/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://wrcinema.com/"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://wrcinema.com/"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://wrcinema.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

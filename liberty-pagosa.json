@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "liberty-pagosa",
+ "name": "Liberty Theatre",
+ "city": "alamosa",
+ "area": "Pagosa Springs",
+ "region": "Pagosa Springs",
+ "url": "https://libertytheatrepagosa.simpletix.com/",
+ "films": [
+  {
+   "title": "Ebenezer",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.simpletix.com/e/ebenezer-tickets-303295",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://www.simpletix.com/e/ebenezer-tickets-303295"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://www.simpletix.com/e/ebenezer-tickets-303295"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part 3",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.simpletix.com/e/dune-part-3-tickets-303296",
+   "shows": [
+    {
+     "at": "2026-12-18T19:00",
+     "sold_out": false,
+     "url": "https://www.simpletix.com/e/dune-part-3-tickets-303296"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": true
+}

@@ -1,0 +1,45 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "elkin-theatre",
+ "name": "Elkin Theatre",
+ "city": "tupelo",
+ "area": "Aberdeen",
+ "region": "Aberdeen & Amory",
+ "url": "https://elkintheatre.com/theatre-schedule",
+ "films": [
+  {
+   "title": "Ebeneezer",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://elkintheatre.com/theatre-schedule",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://elkintheatre.com/theatre-schedule"
+    }
+   ]
+  },
+  {
+   "title": "Polar Express",
+   "rating": "G",
+   "runtime_min": null,
+   "url": "https://elkintheatre.com/theatre-schedule",
+   "shows": [
+    {
+     "at": "2026-12-17T18:00",
+     "sold_out": false,
+     "url": "https://elkintheatre.com/theatre-schedule"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

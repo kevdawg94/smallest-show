@@ -1,0 +1,68 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "aurora-grand",
+ "name": "Aurora Grand Theater",
+ "city": "southeastak",
+ "area": "Downtown Juneau",
+ "region": "Juneau",
+ "url": "https://auroragrandtheater.com/",
+ "films": [
+  {
+   "title": "Elf",
+   "rating": null,
+   "runtime_min": 97,
+   "url": "https://auroragrandtheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-12T17:00",
+     "sold_out": false,
+     "url": "https://auroragrandtheater.com/purchase/18798/"
+    },
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://auroragrandtheater.com/purchase/18800/"
+    }
+   ]
+  },
+  {
+   "title": "Gremlins",
+   "rating": null,
+   "runtime_min": 106,
+   "url": "https://auroragrandtheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:30",
+     "sold_out": false,
+     "url": "https://auroragrandtheater.com/purchase/18799/"
+    },
+    {
+     "at": "2026-12-13T18:30",
+     "sold_out": false,
+     "url": "https://auroragrandtheater.com/purchase/18801/"
+    }
+   ]
+  },
+  {
+   "title": "Casablanca",
+   "rating": null,
+   "runtime_min": 102,
+   "url": "https://auroragrandtheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://auroragrandtheater.com/purchase/19203/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

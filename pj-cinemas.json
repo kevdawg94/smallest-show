@@ -1,0 +1,777 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "pj-cinemas",
+ "name": "PJ Cinemas",
+ "city": "longisland",
+ "area": "Port Jefferson Station",
+ "region": "North Shore",
+ "url": "https://www.mypjcinemas.com/",
+ "films": [
+  {
+   "title": "Ebenezer",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://www.mypjcinemas.com/movie/PortPlaza/EBENEZER",
+   "shows": [
+    {
+     "at": "2026-12-12T12:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/EBENEZER/RS266748737225-118727000003/ticket-selection"
+    },
+    {
+     "at": "2026-12-12T18:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/EBENEZER/RS266748737225-118728000003/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T12:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/EBENEZER/RS266748737225-118751000003/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T18:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/EBENEZER/RS266748737225-118752000003/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T12:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/EBENEZER/RS266748737225-118775000003/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T18:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/EBENEZER/RS266748737225-118776000003/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T12:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/EBENEZER/RS266748737225-118796000003/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T18:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/EBENEZER/RS266748737225-118797000003/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T12:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/EBENEZER/RS266748737225-118816000003/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T18:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/EBENEZER/RS266748737225-118817000003/ticket-selection"
+    }
+   ]
+  },
+  {
+   "title": "Hunger Games Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 158,
+   "url": "https://www.mypjcinemas.com/movie/PortPlaza/HUNGER-GAMES-SUNRISE--ON-THE-REAPING",
+   "shows": [
+    {
+     "at": "2026-12-12T12:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HUNGER-GAMES-SUNRISE--ON-THE-REAPING/RS976957520018-118731000002/ticket-selection"
+    },
+    {
+     "at": "2026-12-12T16:30",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HUNGER-GAMES-SUNRISE--ON-THE-REAPING/RS976957520018-118732000002/ticket-selection"
+    },
+    {
+     "at": "2026-12-12T20:15",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HUNGER-GAMES-SUNRISE--ON-THE-REAPING/RS976957520018-118733000002/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T12:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HUNGER-GAMES-SUNRISE--ON-THE-REAPING/RS976957520018-118755000002/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HUNGER-GAMES-SUNRISE--ON-THE-REAPING/RS976957520018-118756000002/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T19:10",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HUNGER-GAMES-SUNRISE--ON-THE-REAPING/RS976957520018-118757000002/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T12:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HUNGER-GAMES-SUNRISE--ON-THE-REAPING/RS976957520018-118778000002/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T16:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HUNGER-GAMES-SUNRISE--ON-THE-REAPING/RS976957520018-118779000002/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T19:10",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HUNGER-GAMES-SUNRISE--ON-THE-REAPING/RS976957520018-118780000002/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T12:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HUNGER-GAMES-SUNRISE--ON-THE-REAPING/RS976957520018-118799000002/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T16:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HUNGER-GAMES-SUNRISE--ON-THE-REAPING/RS976957520018-118800000002/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T19:10",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HUNGER-GAMES-SUNRISE--ON-THE-REAPING/RS976957520018-118801000002/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T12:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HUNGER-GAMES-SUNRISE--ON-THE-REAPING/RS976957520018-118819000002/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HUNGER-GAMES-SUNRISE--ON-THE-REAPING/RS976957520018-118820000002/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T19:10",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HUNGER-GAMES-SUNRISE--ON-THE-REAPING/RS976957520018-118821000002/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T12:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HUNGER-GAMES-SUNRISE--ON-THE-REAPING/RS976957520018-118832000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T16:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HUNGER-GAMES-SUNRISE--ON-THE-REAPING/RS976957520018-118833000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T19:10",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HUNGER-GAMES-SUNRISE--ON-THE-REAPING/RS976957520018-118834000004/ticket-selection"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": 128,
+   "url": "https://www.mypjcinemas.com/movie/PortPlaza/I-PLAY-ROCKY",
+   "shows": [
+    {
+     "at": "2026-12-12T12:55",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118721000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-12T15:55",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118722000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-12T18:55",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118723000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118720000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T12:55",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118745000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T15:55",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118746000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T18:55",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118747000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T12:55",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118770000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T15:55",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118771000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T18:55",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118772000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T12:55",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118791000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T15:55",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118792000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T18:55",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118793000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T12:55",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118811000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T15:55",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118812000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T18:55",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118813000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T12:55",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118839000006/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T15:55",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118840000006/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T18:55",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118841000006/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T21:30",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/I-PLAY-ROCKY/RS485448259447-118842000006/ticket-selection"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": 110,
+   "url": "https://www.mypjcinemas.com/movie/PortPlaza/VIOLENT-NIGHT-2",
+   "shows": [
+    {
+     "at": "2026-12-12T13:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/VIOLENT-NIGHT-2/RS755688229810-118716000005/ticket-selection"
+    },
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/VIOLENT-NIGHT-2/RS755688229810-118717000005/ticket-selection"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/VIOLENT-NIGHT-2/RS755688229810-118718000005/ticket-selection"
+    },
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/VIOLENT-NIGHT-2/RS755688229810-118719000005/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T13:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/VIOLENT-NIGHT-2/RS755688229810-118740000005/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/VIOLENT-NIGHT-2/RS755688229810-118741000005/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/VIOLENT-NIGHT-2/RS755688229810-118742000005/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T13:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/VIOLENT-NIGHT-2/RS755688229810-118767000005/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T16:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/VIOLENT-NIGHT-2/RS755688229810-118768000005/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/VIOLENT-NIGHT-2/RS755688229810-118769000005/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T13:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/VIOLENT-NIGHT-2/RS755688229810-118788000005/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T16:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/VIOLENT-NIGHT-2/RS755688229810-118789000005/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/VIOLENT-NIGHT-2/RS755688229810-118790000005/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T13:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/VIOLENT-NIGHT-2/RS755688229810-118808000005/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/VIOLENT-NIGHT-2/RS755688229810-118809000005/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/VIOLENT-NIGHT-2/RS755688229810-118810000005/ticket-selection"
+    }
+   ]
+  },
+  {
+   "title": "Focker in Law",
+   "rating": "PG-13",
+   "runtime_min": 105,
+   "url": "https://www.mypjcinemas.com/movie/PortPlaza/FOCKER-IN-LAW",
+   "shows": [
+    {
+     "at": "2026-12-12T13:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/FOCKER-IN-LAW/RS100964238025-118734000001/ticket-selection"
+    },
+    {
+     "at": "2026-12-12T16:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/FOCKER-IN-LAW/RS100964238025-118735000001/ticket-selection"
+    },
+    {
+     "at": "2026-12-12T19:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/FOCKER-IN-LAW/RS100964238025-118736000001/ticket-selection"
+    },
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/FOCKER-IN-LAW/RS100964238025-118737000001/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T13:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/FOCKER-IN-LAW/RS100964238025-118758000001/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T16:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/FOCKER-IN-LAW/RS100964238025-118759000001/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T19:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/FOCKER-IN-LAW/RS100964238025-118760000001/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T13:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/FOCKER-IN-LAW/RS100964238025-118781000001/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T16:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/FOCKER-IN-LAW/RS100964238025-118782000001/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T19:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/FOCKER-IN-LAW/RS100964238025-118783000001/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T13:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/FOCKER-IN-LAW/RS100964238025-118802000001/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T16:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/FOCKER-IN-LAW/RS100964238025-118803000001/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T19:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/FOCKER-IN-LAW/RS100964238025-118804000001/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T13:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/FOCKER-IN-LAW/RS100964238025-118822000001/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T16:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/FOCKER-IN-LAW/RS100964238025-118823000001/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T19:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/FOCKER-IN-LAW/RS100964238025-118824000001/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T13:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/FOCKER-IN-LAW/RS100964238025-118843000008/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T16:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/FOCKER-IN-LAW/RS100964238025-118844000008/ticket-selection"
+    }
+   ]
+  },
+  {
+   "title": "George Michael: The Faith Tour",
+   "rating": "NR",
+   "runtime_min": 113,
+   "url": "https://www.mypjcinemas.com/movie/PortPlaza/GEORGE-MICHAEL-THE-FAITH-TOUR",
+   "shows": [
+    {
+     "at": "2026-12-12T13:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/GEORGE-MICHAEL-THE-FAITH-TOUR/RS585919965103-117221000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-12T19:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/GEORGE-MICHAEL-THE-FAITH-TOUR/RS585919965103-117222000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T13:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/GEORGE-MICHAEL-THE-FAITH-TOUR/RS585919965103-117223000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T19:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/GEORGE-MICHAEL-THE-FAITH-TOUR/RS585919965103-117224000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T13:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/GEORGE-MICHAEL-THE-FAITH-TOUR/RS585919965103-117225000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T19:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/GEORGE-MICHAEL-THE-FAITH-TOUR/RS585919965103-117226000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T13:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/GEORGE-MICHAEL-THE-FAITH-TOUR/RS585919965103-117227000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T19:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/GEORGE-MICHAEL-THE-FAITH-TOUR/RS585919965103-117228000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T13:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/GEORGE-MICHAEL-THE-FAITH-TOUR/RS585919965103-117229000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T19:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/GEORGE-MICHAEL-THE-FAITH-TOUR/RS585919965103-117230000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T13:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/GEORGE-MICHAEL-THE-FAITH-TOUR/RS585919965103-117231000003/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T19:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/GEORGE-MICHAEL-THE-FAITH-TOUR/RS585919965103-117232000003/ticket-selection"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 103,
+   "url": "https://www.mypjcinemas.com/movie/PortPlaza/HEXED",
+   "shows": [
+    {
+     "at": "2026-12-12T13:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118724000006/ticket-selection"
+    },
+    {
+     "at": "2026-12-12T16:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118725000006/ticket-selection"
+    },
+    {
+     "at": "2026-12-12T19:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118713000006/ticket-selection"
+    },
+    {
+     "at": "2026-12-12T21:25",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118726000006/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T13:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118748000006/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T16:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118749000006/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T19:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118739000006/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T13:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118773000006/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T16:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118774000006/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T19:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118766000006/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T13:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118794000006/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T16:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118795000006/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T19:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118787000006/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T13:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118814000006/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T16:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118815000006/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T19:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118807000006/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T13:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118845000005/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T16:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118846000005/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T19:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118847000005/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T21:25",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/HEXED/RS337475847986-118848000005/ticket-selection"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": 127,
+   "url": "https://www.mypjcinemas.com/movie/PortPlaza/BEHEMOTH",
+   "shows": [
+    {
+     "at": "2026-12-12T15:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/BEHEMOTH/RS50988468937-118729000003/ticket-selection"
+    },
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/BEHEMOTH/RS50988468937-118730000003/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T15:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/BEHEMOTH/RS50988468937-118753000003/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T15:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/BEHEMOTH/RS50988468937-118777000003/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T15:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/BEHEMOTH/RS50988468937-118798000003/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T15:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/BEHEMOTH/RS50988468937-118818000003/ticket-selection"
+    }
+   ]
+  },
+  {
+   "title": "Zero Ad: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://www.mypjcinemas.com/movie/PortPlaza/ZERO-AD-THE-BIRTH-OF-CHRIST",
+   "shows": [
+    {
+     "at": "2026-12-12T16:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/ZERO-AD-THE-BIRTH-OF-CHRIST/RS456540202498-118635000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/ZERO-AD-THE-BIRTH-OF-CHRIST/RS456540202498-118636000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-13T16:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/ZERO-AD-THE-BIRTH-OF-CHRIST/RS456540202498-118637000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-14T16:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/ZERO-AD-THE-BIRTH-OF-CHRIST/RS456540202498-118639000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-15T16:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/ZERO-AD-THE-BIRTH-OF-CHRIST/RS456540202498-118641000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-16T16:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/ZERO-AD-THE-BIRTH-OF-CHRIST/RS456540202498-118643000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T16:05",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/ZERO-AD-THE-BIRTH-OF-CHRIST/RS456540202498-118645000003/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T21:30",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/ZERO-AD-THE-BIRTH-OF-CHRIST/RS456540202498-118646000003/ticket-selection"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "NR",
+   "runtime_min": 165,
+   "url": "https://www.mypjcinemas.com/movie/PortPlaza/AVENGERS-DOOMSDAY",
+   "shows": [
+    {
+     "at": "2026-12-17T14:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/AVENGERS-DOOMSDAY/RS762595197436-118855000002/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T16:30",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/AVENGERS-DOOMSDAY/RS762595197436-115975000001/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T18:50",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/AVENGERS-DOOMSDAY/RS762595197436-115967000002/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T19:45",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/AVENGERS-DOOMSDAY/RS762595197436-115976000001/ticket-selection"
+    }
+   ]
+  },
+  {
+   "title": "Dune Part Three",
+   "rating": "PG-13",
+   "runtime_min": 140,
+   "url": "https://www.mypjcinemas.com/movie/PortPlaza/DUNE-PART-THREE",
+   "shows": [
+    {
+     "at": "2026-12-17T16:30",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/DUNE-PART-THREE/RS766665064103-117644000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-17T20:00",
+     "sold_out": false,
+     "url": "https://www.mypjcinemas.com/movies/PortPlaza/DUNE-PART-THREE/RS766665064103-117645000007/ticket-selection"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

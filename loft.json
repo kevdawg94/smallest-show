@@ -1,0 +1,582 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "loft",
+ "name": "Loft",
+ "city": "tucson",
+ "area": "Midtown",
+ "region": "Central",
+ "url": "https://loftcinema.org/showtimes/",
+ "films": [
+  {
+   "title": "Here Comes Mr. Jordan",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://loftcinema.org/film/here-comes-mr-jordan/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/here-comes-mr-jordan/"
+    }
+   ]
+  },
+  {
+   "title": "Wild Horse Nine",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://loftcinema.org/film/wild-horse-nine/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-12T16:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-12T20:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-13T11:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-13T15:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-13T17:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-14T12:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-14T15:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-14T17:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-14T18:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/wild-horse-nine/",
+     "venue": "Open Air Cinema"
+    },
+    {
+     "at": "2026-12-15T12:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-15T15:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-16T12:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-16T15:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-16T18:15",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-16T21:15",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-17T12:15",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-17T14:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/wild-horse-nine/"
+    },
+    {
+     "at": "2026-12-17T17:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/wild-horse-nine/"
+    }
+   ]
+  },
+  {
+   "title": "Elsinore",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://loftcinema.org/film/elsinore/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-12T14:15",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-12T17:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-12T20:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-13T11:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-13T13:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-13T17:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-14T12:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-14T15:15",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-14T17:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-14T20:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-15T12:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-15T15:15",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-15T18:15",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-15T20:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-16T12:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-16T14:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-16T17:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-16T21:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-17T12:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-17T15:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-17T18:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    },
+    {
+     "at": "2026-12-17T20:15",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/elsinore/"
+    }
+   ]
+  },
+  {
+   "title": "Minotaur",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://loftcinema.org/film/minotaur/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    },
+    {
+     "at": "2026-12-12T14:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    },
+    {
+     "at": "2026-12-12T18:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    },
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    },
+    {
+     "at": "2026-12-13T11:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    },
+    {
+     "at": "2026-12-14T12:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    },
+    {
+     "at": "2026-12-14T14:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    },
+    {
+     "at": "2026-12-14T19:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    },
+    {
+     "at": "2026-12-15T12:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    },
+    {
+     "at": "2026-12-15T16:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    },
+    {
+     "at": "2026-12-15T18:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    },
+    {
+     "at": "2026-12-15T20:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    },
+    {
+     "at": "2026-12-16T12:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    },
+    {
+     "at": "2026-12-16T15:15",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    },
+    {
+     "at": "2026-12-16T18:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    },
+    {
+     "at": "2026-12-16T19:15",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    },
+    {
+     "at": "2026-12-17T12:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    },
+    {
+     "at": "2026-12-17T15:15",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    },
+    {
+     "at": "2026-12-17T18:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    },
+    {
+     "at": "2026-12-17T21:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/minotaur/"
+    }
+   ]
+  },
+  {
+   "title": "CatVideoFest 2026",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://loftcinema.org/film/catvideofest-2026/",
+   "shows": [
+    {
+     "at": "2026-12-12T15:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/catvideofest-2026/"
+    }
+   ]
+  },
+  {
+   "title": "Fatherland",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://loftcinema.org/film/fatherland/",
+   "shows": [
+    {
+     "at": "2026-12-12T15:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/fatherland/"
+    },
+    {
+     "at": "2026-12-12T19:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/fatherland/"
+    },
+    {
+     "at": "2026-12-13T11:15",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/fatherland/"
+    },
+    {
+     "at": "2026-12-14T15:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/fatherland/"
+    },
+    {
+     "at": "2026-12-15T15:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/fatherland/"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/fatherland/"
+    },
+    {
+     "at": "2026-12-15T21:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/fatherland/"
+    },
+    {
+     "at": "2026-12-16T15:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/fatherland/"
+    },
+    {
+     "at": "2026-12-16T17:15",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/fatherland/"
+    },
+    {
+     "at": "2026-12-16T18:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/fatherland/",
+     "venue": "Open Air Cinema"
+    },
+    {
+     "at": "2026-12-17T16:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/fatherland/"
+    },
+    {
+     "at": "2026-12-17T21:15",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/fatherland/"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://loftcinema.org/film/club-kid/",
+   "shows": [
+    {
+     "at": "2026-12-12T17:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/club-kid/"
+    },
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/club-kid/"
+    },
+    {
+     "at": "2026-12-14T12:15",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/club-kid/"
+    },
+    {
+     "at": "2026-12-14T17:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/club-kid/"
+    },
+    {
+     "at": "2026-12-15T13:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/club-kid/"
+    },
+    {
+     "at": "2026-12-15T17:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/club-kid/"
+    },
+    {
+     "at": "2026-12-15T18:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/club-kid/",
+     "venue": "Open Air Cinema"
+    },
+    {
+     "at": "2026-12-15T21:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/club-kid/"
+    },
+    {
+     "at": "2026-12-16T12:15",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/club-kid/"
+    },
+    {
+     "at": "2026-12-16T20:15",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/club-kid/"
+    },
+    {
+     "at": "2026-12-17T12:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/club-kid/"
+    },
+    {
+     "at": "2026-12-17T18:45",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/club-kid/",
+     "venue": "Open Air Cinema"
+    }
+   ]
+  },
+  {
+   "title": "Edward Scissorhands",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://loftcinema.org/film/edward-scissorhands/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/edward-scissorhands/",
+     "venue": "Open Air Cinema"
+    },
+    {
+     "at": "2026-12-12T21:15",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/edward-scissorhands/"
+    },
+    {
+     "at": "2026-12-13T14:30",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/edward-scissorhands/"
+    }
+   ]
+  },
+  {
+   "title": "The Very Merry Holiday Sing-A-Long Spectacular!",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://loftcinema.org/film/the-very-merry-holiday-sing-a-long-spectacular/",
+   "shows": [
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/the-very-merry-holiday-sing-a-long-spectacular/"
+    }
+   ]
+  },
+  {
+   "title": "The Incredible Melting Man",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://loftcinema.org/film/the-incredible-melting-man/",
+   "shows": [
+    {
+     "at": "2026-12-14T20:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/the-incredible-melting-man/"
+    }
+   ]
+  },
+  {
+   "title": "Die Hard Holiday Movie Party!",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://loftcinema.org/film/die-hard-holiday-movie-party/",
+   "shows": [
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://loftcinema.org/film/die-hard-holiday-movie-party/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

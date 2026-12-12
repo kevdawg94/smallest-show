@@ -1,0 +1,939 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "boulevard-old-town",
+ "name": "Boulevard Theatres Old Town",
+ "city": "wichita",
+ "area": "Old Town",
+ "region": "Old Town & Downtown",
+ "url": "https://oldtown.blvdtheatres.com/",
+ "films": [
+  {
+   "title": "Focker In-Law",
+   "rating": "PG-13",
+   "runtime_min": 105,
+   "url": "https://oldtown.blvdtheatres.com/movie/focker-in-law/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:45",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/focker-in-law/4509929"
+    },
+    {
+     "at": "2026-12-12T16:45",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/focker-in-law/4509942"
+    },
+    {
+     "at": "2026-12-12T22:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/focker-in-law/4509952"
+    },
+    {
+     "at": "2026-12-13T11:45",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/focker-in-law/4509903"
+    },
+    {
+     "at": "2026-12-13T16:45",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/focker-in-law/4509916"
+    },
+    {
+     "at": "2026-12-13T22:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/focker-in-law/4509926"
+    },
+    {
+     "at": "2026-12-14T11:45",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/focker-in-law/4509963"
+    },
+    {
+     "at": "2026-12-14T16:45",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/focker-in-law/4509976"
+    },
+    {
+     "at": "2026-12-14T22:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/focker-in-law/4509986"
+    },
+    {
+     "at": "2026-12-15T11:45",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/focker-in-law/4509989"
+    },
+    {
+     "at": "2026-12-15T16:45",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/focker-in-law/4510002"
+    },
+    {
+     "at": "2026-12-15T22:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/focker-in-law/4510012"
+    },
+    {
+     "at": "2026-12-16T11:45",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/focker-in-law/4510015"
+    },
+    {
+     "at": "2026-12-16T16:40",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/focker-in-law/4510028"
+    },
+    {
+     "at": "2026-12-16T22:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/focker-in-law/4510039"
+    },
+    {
+     "at": "2026-12-17T11:45",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/focker-in-law/4510045"
+    }
+   ]
+  },
+  {
+   "title": "Zero A.D. The Birth Of Christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://oldtown.blvdtheatres.com/movie/zero-ad-the-birth-of-christ/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:45",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/zero-ad-the-birth-of-christ/4509930"
+    },
+    {
+     "at": "2026-12-12T14:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/zero-ad-the-birth-of-christ/4509935"
+    },
+    {
+     "at": "2026-12-12T16:35",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/zero-ad-the-birth-of-christ/4509940"
+    },
+    {
+     "at": "2026-12-13T11:45",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/zero-ad-the-birth-of-christ/4509904"
+    },
+    {
+     "at": "2026-12-13T14:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/zero-ad-the-birth-of-christ/4509909"
+    },
+    {
+     "at": "2026-12-13T16:35",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/zero-ad-the-birth-of-christ/4509914"
+    },
+    {
+     "at": "2026-12-14T11:45",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/zero-ad-the-birth-of-christ/4509964"
+    },
+    {
+     "at": "2026-12-14T14:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/zero-ad-the-birth-of-christ/4509969"
+    },
+    {
+     "at": "2026-12-14T16:35",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/zero-ad-the-birth-of-christ/4509974"
+    },
+    {
+     "at": "2026-12-15T11:45",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/zero-ad-the-birth-of-christ/4509990"
+    },
+    {
+     "at": "2026-12-15T14:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/zero-ad-the-birth-of-christ/4509995"
+    },
+    {
+     "at": "2026-12-15T16:35",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/zero-ad-the-birth-of-christ/4510000"
+    },
+    {
+     "at": "2026-12-16T11:45",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/zero-ad-the-birth-of-christ/4510016"
+    },
+    {
+     "at": "2026-12-16T14:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/zero-ad-the-birth-of-christ/4510021"
+    },
+    {
+     "at": "2026-12-16T16:35",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/zero-ad-the-birth-of-christ/4510026"
+    },
+    {
+     "at": "2026-12-17T14:20",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/zero-ad-the-birth-of-christ/4510051"
+    }
+   ]
+  },
+  {
+   "title": "Ebenezer",
+   "rating": "PG-13",
+   "runtime_min": 116,
+   "url": "https://oldtown.blvdtheatres.com/movie/ebenezer/",
+   "shows": [
+    {
+     "at": "2026-12-12T11:50",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/ebenezer/4509931"
+    },
+    {
+     "at": "2026-12-12T19:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/ebenezer/4509949"
+    },
+    {
+     "at": "2026-12-13T11:50",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/ebenezer/4509905"
+    },
+    {
+     "at": "2026-12-13T19:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/ebenezer/4509923"
+    },
+    {
+     "at": "2026-12-14T11:50",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/ebenezer/4509965"
+    },
+    {
+     "at": "2026-12-14T19:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/ebenezer/4509983"
+    },
+    {
+     "at": "2026-12-15T11:50",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/ebenezer/4509991"
+    },
+    {
+     "at": "2026-12-15T19:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/ebenezer/4510009"
+    },
+    {
+     "at": "2026-12-16T11:45",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/ebenezer/4510017"
+    },
+    {
+     "at": "2026-12-16T19:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/ebenezer/4510035"
+    },
+    {
+     "at": "2026-12-17T11:50",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/ebenezer/4514071"
+    },
+    {
+     "at": "2026-12-17T14:25",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/ebenezer/4510047"
+    }
+   ]
+  },
+  {
+   "title": "Elsinore",
+   "rating": "R",
+   "runtime_min": 111,
+   "url": "https://oldtown.blvdtheatres.com/movie/elsinore/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4509932"
+    },
+    {
+     "at": "2026-12-12T17:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4509943"
+    },
+    {
+     "at": "2026-12-12T19:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4509948"
+    },
+    {
+     "at": "2026-12-12T22:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4509953"
+    },
+    {
+     "at": "2026-12-13T12:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4509906"
+    },
+    {
+     "at": "2026-12-13T17:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4509917"
+    },
+    {
+     "at": "2026-12-13T19:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4509922"
+    },
+    {
+     "at": "2026-12-13T22:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4509927"
+    },
+    {
+     "at": "2026-12-14T12:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4509966"
+    },
+    {
+     "at": "2026-12-14T17:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4509977"
+    },
+    {
+     "at": "2026-12-14T19:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4509982"
+    },
+    {
+     "at": "2026-12-14T22:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4509987"
+    },
+    {
+     "at": "2026-12-15T12:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4509992"
+    },
+    {
+     "at": "2026-12-15T17:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4510003"
+    },
+    {
+     "at": "2026-12-15T19:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4510008"
+    },
+    {
+     "at": "2026-12-15T22:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4510013"
+    },
+    {
+     "at": "2026-12-16T12:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4510018"
+    },
+    {
+     "at": "2026-12-16T17:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4510029"
+    },
+    {
+     "at": "2026-12-16T22:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4510040"
+    },
+    {
+     "at": "2026-12-17T13:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/elsinore/4510048"
+    }
+   ]
+  },
+  {
+   "title": "Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 158,
+   "url": "https://oldtown.blvdtheatres.com/movie/hunger-games-sunrise-on-the-reaping/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4509933"
+    },
+    {
+     "at": "2026-12-12T15:40",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4456936"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4456937"
+    },
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4456938"
+    },
+    {
+     "at": "2026-12-13T12:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4509907"
+    },
+    {
+     "at": "2026-12-13T15:40",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4456940"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4456941"
+    },
+    {
+     "at": "2026-12-13T21:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4456942"
+    },
+    {
+     "at": "2026-12-14T12:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4509967"
+    },
+    {
+     "at": "2026-12-14T15:40",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4456944"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4456945"
+    },
+    {
+     "at": "2026-12-14T21:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4456946"
+    },
+    {
+     "at": "2026-12-15T12:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4509993"
+    },
+    {
+     "at": "2026-12-15T15:40",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4456948"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4456949"
+    },
+    {
+     "at": "2026-12-15T21:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4456950"
+    },
+    {
+     "at": "2026-12-16T12:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4510019"
+    },
+    {
+     "at": "2026-12-16T15:40",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4456952"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4456953"
+    },
+    {
+     "at": "2026-12-16T21:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4456954"
+    },
+    {
+     "at": "2026-12-17T12:15",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4510049"
+    },
+    {
+     "at": "2026-12-17T19:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hunger-games-sunrise-on-the-reaping/4510043"
+    }
+   ]
+  },
+  {
+   "title": "Project Hail Mary",
+   "rating": "PG-13",
+   "runtime_min": 157,
+   "url": "https://oldtown.blvdtheatres.com/movie/project-hail-mary/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/project-hail-mary/4509950"
+    },
+    {
+     "at": "2026-12-13T20:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/project-hail-mary/4509924"
+    },
+    {
+     "at": "2026-12-14T12:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/project-hail-mary/4509968"
+    },
+    {
+     "at": "2026-12-15T12:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/project-hail-mary/4509994"
+    },
+    {
+     "at": "2026-12-16T20:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/project-hail-mary/4510020"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 109,
+   "url": "https://oldtown.blvdtheatres.com/movie/hexed/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:15",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hexed/4509936"
+    },
+    {
+     "at": "2026-12-12T16:40",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hexed/4509941"
+    },
+    {
+     "at": "2026-12-13T14:15",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hexed/4509910"
+    },
+    {
+     "at": "2026-12-13T16:40",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hexed/4509915"
+    },
+    {
+     "at": "2026-12-14T14:15",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hexed/4509970"
+    },
+    {
+     "at": "2026-12-14T16:40",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hexed/4509975"
+    },
+    {
+     "at": "2026-12-15T14:15",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hexed/4509996"
+    },
+    {
+     "at": "2026-12-15T16:40",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hexed/4510001"
+    },
+    {
+     "at": "2026-12-16T14:15",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hexed/4510022"
+    },
+    {
+     "at": "2026-12-16T16:40",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hexed/4510027"
+    },
+    {
+     "at": "2026-12-17T11:40",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/hexed/4510462"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": 110,
+   "url": "https://oldtown.blvdtheatres.com/movie/violent-night-2/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:20",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/violent-night-2/4509937"
+    },
+    {
+     "at": "2026-12-12T19:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/violent-night-2/4509946"
+    },
+    {
+     "at": "2026-12-12T22:15",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/violent-night-2/4509954"
+    },
+    {
+     "at": "2026-12-13T14:20",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/violent-night-2/4509911"
+    },
+    {
+     "at": "2026-12-13T19:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/violent-night-2/4509920"
+    },
+    {
+     "at": "2026-12-13T22:15",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/violent-night-2/4509928"
+    },
+    {
+     "at": "2026-12-14T14:20",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/violent-night-2/4509971"
+    },
+    {
+     "at": "2026-12-14T19:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/violent-night-2/4509980"
+    },
+    {
+     "at": "2026-12-14T22:15",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/violent-night-2/4509988"
+    },
+    {
+     "at": "2026-12-15T14:20",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/violent-night-2/4509997"
+    },
+    {
+     "at": "2026-12-15T22:15",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/violent-night-2/4510014"
+    },
+    {
+     "at": "2026-12-16T14:15",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/violent-night-2/4510023"
+    },
+    {
+     "at": "2026-12-16T19:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/violent-night-2/4510032"
+    },
+    {
+     "at": "2026-12-16T22:15",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/violent-night-2/4510041"
+    },
+    {
+     "at": "2026-12-17T12:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/violent-night-2/4510053"
+    },
+    {
+     "at": "2026-12-17T16:55",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/violent-night-2/4510070"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": 127,
+   "url": "https://oldtown.blvdtheatres.com/movie/behemoth/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:25",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/behemoth/4509938"
+    },
+    {
+     "at": "2026-12-12T21:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/behemoth/4509951"
+    },
+    {
+     "at": "2026-12-13T14:25",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/behemoth/4509912"
+    },
+    {
+     "at": "2026-12-13T21:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/behemoth/4509925"
+    },
+    {
+     "at": "2026-12-14T14:25",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/behemoth/4509972"
+    },
+    {
+     "at": "2026-12-14T21:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/behemoth/4509985"
+    },
+    {
+     "at": "2026-12-15T14:25",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/behemoth/4509998"
+    },
+    {
+     "at": "2026-12-15T21:50",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/behemoth/4510011"
+    },
+    {
+     "at": "2026-12-16T14:25",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/behemoth/4510024"
+    },
+    {
+     "at": "2026-12-16T21:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/behemoth/4510038"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": 127,
+   "url": "https://oldtown.blvdtheatres.com/movie/i-play-rocky/",
+   "shows": [
+    {
+     "at": "2026-12-12T15:10",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/i-play-rocky/4509939"
+    },
+    {
+     "at": "2026-12-12T17:50",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/i-play-rocky/4509944"
+    },
+    {
+     "at": "2026-12-13T15:10",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/i-play-rocky/4509913"
+    },
+    {
+     "at": "2026-12-13T17:50",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/i-play-rocky/4509918"
+    },
+    {
+     "at": "2026-12-14T15:10",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/i-play-rocky/4509973"
+    },
+    {
+     "at": "2026-12-14T17:50",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/i-play-rocky/4509978"
+    },
+    {
+     "at": "2026-12-15T15:10",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/i-play-rocky/4509999"
+    },
+    {
+     "at": "2026-12-15T17:50",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/i-play-rocky/4510004"
+    },
+    {
+     "at": "2026-12-16T15:10",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/i-play-rocky/4510025"
+    },
+    {
+     "at": "2026-12-16T17:50",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/i-play-rocky/4510030"
+    },
+    {
+     "at": "2026-12-17T16:50",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/i-play-rocky/4510060"
+    }
+   ]
+  },
+  {
+   "title": "Wildwood",
+   "rating": "PG-13",
+   "runtime_min": 140,
+   "url": "https://oldtown.blvdtheatres.com/movie/wildwood/",
+   "shows": [
+    {
+     "at": "2026-12-12T19:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/wildwood/4509947"
+    },
+    {
+     "at": "2026-12-13T19:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/wildwood/4509921"
+    },
+    {
+     "at": "2026-12-14T19:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/wildwood/4509981"
+    },
+    {
+     "at": "2026-12-15T19:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/wildwood/4510007"
+    },
+    {
+     "at": "2026-12-16T19:05",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/wildwood/4510033"
+    },
+    {
+     "at": "2026-12-17T15:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/wildwood/4510820"
+    }
+   ]
+  },
+  {
+   "title": "The Odyssey",
+   "rating": "R",
+   "runtime_min": 172,
+   "url": "https://oldtown.blvdtheatres.com/movie/the-odyssey/",
+   "shows": [
+    {
+     "at": "2026-12-12T20:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/the-odyssey/4509934"
+    },
+    {
+     "at": "2026-12-13T12:15",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/the-odyssey/4509908"
+    },
+    {
+     "at": "2026-12-14T20:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/the-odyssey/4509984"
+    },
+    {
+     "at": "2026-12-15T20:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/the-odyssey/4510010"
+    },
+    {
+     "at": "2026-12-16T12:15",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/the-odyssey/4510036"
+    }
+   ]
+  },
+  {
+   "title": "Tuesday Night Trivia",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://oldtown.blvdtheatres.com/movie/tuesday-night-trivia/",
+   "shows": [
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/tuesday-night-trivia/4510096"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://oldtown.blvdtheatres.com/movie/avengers-doomsday/",
+   "shows": [
+    {
+     "at": "2026-12-17T14:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/avengers-doomsday/3718440"
+    },
+    {
+     "at": "2026-12-17T15:45",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/avengers-doomsday/4510461"
+    },
+    {
+     "at": "2026-12-17T17:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/avengers-doomsday/3718441"
+    },
+    {
+     "at": "2026-12-17T19:20",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/avengers-doomsday/3718443"
+    },
+    {
+     "at": "2026-12-17T21:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/avengers-doomsday/3718442"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://oldtown.blvdtheatres.com/movie/dune-part-three/",
+   "shows": [
+    {
+     "at": "2026-12-17T14:00",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/dune-part-three/4167616"
+    },
+    {
+     "at": "2026-12-17T17:15",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/dune-part-three/4167618"
+    },
+    {
+     "at": "2026-12-17T19:30",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/dune-part-three/4167617"
+    },
+    {
+     "at": "2026-12-17T21:15",
+     "sold_out": false,
+     "url": "https://oldtown.blvdtheatres.com/checkout/showing/dune-part-three/4167619"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

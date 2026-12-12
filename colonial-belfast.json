@@ -1,0 +1,58 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "colonial-belfast",
+ "name": "Colonial",
+ "city": "midcoast",
+ "area": "Belfast",
+ "region": "Belfast",
+ "url": "https://www.colonialtheatre.com/",
+ "films": [
+  {
+   "title": "Batman Returns",
+   "rating": "PG-13",
+   "runtime_min": 126,
+   "url": "https://www.colonialtheatre.com/movies/batman-returns-1992?location=colonial-theatre&locationKey=5",
+   "shows": [
+    {
+     "at": "2026-12-12T12:00",
+     "sold_out": false,
+     "url": "https://www.colonialtheatre.com/movies/batman-returns-1992/showtimes/2026-12-12/colonial-theatre/select-tickets?showtime=cTh4Vmt6a0FpUWV2cExVUlhPYkpnUT09"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": null,
+   "runtime_min": 151,
+   "url": "https://www.colonialtheatre.com/movies/avengers-doomsday-2026?location=colonial-theatre&locationKey=5",
+   "shows": [
+    {
+     "at": "2026-12-17T18:00",
+     "sold_out": false,
+     "url": "https://www.colonialtheatre.com/movies/avengers-doomsday-2026/showtimes/2026-12-17/colonial-theatre/select-tickets?showtime=aXc1WUFoSTZmdGdudjV4UkhNaXNGUT09"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://www.colonialtheatre.com/movies/dune-part-three-2026?location=colonial-theatre&locationKey=5",
+   "shows": [
+    {
+     "at": "2026-12-17T18:30",
+     "sold_out": false,
+     "url": "https://www.colonialtheatre.com/movies/dune-part-three-2026/showtimes/2026-12-17/colonial-theatre/select-tickets?showtime=SlJyVXVRRmh2WHQ1NHUxeTQzZ3RBdz09"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

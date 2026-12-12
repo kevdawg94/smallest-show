@@ -1,0 +1,380 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "ruby-cinemas",
+ "name": "Ruby Cinemas",
+ "city": "smokies",
+ "area": "Franklin",
+ "region": "Franklin",
+ "url": "https://www.rubycinemas.com/",
+ "films": [
+  {
+   "title": "Dr. Seuss' The Grinch",
+   "rating": "PG",
+   "runtime_min": 86,
+   "url": "https://rubycinemas.com/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:30",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28120"
+    },
+    {
+     "at": "2026-12-13T12:30",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28130"
+    },
+    {
+     "at": "2026-12-15T12:30",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28146"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 158,
+   "url": "https://rubycinemas.com/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:30",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28123"
+    },
+    {
+     "at": "2026-12-12T15:45",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28126"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28129"
+    },
+    {
+     "at": "2026-12-13T12:30",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28133"
+    },
+    {
+     "at": "2026-12-13T15:45",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28136"
+    },
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28139"
+    },
+    {
+     "at": "2026-12-14T15:45",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28142"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28145"
+    },
+    {
+     "at": "2026-12-15T12:30",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28149"
+    },
+    {
+     "at": "2026-12-15T15:45",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28152"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28155"
+    },
+    {
+     "at": "2026-12-16T15:45",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28158"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28161"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": 128,
+   "url": "https://rubycinemas.com/",
+   "shows": [
+    {
+     "at": "2026-12-12T12:45",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28121"
+    },
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28124"
+    },
+    {
+     "at": "2026-12-12T18:45",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28127"
+    },
+    {
+     "at": "2026-12-13T12:45",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28131"
+    },
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28134"
+    },
+    {
+     "at": "2026-12-13T18:45",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28137"
+    },
+    {
+     "at": "2026-12-14T16:00",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28140"
+    },
+    {
+     "at": "2026-12-14T18:45",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28143"
+    },
+    {
+     "at": "2026-12-15T12:45",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28147"
+    },
+    {
+     "at": "2026-12-15T16:00",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28150"
+    },
+    {
+     "at": "2026-12-15T18:45",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28153"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28156"
+    },
+    {
+     "at": "2026-12-16T18:45",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28159"
+    }
+   ]
+  },
+  {
+   "title": "ZERO A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://rubycinemas.com/",
+   "shows": [
+    {
+     "at": "2026-12-12T13:15",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28024"
+    },
+    {
+     "at": "2026-12-12T16:15",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28025"
+    },
+    {
+     "at": "2026-12-12T19:15",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28026"
+    },
+    {
+     "at": "2026-12-13T13:15",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28027"
+    },
+    {
+     "at": "2026-12-13T16:15",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28028"
+    },
+    {
+     "at": "2026-12-13T19:15",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28029"
+    },
+    {
+     "at": "2026-12-14T16:15",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28030"
+    },
+    {
+     "at": "2026-12-14T19:15",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28031"
+    },
+    {
+     "at": "2026-12-15T13:15",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28032"
+    },
+    {
+     "at": "2026-12-15T16:15",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28033"
+    },
+    {
+     "at": "2026-12-15T19:15",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28034"
+    },
+    {
+     "at": "2026-12-16T16:15",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28035"
+    },
+    {
+     "at": "2026-12-16T19:15",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28036"
+    },
+    {
+     "at": "2026-12-17T16:15",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28037"
+    },
+    {
+     "at": "2026-12-17T19:15",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28038"
+    }
+   ]
+  },
+  {
+   "title": "Focker In-Law",
+   "rating": "PG-13",
+   "runtime_min": 106,
+   "url": "https://rubycinemas.com/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:30",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28122"
+    },
+    {
+     "at": "2026-12-12T17:00",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28125"
+    },
+    {
+     "at": "2026-12-12T19:30",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28128"
+    },
+    {
+     "at": "2026-12-13T14:30",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28132"
+    },
+    {
+     "at": "2026-12-13T17:00",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28135"
+    },
+    {
+     "at": "2026-12-13T19:30",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28138"
+    },
+    {
+     "at": "2026-12-14T17:00",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28141"
+    },
+    {
+     "at": "2026-12-14T19:30",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28144"
+    },
+    {
+     "at": "2026-12-15T14:30",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28148"
+    },
+    {
+     "at": "2026-12-15T17:00",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28151"
+    },
+    {
+     "at": "2026-12-15T19:30",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28154"
+    },
+    {
+     "at": "2026-12-16T17:00",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28157"
+    },
+    {
+     "at": "2026-12-16T19:30",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=28160"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://rubycinemas.com/",
+   "shows": [
+    {
+     "at": "2026-12-17T14:00",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=27612"
+    },
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=27613"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://rubycinemas.com/",
+   "shows": [
+    {
+     "at": "2026-12-17T14:30",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=27610"
+    },
+    {
+     "at": "2026-12-17T19:30",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/RUBFRA/book?perfcode=27611"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

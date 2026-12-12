@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "moonstruck",
+ "name": "Moonstruck Drive-In",
+ "city": "houston",
+ "area": "EaDo",
+ "region": "Inner Loop",
+ "url": "https://www.moonstruckdrivein.com/",
+ "films": [
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 158,
+   "url": "https://www.moonstruckdrivein.com/",
+   "shows": [
+    {
+     "at": "2026-12-12T18:30",
+     "sold_out": false,
+     "url": "https://square.link/u/sn2nVZ2H"
+    },
+    {
+     "at": "2026-12-13T18:30",
+     "sold_out": false,
+     "url": "https://square.link/u/wu4VWPUU"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://www.moonstruckdrivein.com/",
+   "shows": [
+    {
+     "at": "2026-12-17T19:30",
+     "sold_out": false,
+     "url": "https://square.link/u/XrToucQ8"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

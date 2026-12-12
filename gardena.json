@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "gardena",
+ "name": "Gardena Cinema",
+ "city": "la",
+ "area": "Gardena",
+ "region": "South Bay & Orange County",
+ "url": "https://www.gardenacinema.com/",
+ "films": [
+  {
+   "title": "Child's Play 3",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=he5nsxynkgmw2w1wvfey3mvh64",
+   "shows": [
+    {
+     "at": "2026-12-13T20:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1360?siteToken=he5nsxynkgmw2w1wvfey3mvh64"
+    }
+   ]
+  },
+  {
+   "title": "The Movie Screeners Club",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=he5nsxynkgmw2w1wvfey3mvh64",
+   "shows": [
+    {
+     "at": "2026-12-16T19:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1209?siteToken=he5nsxynkgmw2w1wvfey3mvh64"
+    },
+    {
+     "at": "2026-12-17T19:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1197?siteToken=he5nsxynkgmw2w1wvfey3mvh64"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

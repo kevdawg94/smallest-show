@@ -1,0 +1,37 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "sun-gothenburg",
+ "name": "Sun Theatre",
+ "city": "kearney",
+ "area": "Gothenburg",
+ "region": "Lexington, Cozad & Gothenburg",
+ "url": "https://www.gothenburgsun.com/",
+ "films": [
+  {
+   "title": "Ebenezer",
+   "rating": "PG-13",
+   "runtime_min": 116,
+   "url": "https://app.formovietickets.com/index.html?chain=suntheatregothenburg&rtn=154027&page=picktitle&showTitle=EBENEZER",
+   "shows": [
+    {
+     "at": "2026-12-12T19:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=suntheatregothenburg&rtn=154027&page=picktitle&showTitle=EBENEZER"
+    },
+    {
+     "at": "2026-12-13T17:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=suntheatregothenburg&rtn=154027&page=picktitle&showTitle=EBENEZER"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,99 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "campus-theatre",
+ "name": "Campus Theatre",
+ "city": "statecollege",
+ "area": "Lewisburg",
+ "region": "Lewisburg & Williamsport",
+ "url": "https://www.campustheatre.org/",
+ "films": [
+  {
+   "title": "Charlie Brown Christmas",
+   "rating": "NR",
+   "runtime_min": 25,
+   "url": "https://www.campustheatre.org/movies/charlie-brown-christmas/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": false,
+     "url": "https://www.campustheatre.org/movies/charlie-brown-christmas/"
+    }
+   ]
+  },
+  {
+   "title": "Rudolph the Red-Nosed Reindeer",
+   "rating": "G",
+   "runtime_min": 52,
+   "url": "https://www.campustheatre.org/movies/rudolph-the-red-nosed-reindeer-5/",
+   "shows": [
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": false,
+     "url": "https://www.campustheatre.org/movies/rudolph-the-red-nosed-reindeer-5/"
+    }
+   ]
+  },
+  {
+   "title": "Jimmy",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://www.campustheatre.org/movies/jimmy/",
+   "shows": [
+    {
+     "at": "2026-12-12T17:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=672310~a8d2c224-3940-468a-a418-c3647615ec55"
+    },
+    {
+     "at": "2026-12-13T17:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=672310~a8d2c224-3940-468a-a418-c3647615ec55"
+    },
+    {
+     "at": "2026-12-16T13:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=672310~a8d2c224-3940-468a-a418-c3647615ec55"
+    },
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=672310~a8d2c224-3940-468a-a418-c3647615ec55"
+    }
+   ]
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "rating": "PG",
+   "runtime_min": 120,
+   "url": "https://www.campustheatre.org/movies/home-alone-2-lost-in-new-york-2/",
+   "shows": [
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://www.campustheatre.org/movies/home-alone-2-lost-in-new-york-2/"
+    }
+   ]
+  },
+  {
+   "title": "Home Alone",
+   "rating": "PG",
+   "runtime_min": 103,
+   "url": "https://www.campustheatre.org/movies/home-alone-3/",
+   "shows": [
+    {
+     "at": "2026-12-18T19:00",
+     "sold_out": false,
+     "url": "https://www.campustheatre.org/movies/home-alone-3/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,81 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "odeon-mason",
+ "name": "Odeon Theater",
+ "city": "austin",
+ "area": "Mason",
+ "region": "Mason",
+ "url": "https://www.theodeontheater.com/movies",
+ "films": [
+  {
+   "title": "No Movie - It's Concert Night",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theodeontheater.com/movies/2026/12/12/los-texmaniacs",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/12/los-texmaniacs"
+    }
+   ]
+  },
+  {
+   "title": "Jimmy",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theodeontheater.com/movies/2026/12/14/jimmy",
+   "shows": [
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/13/jimmy"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/14/jimmy"
+    }
+   ]
+  },
+  {
+   "title": "The Polar Express",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theodeontheater.com/movies/2026/12/15/polar-express-7pm",
+   "shows": [
+    {
+     "at": "2026-12-15T14:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/15/polar-express-2pm"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/15/polar-express-7pm"
+    }
+   ]
+  },
+  {
+   "title": "Classic Movie - 2001: a space odyssey",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theodeontheater.com/movies/2026/12/16/2001-a-space-odyssey",
+   "shows": [
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/16/2001-a-space-odyssey"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

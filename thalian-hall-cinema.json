@@ -1,0 +1,93 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "thalian-hall-cinema",
+ "name": "Thalian Hall Cinema",
+ "city": "wilmington",
+ "area": "Downtown Wilmington",
+ "region": "Downtown Wilmington",
+ "url": "https://www.thalianhall.org/cinema",
+ "films": [
+  {
+   "title": "Family Stone, The (2005)",
+   "rating": null,
+   "runtime_min": 103,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-13T19:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/thalianhall/website/ChooseSeats.aspx?EventInstanceId=429601ARTKKKBGKBTLHCPRJVSSMMRLRQT"
+    }
+   ]
+  },
+  {
+   "title": "Wild Horse Nine",
+   "rating": null,
+   "runtime_min": 116,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-14T13:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/thalianhall/website/ChooseSeats.aspx?EventInstanceId=430001ARMRTRKNBTPVSGSCCTBHJSMBBNQ"
+    },
+    {
+     "at": "2026-12-15T13:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/thalianhall/website/ChooseSeats.aspx?EventInstanceId=429801ABSRGGSMVDGBHBDRVLMQDCDJTCK"
+    },
+    {
+     "at": "2026-12-15T16:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/thalianhall/website/ChooseSeats.aspx?EventInstanceId=429802AMMTDVMKJLHVDMDLDDMHMDTQCRT"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/thalianhall/website/ChooseSeats.aspx?EventInstanceId=429803AQBGJGQJQNVGBCPQJKBLJKRBHBJ"
+    },
+    {
+     "at": "2026-12-16T13:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/thalianhall/website/ChooseSeats.aspx?EventInstanceId=429804APBPBPPHRNKHJTGPLCJKHHQGMTB"
+    },
+    {
+     "at": "2026-12-16T16:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/thalianhall/website/ChooseSeats.aspx?EventInstanceId=429805ANJMKCJHGJRPGTSHKMSKNBSQKJS"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/thalianhall/website/ChooseSeats.aspx?EventInstanceId=429806ARVJJTDRPLPMNMQNMHGDMSSKRTC"
+    },
+    {
+     "at": "2026-12-17T13:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/thalianhall/website/ChooseSeats.aspx?EventInstanceId=430002ATMKDPJMMTDVHVVGBHCTRPSHLLQ"
+    }
+   ]
+  },
+  {
+   "title": "Unfinished",
+   "rating": null,
+   "runtime_min": 90,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-14T19:30",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/thalianhall/website/ChooseSeats.aspx?EventInstanceId=429401ADGLMNBHCCQMKLNRRDHQHHVKBGC"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

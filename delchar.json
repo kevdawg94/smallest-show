@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "delchar",
+ "name": "Delchar Theater",
+ "city": "fargo",
+ "area": "Mayville",
+ "region": "Grand Forks & East Grand Forks",
+ "url": "https://delcharmovies.com/",
+ "films": [
+  {
+   "title": "Focker-in-Law",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=124s0wfxjrz48e7mgrvmskk6kg",
+   "shows": [
+    {
+     "at": "2026-12-12T19:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1281?siteToken=124s0wfxjrz48e7mgrvmskk6kg"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1282?siteToken=124s0wfxjrz48e7mgrvmskk6kg"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=124s0wfxjrz48e7mgrvmskk6kg",
+   "shows": [
+    {
+     "at": "2026-12-17T22:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1279?siteToken=124s0wfxjrz48e7mgrvmskk6kg"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

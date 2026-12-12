@@ -1,0 +1,83 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "bay-theatre-suttons",
+ "name": "Bay Theatre",
+ "city": "traversecity",
+ "area": "Suttons Bay",
+ "region": "Leelanau",
+ "url": "https://thebaytheatre.org/",
+ "films": [
+  {
+   "title": "Holiday Magic Concert",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://thebaytheatre.org/movie/holiday-magic-concert/",
+   "shows": [
+    {
+     "at": "2026-12-12T15:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/holiday-magic-concert/4240962"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/holiday-magic-concert/4240963"
+    }
+   ]
+  },
+  {
+   "title": "The Only Living Pickpocket In New York",
+   "rating": null,
+   "runtime_min": 88,
+   "url": "https://thebaytheatre.org/movie/the-only-living-pickpocket-in-new-york/",
+   "shows": [
+    {
+     "at": "2026-12-13T16:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/the-only-living-pickpocket-in-new-york/4407922"
+    },
+    {
+     "at": "2026-12-14T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/the-only-living-pickpocket-in-new-york/4407923"
+    },
+    {
+     "at": "2026-12-15T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/the-only-living-pickpocket-in-new-york/4456377"
+    },
+    {
+     "at": "2026-12-16T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/the-only-living-pickpocket-in-new-york/4407925"
+    },
+    {
+     "at": "2026-12-17T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/the-only-living-pickpocket-in-new-york/4407926"
+    }
+   ]
+  },
+  {
+   "title": "Met Opera: The Magic Flute—Holiday Presentation (Encore Programs)",
+   "rating": null,
+   "runtime_min": 117,
+   "url": "https://thebaytheatre.org/movie/met-opera-the-magic-fluteholiday-presentation-encore-programs/",
+   "shows": [
+    {
+     "at": "2026-12-16T13:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/met-opera-the-magic-fluteholiday-presentation-encore-programs/3555738"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

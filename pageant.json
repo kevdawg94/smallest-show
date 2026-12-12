@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "pageant",
+ "name": "Pageant Theatre",
+ "city": "chico",
+ "area": "Chico",
+ "region": "Chico",
+ "url": "http://www.pageantchico.com/",
+ "films": [
+  {
+   "title": "The Umbrellas of Cherbourg",
+   "rating": "NR",
+   "runtime_min": 92,
+   "url": "http://www.pageantchico.com/comingSoon.html#umbrellas",
+   "shows": [
+    {
+     "at": "2026-12-12T16:45",
+     "sold_out": false,
+     "url": "http://www.pageantchico.com/comingSoon.html#umbrellas"
+    },
+    {
+     "at": "2026-12-13T15:45",
+     "sold_out": false,
+     "url": "http://www.pageantchico.com/comingSoon.html#umbrellas"
+    }
+   ]
+  },
+  {
+   "title": "The Shout",
+   "rating": "R",
+   "runtime_min": 94,
+   "url": "http://www.pageantchico.com/comingSoon.html#shout",
+   "shows": [
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "http://www.pageantchico.com/comingSoon.html#shout"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-12T02:24",
+ "error": null,
+ "warning": null
+}

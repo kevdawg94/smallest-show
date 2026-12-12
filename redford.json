@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "redford",
+ "name": "Redford",
+ "city": "detroit",
+ "area": "Old Redford",
+ "region": "Detroit",
+ "url": "https://redfordtheatre.com/",
+ "films": [
+  {
+   "title": "Home Alone",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=ks2qqa1sp218n79f3jdn2r6qy0",
+   "shows": [
+    {
+     "at": "2026-12-12T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/114?siteToken=ks2qqa1sp218n79f3jdn2r6qy0"
+    }
+   ]
+  },
+  {
+   "title": "White Christmas",
+   "rating": "NR",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=ks2qqa1sp218n79f3jdn2r6qy0",
+   "shows": [
+    {
+     "at": "2026-12-12T20:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/112?siteToken=ks2qqa1sp218n79f3jdn2r6qy0"
+    },
+    {
+     "at": "2026-12-13T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/115?siteToken=ks2qqa1sp218n79f3jdn2r6qy0"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}

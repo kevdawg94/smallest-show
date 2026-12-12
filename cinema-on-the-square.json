@@ -1,0 +1,65 @@
+{
+ "generated_at": "2026-12-12T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-12",
+  "2026-12-19"
+ ],
+ "id": "cinema-on-the-square",
+ "name": "Cinema on the Square",
+ "city": "indianapolis",
+ "area": "Greencastle",
+ "region": "Suburbs & Johnson County",
+ "url": "https://cinema.depauw.edu/",
+ "films": [
+  {
+   "title": "ZERO A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=xbgbh2e8sjzcbmmmq4vyzy21tc",
+   "shows": [
+    {
+     "at": "2026-12-12T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/84?siteToken=xbgbh2e8sjzcbmmmq4vyzy21tc"
+    },
+    {
+     "at": "2026-12-12T16:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/85?siteToken=xbgbh2e8sjzcbmmmq4vyzy21tc"
+    },
+    {
+     "at": "2026-12-12T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/88?siteToken=xbgbh2e8sjzcbmmmq4vyzy21tc"
+    },
+    {
+     "at": "2026-12-13T14:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/86?siteToken=xbgbh2e8sjzcbmmmq4vyzy21tc"
+    },
+    {
+     "at": "2026-12-13T17:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/87?siteToken=xbgbh2e8sjzcbmmmq4vyzy21tc"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=xbgbh2e8sjzcbmmmq4vyzy21tc",
+   "shows": [
+    {
+     "at": "2026-12-17T20:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/121?siteToken=xbgbh2e8sjzcbmmmq4vyzy21tc"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-11T20:23",
+ "error": null,
+ "warning": null
+}
