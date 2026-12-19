@@ -1,0 +1,60 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "trail-theatre-stjoseph",
+ "name": "Trail Theatre",
+ "city": "nekansas",
+ "area": "St. Joseph, MO",
+ "region": "St. Joseph & Maryville",
+ "url": "https://www.thetrailtheatre.com/",
+ "films": [
+  {
+   "title": "Its A Wonderful Life",
+   "rating": "PG",
+   "runtime_min": 130,
+   "url": "https://www.thetrailtheatre.com/movie/its-a-wonderful-life/",
+   "shows": [
+    {
+     "at": "2026-12-19T16:00",
+     "sold_out": false,
+     "url": "https://www.thetrailtheatre.com/checkout/showing/its-a-wonderful-life/4413789"
+    },
+    {
+     "at": "2026-12-20T13:00",
+     "sold_out": false,
+     "url": "https://www.thetrailtheatre.com/checkout/showing/its-a-wonderful-life/4413788"
+    },
+    {
+     "at": "2026-12-23T19:00",
+     "sold_out": false,
+     "url": "https://www.thetrailtheatre.com/checkout/showing/its-a-wonderful-life/4413790"
+    }
+   ]
+  },
+  {
+   "title": "Gremlins",
+   "rating": "PG",
+   "runtime_min": 106,
+   "url": "https://www.thetrailtheatre.com/movie/gremlins/",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://www.thetrailtheatre.com/checkout/showing/gremlins/4413786"
+    },
+    {
+     "at": "2026-12-20T16:00",
+     "sold_out": false,
+     "url": "https://www.thetrailtheatre.com/checkout/showing/gremlins/4413787"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

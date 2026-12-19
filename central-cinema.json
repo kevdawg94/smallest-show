@@ -1,0 +1,124 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "central-cinema",
+ "name": "Central Cinema",
+ "city": "seattle",
+ "area": "Central District",
+ "region": "Capitol Hill & Downtown",
+ "url": "https://central-cinema.com/",
+ "films": [
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": 97,
+   "url": "https://www.central-cinema.com/movie/elf/",
+   "shows": [
+    {
+     "at": "2026-12-19T16:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/elf/4248399"
+    },
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/elf/4248400"
+    },
+    {
+     "at": "2026-12-20T16:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/elf/4248402"
+    },
+    {
+     "at": "2026-12-20T19:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/elf/4460754"
+    },
+    {
+     "at": "2026-12-21T16:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/elf/4248403"
+    },
+    {
+     "at": "2026-12-22T16:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/elf/4248405"
+    },
+    {
+     "at": "2026-12-23T16:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/elf/4248407"
+    }
+   ]
+  },
+  {
+   "title": "Die Hard",
+   "rating": "R",
+   "runtime_min": 132,
+   "url": "https://www.central-cinema.com/movie/die-hard/",
+   "shows": [
+    {
+     "at": "2026-12-19T21:30",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/die-hard/4248401"
+    },
+    {
+     "at": "2026-12-20T21:30",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/die-hard/4460753"
+    }
+   ]
+  },
+  {
+   "title": "Hecklevision: Die Hard",
+   "rating": "R",
+   "runtime_min": 112,
+   "url": "https://www.central-cinema.com/movie/hecklevision-die-hard/",
+   "shows": [
+    {
+     "at": "2026-12-21T21:30",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/hecklevision-die-hard/4403007"
+    }
+   ]
+  },
+  {
+   "title": "The Totally Holiday Sing Along",
+   "rating": "ALL AGES WELCOME!",
+   "runtime_min": 180,
+   "url": "https://www.central-cinema.com/movie/the-totally-holiday-sing-along/",
+   "shows": [
+    {
+     "at": "2026-12-22T19:00",
+     "sold_out": true,
+     "url": "https://www.central-cinema.com/checkout/showing/the-totally-holiday-sing-along/4268393"
+    },
+    {
+     "at": "2026-12-23T19:00",
+     "sold_out": true,
+     "url": "https://www.central-cinema.com/checkout/showing/the-totally-holiday-sing-along/4248406"
+    }
+   ]
+  },
+  {
+   "title": "Closed for Santa",
+   "rating": null,
+   "runtime_min": 300,
+   "url": "https://www.central-cinema.com/movie/closed-for-santa/",
+   "shows": [
+    {
+     "at": "2026-12-24T17:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/closed-for-santa/4463141"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

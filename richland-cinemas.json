@@ -1,0 +1,652 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "richland-cinemas",
+ "name": "Richland Cinemas",
+ "city": "westernpa",
+ "area": "Richland, Johnstown",
+ "region": "Johnstown",
+ "url": "https://www.richlandcinemas.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday Dolby Atmos",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://www.richlandcinemas.com/movie/avengers-doomsday/",
+   "shows": [
+    {
+     "at": "2026-12-19T12:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4462425"
+    },
+    {
+     "at": "2026-12-19T15:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4462426"
+    },
+    {
+     "at": "2026-12-19T18:40",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4462427"
+    },
+    {
+     "at": "2026-12-20T12:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4462434"
+    },
+    {
+     "at": "2026-12-20T15:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4462435"
+    },
+    {
+     "at": "2026-12-20T18:40",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4462436"
+    },
+    {
+     "at": "2026-12-21T12:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4462442"
+    },
+    {
+     "at": "2026-12-21T15:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4462443"
+    },
+    {
+     "at": "2026-12-21T18:40",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4462444"
+    },
+    {
+     "at": "2026-12-22T12:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4462450"
+    },
+    {
+     "at": "2026-12-22T15:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4462451"
+    },
+    {
+     "at": "2026-12-22T18:40",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4462452"
+    },
+    {
+     "at": "2026-12-23T12:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4462458"
+    },
+    {
+     "at": "2026-12-23T15:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4462459"
+    },
+    {
+     "at": "2026-12-23T18:40",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4462460"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://www.richlandcinemas.com/movie/dune-part-three/",
+   "shows": [
+    {
+     "at": "2026-12-19T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4523853"
+    },
+    {
+     "at": "2026-12-19T15:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4523854"
+    },
+    {
+     "at": "2026-12-19T18:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4523855"
+    },
+    {
+     "at": "2026-12-19T21:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4523842"
+    },
+    {
+     "at": "2026-12-20T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4523769"
+    },
+    {
+     "at": "2026-12-20T15:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4523770"
+    },
+    {
+     "at": "2026-12-20T18:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4523771"
+    },
+    {
+     "at": "2026-12-21T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4523790"
+    },
+    {
+     "at": "2026-12-21T15:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4523791"
+    },
+    {
+     "at": "2026-12-21T18:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4523792"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 110,
+   "url": "https://www.richlandcinemas.com/movie/hexed-2/",
+   "shows": [
+    {
+     "at": "2026-12-19T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hexed-2/4523839"
+    },
+    {
+     "at": "2026-12-19T15:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hexed-2/4523840"
+    },
+    {
+     "at": "2026-12-19T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hexed-2/4523841"
+    },
+    {
+     "at": "2026-12-20T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hexed-2/4523774"
+    },
+    {
+     "at": "2026-12-20T15:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hexed-2/4523775"
+    },
+    {
+     "at": "2026-12-20T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hexed-2/4523776"
+    },
+    {
+     "at": "2026-12-21T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hexed-2/4523795"
+    },
+    {
+     "at": "2026-12-21T15:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hexed-2/4523796"
+    },
+    {
+     "at": "2026-12-21T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hexed-2/4523797"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 159,
+   "url": "https://www.richlandcinemas.com/movie/the-hunger-games-sunrise-on-the-reaping-2/",
+   "shows": [
+    {
+     "at": "2026-12-19T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping-2/4523843"
+    },
+    {
+     "at": "2026-12-19T15:40",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping-2/4523844"
+    },
+    {
+     "at": "2026-12-19T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping-2/4523856"
+    },
+    {
+     "at": "2026-12-20T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping-2/4523777"
+    },
+    {
+     "at": "2026-12-20T15:40",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping-2/4523778"
+    },
+    {
+     "at": "2026-12-20T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping-2/4523784"
+    },
+    {
+     "at": "2026-12-21T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping-2/4523798"
+    },
+    {
+     "at": "2026-12-21T15:40",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping-2/4523799"
+    },
+    {
+     "at": "2026-12-21T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping-2/4523805"
+    }
+   ]
+  },
+  {
+   "title": "Zero A.D. The Birth Of Christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://www.richlandcinemas.com/movie/zero-ad-the-birth-of-christ/",
+   "shows": [
+    {
+     "at": "2026-12-19T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4523847"
+    },
+    {
+     "at": "2026-12-19T15:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4523848"
+    },
+    {
+     "at": "2026-12-19T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4523849"
+    },
+    {
+     "at": "2026-12-19T21:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4523850"
+    },
+    {
+     "at": "2026-12-20T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4523780"
+    },
+    {
+     "at": "2026-12-20T15:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4523781"
+    },
+    {
+     "at": "2026-12-20T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4523782"
+    },
+    {
+     "at": "2026-12-21T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4523801"
+    },
+    {
+     "at": "2026-12-21T15:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4523802"
+    },
+    {
+     "at": "2026-12-21T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4523803"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday RealD 3D Dolby 7.1",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://www.richlandcinemas.com/movie/avengers-doomsday-reald-3d-dolby-71/",
+   "shows": [
+    {
+     "at": "2026-12-19T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4462431"
+    },
+    {
+     "at": "2026-12-19T15:50",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4462432"
+    },
+    {
+     "at": "2026-12-20T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4462439"
+    },
+    {
+     "at": "2026-12-20T15:50",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4462440"
+    },
+    {
+     "at": "2026-12-21T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4462447"
+    },
+    {
+     "at": "2026-12-21T15:50",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4462448"
+    },
+    {
+     "at": "2026-12-22T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4462455"
+    },
+    {
+     "at": "2026-12-22T15:50",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4462456"
+    },
+    {
+     "at": "2026-12-23T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4462463"
+    },
+    {
+     "at": "2026-12-23T15:50",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4462464"
+    }
+   ]
+  },
+  {
+   "title": "Ebenezer",
+   "rating": "PG-13",
+   "runtime_min": 116,
+   "url": "https://www.richlandcinemas.com/movie/ebenezer/",
+   "shows": [
+    {
+     "at": "2026-12-19T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4523859"
+    },
+    {
+     "at": "2026-12-19T15:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4523860"
+    },
+    {
+     "at": "2026-12-19T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4523861"
+    },
+    {
+     "at": "2026-12-19T21:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4523862"
+    },
+    {
+     "at": "2026-12-20T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4523787"
+    },
+    {
+     "at": "2026-12-20T15:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4523788"
+    },
+    {
+     "at": "2026-12-20T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4523789"
+    },
+    {
+     "at": "2026-12-21T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4523808"
+    },
+    {
+     "at": "2026-12-21T15:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4523809"
+    },
+    {
+     "at": "2026-12-21T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4523810"
+    }
+   ]
+  },
+  {
+   "title": "Hershey",
+   "rating": "PG",
+   "runtime_min": 109,
+   "url": "https://www.richlandcinemas.com/movie/hershey/",
+   "shows": [
+    {
+     "at": "2026-12-19T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hershey/4523837"
+    },
+    {
+     "at": "2026-12-19T15:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hershey/4523838"
+    },
+    {
+     "at": "2026-12-20T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hershey/4523772"
+    },
+    {
+     "at": "2026-12-20T15:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hershey/4523773"
+    },
+    {
+     "at": "2026-12-21T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hershey/4523793"
+    },
+    {
+     "at": "2026-12-21T15:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hershey/4523794"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday Dolby 7.1",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://www.richlandcinemas.com/movie/avengers-doomsday-dolby-71/",
+   "shows": [
+    {
+     "at": "2026-12-19T13:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4462428"
+    },
+    {
+     "at": "2026-12-19T16:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4462429"
+    },
+    {
+     "at": "2026-12-19T19:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4464241"
+    },
+    {
+     "at": "2026-12-19T21:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4462430"
+    },
+    {
+     "at": "2026-12-20T13:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4462437"
+    },
+    {
+     "at": "2026-12-20T16:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4462438"
+    },
+    {
+     "at": "2026-12-20T19:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4464242"
+    },
+    {
+     "at": "2026-12-21T13:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4462445"
+    },
+    {
+     "at": "2026-12-21T16:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4462446"
+    },
+    {
+     "at": "2026-12-21T19:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4464243"
+    },
+    {
+     "at": "2026-12-22T13:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4462453"
+    },
+    {
+     "at": "2026-12-22T16:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4462454"
+    },
+    {
+     "at": "2026-12-22T19:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4464244"
+    },
+    {
+     "at": "2026-12-23T13:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4462461"
+    },
+    {
+     "at": "2026-12-23T16:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4462462"
+    },
+    {
+     "at": "2026-12-23T19:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4464245"
+    }
+   ]
+  },
+  {
+   "title": "Focker In-Law",
+   "rating": "PG-13",
+   "runtime_min": 105,
+   "url": "https://www.richlandcinemas.com/movie/focker-in-law/",
+   "shows": [
+    {
+     "at": "2026-12-19T13:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/focker-in-law/4523857"
+    },
+    {
+     "at": "2026-12-19T15:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/focker-in-law/4523858"
+    },
+    {
+     "at": "2026-12-19T19:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/focker-in-law/4523845"
+    },
+    {
+     "at": "2026-12-19T21:40",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/focker-in-law/4523846"
+    },
+    {
+     "at": "2026-12-20T13:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/focker-in-law/4523785"
+    },
+    {
+     "at": "2026-12-20T15:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/focker-in-law/4523786"
+    },
+    {
+     "at": "2026-12-20T19:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/focker-in-law/4523779"
+    },
+    {
+     "at": "2026-12-21T13:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/focker-in-law/4523806"
+    },
+    {
+     "at": "2026-12-21T15:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/focker-in-law/4523807"
+    },
+    {
+     "at": "2026-12-21T19:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/focker-in-law/4523800"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2 Dolby 7.1",
+   "rating": "R",
+   "runtime_min": 110,
+   "url": "https://www.richlandcinemas.com/movie/violent-night-2-dolby-71/",
+   "shows": [
+    {
+     "at": "2026-12-19T19:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/violent-night-2-dolby-71/4523851"
+    },
+    {
+     "at": "2026-12-19T21:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/violent-night-2-dolby-71/4523852"
+    },
+    {
+     "at": "2026-12-20T19:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/violent-night-2-dolby-71/4523783"
+    },
+    {
+     "at": "2026-12-21T19:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/violent-night-2-dolby-71/4523804"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

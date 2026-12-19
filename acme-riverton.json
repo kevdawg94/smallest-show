@@ -1,0 +1,55 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "acme-riverton",
+ "name": "Acme Theatre",
+ "city": "riverton",
+ "area": "Riverton",
+ "region": "Riverton",
+ "url": "https://barrycinemas.com/acme-theater-riverton",
+ "films": [
+  {
+   "title": "A Christmas Story",
+   "rating": "PG",
+   "runtime_min": 94,
+   "url": "https://barrycinemas.com/acme-theater-riverton/movie/28552",
+   "shows": [
+    {
+     "at": "2026-12-19T13:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/acme-theater-riverton/tickets/02207670-0ff8-f111-b19f-002248ba2885"
+    }
+   ]
+  },
+  {
+   "title": "Violent Night 2",
+   "rating": "R",
+   "runtime_min": 0,
+   "url": "https://barrycinemas.com/acme-theater-riverton/movie/28380",
+   "shows": [
+    {
+     "at": "2026-12-19T18:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/acme-theater-riverton/tickets/01207670-0ff8-f111-b19f-002248ba2885"
+    },
+    {
+     "at": "2026-12-20T18:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/acme-theater-riverton/tickets/03207670-0ff8-f111-b19f-002248ba2885"
+    },
+    {
+     "at": "2026-12-22T18:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/acme-theater-riverton/tickets/00207670-0ff8-f111-b19f-002248ba2885"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

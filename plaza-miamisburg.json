@@ -1,0 +1,81 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "plaza-miamisburg",
+ "name": "Historic Plaza Theatre",
+ "city": "dayton",
+ "area": "Miamisburg",
+ "region": "South Suburbs",
+ "url": "https://www.myplazatheatre.com/",
+ "films": [
+  {
+   "title": "Grinch",
+   "rating": "PG",
+   "runtime_min": 86,
+   "url": "https://app.formovietickets.com/index.html?chain=plazatheatre&rtn=679141&page=picktitle&showTitle=GRINCH",
+   "shows": [
+    {
+     "at": "2026-12-19T16:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=plazatheatre&rtn=679141&page=picktitle&showTitle=GRINCH"
+    },
+    {
+     "at": "2026-12-23T16:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=plazatheatre&rtn=679141&page=picktitle&showTitle=GRINCH"
+    }
+   ]
+  },
+  {
+   "title": "Die Hard",
+   "rating": "R",
+   "runtime_min": 132,
+   "url": "https://app.formovietickets.com/index.html?chain=plazatheatre&rtn=679141&page=picktitle&showTitle=DIE%20HARD",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=plazatheatre&rtn=679141&page=picktitle&showTitle=DIE%20HARD"
+    }
+   ]
+  },
+  {
+   "title": "White Christmas",
+   "rating": "NR",
+   "runtime_min": 120,
+   "url": "https://app.formovietickets.com/index.html?chain=plazatheatre&rtn=679141&page=picktitle&showTitle=WHITE%20CHRISTMAS",
+   "shows": [
+    {
+     "at": "2026-12-20T13:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=plazatheatre&rtn=679141&page=picktitle&showTitle=WHITE%20CHRISTMAS"
+    },
+    {
+     "at": "2026-12-23T19:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=plazatheatre&rtn=679141&page=picktitle&showTitle=WHITE%20CHRISTMAS"
+    }
+   ]
+  },
+  {
+   "title": "Why the Nativity?",
+   "rating": "NR",
+   "runtime_min": 85,
+   "url": "https://app.formovietickets.com/index.html?chain=plazatheatre&rtn=679141&page=picktitle&showTitle=WHY%20THE%20NATIVITY%3F",
+   "shows": [
+    {
+     "at": "2026-12-20T17:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=plazatheatre&rtn=679141&page=picktitle&showTitle=WHY%20THE%20NATIVITY%3F"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "campus-theatre",
+ "name": "Campus Theatre",
+ "city": "statecollege",
+ "area": "Lewisburg",
+ "region": "Lewisburg & Williamsport",
+ "url": "https://www.campustheatre.org/",
+ "films": [
+  {
+   "title": "Arthur Christmas",
+   "rating": "PG",
+   "runtime_min": 97,
+   "url": "https://www.campustheatre.org/movies/arthur-christmas-2/",
+   "shows": [
+    {
+     "at": "2026-12-19T15:00",
+     "sold_out": false,
+     "url": "https://www.campustheatre.org/movies/arthur-christmas-2/"
+    },
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://www.campustheatre.org/movies/arthur-christmas-2/"
+    }
+   ]
+  },
+  {
+   "title": "White Christmas",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://www.campustheatre.org/movies/white-christmas/",
+   "shows": [
+    {
+     "at": "2026-12-20T17:00",
+     "sold_out": false,
+     "url": "https://www.campustheatre.org/movies/white-christmas/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

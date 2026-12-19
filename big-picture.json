@@ -1,0 +1,60 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "big-picture",
+ "name": "Big Picture Theater & Café",
+ "city": "burlington",
+ "area": "Waitsfield",
+ "region": "Mad River Valley & Stowe",
+ "url": "https://www.bigpicturetheater.info/movies",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.bigpicturetheater.info/event-details/avengers-doomsday-2026-12-17-18-30",
+   "shows": [
+    {
+     "at": "2026-12-19T18:30",
+     "sold_out": false,
+     "url": "https://www.bigpicturetheater.info/event-details/avengers-doomsday-2026-12-17-18-30"
+    },
+    {
+     "at": "2026-12-20T18:30",
+     "sold_out": false,
+     "url": "https://www.bigpicturetheater.info/event-details/avengers-doomsday-2026-12-17-18-30"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13 2026",
+   "runtime_min": 128,
+   "url": "https://www.bigpicturetheater.info/event-details/i-play-rocky-2026-12-18-19-00",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://www.bigpicturetheater.info/event-details/i-play-rocky-2026-12-18-19-00"
+    },
+    {
+     "at": "2026-12-20T19:00",
+     "sold_out": false,
+     "url": "https://www.bigpicturetheater.info/event-details/i-play-rocky-2026-12-18-19-00"
+    },
+    {
+     "at": "2026-12-21T19:00",
+     "sold_out": false,
+     "url": "https://www.bigpicturetheater.info/event-details/i-play-rocky-2026-12-18-19-00"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

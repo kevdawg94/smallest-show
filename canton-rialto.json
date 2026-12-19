@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "canton-rialto",
+ "name": "Rialto Theatre",
+ "city": "nepa",
+ "area": "Canton",
+ "region": "Sayre",
+ "url": "https://cantonrialto.org/",
+ "films": [
+  {
+   "title": "The Star",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=661vs0s0xs66jpbt8q5ksvc1tc",
+   "shows": [
+    {
+     "at": "2026-12-19T11:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/965?siteToken=661vs0s0xs66jpbt8q5ksvc1tc"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=661vs0s0xs66jpbt8q5ksvc1tc",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/967?siteToken=661vs0s0xs66jpbt8q5ksvc1tc"
+    },
+    {
+     "at": "2026-12-20T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/968?siteToken=661vs0s0xs66jpbt8q5ksvc1tc"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

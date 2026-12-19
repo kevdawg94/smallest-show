@@ -1,0 +1,132 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "barnyard-cinema",
+ "name": "The Barnyard Cinema",
+ "city": "wenatchee",
+ "area": "Winthrop",
+ "region": "Methow Valley",
+ "url": "https://thebarnyardcinema.com/",
+ "films": [
+  {
+   "title": "Elsinore",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg",
+   "shows": [
+    {
+     "at": "2026-12-19T16:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6557?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    },
+    {
+     "at": "2026-12-23T16:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6567?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6558?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    },
+    {
+     "at": "2026-12-22T16:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6563?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    },
+    {
+     "at": "2026-12-24T14:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6565?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    }
+   ]
+  },
+  {
+   "title": "Mystery Movie",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg",
+   "shows": [
+    {
+     "at": "2026-12-20T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6569?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    },
+    {
+     "at": "2026-12-21T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6562?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    }
+   ]
+  },
+  {
+   "title": "Wild Horse Nine",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg",
+   "shows": [
+    {
+     "at": "2026-12-20T16:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6559?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    },
+    {
+     "at": "2026-12-22T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6564?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    },
+    {
+     "at": "2026-12-24T17:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6568?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    }
+   ]
+  },
+  {
+   "title": "Minotaur",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg",
+   "shows": [
+    {
+     "at": "2026-12-20T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6560?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    },
+    {
+     "at": "2026-12-21T16:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6561?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    }
+   ]
+  },
+  {
+   "title": "Christmas Pop-Up",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg",
+   "shows": [
+    {
+     "at": "2026-12-23T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6566?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,68 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "max-theatres-sibley",
+ "name": "Max Theatres",
+ "city": "siouxcity",
+ "area": "Sibley",
+ "region": "Sibley",
+ "url": "https://www.maxtheatres.com/",
+ "films": [
+  {
+   "title": "National Lampoon's Christmas Vacation",
+   "rating": "PG-13",
+   "runtime_min": 97,
+   "url": "https://www.imdb.com/title/tt0097958/?ref_=nv_sr_srsg_1_tt_6_nm_1_in_0_q_national",
+   "shows": [
+    {
+     "at": "2026-12-19T10:30",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/19"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 152,
+   "url": "https://movies.disney.com/avengers-doomsday",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/19"
+    },
+    {
+     "at": "2026-12-20T14:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/20"
+    }
+   ]
+  },
+  {
+   "title": "Ebenezer",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://www.ebenezermovie.com",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/19"
+    },
+    {
+     "at": "2026-12-20T14:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/20"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

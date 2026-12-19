@@ -1,0 +1,55 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "aurora-grand",
+ "name": "Aurora Grand Theater",
+ "city": "southeastak",
+ "area": "Downtown Juneau",
+ "region": "Juneau",
+ "url": "https://auroragrandtheater.com/",
+ "films": [
+  {
+   "title": "How the Grinch Stole Christmas",
+   "rating": null,
+   "runtime_min": 105,
+   "url": "https://auroragrandtheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-19T16:30",
+     "sold_out": false,
+     "url": "https://auroragrandtheater.com/purchase/18808/"
+    },
+    {
+     "at": "2026-12-20T18:30",
+     "sold_out": false,
+     "url": "https://auroragrandtheater.com/purchase/18809/"
+    }
+   ]
+  },
+  {
+   "title": "The Muppet Christmas Carol",
+   "rating": null,
+   "runtime_min": 86,
+   "url": "https://auroragrandtheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://auroragrandtheater.com/purchase/18803/"
+    },
+    {
+     "at": "2026-12-20T16:00",
+     "sold_out": false,
+     "url": "https://auroragrandtheater.com/purchase/18804/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,71 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "twin-city-opera-house",
+ "name": "Twin City Opera House",
+ "city": "athensoh",
+ "area": "McConnelsville",
+ "region": "McConnelsville & Marietta",
+ "url": "https://twincityoperahouse.com/",
+ "films": [
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://twincityoperahouse.com/movies",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://twincityoperahouse.com/movies/elf/showtimes/20261220T000000Z-1b76bc284f0e"
+    }
+   ]
+  },
+  {
+   "title": "Home Alone",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://twincityoperahouse.com/movies",
+   "shows": [
+    {
+     "at": "2026-12-20T14:30",
+     "sold_out": false,
+     "url": "https://twincityoperahouse.com/movies/home-alone/showtimes/20261220T193000Z-7251a6266ae1"
+    }
+   ]
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://twincityoperahouse.com/movies",
+   "shows": [
+    {
+     "at": "2026-12-20T19:00",
+     "sold_out": false,
+     "url": "https://twincityoperahouse.com/movies/home-alone-2-lost-in-new-york/showtimes/20261221T000000Z-a2b6cb58adc6"
+    }
+   ]
+  },
+  {
+   "title": "National Lampoon's Christmas Vacation",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://twincityoperahouse.com/movies",
+   "shows": [
+    {
+     "at": "2026-12-21T19:00",
+     "sold_out": false,
+     "url": "https://twincityoperahouse.com/movies/national-lampoon-s-christmas-vacation/showtimes/20261222T000000Z-ba70ae7b50a6"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

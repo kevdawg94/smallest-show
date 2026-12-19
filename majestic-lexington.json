@@ -1,0 +1,60 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "majestic-lexington",
+ "name": "Majestic Theatre",
+ "city": "kearney",
+ "area": "Lexington",
+ "region": "Lexington, Cozad & Gothenburg",
+ "url": "https://lexmajestic.org/",
+ "films": [
+  {
+   "title": "The Best Christmas Pageant Ever",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=zyph7acw9zh8pjz42scke8g7a8",
+   "shows": [
+    {
+     "at": "2026-12-19T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2419?siteToken=zyph7acw9zh8pjz42scke8g7a8"
+    },
+    {
+     "at": "2026-12-20T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2420?siteToken=zyph7acw9zh8pjz42scke8g7a8"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "TBC",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=zyph7acw9zh8pjz42scke8g7a8",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2416?siteToken=zyph7acw9zh8pjz42scke8g7a8"
+    },
+    {
+     "at": "2026-12-20T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2418?siteToken=zyph7acw9zh8pjz42scke8g7a8"
+    },
+    {
+     "at": "2026-12-23T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2417?siteToken=zyph7acw9zh8pjz42scke8g7a8"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

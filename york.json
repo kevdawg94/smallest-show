@@ -1,0 +1,1667 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "york",
+ "name": "York",
+ "city": "chicago",
+ "area": "Elmhurst",
+ "region": "Suburbs",
+ "url": "https://www.classiccinemas.com/program?location=york",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://www.classiccinemas.com/f/avengers-doomsday/2525",
+   "shows": [
+    {
+     "at": "2026-12-19T09:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/cbf0e32c-e56e-4097-81d9-7de2babf3356"
+    },
+    {
+     "at": "2026-12-19T09:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9ea963d4-9204-4067-979d-e6f32381e88f"
+    },
+    {
+     "at": "2026-12-19T10:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/73767489-7b67-49b1-bb2e-d37e19c2bc38"
+    },
+    {
+     "at": "2026-12-19T11:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/59df3589-8f7f-400e-bf8e-8e0284b05761"
+    },
+    {
+     "at": "2026-12-19T11:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/a06439c2-e5a4-4647-830d-d73d8bffdec7"
+    },
+    {
+     "at": "2026-12-19T12:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/df622cb3-9a1d-4b17-affd-134888269528"
+    },
+    {
+     "at": "2026-12-19T12:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/767a1c29-0070-45e5-9a56-74bda0de21cf"
+    },
+    {
+     "at": "2026-12-19T12:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/62ef6af4-f8bd-4945-80be-55cec99233ee"
+    },
+    {
+     "at": "2026-12-19T13:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/8a5e485f-dbc5-4f11-972b-7f191da928ab"
+    },
+    {
+     "at": "2026-12-19T14:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/25df0e6c-82be-4ac3-a3de-e807a367433a"
+    },
+    {
+     "at": "2026-12-19T14:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d3b3b204-0d5a-44ca-aa56-4e1f3fce74a0"
+    },
+    {
+     "at": "2026-12-19T15:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7d74995c-869d-4028-bff2-aa50c3c533bf"
+    },
+    {
+     "at": "2026-12-19T15:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/52d0ef3a-839b-48d7-92db-61d17e54e7ef"
+    },
+    {
+     "at": "2026-12-19T16:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b1a94072-079c-47be-9031-fa7137e11c5c"
+    },
+    {
+     "at": "2026-12-19T16:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c10dd6f7-e4c7-43c9-9292-d3d97b03ad50"
+    },
+    {
+     "at": "2026-12-19T17:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9f305ea4-c61d-49e6-99d3-eead29fd2975"
+    },
+    {
+     "at": "2026-12-19T18:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/88c22ae6-f0e0-4caa-b3f6-ab16b0ea9558"
+    },
+    {
+     "at": "2026-12-19T18:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c5e728b0-d197-43a4-bb97-dce651d614cd"
+    },
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/98dac721-b64f-4bb7-a0f3-2dbdaa85940b"
+    },
+    {
+     "at": "2026-12-19T19:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/ffeb136a-32b2-4cb8-bab2-3b7559b3bb5e"
+    },
+    {
+     "at": "2026-12-19T20:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f944b031-c64b-44fb-b36c-ea749303d866"
+    },
+    {
+     "at": "2026-12-19T20:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/03bac8bd-661f-4e20-b447-58b41fe4b72e"
+    },
+    {
+     "at": "2026-12-19T21:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7b95045c-dc4a-4634-9fed-e95e4c29674c"
+    },
+    {
+     "at": "2026-12-19T21:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7b2672df-e533-4adb-a959-cd336cc64ad3"
+    },
+    {
+     "at": "2026-12-19T22:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/129076e9-8593-4e07-a85e-3494b7a3145b"
+    },
+    {
+     "at": "2026-12-19T22:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c13e2941-e899-4dbc-a08c-1f896239a95a"
+    },
+    {
+     "at": "2026-12-19T23:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d1e323bf-1e4d-43f3-8ab4-c2f94ace93e0"
+    },
+    {
+     "at": "2026-12-19T23:59",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c6acd6c5-3c8f-4274-a79c-df542b25fe6f"
+    },
+    {
+     "at": "2026-12-20T09:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/19b63481-f2a0-4ac3-8f04-32698b964d84"
+    },
+    {
+     "at": "2026-12-20T09:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/372dff7d-394e-42b9-8ab6-290f7cff8351"
+    },
+    {
+     "at": "2026-12-20T10:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/a9586d5e-3e86-4701-ba4e-ee32f3ac4a0d"
+    },
+    {
+     "at": "2026-12-20T11:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/be8b0f87-e419-44ac-ad8a-d7afcb110abd"
+    },
+    {
+     "at": "2026-12-20T11:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/47718969-7222-4a78-b548-143b1d5ed58c"
+    },
+    {
+     "at": "2026-12-20T12:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/0793e9f7-0ceb-4e21-9c4c-9e08153d9a9a"
+    },
+    {
+     "at": "2026-12-20T12:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/52f61c8a-0caf-44c2-a4c3-7879750f3656"
+    },
+    {
+     "at": "2026-12-20T12:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/55477764-834b-4dfb-8041-cf8d21821af8"
+    },
+    {
+     "at": "2026-12-20T13:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/df505fa0-548a-44b0-ae7d-4af93763e2e5"
+    },
+    {
+     "at": "2026-12-20T14:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/504dd404-52e3-488c-af99-83b349427c6c"
+    },
+    {
+     "at": "2026-12-20T14:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/97f44388-ff3e-4136-9242-14c99dc94c31"
+    },
+    {
+     "at": "2026-12-20T15:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/6a78d602-ccd2-4661-864c-773b99e67b17"
+    },
+    {
+     "at": "2026-12-20T15:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/db9a6102-8f74-48b6-8746-d4f1afe3fc0a"
+    },
+    {
+     "at": "2026-12-20T16:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/0a751faa-a6c5-4a27-bcaf-43b637693bed"
+    },
+    {
+     "at": "2026-12-20T16:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7fdaa6af-de0b-47f6-b0a1-710f71fe4d6d"
+    },
+    {
+     "at": "2026-12-20T17:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/17f94b4b-7216-4d05-80ec-4212f03f9cf4"
+    },
+    {
+     "at": "2026-12-20T18:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/5ac1925f-994a-4bea-b93e-19f70cb4b2f1"
+    },
+    {
+     "at": "2026-12-20T18:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/1ce4340f-39dc-483b-9b61-389399eee837"
+    },
+    {
+     "at": "2026-12-20T19:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/77935903-db3d-471d-898e-04456351f234"
+    },
+    {
+     "at": "2026-12-20T19:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9e68b8e5-e199-4ff7-a8e4-f1e3bad601d8"
+    },
+    {
+     "at": "2026-12-20T20:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c9136475-55ae-47a5-9080-67e41cbd61d1"
+    },
+    {
+     "at": "2026-12-20T20:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/3ca514ec-6fd3-4791-9bd0-49e0c2f87c44"
+    },
+    {
+     "at": "2026-12-20T21:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/ea7b8dea-f469-4e1c-a145-f9154499978f"
+    },
+    {
+     "at": "2026-12-20T21:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/5a614876-1c1c-496f-b1c0-90249c20695b"
+    },
+    {
+     "at": "2026-12-20T22:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b233b5f9-9e42-4cdd-9465-288e0c84246f"
+    },
+    {
+     "at": "2026-12-20T22:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/77c70024-3198-4c66-a915-b1818dd13604"
+    },
+    {
+     "at": "2026-12-20T23:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9516a5d8-c6eb-49b2-8524-79ed98838775"
+    },
+    {
+     "at": "2026-12-21T09:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9013c43c-d637-4024-82b4-27c4657c097a"
+    },
+    {
+     "at": "2026-12-21T09:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/dc309e48-80fa-41f7-a260-8b2ca1ebb702"
+    },
+    {
+     "at": "2026-12-21T10:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/eedd4b06-8991-4a11-9f48-3cfda4c8bca2"
+    },
+    {
+     "at": "2026-12-21T11:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/47e7021f-db20-4225-bf1c-e2d34b32386c"
+    },
+    {
+     "at": "2026-12-21T11:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/810ad27c-1d22-4ad3-8d5f-15961b46468c"
+    },
+    {
+     "at": "2026-12-21T12:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/83091c39-7e4e-47c9-931c-3ac02ae2b811"
+    },
+    {
+     "at": "2026-12-21T12:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d247ff31-9ebb-4b3e-aef7-aa3e56d349ef"
+    },
+    {
+     "at": "2026-12-21T12:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/84e20edc-8489-4478-8bd7-333c5dd4cbf5"
+    },
+    {
+     "at": "2026-12-21T13:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/63ceafd9-720a-4edc-8ae7-8b4c66eef180"
+    },
+    {
+     "at": "2026-12-21T14:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/616923e0-f0a3-41d8-9228-b11ec7cd3145"
+    },
+    {
+     "at": "2026-12-21T14:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d4bc7330-e4d3-4e2b-bfdf-c6f9611bbe3f"
+    },
+    {
+     "at": "2026-12-21T15:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/51706e40-14c2-457a-97d5-2db0acc3b283"
+    },
+    {
+     "at": "2026-12-21T15:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/295c92d0-c477-48ce-bce6-feb253a76006"
+    },
+    {
+     "at": "2026-12-21T16:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b1707a37-040f-4ce0-afff-6fa076fac3ee"
+    },
+    {
+     "at": "2026-12-21T16:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/bf2edfa4-5c3a-4c47-9e73-30340272beb8"
+    },
+    {
+     "at": "2026-12-21T17:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/2f016a5e-8a8a-4c3f-a455-337262f6aefb"
+    },
+    {
+     "at": "2026-12-21T18:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c30f97ee-19f9-4288-9a01-74e937cad782"
+    },
+    {
+     "at": "2026-12-21T18:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/1eb5d652-bccf-45e0-b836-df94ae3cb9b1"
+    },
+    {
+     "at": "2026-12-21T19:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/610007b9-0fea-4e7b-9f7e-c54e36a2ed90"
+    },
+    {
+     "at": "2026-12-21T19:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/6b263849-4068-4c73-9e9f-e7d00c51e5ee"
+    },
+    {
+     "at": "2026-12-21T20:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/00e90e92-046f-451f-b10f-3daf7757ffa2"
+    },
+    {
+     "at": "2026-12-21T20:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/65f2dc16-0ab5-46b3-a834-88b6d9d078fc"
+    },
+    {
+     "at": "2026-12-21T21:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f1e81a4e-e13f-4a4c-bed5-1bdf85578e32"
+    },
+    {
+     "at": "2026-12-21T21:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/09bef4e4-7489-49f0-b194-b75e9ca95132"
+    },
+    {
+     "at": "2026-12-21T22:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/2bb741cc-bccb-4557-bc5a-55210d3a29e5"
+    },
+    {
+     "at": "2026-12-21T22:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e5b91942-8d2a-42ac-86e0-3edbf3922518"
+    },
+    {
+     "at": "2026-12-22T09:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/a5d072f3-0b17-41c0-ae5b-2167eb342a26"
+    },
+    {
+     "at": "2026-12-22T09:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/aecfc1fd-47c6-4293-bb55-1d201e5c0ac6"
+    },
+    {
+     "at": "2026-12-22T10:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d825f296-c26e-4847-b691-3a5a1502a464"
+    },
+    {
+     "at": "2026-12-22T11:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c9fc0b23-912c-4005-8a5f-d180b238b7a5"
+    },
+    {
+     "at": "2026-12-22T12:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/93bafb0a-535d-4af3-8b66-22135cd6eb21"
+    },
+    {
+     "at": "2026-12-22T12:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/401628b5-3459-48e6-bf94-51c82210dea2"
+    },
+    {
+     "at": "2026-12-22T12:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/4059c27f-3ad8-43e9-a8df-3a8e1efd37f6"
+    },
+    {
+     "at": "2026-12-22T13:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/87a25847-aad3-46fb-8614-b4a68ed537de"
+    },
+    {
+     "at": "2026-12-22T14:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/cb617144-28e3-4d66-87dd-d96d9315150f"
+    },
+    {
+     "at": "2026-12-22T15:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/8eccd631-30cd-4192-9771-91520da5f6e3"
+    },
+    {
+     "at": "2026-12-22T15:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/019fcb63-ce21-4ee4-998b-9f033cccdc14"
+    },
+    {
+     "at": "2026-12-22T16:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/5ddefb32-52a8-450a-875f-cb2df45acf44"
+    },
+    {
+     "at": "2026-12-22T16:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/58deb864-ada9-4b61-b62b-8c77030d9e23"
+    },
+    {
+     "at": "2026-12-22T18:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/aceb6e05-45ff-4549-8a04-050a4ad8b286"
+    },
+    {
+     "at": "2026-12-22T18:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/5d697730-2c14-4895-b65a-431ef188dc9b"
+    },
+    {
+     "at": "2026-12-22T19:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/cb064dea-9052-4e85-9060-2a2e1ccfac4a"
+    },
+    {
+     "at": "2026-12-22T19:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b3401482-6b18-4ec1-b674-e2c17f082f17"
+    },
+    {
+     "at": "2026-12-22T20:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/3298600c-9008-4e5c-80b9-b703d70ab423"
+    },
+    {
+     "at": "2026-12-22T21:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/5fe4ddb1-5c6c-4a68-a17e-80b60048d80c"
+    },
+    {
+     "at": "2026-12-22T22:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/83974b31-ae3d-4c56-b2b1-f4e922b47c87"
+    },
+    {
+     "at": "2026-12-22T22:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f18332ab-50f2-468d-a598-efac486a7581"
+    },
+    {
+     "at": "2026-12-23T09:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/08482ca8-294f-4ca6-a77f-2907ed93942d"
+    },
+    {
+     "at": "2026-12-23T09:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/0308501b-5324-4bc6-b109-88f0fe268ec3"
+    },
+    {
+     "at": "2026-12-23T10:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7ecd5ecc-e2e5-4220-81b3-082427251039"
+    },
+    {
+     "at": "2026-12-23T11:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c87d8319-c580-4807-b782-dc52a46be08d"
+    },
+    {
+     "at": "2026-12-23T12:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f8586cd5-ebb8-49de-b2bc-c13e9944cedb"
+    },
+    {
+     "at": "2026-12-23T12:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/14aad2f6-0390-4500-9eeb-01c364a8f02c"
+    },
+    {
+     "at": "2026-12-23T12:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e485ce67-2444-4c4e-b737-9866cc9ca699"
+    },
+    {
+     "at": "2026-12-23T13:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/a8ae532c-5364-497f-b526-07a069decc0f"
+    },
+    {
+     "at": "2026-12-23T14:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/95c2c61d-ffa4-4465-8455-093842797e99"
+    },
+    {
+     "at": "2026-12-23T15:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/1c5b56e5-ff6f-4949-9b98-fa5a029d1811"
+    },
+    {
+     "at": "2026-12-23T15:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/8b634bf5-1941-4064-8441-b677196c1166"
+    },
+    {
+     "at": "2026-12-23T16:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e3129bde-02cd-4288-9153-e15a56e1fefa"
+    },
+    {
+     "at": "2026-12-23T16:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/da8d606c-c74d-4c3c-a8db-1762eb2b8d23"
+    },
+    {
+     "at": "2026-12-23T18:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/401e13c5-ce52-4afd-9250-c09e244d4871"
+    },
+    {
+     "at": "2026-12-23T18:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/6805522a-4bab-4a88-bcc4-aec964c182d6"
+    },
+    {
+     "at": "2026-12-23T19:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/fac47752-4c7f-4067-a6e5-11049cf8eaa9"
+    },
+    {
+     "at": "2026-12-23T19:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/032dca1c-c1fc-498d-b917-9cdc6164212f"
+    },
+    {
+     "at": "2026-12-23T20:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c2c38baf-8f84-4548-b5cd-1203ea49f3c5"
+    },
+    {
+     "at": "2026-12-23T21:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/214a0f92-8f29-4592-97dc-4d9522e67436"
+    },
+    {
+     "at": "2026-12-23T22:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/2a254b8c-5972-4285-825c-041cb53bb074"
+    },
+    {
+     "at": "2026-12-23T22:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/29524761-70b3-4e29-b3c3-a352239a924f"
+    },
+    {
+     "at": "2026-12-24T09:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/1cf4b016-57f1-49f3-9751-f109180e8219"
+    },
+    {
+     "at": "2026-12-24T11:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/16ff203a-fc37-4c54-bd0c-2d899a91d837"
+    },
+    {
+     "at": "2026-12-24T12:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/db9c911f-0c09-4b93-a49e-c113121432cb"
+    },
+    {
+     "at": "2026-12-24T14:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b9d933d2-b54c-47e6-a4cc-8484480664a6"
+    },
+    {
+     "at": "2026-12-24T15:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/524bbc43-863d-4bcb-b234-d45ffeb3397d"
+    },
+    {
+     "at": "2026-12-24T18:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7f1ecae1-6508-451e-878b-38bffa5eb17f"
+    },
+    {
+     "at": "2026-12-24T19:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/4504518d-81e4-4b6d-b403-ff87749a7cfe"
+    },
+    {
+     "at": "2026-12-25T12:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/92271440-cd34-4471-911e-ed5bed337388"
+    },
+    {
+     "at": "2026-12-25T14:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/2a19377e-db1b-46af-95cf-4db4cf448684"
+    },
+    {
+     "at": "2026-12-25T15:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/1215e9ea-d83c-4761-b864-f30aac0fe96f"
+    },
+    {
+     "at": "2026-12-25T18:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/0b0e6510-22f1-4d23-8568-cc5c0d15f009"
+    },
+    {
+     "at": "2026-12-25T19:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/6f0fcdaa-f468-4d2a-a603-a346fcc90fb0"
+    },
+    {
+     "at": "2026-12-25T21:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7b92dee0-ec61-4c04-be6f-ef61a6926425"
+    },
+    {
+     "at": "2026-12-25T22:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/719f993b-a5be-499b-825d-679a829d2e68"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 158,
+   "url": "https://www.classiccinemas.com/f/the-hunger-games-sunrise-on-the-reaping/2702",
+   "shows": [
+    {
+     "at": "2026-12-19T09:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f0faa55d-e768-4b41-9e91-d80bdd005752"
+    },
+    {
+     "at": "2026-12-19T12:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/29770971-8174-4d71-b152-75531679c442"
+    },
+    {
+     "at": "2026-12-19T15:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/33646732-c897-45a5-97e8-4a91745a884c"
+    },
+    {
+     "at": "2026-12-19T18:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/6524762e-5d66-4233-af2b-3a8004121be6"
+    },
+    {
+     "at": "2026-12-19T22:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/0127dfc6-6ea2-4baa-a166-ff99a8bd3218"
+    },
+    {
+     "at": "2026-12-20T09:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/64ecbe1d-ef3e-489b-911b-777673052842"
+    },
+    {
+     "at": "2026-12-20T12:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b3083b85-9782-4d72-b146-7fe61cf2e397"
+    },
+    {
+     "at": "2026-12-20T15:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/0f15a989-ff58-46aa-a611-ee23749ec3fb"
+    },
+    {
+     "at": "2026-12-20T18:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/2ebcf31d-2287-4c6b-ba4e-f182ad08313c"
+    },
+    {
+     "at": "2026-12-20T22:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e9cfe89d-93c6-47d7-afe0-51dd0cf15a8f"
+    },
+    {
+     "at": "2026-12-21T09:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d4212d58-1ea3-4b4f-984f-e22b2d3255a4"
+    },
+    {
+     "at": "2026-12-21T12:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/6ba6376c-e702-47e7-acd5-65b1e076167e"
+    },
+    {
+     "at": "2026-12-21T15:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/8a938176-daf7-4ff8-a8ff-61e2d34b11e5"
+    },
+    {
+     "at": "2026-12-21T18:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/15b7b000-f650-4517-ad0a-1aa063fbb284"
+    },
+    {
+     "at": "2026-12-21T22:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/1c856871-211a-49e0-8ea2-2f95f992eade"
+    },
+    {
+     "at": "2026-12-22T09:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/bf83d7f6-b778-4d8a-a131-f72e6667481d"
+    },
+    {
+     "at": "2026-12-22T12:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/49cc9e67-76a0-4db2-888c-dbe4b81fab99"
+    },
+    {
+     "at": "2026-12-22T15:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/8bcf3433-f15b-470b-a5b1-888a2d0945d4"
+    },
+    {
+     "at": "2026-12-22T18:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/941c00d1-faa9-4dda-a237-2e9c95ea2130"
+    },
+    {
+     "at": "2026-12-22T22:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/48eabd96-53ae-442c-800e-213114abb062"
+    },
+    {
+     "at": "2026-12-23T09:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/5172c91c-523c-4345-9c45-8592041c4fe5"
+    },
+    {
+     "at": "2026-12-23T12:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d2183c36-9490-4d67-96cf-dd603ed9aa39"
+    },
+    {
+     "at": "2026-12-23T15:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/ddc13308-a5a4-4a96-a0ba-6277c842f6d6"
+    },
+    {
+     "at": "2026-12-23T18:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7f04b322-f483-4c64-9454-ec1755ecf322"
+    },
+    {
+     "at": "2026-12-23T22:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e60c3bee-251f-44a0-849c-13f1f50d787e"
+    }
+   ]
+  },
+  {
+   "title": "Zero A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://www.classiccinemas.com/f/zero-ad-the-birth-of-christ/2748",
+   "shows": [
+    {
+     "at": "2026-12-19T09:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/aace0257-259f-47da-b438-ddeff5b7ad97"
+    },
+    {
+     "at": "2026-12-19T14:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/58caade8-aef2-4219-bfcd-7f1d4d80d63b"
+    },
+    {
+     "at": "2026-12-19T19:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7326c7af-6a65-49cc-85d2-a204be9f7329"
+    },
+    {
+     "at": "2026-12-20T09:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/060fd8f6-4d38-441f-84e3-ab0556176bcd"
+    },
+    {
+     "at": "2026-12-20T14:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/22e72ab9-d21c-4c7f-a080-baae7b47f144"
+    },
+    {
+     "at": "2026-12-20T19:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/77443e0d-3306-4263-b973-329f8e01621e"
+    },
+    {
+     "at": "2026-12-21T09:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/2523aedd-7427-4214-ba3d-d64de3c9919b"
+    },
+    {
+     "at": "2026-12-21T14:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e333b3ab-76da-4505-8911-a275faba1fea"
+    },
+    {
+     "at": "2026-12-21T19:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b83ffa16-6c92-4324-be71-46bab512f771"
+    },
+    {
+     "at": "2026-12-22T09:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/8a5761ad-86ca-4c32-931d-b8eb964ad97d"
+    },
+    {
+     "at": "2026-12-22T14:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/8fede499-aed7-47c9-af18-f7ff1586880e"
+    },
+    {
+     "at": "2026-12-22T19:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/826454c5-687c-4644-9298-546cfd500737"
+    },
+    {
+     "at": "2026-12-23T09:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/222c5cca-fe18-43ef-985c-68475683c218"
+    },
+    {
+     "at": "2026-12-23T14:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/37fad44e-8261-4a10-997b-c27e58db34b2"
+    },
+    {
+     "at": "2026-12-23T19:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/532bf7aa-525b-4661-8b13-b272aeda858a"
+    }
+   ]
+  },
+  {
+   "title": "Focker In-Law",
+   "rating": "PG-13",
+   "runtime_min": 105,
+   "url": "https://www.classiccinemas.com/f/focker-in-law/2734",
+   "shows": [
+    {
+     "at": "2026-12-19T09:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c774c7e9-b5a3-4c82-905c-8d0a23e4a546"
+    },
+    {
+     "at": "2026-12-19T11:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/2db5db0e-b156-4328-96ff-51f7be68cc9b"
+    },
+    {
+     "at": "2026-12-19T16:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d39e2746-58d1-45f7-9bc8-bd6a8ee4fe67"
+    },
+    {
+     "at": "2026-12-19T21:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9e5a89a4-3763-4e8a-aa69-79e04c83a3e2"
+    },
+    {
+     "at": "2026-12-20T09:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/772f6452-933a-4758-816b-9a217c21cfa7"
+    },
+    {
+     "at": "2026-12-20T11:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c4228978-95ca-418c-9b6e-280a1354872b"
+    },
+    {
+     "at": "2026-12-20T16:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/cc0afe18-1151-43cf-abb7-47f2cbb74d00"
+    },
+    {
+     "at": "2026-12-20T21:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/97d34b90-7e33-4050-8456-f6df291c2156"
+    },
+    {
+     "at": "2026-12-21T09:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/6c9d5c1e-e30e-42a9-8012-f9957f01f5ac"
+    },
+    {
+     "at": "2026-12-21T11:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/4f99eb64-42d5-452e-a6f3-068f7cb87c26"
+    },
+    {
+     "at": "2026-12-21T16:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/2c7f923d-f544-4df1-8c58-a6385859de4a"
+    },
+    {
+     "at": "2026-12-21T21:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/597466c5-7a0b-427c-8154-57748dc3405b"
+    },
+    {
+     "at": "2026-12-22T09:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d565d5cf-11a2-411c-bae0-e19fe1cec44e"
+    },
+    {
+     "at": "2026-12-22T11:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/4d164e17-01e8-4dd7-8352-1a588be66931"
+    },
+    {
+     "at": "2026-12-22T16:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/5629a1d6-c71a-4d41-a00a-58b320e92267"
+    },
+    {
+     "at": "2026-12-22T21:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/3bdee28c-98a6-430b-b871-5c75f417edbc"
+    },
+    {
+     "at": "2026-12-23T09:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/11d1a551-a434-4315-a311-0a0d4309796e"
+    },
+    {
+     "at": "2026-12-23T11:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9630a748-f7fb-4762-9f86-2b31a013b901"
+    },
+    {
+     "at": "2026-12-23T16:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/8a47d217-eacd-4f20-a5c1-cff891191463"
+    },
+    {
+     "at": "2026-12-23T21:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/dfb9c99f-c21f-40e2-b63d-7af0e943df9d"
+    }
+   ]
+  },
+  {
+   "title": "Disney's Hexed",
+   "rating": "PG",
+   "runtime_min": 109,
+   "url": "https://www.classiccinemas.com/f/disneys-hexed/2701",
+   "shows": [
+    {
+     "at": "2026-12-19T09:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/087eac7d-2d1e-4875-ae87-990b1706c0a2"
+    },
+    {
+     "at": "2026-12-20T09:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/8b5c4c75-d3f0-4495-8c8d-7d6974a24bb1"
+    },
+    {
+     "at": "2026-12-21T09:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9b18e15d-58d4-4b02-a67c-3ec12335a84c"
+    },
+    {
+     "at": "2026-12-22T09:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/10aedb58-646d-4a7b-8865-cf6ee33be9d5"
+    },
+    {
+     "at": "2026-12-23T09:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/1d95c7ef-5ed6-4dea-94fb-782692407116"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://www.classiccinemas.com/f/dune-part-three/2595",
+   "shows": [
+    {
+     "at": "2026-12-19T10:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/66c6bf00-d324-4e8c-a85e-623e6bf270fe"
+    },
+    {
+     "at": "2026-12-19T11:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e3e75d21-e605-4e96-9436-27daacbab55d"
+    },
+    {
+     "at": "2026-12-19T13:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/0e3be413-3daf-42eb-a568-53be6c1125d7"
+    },
+    {
+     "at": "2026-12-19T14:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/dc38a809-ecc2-40f3-82b4-6c00d856ae85"
+    },
+    {
+     "at": "2026-12-19T16:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/cbebadfb-3ae3-498a-9f0b-5c5dbfe3089d"
+    },
+    {
+     "at": "2026-12-19T18:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/ed351b9c-3056-4048-acaf-5f65d5769d7f"
+    },
+    {
+     "at": "2026-12-19T19:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/486ceff2-0d99-4f87-b498-d69a611301a4"
+    },
+    {
+     "at": "2026-12-19T21:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/a7a2bb23-39dc-494a-8cbc-0491edc7b16b"
+    },
+    {
+     "at": "2026-12-19T22:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/ee538c70-1e80-44d7-885f-b2628550730a"
+    },
+    {
+     "at": "2026-12-19T23:59",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/536aad7f-1037-43ca-84c0-c5493de7bcb0"
+    },
+    {
+     "at": "2026-12-20T10:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9450509d-5a62-435a-bf36-dac40665f255"
+    },
+    {
+     "at": "2026-12-20T11:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/466cc7e6-d905-4dcd-866a-96ded59e8a59"
+    },
+    {
+     "at": "2026-12-20T13:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/a6a56dc8-e6c5-45ef-92ee-7fef1ca0e408"
+    },
+    {
+     "at": "2026-12-20T14:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/a07bea26-3f15-4198-a5a0-c3b311969609"
+    },
+    {
+     "at": "2026-12-20T16:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/5a22f1aa-a7f7-4889-a9fb-c94cedc101dd"
+    },
+    {
+     "at": "2026-12-20T18:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/ba49c6ad-ce99-4991-88ae-13ca20fbf5aa"
+    },
+    {
+     "at": "2026-12-20T19:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/94140121-af12-4c66-b2f5-9a74c8715ebb"
+    },
+    {
+     "at": "2026-12-20T21:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d2e2a110-c0b1-4594-8d24-327aefc0397b"
+    },
+    {
+     "at": "2026-12-20T22:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/0ff6e3d2-b935-4894-8d81-3d20f656f1c5"
+    },
+    {
+     "at": "2026-12-21T10:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7b4354c1-c8b4-4064-8a1c-d3c9ff37a035"
+    },
+    {
+     "at": "2026-12-21T11:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e6699357-dadb-449f-8cfc-3887a5433e2c"
+    },
+    {
+     "at": "2026-12-21T13:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/19ad17f1-1fae-41c3-acfc-fc9a51daf245"
+    },
+    {
+     "at": "2026-12-21T14:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b2044e15-f32f-4ec0-8c1b-0fc25e2839e9"
+    },
+    {
+     "at": "2026-12-21T16:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/861b7a8d-ab02-49f3-a9be-efc7e3a26033"
+    },
+    {
+     "at": "2026-12-21T18:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/754d8e8e-6f31-474b-8e3a-d8bf515d51a7"
+    },
+    {
+     "at": "2026-12-21T19:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/5b030c63-0f11-4e8d-91bc-8bfd1571014d"
+    },
+    {
+     "at": "2026-12-21T21:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/48a88eb8-d526-439f-8e44-6c38c5392e19"
+    },
+    {
+     "at": "2026-12-21T22:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/04b0d0e7-9606-462f-94a7-789eae1e01ce"
+    },
+    {
+     "at": "2026-12-22T10:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/485e264f-478e-468b-902c-2992eb4f9ba0"
+    },
+    {
+     "at": "2026-12-22T11:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9bdd5df6-43c0-4289-91d3-24340ed43e47"
+    },
+    {
+     "at": "2026-12-22T13:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/2e77f1b0-20a8-4b50-806d-c93e1c6fadcb"
+    },
+    {
+     "at": "2026-12-22T14:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/bf8f90ee-1c34-45ab-8942-269f08f5e328"
+    },
+    {
+     "at": "2026-12-22T16:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e24feca2-c825-4f80-9992-585ceaf81e3f"
+    },
+    {
+     "at": "2026-12-22T18:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/15736dd5-b0f6-4ace-8a85-1d9a1eb01a76"
+    },
+    {
+     "at": "2026-12-22T19:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/3ec54ae3-0aad-4baf-9517-8458bf61579d"
+    },
+    {
+     "at": "2026-12-22T21:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/11536e94-e5bb-4db2-8752-88c0d10843c7"
+    },
+    {
+     "at": "2026-12-22T22:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/6c33dd24-eacc-4f10-bc32-fa313842493a"
+    },
+    {
+     "at": "2026-12-23T10:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/03ae6bea-4fc2-449d-abf6-6ba18c845474"
+    },
+    {
+     "at": "2026-12-23T11:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/6a531448-31c3-4cb2-9b63-3b9f1e49c9ad"
+    },
+    {
+     "at": "2026-12-23T13:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/59fd3918-2097-4752-aee7-9bd27d9613d3"
+    },
+    {
+     "at": "2026-12-23T14:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/31e04151-27bc-4922-b31f-4b4b9a3e9ab8"
+    },
+    {
+     "at": "2026-12-23T16:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/6d993b2b-79b5-485a-9b7e-a3ae6d020f87"
+    },
+    {
+     "at": "2026-12-23T18:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7083a0d8-1683-49ad-a78e-4fd7291bb47d"
+    },
+    {
+     "at": "2026-12-23T19:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/388b5358-2732-4ca5-84c8-742508b5ef0c"
+    },
+    {
+     "at": "2026-12-23T21:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/29588ec3-f923-4bed-84db-3521cb929a67"
+    },
+    {
+     "at": "2026-12-23T22:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d8c1b838-8d52-4bbd-9f0b-07ed27ed1064"
+    },
+    {
+     "at": "2026-12-24T10:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/06003e63-0c0c-4b0e-b634-c6c906eae685"
+    },
+    {
+     "at": "2026-12-24T13:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/31497bcb-c8d8-478c-ad06-c98e5eb4178c"
+    },
+    {
+     "at": "2026-12-24T16:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/ceec35e3-49b7-4505-afe1-21b1934ff5e4"
+    },
+    {
+     "at": "2026-12-24T19:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/dc6e5f76-84c4-4510-b384-d17ed81a3515"
+    },
+    {
+     "at": "2026-12-25T13:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d0d8876f-fa5e-4e31-81fe-36811b1329e0"
+    },
+    {
+     "at": "2026-12-25T16:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/109a6a65-28ec-45cc-a8ee-61b18272bcf3"
+    },
+    {
+     "at": "2026-12-25T19:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/29ed7cb1-7b4c-406c-9ad0-d7ca201f24d7"
+    },
+    {
+     "at": "2026-12-25T22:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c738fb92-92b6-4c4c-90bb-db4d2750824f"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": 98,
+   "url": "https://www.classiccinemas.com/f/the-angry-birds-movie-3/2763",
+   "shows": [
+    {
+     "at": "2026-12-22T12:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e6ccd778-edc5-410d-a534-db28314488ba"
+    },
+    {
+     "at": "2026-12-22T14:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/decebefb-5b7a-431d-87bc-26079c309197"
+    },
+    {
+     "at": "2026-12-22T16:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b8f272db-a8af-468a-ba81-97a6d89cd7a8"
+    },
+    {
+     "at": "2026-12-22T18:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/4a47dcd1-e64d-4d7d-9cc1-e0634096f24f"
+    },
+    {
+     "at": "2026-12-22T21:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/bb801f9d-2624-486f-8368-6986b8bd5be6"
+    },
+    {
+     "at": "2026-12-23T10:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/39a08ff7-cdde-40b8-9f5d-706d2dff87dd"
+    },
+    {
+     "at": "2026-12-23T12:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/8047ca15-3de2-4d8d-afb7-742c3eaf3c15"
+    },
+    {
+     "at": "2026-12-23T14:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/327dda9f-38ab-432b-b36c-b6521cdad791"
+    },
+    {
+     "at": "2026-12-23T17:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7b459f9a-0876-4c55-b768-458547e44e9c"
+    },
+    {
+     "at": "2026-12-23T19:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/0153bf22-59b0-4e39-8c24-2f30be46708c"
+    },
+    {
+     "at": "2026-12-23T21:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/68e712d4-16ea-4929-b337-fa2a49392754"
+    },
+    {
+     "at": "2026-12-24T10:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/5efeec07-d508-4f51-99fb-a7529c7b9036"
+    },
+    {
+     "at": "2026-12-24T12:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/53acfa8b-af74-4f10-8957-04cd82baa70c"
+    },
+    {
+     "at": "2026-12-24T14:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/4c850c2f-6495-445e-8b26-b54b8f63387f"
+    },
+    {
+     "at": "2026-12-24T17:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/6e06c59a-93af-4833-a38b-096deef60648"
+    },
+    {
+     "at": "2026-12-24T19:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/06ef89e4-9860-4eb5-aa24-cfb31fbb6534"
+    },
+    {
+     "at": "2026-12-25T12:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/a8010d5b-2542-47da-8e32-395469d22c6c"
+    },
+    {
+     "at": "2026-12-25T14:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/69640777-72e5-492c-8e9e-101ffe669e85"
+    },
+    {
+     "at": "2026-12-25T17:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/bf5f2cbc-6591-4cf0-a971-631b8500f61a"
+    },
+    {
+     "at": "2026-12-25T19:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d6baf9cd-6630-4a09-a040-f7623dd399c5"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 121,
+   "url": "https://www.classiccinemas.com/f/jumanji-open-world/2754",
+   "shows": [
+    {
+     "at": "2026-12-24T12:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b5b88ef8-1998-4f91-be70-40fbeb5d1ccc"
+    },
+    {
+     "at": "2026-12-24T14:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/026d5e3c-6fe3-4211-bdae-d72c51a8e097"
+    },
+    {
+     "at": "2026-12-24T17:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/a37b7777-f861-4b4c-8991-b0fb62bceb0b"
+    },
+    {
+     "at": "2026-12-24T20:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/df2c902e-e416-47c8-b1dd-ca2e465d14e1"
+    },
+    {
+     "at": "2026-12-25T12:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/adfd8f1b-4ccf-4a63-aa23-cbcaf35d259e"
+    },
+    {
+     "at": "2026-12-25T14:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/fda9c595-c52e-46ff-b848-0369d402ee1d"
+    },
+    {
+     "at": "2026-12-25T15:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/43af73b8-63e4-417b-8ad9-e6b7c320be9b"
+    },
+    {
+     "at": "2026-12-25T16:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/4c26ad8e-c775-440c-8170-a25a51579ead"
+    },
+    {
+     "at": "2026-12-25T18:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/1ce05569-2a9a-4074-b065-3cd72c281a65"
+    },
+    {
+     "at": "2026-12-25T19:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/a4823644-1191-4b52-acfa-e05a6484b8d7"
+    },
+    {
+     "at": "2026-12-25T20:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/30a345b2-a099-4da7-ae6a-4718fd2ab872"
+    },
+    {
+     "at": "2026-12-25T22:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/18799819-7b93-4c08-8014-ee735746f2d9"
+    }
+   ]
+  },
+  {
+   "title": "Mr. Irrelevant",
+   "rating": "PG-13",
+   "runtime_min": 125,
+   "url": "https://www.classiccinemas.com/f/mr-irrelevant/2766",
+   "shows": [
+    {
+     "at": "2026-12-24T12:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/41daa7b6-64f2-4fb2-a22c-35804b1033ab"
+    },
+    {
+     "at": "2026-12-24T14:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b234af81-6fa1-4377-8289-177f8cf09a1a"
+    },
+    {
+     "at": "2026-12-24T17:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/6ff42de2-fdd1-4ab6-bbae-898d1074ccca"
+    },
+    {
+     "at": "2026-12-24T20:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/4cca44d8-118a-4473-aefd-8083e8b5d596"
+    },
+    {
+     "at": "2026-12-25T13:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9df07f6a-7070-4f90-843c-d60f746aabd2"
+    },
+    {
+     "at": "2026-12-25T16:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/25ac7b3e-4292-4fbe-b823-76d2cceaad82"
+    },
+    {
+     "at": "2026-12-25T19:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/105eec9a-edb5-40b5-bc0a-97ba11e332f5"
+    },
+    {
+     "at": "2026-12-25T21:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c8b2ed47-80a1-480b-a302-0bce51fcdc66"
+    }
+   ]
+  },
+  {
+   "title": "The Debut",
+   "rating": "R",
+   "runtime_min": 105,
+   "url": "https://www.classiccinemas.com/f/the-debut/2747",
+   "shows": [
+    {
+     "at": "2026-12-24T12:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d0f38b88-979f-49b0-b587-274ca4f46fb2"
+    },
+    {
+     "at": "2026-12-24T14:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/4578e459-b09b-43c0-9b8c-59966710cbc9"
+    },
+    {
+     "at": "2026-12-24T16:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/a2124ced-2269-42e8-9766-fcc99905cf69"
+    },
+    {
+     "at": "2026-12-24T19:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/a1bcfc14-ec3d-4b94-8597-53dbe08eb23a"
+    },
+    {
+     "at": "2026-12-25T12:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/553a47fa-919b-422b-8e71-8e7ab59c9206"
+    },
+    {
+     "at": "2026-12-25T14:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/650189d8-34ab-4159-947a-adea662cfcdf"
+    },
+    {
+     "at": "2026-12-25T17:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/07bc1519-244d-4309-b893-de86c5eded9c"
+    },
+    {
+     "at": "2026-12-25T19:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9d0a07f4-da1d-49d2-a1dd-52dd1df72bce"
+    },
+    {
+     "at": "2026-12-25T21:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/fb77bf33-5f8f-4b44-a14a-fca6e78b4279"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": "R",
+   "runtime_min": 120,
+   "url": "https://www.classiccinemas.com/f/werwulf/2753",
+   "shows": [
+    {
+     "at": "2026-12-24T14:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/393c6f26-207a-4e4c-828d-80a477b5f799"
+    },
+    {
+     "at": "2026-12-24T16:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/60cf717d-306b-43ad-88bc-4035d71d2352"
+    },
+    {
+     "at": "2026-12-24T19:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/987ef23f-63af-412c-8948-a15fbb0330f1"
+    },
+    {
+     "at": "2026-12-25T14:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/8a9d3ccc-9a98-4768-a6dd-8c88dd42f637"
+    },
+    {
+     "at": "2026-12-25T16:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/072c1f97-47b1-4354-bcda-49261bbc98de"
+    },
+    {
+     "at": "2026-12-25T19:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/66c88264-edb7-4b69-85f9-6751550464c7"
+    },
+    {
+     "at": "2026-12-25T22:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/30a1b55c-c41b-42e6-91ea-85409757513e"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

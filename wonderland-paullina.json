@@ -1,0 +1,37 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "wonderland-paullina",
+ "name": "Wonderland Theater",
+ "city": "siouxcity",
+ "area": "Paullina",
+ "region": "Paullina",
+ "url": "https://wonderlandpaullina.com/",
+ "films": [
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 103,
+   "url": "https://wonderlandpaullina.com/",
+   "shows": [
+    {
+     "at": "2026-12-19T19:30",
+     "sold_out": false,
+     "url": "https://wonderlandpaullina.com/"
+    },
+    {
+     "at": "2026-12-20T17:30",
+     "sold_out": false,
+     "url": "https://wonderlandpaullina.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": true
+}

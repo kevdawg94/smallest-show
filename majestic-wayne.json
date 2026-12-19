@@ -1,0 +1,86 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "majestic-wayne",
+ "name": "Majestic Theatre",
+ "city": "siouxcity",
+ "area": "Wayne, NE",
+ "region": "Wayne",
+ "url": "https://majesticonmain.org/",
+ "films": [
+  {
+   "title": "The Star",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-19T14:00",
+     "sold_out": false,
+     "url": "https://majesticonmain.org/"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://majesticonmain.org/"
+    },
+    {
+     "at": "2026-12-20T14:00",
+     "sold_out": false,
+     "url": "https://majesticonmain.org/"
+    },
+    {
+     "at": "2026-12-25T14:00",
+     "sold_out": false,
+     "url": "https://majesticonmain.org/"
+    },
+    {
+     "at": "2026-12-25T19:00",
+     "sold_out": false,
+     "url": "https://majesticonmain.org/"
+    }
+   ]
+  },
+  {
+   "title": "Akeelah and the Bee",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-22T15:00",
+     "sold_out": false,
+     "url": "https://majesticonmain.org/"
+    }
+   ]
+  },
+  {
+   "title": "It’s A Wonderful Life",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": null,
+   "shows": [
+    {
+     "at": "2026-12-23T19:00",
+     "sold_out": false,
+     "url": "https://majesticonmain.org/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

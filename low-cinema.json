@@ -1,0 +1,130 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "low-cinema",
+ "name": "Low Cinema",
+ "city": "nyc",
+ "area": "Ridgewood",
+ "region": "Queens & beyond",
+ "url": "https://lowcinema.com/tickets/",
+ "films": [
+  {
+   "title": "The Lord of the Rings: The Fellowship of the Ring",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lowcinema.com/tickets/",
+   "shows": [
+    {
+     "at": "2026-12-19T13:30",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/42e0ab2a-b8fb-4200-a927-17fa6c8dde31/"
+    }
+   ]
+  },
+  {
+   "title": "The Lord of the Rings: The Two Towers",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lowcinema.com/tickets/",
+   "shows": [
+    {
+     "at": "2026-12-19T17:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/d15c0a56-b9a2-4adc-8b5e-daccd8297dff/"
+    }
+   ]
+  },
+  {
+   "title": "The Lord of the Rings: The Return of the King",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lowcinema.com/tickets/",
+   "shows": [
+    {
+     "at": "2026-12-19T20:20",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/6246dcaf-3f78-4d06-8092-634e31c80c01/"
+    }
+   ]
+  },
+  {
+   "title": "Black Christmas",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lowcinema.com/tickets/",
+   "shows": [
+    {
+     "at": "2026-12-20T18:00",
+     "sold_out": true,
+     "url": "https://lowcinema.com/tickets/"
+    },
+    {
+     "at": "2026-12-21T20:15",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/591bf94f-1f60-4dee-8836-896b7d59a022/"
+    },
+    {
+     "at": "2026-12-23T18:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/9969c7c4-0de4-4868-ae51-e47ae9a77608/"
+    }
+   ]
+  },
+  {
+   "title": "Gremlins 2",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lowcinema.com/tickets/",
+   "shows": [
+    {
+     "at": "2026-12-20T20:15",
+     "sold_out": true,
+     "url": "https://lowcinema.com/tickets/"
+    },
+    {
+     "at": "2026-12-21T18:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/9ff81e7a-c396-4b3a-89b5-cc75c17eea45/"
+    }
+   ]
+  },
+  {
+   "title": "C████ at the P██",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lowcinema.com/tickets/",
+   "shows": [
+    {
+     "at": "2026-12-22T18:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/c26ac0c2-cd78-44f4-ac0e-7e5d228c723d/"
+    },
+    {
+     "at": "2026-12-22T20:15",
+     "sold_out": true,
+     "url": "https://lowcinema.com/tickets/"
+    }
+   ]
+  },
+  {
+   "title": "March of the Wooden Soldiers",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lowcinema.com/tickets/",
+   "shows": [
+    {
+     "at": "2026-12-23T20:15",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/4f507140-2732-4320-a357-c0f89bdcec39/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,60 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "odeon-mason",
+ "name": "Odeon Theater",
+ "city": "austin",
+ "area": "Mason",
+ "region": "Mason",
+ "url": "https://www.theodeontheater.com/movies",
+ "films": [
+  {
+   "title": "Ebenezer",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theodeontheater.com/movies/2026/12/21/ebenezer",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/19/ebenezer"
+    },
+    {
+     "at": "2026-12-20T19:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/20/ebenezer"
+    },
+    {
+     "at": "2026-12-21T19:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/21/ebenezer"
+    }
+   ]
+  },
+  {
+   "title": "The Grinch",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theodeontheater.com/movies/2026/12/22/the-grinch-7pm",
+   "shows": [
+    {
+     "at": "2026-12-22T14:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/22/the-grinch-2pm"
+    },
+    {
+     "at": "2026-12-22T19:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/22/the-grinch-7pm"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,103 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "bay-theatre-suttons",
+ "name": "Bay Theatre",
+ "city": "traversecity",
+ "area": "Suttons Bay",
+ "region": "Leelanau",
+ "url": "https://thebaytheatre.org/",
+ "films": [
+  {
+   "title": "National Lampoon's Christmas Vacation",
+   "rating": "PG-13",
+   "runtime_min": 97,
+   "url": "https://thebaytheatre.org/movie/national-lampoons-christmas-vacation/",
+   "shows": [
+    {
+     "at": "2026-12-19T16:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/national-lampoons-christmas-vacation/4465691"
+    },
+    {
+     "at": "2026-12-21T16:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/national-lampoons-christmas-vacation/4465692"
+    },
+    {
+     "at": "2026-12-23T16:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/national-lampoons-christmas-vacation/4465693"
+    }
+   ]
+  },
+  {
+   "title": "Hershey",
+   "rating": "PG",
+   "runtime_min": 110,
+   "url": "https://thebaytheatre.org/movie/hershey/",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/hershey/4456370"
+    },
+    {
+     "at": "2026-12-20T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/hershey/4465690"
+    },
+    {
+     "at": "2026-12-21T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/hershey/4456372"
+    },
+    {
+     "at": "2026-12-22T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/hershey/4456376"
+    },
+    {
+     "at": "2026-12-23T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/hershey/4456374"
+    },
+    {
+     "at": "2026-12-24T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/hershey/4456375"
+    }
+   ]
+  },
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": 97,
+   "url": "https://thebaytheatre.org/movie/elf/",
+   "shows": [
+    {
+     "at": "2026-12-20T16:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/elf/4465687"
+    },
+    {
+     "at": "2026-12-22T16:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/elf/4465688"
+    },
+    {
+     "at": "2026-12-24T16:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/elf/4465689"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

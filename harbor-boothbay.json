@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "harbor-boothbay",
+ "name": "Harbor Theater",
+ "city": "midcoast",
+ "area": "Boothbay Harbor",
+ "region": "Boothbay & Damariscotta",
+ "url": "https://boothbaycinema.org/",
+ "films": [
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://boothbaycinema.org/dunepartthree/",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://boothbaycinema.org/dunepartthree/"
+    },
+    {
+     "at": "2026-12-20T14:00",
+     "sold_out": false,
+     "url": "https://boothbaycinema.org/dunepartthree/"
+    },
+    {
+     "at": "2026-12-23T14:00",
+     "sold_out": false,
+     "url": "https://boothbaycinema.org/dunepartthree/"
+    },
+    {
+     "at": "2026-12-24T19:00",
+     "sold_out": false,
+     "url": "https://boothbaycinema.org/dunepartthree/"
+    },
+    {
+     "at": "2026-12-25T19:00",
+     "sold_out": false,
+     "url": "https://boothbaycinema.org/dunepartthree/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

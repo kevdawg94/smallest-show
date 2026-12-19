@@ -1,0 +1,122 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "theatre-n",
+ "name": "Theatre N",
+ "city": "philly",
+ "area": "Wilmington, DE",
+ "region": "Suburbs",
+ "url": "https://www.theatren.com/",
+ "films": [
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=nzv2efxdjy25pd8sekv153jg80",
+   "shows": [
+    {
+     "at": "2026-12-19T12:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3715?siteToken=nzv2efxdjy25pd8sekv153jg80"
+    },
+    {
+     "at": "2026-12-20T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3720?siteToken=nzv2efxdjy25pd8sekv153jg80"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=nzv2efxdjy25pd8sekv153jg80",
+   "shows": [
+    {
+     "at": "2026-12-19T14:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3716?siteToken=nzv2efxdjy25pd8sekv153jg80"
+    },
+    {
+     "at": "2026-12-20T12:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3721?siteToken=nzv2efxdjy25pd8sekv153jg80"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=nzv2efxdjy25pd8sekv153jg80",
+   "shows": [
+    {
+     "at": "2026-12-19T17:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3717?siteToken=nzv2efxdjy25pd8sekv153jg80"
+    },
+    {
+     "at": "2026-12-20T20:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3719?siteToken=nzv2efxdjy25pd8sekv153jg80"
+    }
+   ]
+  },
+  {
+   "title": "Elsinore",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=nzv2efxdjy25pd8sekv153jg80",
+   "shows": [
+    {
+     "at": "2026-12-19T20:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3718?siteToken=nzv2efxdjy25pd8sekv153jg80"
+    },
+    {
+     "at": "2026-12-20T10:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3722?siteToken=nzv2efxdjy25pd8sekv153jg80"
+    },
+    {
+     "at": "2026-12-23T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3724?siteToken=nzv2efxdjy25pd8sekv153jg80"
+    }
+   ]
+  },
+  {
+   "title": "Home Alone on 16mm",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=nzv2efxdjy25pd8sekv153jg80",
+   "shows": [
+    {
+     "at": "2026-12-20T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3691?siteToken=nzv2efxdjy25pd8sekv153jg80"
+    }
+   ]
+  },
+  {
+   "title": "Die Hard",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=nzv2efxdjy25pd8sekv153jg80",
+   "shows": [
+    {
+     "at": "2026-12-23T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3692?siteToken=nzv2efxdjy25pd8sekv153jg80"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

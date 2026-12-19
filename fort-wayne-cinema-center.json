@@ -1,0 +1,96 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "fort-wayne-cinema-center",
+ "name": "Cinema Center",
+ "city": "fortwayne",
+ "area": "Downtown Fort Wayne",
+ "region": "Fort Wayne",
+ "url": "https://cinemacenter.org/",
+ "films": [
+  {
+   "title": "It's a Wonderful Life 80th Anniversary - Special $3 Screening",
+   "rating": null,
+   "runtime_min": 131,
+   "url": "https://cinemacenter.eventive.org/films/6b11b88442e82e2c4792cb5f",
+   "shows": [
+    {
+     "at": "2026-12-19T13:00",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b11bab3698a27ecde3a719b"
+    },
+    {
+     "at": "2026-12-20T14:00",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b11bacd6b7afde5472b86ea"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": null,
+   "runtime_min": 121,
+   "url": "https://cinemacenter.eventive.org/films/6aee85e19393d264d1e81846",
+   "shows": [
+    {
+     "at": "2026-12-19T13:30",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b0b26e137b049997027a970"
+    },
+    {
+     "at": "2026-12-19T16:30",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b0b26f787524d294fef1e4b"
+    },
+    {
+     "at": "2026-12-19T18:30",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b0b25d2d4f6fc5307f7b5f1"
+    },
+    {
+     "at": "2026-12-20T14:20",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b0b27afce3f92b1718175f2"
+    },
+    {
+     "at": "2026-12-20T17:15",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b0b27e91972bccac51f7b45"
+    }
+   ]
+  },
+  {
+   "title": "The Holiday (20th Anniversary)",
+   "rating": null,
+   "runtime_min": 136,
+   "url": "https://cinemacenter.eventive.org/films/6b0b2803dd40f17c969ac22e",
+   "shows": [
+    {
+     "at": "2026-12-19T15:45",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b0b2be0343717b929145c5a"
+    }
+   ]
+  },
+  {
+   "title": "The Holiday (20th Anniversary) - Bring Your Own Craft Screening!",
+   "rating": null,
+   "runtime_min": 136,
+   "url": "https://cinemacenter.eventive.org/films/6b0b2803dd40f17c969ac22e",
+   "shows": [
+    {
+     "at": "2026-12-20T17:00",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b0b2eb3ce3f92b17181a670"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

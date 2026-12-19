@@ -1,0 +1,75 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "aledo-opera-house",
+ "name": "Aledo Opera House",
+ "city": "quadcities",
+ "area": "Aledo",
+ "region": "Aledo & Mercer County",
+ "url": "https://www.aledooperahouse.com/",
+ "films": [
+  {
+   "title": "Home Alone",
+   "rating": "PG",
+   "runtime_min": 103,
+   "url": "https://www.AledoOperaHouse.com/movie/home-alone/",
+   "shows": [
+    {
+     "at": "2026-12-19T15:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/home-alone/3685824"
+    },
+    {
+     "at": "2026-12-20T15:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/home-alone/3685822"
+    },
+    {
+     "at": "2026-12-22T18:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/home-alone/3685817"
+    }
+   ]
+  },
+  {
+   "title": "It's a Wonderful Life 80th Anniversary",
+   "rating": "PG",
+   "runtime_min": 135,
+   "url": "https://www.AledoOperaHouse.com/movie/its-a-wonderful-life-80th-anniversary/",
+   "shows": [
+    {
+     "at": "2026-12-19T18:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/its-a-wonderful-life-80th-anniversary/3685825"
+    },
+    {
+     "at": "2026-12-20T18:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/its-a-wonderful-life-80th-anniversary/3685821"
+    },
+    {
+     "at": "2026-12-21T18:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/its-a-wonderful-life-80th-anniversary/3685820"
+    },
+    {
+     "at": "2026-12-23T18:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/its-a-wonderful-life-80th-anniversary/3685819"
+    },
+    {
+     "at": "2026-12-24T15:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/its-a-wonderful-life-80th-anniversary/4512001"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

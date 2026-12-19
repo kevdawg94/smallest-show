@@ -1,0 +1,764 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "flagship-easton",
+ "name": "Flagship Premium Cinemas Easton",
+ "city": "delmarva",
+ "area": "Easton",
+ "region": "Mid-Shore",
+ "url": "https://flagshipcinemas.com/easton",
+ "films": [
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 109,
+   "url": "https://flagshipcinemas.com/easton/movie/hexed/",
+   "shows": [
+    {
+     "at": "2026-12-19T09:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/hexed/4546512"
+    },
+    {
+     "at": "2026-12-19T13:45",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/hexed/4534854"
+    },
+    {
+     "at": "2026-12-20T09:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/hexed/4534791"
+    },
+    {
+     "at": "2026-12-21T09:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/hexed/4534803"
+    },
+    {
+     "at": "2026-12-22T09:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/hexed/4551304"
+    }
+   ]
+  },
+  {
+   "title": "Focker In-Law",
+   "rating": "PG-13",
+   "runtime_min": 105,
+   "url": "https://flagshipcinemas.com/easton/movie/focker-in-law/",
+   "shows": [
+    {
+     "at": "2026-12-19T09:45",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/focker-in-law/4534861"
+    },
+    {
+     "at": "2026-12-19T12:15",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/focker-in-law/4546502"
+    },
+    {
+     "at": "2026-12-20T16:20",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/focker-in-law/4534795"
+    },
+    {
+     "at": "2026-12-21T16:20",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/focker-in-law/4534807"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://flagshipcinemas.com/easton/movie/avengers-doomsday/",
+   "shows": [
+    {
+     "at": "2026-12-19T10:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4534842"
+    },
+    {
+     "at": "2026-12-19T11:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732513"
+    },
+    {
+     "at": "2026-12-19T12:20",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466791"
+    },
+    {
+     "at": "2026-12-19T14:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732514"
+    },
+    {
+     "at": "2026-12-19T15:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466793"
+    },
+    {
+     "at": "2026-12-19T16:15",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4534844"
+    },
+    {
+     "at": "2026-12-19T18:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732515"
+    },
+    {
+     "at": "2026-12-19T18:40",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466792"
+    },
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4546501"
+    },
+    {
+     "at": "2026-12-19T19:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4534846"
+    },
+    {
+     "at": "2026-12-19T21:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732516"
+    },
+    {
+     "at": "2026-12-19T21:55",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466794"
+    },
+    {
+     "at": "2026-12-19T22:10",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4546511"
+    },
+    {
+     "at": "2026-12-20T10:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4534787"
+    },
+    {
+     "at": "2026-12-20T10:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4546504"
+    },
+    {
+     "at": "2026-12-20T11:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732517"
+    },
+    {
+     "at": "2026-12-20T12:20",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466795"
+    },
+    {
+     "at": "2026-12-20T14:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732518"
+    },
+    {
+     "at": "2026-12-20T15:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466797"
+    },
+    {
+     "at": "2026-12-20T16:15",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4534788"
+    },
+    {
+     "at": "2026-12-20T18:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732519"
+    },
+    {
+     "at": "2026-12-20T18:40",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466796"
+    },
+    {
+     "at": "2026-12-20T19:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4546505"
+    },
+    {
+     "at": "2026-12-20T19:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4534789"
+    },
+    {
+     "at": "2026-12-20T21:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732520"
+    },
+    {
+     "at": "2026-12-20T21:55",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466798"
+    },
+    {
+     "at": "2026-12-20T22:10",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4546506"
+    },
+    {
+     "at": "2026-12-21T10:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4534799"
+    },
+    {
+     "at": "2026-12-21T10:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4546507"
+    },
+    {
+     "at": "2026-12-21T11:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732521"
+    },
+    {
+     "at": "2026-12-21T12:20",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466799"
+    },
+    {
+     "at": "2026-12-21T14:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732522"
+    },
+    {
+     "at": "2026-12-21T15:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466801"
+    },
+    {
+     "at": "2026-12-21T16:15",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4534800"
+    },
+    {
+     "at": "2026-12-21T18:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732523"
+    },
+    {
+     "at": "2026-12-21T18:40",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466800"
+    },
+    {
+     "at": "2026-12-21T19:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4546508"
+    },
+    {
+     "at": "2026-12-21T19:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4534801"
+    },
+    {
+     "at": "2026-12-21T21:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732524"
+    },
+    {
+     "at": "2026-12-21T21:55",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466802"
+    },
+    {
+     "at": "2026-12-21T22:10",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4546509"
+    },
+    {
+     "at": "2026-12-22T10:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4551313"
+    },
+    {
+     "at": "2026-12-22T11:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732525"
+    },
+    {
+     "at": "2026-12-22T11:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466803"
+    },
+    {
+     "at": "2026-12-22T14:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732526"
+    },
+    {
+     "at": "2026-12-22T15:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466805"
+    },
+    {
+     "at": "2026-12-22T16:15",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4551228"
+    },
+    {
+     "at": "2026-12-22T18:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732527"
+    },
+    {
+     "at": "2026-12-22T18:40",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466804"
+    },
+    {
+     "at": "2026-12-22T19:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4551229"
+    },
+    {
+     "at": "2026-12-22T21:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732528"
+    },
+    {
+     "at": "2026-12-22T21:55",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466806"
+    },
+    {
+     "at": "2026-12-23T11:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732529"
+    },
+    {
+     "at": "2026-12-23T12:20",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466807"
+    },
+    {
+     "at": "2026-12-23T14:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732530"
+    },
+    {
+     "at": "2026-12-23T15:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466809"
+    },
+    {
+     "at": "2026-12-23T18:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732531"
+    },
+    {
+     "at": "2026-12-23T18:40",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466808"
+    },
+    {
+     "at": "2026-12-23T21:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732532"
+    },
+    {
+     "at": "2026-12-23T21:55",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/4466810"
+    },
+    {
+     "at": "2026-12-24T11:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732533"
+    },
+    {
+     "at": "2026-12-24T14:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/avengers-doomsday/3732534"
+    }
+   ]
+  },
+  {
+   "title": "Polar Express Holiday Showing",
+   "rating": "G",
+   "runtime_min": 100,
+   "url": "https://flagshipcinemas.com/easton/movie/polar-express-holiday-showing/",
+   "shows": [
+    {
+     "at": "2026-12-19T10:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/polar-express-holiday-showing/4311156"
+    },
+    {
+     "at": "2026-12-20T10:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/polar-express-holiday-showing/4415028"
+    },
+    {
+     "at": "2026-12-21T10:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/polar-express-holiday-showing/4311159"
+    },
+    {
+     "at": "2026-12-22T10:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/polar-express-holiday-showing/4311160"
+    },
+    {
+     "at": "2026-12-23T10:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/polar-express-holiday-showing/4311161"
+    },
+    {
+     "at": "2026-12-24T10:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/polar-express-holiday-showing/4311162"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://flagshipcinemas.com/easton/movie/dune-part-three/",
+   "shows": [
+    {
+     "at": "2026-12-19T12:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157727"
+    },
+    {
+     "at": "2026-12-19T15:15",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157728"
+    },
+    {
+     "at": "2026-12-19T18:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157729"
+    },
+    {
+     "at": "2026-12-19T21:45",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157730"
+    },
+    {
+     "at": "2026-12-20T12:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157731"
+    },
+    {
+     "at": "2026-12-20T15:15",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157732"
+    },
+    {
+     "at": "2026-12-20T18:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157733"
+    },
+    {
+     "at": "2026-12-20T21:45",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157734"
+    },
+    {
+     "at": "2026-12-21T12:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157735"
+    },
+    {
+     "at": "2026-12-21T15:15",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157736"
+    },
+    {
+     "at": "2026-12-21T18:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157737"
+    },
+    {
+     "at": "2026-12-21T21:45",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157738"
+    },
+    {
+     "at": "2026-12-22T12:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157739"
+    },
+    {
+     "at": "2026-12-22T15:15",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157740"
+    },
+    {
+     "at": "2026-12-22T18:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157741"
+    },
+    {
+     "at": "2026-12-22T21:45",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157742"
+    },
+    {
+     "at": "2026-12-23T12:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157743"
+    },
+    {
+     "at": "2026-12-23T15:15",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157744"
+    },
+    {
+     "at": "2026-12-23T18:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157745"
+    },
+    {
+     "at": "2026-12-23T21:45",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157746"
+    },
+    {
+     "at": "2026-12-24T12:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157747"
+    },
+    {
+     "at": "2026-12-24T15:15",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/dune-part-three/4157748"
+    }
+   ]
+  },
+  {
+   "title": "Zero A.D. The Birth Of Christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://flagshipcinemas.com/easton/movie/zero-ad-the-birth-of-christ/",
+   "shows": [
+    {
+     "at": "2026-12-19T13:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/zero-ad-the-birth-of-christ/4534849"
+    },
+    {
+     "at": "2026-12-20T13:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/zero-ad-the-birth-of-christ/4534790"
+    },
+    {
+     "at": "2026-12-21T13:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/zero-ad-the-birth-of-christ/4534802"
+    },
+    {
+     "at": "2026-12-22T13:30",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/zero-ad-the-birth-of-christ/4551227"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise On The Reaping",
+   "rating": "PG-13",
+   "runtime_min": 158,
+   "url": "https://flagshipcinemas.com/easton/movie/the-hunger-games-sunrise-on-the-reaping/",
+   "shows": [
+    {
+     "at": "2026-12-19T14:40",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4534834"
+    },
+    {
+     "at": "2026-12-19T18:15",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4534837"
+    },
+    {
+     "at": "2026-12-19T21:35",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4534840"
+    },
+    {
+     "at": "2026-12-20T14:40",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4534784"
+    },
+    {
+     "at": "2026-12-20T18:15",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4534785"
+    },
+    {
+     "at": "2026-12-20T21:35",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4534786"
+    },
+    {
+     "at": "2026-12-21T14:40",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4534796"
+    },
+    {
+     "at": "2026-12-21T18:15",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4534797"
+    },
+    {
+     "at": "2026-12-21T21:35",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4534798"
+    },
+    {
+     "at": "2026-12-22T14:40",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4551223"
+    },
+    {
+     "at": "2026-12-22T18:15",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4551224"
+    },
+    {
+     "at": "2026-12-22T21:35",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4551225"
+    }
+   ]
+  },
+  {
+   "title": "Ebenezer",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://flagshipcinemas.com/easton/movie/ebenezer/",
+   "shows": [
+    {
+     "at": "2026-12-19T16:20",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/ebenezer/4534857"
+    },
+    {
+     "at": "2026-12-20T13:45",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/ebenezer/4534793"
+    },
+    {
+     "at": "2026-12-21T13:45",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/ebenezer/4534805"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": 98,
+   "url": "https://flagshipcinemas.com/easton/movie/the-angry-birds-movie-3/",
+   "shows": [
+    {
+     "at": "2026-12-22T12:20",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-angry-birds-movie-3/4459528"
+    },
+    {
+     "at": "2026-12-22T14:40",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-angry-birds-movie-3/4459529"
+    },
+    {
+     "at": "2026-12-22T17:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-angry-birds-movie-3/4459530"
+    },
+    {
+     "at": "2026-12-22T19:20",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-angry-birds-movie-3/4459531"
+    },
+    {
+     "at": "2026-12-22T21:40",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-angry-birds-movie-3/4459532"
+    },
+    {
+     "at": "2026-12-23T12:20",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-angry-birds-movie-3/4459533"
+    },
+    {
+     "at": "2026-12-23T14:40",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-angry-birds-movie-3/4459534"
+    },
+    {
+     "at": "2026-12-23T17:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-angry-birds-movie-3/4459535"
+    },
+    {
+     "at": "2026-12-23T19:20",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-angry-birds-movie-3/4459536"
+    },
+    {
+     "at": "2026-12-23T21:40",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-angry-birds-movie-3/4459537"
+    },
+    {
+     "at": "2026-12-24T12:20",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-angry-birds-movie-3/4459538"
+    },
+    {
+     "at": "2026-12-24T14:40",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-angry-birds-movie-3/4459539"
+    },
+    {
+     "at": "2026-12-24T17:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/the-angry-birds-movie-3/4459540"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 121,
+   "url": "https://flagshipcinemas.com/easton/movie/jumanji-open-world/",
+   "shows": [
+    {
+     "at": "2026-12-24T13:00",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/jumanji-open-world/4456552"
+    },
+    {
+     "at": "2026-12-24T15:45",
+     "sold_out": false,
+     "url": "https://flagshipcinemas.com/easton/checkout/showing/jumanji-open-world/4456553"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

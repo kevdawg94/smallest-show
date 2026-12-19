@@ -1,0 +1,58 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "acme-screening-room",
+ "name": "ACME Screening Room",
+ "city": "philly",
+ "area": "Lambertville, NJ",
+ "region": "Suburbs",
+ "url": "https://acmescreeningroom.org/",
+ "films": [
+  {
+   "title": "Club Kid",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.acmescreeningroom.org/now-playing/club-kid-fl9xy",
+   "shows": [
+    {
+     "at": "2026-12-19T17:00",
+     "sold_out": false,
+     "url": "https://ci.ovationtix.com/35991/production/1298352"
+    }
+   ]
+  },
+  {
+   "title": "Bitter Christmas",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.acmescreeningroom.org/now-playing/bitter-christmas",
+   "shows": [
+    {
+     "at": "2026-12-19T19:10",
+     "sold_out": false,
+     "url": "https://ci.ovationtix.com/35991/production/1298354"
+    }
+   ]
+  },
+  {
+   "title": "Staff Holiday",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.acmescreeningroom.org/now-playing/staff-holiday",
+   "shows": [
+    {
+     "at": "2026-12-20T15:00",
+     "sold_out": false,
+     "url": "https://www.acmescreeningroom.org/now-playing/staff-holiday"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

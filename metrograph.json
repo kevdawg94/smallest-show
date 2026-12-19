@@ -1,0 +1,791 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "metrograph",
+ "name": "Metrograph",
+ "city": "nyc",
+ "area": "Lower East Side",
+ "region": "Downtown Manhattan",
+ "url": "https://metrograph.com/",
+ "films": [
+  {
+   "title": "Chronicle of Anna Magdalena Bach",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999003336-chronicle-of-anna-magdalena-bach/",
+   "shows": [
+    {
+     "at": "2026-12-19T11:00",
+     "sold_out": true,
+     "url": "https://metrograph.com/film/9999003336-chronicle-of-anna-magdalena-bach/"
+    }
+   ]
+  },
+  {
+   "title": "The Muppet Christmas Carol",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999001223-the-muppet-christmas-carol/",
+   "shows": [
+    {
+     "at": "2026-12-19T11:00",
+     "sold_out": true,
+     "url": "https://metrograph.com/film/9999001223-the-muppet-christmas-carol/"
+    },
+    {
+     "at": "2026-12-25T11:00",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31621"
+    }
+   ]
+  },
+  {
+   "title": "Pather Panchali",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999002990-pather-panchali/",
+   "shows": [
+    {
+     "at": "2026-12-19T13:00",
+     "sold_out": true,
+     "url": "https://metrograph.com/film/9999002990-pather-panchali/"
+    }
+   ]
+  },
+  {
+   "title": "Saturday Afternoon Cartoons: That Frosty Holiday",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999005146-saturday-afternoon-cartoons-that-frosty-holiday/",
+   "shows": [
+    {
+     "at": "2026-12-19T13:00",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31577"
+    }
+   ]
+  },
+  {
+   "title": "Art Cinema for Tots: Tales from the Forest",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999005138-art-cinema-for-tots-tales-from-the-forest/",
+   "shows": [
+    {
+     "at": "2026-12-19T15:30",
+     "sold_out": true,
+     "url": "https://metrograph.com/film/9999005138-art-cinema-for-tots-tales-from-the-forest/"
+    }
+   ]
+  },
+  {
+   "title": "Drama! Experiments! Brilliant Finale!",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999005147-drama-experiments-brilliant-finale/",
+   "shows": [
+    {
+     "at": "2026-12-19T15:30",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31576"
+    }
+   ]
+  },
+  {
+   "title": "The Power of Kangwon Province",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999005132-the-power-of-kangwon-province/",
+   "shows": [
+    {
+     "at": "2026-12-19T16:30",
+     "sold_out": true,
+     "url": "https://metrograph.com/film/9999005132-the-power-of-kangwon-province/"
+    }
+   ]
+  },
+  {
+   "title": "Metropolitan",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999004611-metropolitan/",
+   "shows": [
+    {
+     "at": "2026-12-19T16:45",
+     "sold_out": true,
+     "url": "https://metrograph.com/film/9999004611-metropolitan/"
+    },
+    {
+     "at": "2026-12-25T17:10",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31627"
+    }
+   ]
+  },
+  {
+   "title": "The Day She Returns",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999005144-the-day-she-returns/",
+   "shows": [
+    {
+     "at": "2026-12-19T18:45",
+     "sold_out": true,
+     "url": "https://metrograph.com/film/9999005144-the-day-she-returns/"
+    },
+    {
+     "at": "2026-12-20T17:30",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31595"
+    },
+    {
+     "at": "2026-12-21T18:15",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31770"
+    },
+    {
+     "at": "2026-12-22T20:45",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31775"
+    },
+    {
+     "at": "2026-12-23T17:45",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31781"
+    }
+   ]
+  },
+  {
+   "title": "Hail Mary preceded by The Book of Mary",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999005148-hail-mary-preceded-by-the-book-of-mary/",
+   "shows": [
+    {
+     "at": "2026-12-19T19:30",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31579"
+    },
+    {
+     "at": "2026-12-24T15:00",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31620"
+    }
+   ]
+  },
+  {
+   "title": "Rewind & Play",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999003637-rewind-play/",
+   "shows": [
+    {
+     "at": "2026-12-19T20:30",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31582"
+    }
+   ]
+  },
+  {
+   "title": "Magnolia",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999001240-magnolia/",
+   "shows": [
+    {
+     "at": "2026-12-19T21:45",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31580"
+    }
+   ]
+  },
+  {
+   "title": "Stalker",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999001012-stalker/",
+   "shows": [
+    {
+     "at": "2026-12-19T22:00",
+     "sold_out": true,
+     "url": "https://metrograph.com/film/9999001012-stalker/"
+    },
+    {
+     "at": "2026-12-22T21:30",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31777"
+    }
+   ]
+  },
+  {
+   "title": "Beauty and the Beast",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999005149-beauty-and-the-beast/",
+   "shows": [
+    {
+     "at": "2026-12-20T11:00",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31585"
+    },
+    {
+     "at": "2026-12-24T11:00",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31611"
+    }
+   ]
+  },
+  {
+   "title": "Journey to the Beginning of Time",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999005145-journey-to-the-beginning-of-time/",
+   "shows": [
+    {
+     "at": "2026-12-20T11:00",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31586"
+    }
+   ]
+  },
+  {
+   "title": "Gertrud",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999005150-gertrud/",
+   "shows": [
+    {
+     "at": "2026-12-20T13:00",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31588"
+    }
+   ]
+  },
+  {
+   "title": "The Lost World",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999000639-the-lost-world/",
+   "shows": [
+    {
+     "at": "2026-12-20T13:00",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31587"
+    }
+   ]
+  },
+  {
+   "title": "A Tale of the Wind",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999005151-a-tale-of-the-wind/",
+   "shows": [
+    {
+     "at": "2026-12-20T15:15",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31589"
+    }
+   ]
+  },
+  {
+   "title": "The Day He Arrives",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999005152-the-day-he-arrives/",
+   "shows": [
+    {
+     "at": "2026-12-20T15:30",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31596"
+    }
+   ]
+  },
+  {
+   "title": "From Russia with Love",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999003312-from-russia-with-love/",
+   "shows": [
+    {
+     "at": "2026-12-20T17:00",
+     "sold_out": true,
+     "url": "https://metrograph.com/film/9999003312-from-russia-with-love/"
+    }
+   ]
+  },
+  {
+   "title": "Godzilla",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999001836-godzilla/",
+   "shows": [
+    {
+     "at": "2026-12-20T19:20",
+     "sold_out": true,
+     "url": "https://metrograph.com/film/9999001836-godzilla/"
+    }
+   ]
+  },
+  {
+   "title": "Empathy and Disaster",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999005153-empathy-and-disaster/",
+   "shows": [
+    {
+     "at": "2026-12-20T19:45",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31594"
+    }
+   ]
+  },
+  {
+   "title": "Sorcerer",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999000862-sorcerer/",
+   "shows": [
+    {
+     "at": "2026-12-20T21:00",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31593"
+    }
+   ]
+  },
+  {
+   "title": "King Kong",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999000269-king-kong/",
+   "shows": [
+    {
+     "at": "2026-12-20T21:20",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31592"
+    }
+   ]
+  },
+  {
+   "title": "Poetry",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999003669-poetry/",
+   "shows": [
+    {
+     "at": "2026-12-21T15:30",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31765"
+    }
+   ]
+  },
+  {
+   "title": "The Sacrifice",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999003679-the-sacrifice/",
+   "shows": [
+    {
+     "at": "2026-12-21T16:15",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31766"
+    }
+   ]
+  },
+  {
+   "title": "Salò, or the 120 Days of Sodom",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999000023-salo-or-the-120-days-of-sodom/",
+   "shows": [
+    {
+     "at": "2026-12-21T19:15",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31767"
+    }
+   ]
+  },
+  {
+   "title": "Wolf's Hole",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999005137-wolfs-hole/",
+   "shows": [
+    {
+     "at": "2026-12-21T20:00",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31771"
+    }
+   ]
+  },
+  {
+   "title": "Chronovisor",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999005130-chronovisor/",
+   "shows": [
+    {
+     "at": "2026-12-21T21:45",
+     "sold_out": true,
+     "url": "https://metrograph.com/film/9999005130-chronovisor/"
+    },
+    {
+     "at": "2026-12-23T19:40",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31782"
+    }
+   ]
+  },
+  {
+   "title": "Suspiria [4K DCP]",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999004419-suspiria-4k-dcp/",
+   "shows": [
+    {
+     "at": "2026-12-21T21:50",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31769"
+    }
+   ]
+  },
+  {
+   "title": "A Separation",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999002406-a-separation/",
+   "shows": [
+    {
+     "at": "2026-12-22T15:45",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31772"
+    }
+   ]
+  },
+  {
+   "title": "Taxi Driver",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999000036-taxi-driver/",
+   "shows": [
+    {
+     "at": "2026-12-22T15:45",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31773"
+    }
+   ]
+  },
+  {
+   "title": "Still Life + Train-Trains #2: A Bypass",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999005126-still-life-train-trains-2-a-bypass/",
+   "shows": [
+    {
+     "at": "2026-12-22T18:15",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31774"
+    }
+   ]
+  },
+  {
+   "title": "It Follows",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999005117-it-follows/",
+   "shows": [
+    {
+     "at": "2026-12-22T22:30",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31776"
+    }
+   ]
+  },
+  {
+   "title": "Once Upon A Time In The West",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999001482-once-upon-a-time-in-the-west/",
+   "shows": [
+    {
+     "at": "2026-12-23T14:30",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31779"
+    }
+   ]
+  },
+  {
+   "title": "Scarface [35mm]",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999000203-scarface-35mm/",
+   "shows": [
+    {
+     "at": "2026-12-23T14:30",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31778"
+    }
+   ]
+  },
+  {
+   "title": "Panelstory, or How a Housing Development Is Born",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999005135-panelstory-or-how-a-housing-development-is-born/",
+   "shows": [
+    {
+     "at": "2026-12-23T17:40",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31780"
+    }
+   ]
+  },
+  {
+   "title": "Death to Smoochy",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999003044-death-to-smoochy/",
+   "shows": [
+    {
+     "at": "2026-12-23T19:40",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31783"
+    }
+   ]
+  },
+  {
+   "title": "Lost Highway",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999001208-lost-highway/",
+   "shows": [
+    {
+     "at": "2026-12-23T21:50",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31784"
+    }
+   ]
+  },
+  {
+   "title": "Jurassic Park",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999000638-jurassic-park/",
+   "shows": [
+    {
+     "at": "2026-12-23T22:00",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31785"
+    }
+   ]
+  },
+  {
+   "title": "The Land Before Time",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999000637-the-land-before-time/",
+   "shows": [
+    {
+     "at": "2026-12-24T11:15",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31612"
+    },
+    {
+     "at": "2026-12-25T11:00",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31622"
+    }
+   ]
+  },
+  {
+   "title": "The Gold Rush",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999004627-the-gold-rush/",
+   "shows": [
+    {
+     "at": "2026-12-24T13:00",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31613"
+    }
+   ]
+  },
+  {
+   "title": "The Thin Man",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999002248-the-thin-man/",
+   "shows": [
+    {
+     "at": "2026-12-24T13:00",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31614"
+    },
+    {
+     "at": "2026-12-25T17:15",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31628"
+    }
+   ]
+  },
+  {
+   "title": "Rex: A Dinosaur's Story",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999005128-rex-a-dinosaurs-story/",
+   "shows": [
+    {
+     "at": "2026-12-24T15:00",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31615"
+    }
+   ]
+  },
+  {
+   "title": "Black Narcissus",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999002347-black-narcissus/",
+   "shows": [
+    {
+     "at": "2026-12-24T17:10",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31619"
+    }
+   ]
+  },
+  {
+   "title": "The Umbrellas of Cherbourg",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999000606-the-umbrellas-of-cherbourg/",
+   "shows": [
+    {
+     "at": "2026-12-24T17:15",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31616"
+    }
+   ]
+  },
+  {
+   "title": "Carol [35mm]",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999000056-carol-35mm/",
+   "shows": [
+    {
+     "at": "2026-12-24T19:15",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31617"
+    },
+    {
+     "at": "2026-12-25T14:45",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31625"
+    }
+   ]
+  },
+  {
+   "title": "A Tale of Winter",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999002457-a-tale-of-winter/",
+   "shows": [
+    {
+     "at": "2026-12-24T19:20",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31618"
+    },
+    {
+     "at": "2026-12-25T19:20",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31630"
+    }
+   ]
+  },
+  {
+   "title": "Rex: A Dinosaur's Story [Easy Reader Version]",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999005157-rex-a-dinosaurs-story-easy-reader-version/",
+   "shows": [
+    {
+     "at": "2026-12-25T12:30",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31623"
+    }
+   ]
+  },
+  {
+   "title": "My Neighbor Totoro",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999000143-my-neighbor-totoro/",
+   "shows": [
+    {
+     "at": "2026-12-25T12:50",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31626"
+    }
+   ]
+  },
+  {
+   "title": "Imitation of Life",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999000223-imitation-of-life/",
+   "shows": [
+    {
+     "at": "2026-12-25T14:40",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31624"
+    }
+   ]
+  },
+  {
+   "title": "Batman Returns",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999003758-batman-returns/",
+   "shows": [
+    {
+     "at": "2026-12-25T19:15",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31629"
+    }
+   ]
+  },
+  {
+   "title": "Thief",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999000974-thief/",
+   "shows": [
+    {
+     "at": "2026-12-25T21:45",
+     "sold_out": false,
+     "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31632"
+    }
+   ]
+  },
+  {
+   "title": "Eyes Wide Shut",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://metrograph.com/film/9999000045-eyes-wide-shut/",
+   "shows": [
+    {
+     "at": "2026-12-25T21:50",
+     "sold_out": true,
+     "url": "https://metrograph.com/film/9999000045-eyes-wide-shut/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

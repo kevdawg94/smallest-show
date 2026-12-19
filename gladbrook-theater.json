@@ -1,0 +1,60 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "gladbrook-theater",
+ "name": "Gladbrook Theater",
+ "city": "desmoines",
+ "area": "Gladbrook",
+ "region": "Gladbrook",
+ "url": "https://www.gladbrooktheater.com/movie-schedule/",
+ "films": [
+  {
+   "title": "Zero A.D.",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://www.gladbrooktheater.com/movie-schedule/",
+   "shows": [
+    {
+     "at": "2026-12-19T14:00",
+     "sold_out": false,
+     "url": "https://www.gladbrooktheater.com/movie-schedule/"
+    },
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://www.gladbrooktheater.com/movie-schedule/"
+    },
+    {
+     "at": "2026-12-20T14:00",
+     "sold_out": false,
+     "url": "https://www.gladbrooktheater.com/movie-schedule/"
+    },
+    {
+     "at": "2026-12-20T19:00",
+     "sold_out": false,
+     "url": "https://www.gladbrooktheater.com/movie-schedule/"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 1109,
+   "url": "https://www.gladbrooktheater.com/movie-schedule/",
+   "shows": [
+    {
+     "at": "2026-12-25T19:00",
+     "sold_out": false,
+     "url": "https://www.gladbrooktheater.com/movie-schedule/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

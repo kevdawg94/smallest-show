@@ -1,0 +1,32 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "showroom",
+ "name": "ShowRoom",
+ "city": "jerseyshore",
+ "area": "Asbury Park",
+ "region": "Monmouth Shore",
+ "url": "https://showroomcinemas.com/",
+ "films": [
+  {
+   "title": "Die Hard",
+   "rating": null,
+   "runtime_min": 132,
+   "url": "https://showroomcinemas.com/",
+   "shows": [
+    {
+     "at": "2026-12-19T19:30",
+     "sold_out": false,
+     "url": "https://showroomcinemas.com/purchase/274962/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

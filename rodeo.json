@@ -1,0 +1,68 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "rodeo",
+ "name": "Rodeo Cinema",
+ "city": "okc",
+ "area": "Stockyards City",
+ "region": "Downtown & Midtown",
+ "url": "https://rodeocinema.org/cinema/",
+ "films": [
+  {
+   "title": "A Charlie Brown Christmas",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://rodeocinema.org/events/a-charlie-brown-christmas/",
+   "shows": [
+    {
+     "at": "2026-12-19T13:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/a-charlie-brown-christmas/"
+    }
+   ]
+  },
+  {
+   "title": "Home Alone",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://rodeocinema.org/events/home-alone/",
+   "shows": [
+    {
+     "at": "2026-12-19T16:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/home-alone/"
+    },
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/home-alone/"
+    }
+   ]
+  },
+  {
+   "title": "The One",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://rodeocinema.org/events/the-one/",
+   "shows": [
+    {
+     "at": "2026-12-24T19:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/the-one/"
+    },
+    {
+     "at": "2026-12-25T19:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/the-one/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "pageant",
+ "name": "Pageant Theatre",
+ "city": "chico",
+ "area": "Chico",
+ "region": "Chico",
+ "url": "http://www.pageantchico.com/",
+ "films": [
+  {
+   "title": "A Christmas Carol",
+   "rating": "NR",
+   "runtime_min": 86,
+   "url": "http://www.pageantchico.com/comingSoon.html#carol",
+   "shows": [
+    {
+     "at": "2026-12-19T16:45",
+     "sold_out": false,
+     "url": "http://www.pageantchico.com/comingSoon.html#carol"
+    },
+    {
+     "at": "2026-12-20T15:45",
+     "sold_out": false,
+     "url": "http://www.pageantchico.com/comingSoon.html#carol"
+    }
+   ]
+  },
+  {
+   "title": "The Elephant Man",
+   "rating": "NR",
+   "runtime_min": 125,
+   "url": "http://www.pageantchico.com/comingSoon.html#elephant",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "http://www.pageantchico.com/comingSoon.html#elephant"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

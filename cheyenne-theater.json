@@ -1,0 +1,42 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "cheyenne-theater",
+ "name": "Cheyenne Theater",
+ "city": "saintfrancis",
+ "area": "Saint Francis",
+ "region": "Saint Francis",
+ "url": "https://cheyennetheater.com/",
+ "films": [
+  {
+   "title": "Zero A.D",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://cheyennetheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-19T19:30",
+     "sold_out": false,
+     "url": "https://cheyennetheater.com/"
+    },
+    {
+     "at": "2026-12-20T14:00",
+     "sold_out": false,
+     "url": "https://cheyennetheater.com/"
+    },
+    {
+     "at": "2026-12-20T19:30",
+     "sold_out": false,
+     "url": "https://cheyennetheater.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,76 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "world-kearney",
+ "name": "The World Theatre",
+ "city": "kearney",
+ "area": "Downtown Kearney",
+ "region": "Kearney",
+ "url": "https://www.theworldtheatre.org/",
+ "films": [
+  {
+   "title": "The Santa Clause",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theworldtheatre.org/movies/the-santa-clause/",
+   "shows": [
+    {
+     "at": "2026-12-19T19:30",
+     "sold_out": false,
+     "url": "https://theworldtheatre.square.site/tickets-to-the-santa-clause"
+    },
+    {
+     "at": "2026-12-20T14:00",
+     "sold_out": false,
+     "url": "https://theworldtheatre.square.site/tickets-to-the-santa-clause"
+    }
+   ]
+  },
+  {
+   "title": "Home Alone",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theworldtheatre.org/movies/home-alone-5/",
+   "shows": [
+    {
+     "at": "2026-12-20T17:00",
+     "sold_out": false,
+     "url": "https://www.theworldtheatre.org/movies/home-alone-5/"
+    }
+   ]
+  },
+  {
+   "title": "White Christmas",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theworldtheatre.org/movies/white-christmas-3/",
+   "shows": [
+    {
+     "at": "2026-12-22T19:00",
+     "sold_out": false,
+     "url": "https://www.theworldtheatre.org/movies/white-christmas-3/"
+    }
+   ]
+  },
+  {
+   "title": "It’s A Wonderful Life",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theworldtheatre.org/movies/its-a-wonderful-life-4/",
+   "shows": [
+    {
+     "at": "2026-12-24T19:00",
+     "sold_out": false,
+     "url": "https://www.theworldtheatre.org/movies/its-a-wonderful-life-4/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

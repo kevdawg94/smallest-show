@@ -1,0 +1,65 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "dells-theatre",
+ "name": "Dells Theatre",
+ "city": "siouxfalls",
+ "area": "Dell Rapids",
+ "region": "Dell Rapids & Madison",
+ "url": "https://dellstheatre.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://dellstheatre.com/",
+   "shows": [
+    {
+     "at": "2026-12-19T15:30",
+     "sold_out": false,
+     "url": "https://dellstheatre.com/"
+    },
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://dellstheatre.com/"
+    },
+    {
+     "at": "2026-12-20T13:00",
+     "sold_out": false,
+     "url": "https://dellstheatre.com/"
+    },
+    {
+     "at": "2026-12-20T16:30",
+     "sold_out": false,
+     "url": "https://dellstheatre.com/"
+    },
+    {
+     "at": "2026-12-21T19:00",
+     "sold_out": false,
+     "url": "https://dellstheatre.com/"
+    }
+   ]
+  },
+  {
+   "title": "National Lampoon's Christmas Vacation",
+   "rating": "PG-13",
+   "runtime_min": 97,
+   "url": "https://dellstheatre.com/",
+   "shows": [
+    {
+     "at": "2026-12-23T19:00",
+     "sold_out": false,
+     "url": "https://dellstheatre.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

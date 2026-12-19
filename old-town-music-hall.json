@@ -1,0 +1,55 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "old-town-music-hall",
+ "name": "Old Town Music Hall",
+ "city": "la",
+ "area": "El Segundo",
+ "region": "South Bay & Orange County",
+ "url": "https://www.oldtownmusichall.org/",
+ "films": [
+  {
+   "title": "A Silent Night at the Music Hall",
+   "rating": null,
+   "runtime_min": 100,
+   "url": "https://oldtownmusichall.org/movie/a-silent-night-at-the-music-hall/",
+   "shows": [
+    {
+     "at": "2026-12-19T14:30",
+     "sold_out": true,
+     "url": "https://oldtownmusichall.org/checkout/showing/a-silent-night-at-the-music-hall/3366893"
+    },
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": true,
+     "url": "https://oldtownmusichall.org/checkout/showing/a-silent-night-at-the-music-hall/3366894"
+    }
+   ]
+  },
+  {
+   "title": "It's a Wonderful Life",
+   "rating": "PG",
+   "runtime_min": 131,
+   "url": "https://oldtownmusichall.org/movie/its-a-wonderful-life-2/",
+   "shows": [
+    {
+     "at": "2026-12-20T14:30",
+     "sold_out": true,
+     "url": "https://oldtownmusichall.org/checkout/showing/its-a-wonderful-life-2/3366895"
+    },
+    {
+     "at": "2026-12-20T19:00",
+     "sold_out": true,
+     "url": "https://oldtownmusichall.org/checkout/showing/its-a-wonderful-life-2/3366896"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

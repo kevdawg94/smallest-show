@@ -1,0 +1,538 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "film-forum",
+ "name": "Film Forum",
+ "city": "nyc",
+ "area": "Greenwich Village",
+ "region": "Downtown Manhattan",
+ "url": "https://filmforum.org/now_playing",
+ "films": [
+  {
+   "title": "All of a Sudden",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://filmforum.org/film/all-of-a-sudden",
+   "shows": [
+    {
+     "at": "2026-12-19T12:15",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/all-of-a-sudden"
+    },
+    {
+     "at": "2026-12-19T16:00",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/all-of-a-sudden"
+    },
+    {
+     "at": "2026-12-19T19:45",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/all-of-a-sudden"
+    },
+    {
+     "at": "2026-12-20T12:15",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/all-of-a-sudden"
+    },
+    {
+     "at": "2026-12-20T16:00",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/all-of-a-sudden"
+    },
+    {
+     "at": "2026-12-20T19:45",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/all-of-a-sudden"
+    },
+    {
+     "at": "2026-12-21T12:15",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/all-of-a-sudden"
+    },
+    {
+     "at": "2026-12-21T16:00",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/all-of-a-sudden"
+    },
+    {
+     "at": "2026-12-21T19:45",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/all-of-a-sudden"
+    },
+    {
+     "at": "2026-12-22T12:15",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/all-of-a-sudden"
+    },
+    {
+     "at": "2026-12-22T16:00",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/all-of-a-sudden"
+    },
+    {
+     "at": "2026-12-22T19:45",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/all-of-a-sudden"
+    },
+    {
+     "at": "2026-12-23T12:15",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/all-of-a-sudden"
+    },
+    {
+     "at": "2026-12-23T16:00",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/all-of-a-sudden"
+    },
+    {
+     "at": "2026-12-23T19:45",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/all-of-a-sudden"
+    },
+    {
+     "at": "2026-12-24T12:15",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/all-of-a-sudden"
+    },
+    {
+     "at": "2026-12-24T16:00",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/all-of-a-sudden"
+    },
+    {
+     "at": "2026-12-24T19:45",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/all-of-a-sudden"
+    }
+   ]
+  },
+  {
+   "title": "Accident",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://filmforum.org/film/accident-2026",
+   "shows": [
+    {
+     "at": "2026-12-19T12:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-19T14:45",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-19T17:10",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-19T19:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-20T13:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-20T15:45",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-20T18:00",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-20T20:15",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-21T13:00",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-21T15:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-21T20:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-22T12:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-22T14:45",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-22T17:10",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-22T19:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-23T12:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-23T14:45",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-23T17:10",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-23T19:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-24T12:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-24T14:45",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-24T17:10",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    },
+    {
+     "at": "2026-12-24T19:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/accident-2026"
+    }
+   ]
+  },
+  {
+   "title": "To Hold a Mountain",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://filmforum.org/film/to-hold-a-mountain",
+   "shows": [
+    {
+     "at": "2026-12-19T12:40",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-19T15:00",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-19T17:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-19T19:50",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-20T12:40",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-20T15:00",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-20T17:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-20T19:50",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-21T12:40",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-21T15:00",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-21T17:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-21T19:50",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-22T12:40",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-22T15:00",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-22T17:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-22T19:50",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-23T12:40",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-23T15:00",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-23T17:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-23T19:50",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-24T12:40",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-24T15:00",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-24T17:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    },
+    {
+     "at": "2026-12-24T19:50",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/to-hold-a-mountain"
+    }
+   ]
+  },
+  {
+   "title": "Fatherland",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://filmforum.org/film/fatherland",
+   "shows": [
+    {
+     "at": "2026-12-19T13:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/fatherland"
+    },
+    {
+     "at": "2026-12-19T20:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/fatherland"
+    },
+    {
+     "at": "2026-12-20T13:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/fatherland"
+    },
+    {
+     "at": "2026-12-20T20:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/fatherland"
+    },
+    {
+     "at": "2026-12-21T13:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/fatherland"
+    },
+    {
+     "at": "2026-12-21T20:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/fatherland"
+    },
+    {
+     "at": "2026-12-22T13:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/fatherland"
+    },
+    {
+     "at": "2026-12-22T20:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/fatherland"
+    },
+    {
+     "at": "2026-12-23T13:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/fatherland"
+    },
+    {
+     "at": "2026-12-23T20:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/fatherland"
+    },
+    {
+     "at": "2026-12-24T13:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/fatherland"
+    },
+    {
+     "at": "2026-12-24T20:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/fatherland"
+    }
+   ]
+  },
+  {
+   "title": "The Friend's House Is Here",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://filmforum.org/film/the-friends-house-is-here",
+   "shows": [
+    {
+     "at": "2026-12-19T15:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/the-friends-house-is-here"
+    },
+    {
+     "at": "2026-12-20T15:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/the-friends-house-is-here"
+    },
+    {
+     "at": "2026-12-21T15:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/the-friends-house-is-here"
+    },
+    {
+     "at": "2026-12-22T15:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/the-friends-house-is-here"
+    },
+    {
+     "at": "2026-12-23T15:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/the-friends-house-is-here"
+    },
+    {
+     "at": "2026-12-24T15:30",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/the-friends-house-is-here"
+    }
+   ]
+  },
+  {
+   "title": "L'innocente",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://filmforum.org/film/linnocente",
+   "shows": [
+    {
+     "at": "2026-12-19T17:45",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/linnocente"
+    },
+    {
+     "at": "2026-12-20T17:45",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/linnocente"
+    },
+    {
+     "at": "2026-12-21T17:45",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/linnocente"
+    },
+    {
+     "at": "2026-12-22T17:45",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/linnocente"
+    },
+    {
+     "at": "2026-12-23T17:45",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/linnocente"
+    },
+    {
+     "at": "2026-12-24T17:45",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/linnocente"
+    }
+   ]
+  },
+  {
+   "title": "The Pink Panther",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://filmforum.org/film/the-pink-panther-ffjr-2026",
+   "shows": [
+    {
+     "at": "2026-12-20T11:00",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/the-pink-panther-ffjr-2026"
+    }
+   ]
+  },
+  {
+   "title": "Madame Dubarry",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://filmforum.org/film/madame-dubarry-silent-lubitsch",
+   "shows": [
+    {
+     "at": "2026-12-21T18:00",
+     "sold_out": false,
+     "url": "https://filmforum.org/film/madame-dubarry-silent-lubitsch"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

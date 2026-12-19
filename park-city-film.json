@@ -1,0 +1,76 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "park-city-film",
+ "name": "Park City Film",
+ "city": "slc",
+ "area": "Park City",
+ "region": "Park City",
+ "url": "https://parkcityfilm.org/showtimes/",
+ "films": [
+  {
+   "title": "A Talent for Murder",
+   "rating": null,
+   "runtime_min": 106,
+   "url": "https://parkcityfilm.eventive.org/films/6ae2b3f114e7812d23eaf4a8",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6af48b67748997c51c123576"
+    },
+    {
+     "at": "2026-12-20T18:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6af48b67748997c51c123580"
+    }
+   ]
+  },
+  {
+   "title": "KPop Demon Hunters",
+   "rating": null,
+   "runtime_min": 96,
+   "url": "https://parkcityfilm.eventive.org/films/6b0071e2b5259607e7489929",
+   "shows": [
+    {
+     "at": "2026-12-21T16:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6b00736e6e307178781eecf2"
+    }
+   ]
+  },
+  {
+   "title": "A Christmas Story",
+   "rating": null,
+   "runtime_min": 93,
+   "url": "https://parkcityfilm.eventive.org/films/6b07326fcc4a92b177e607fe",
+   "shows": [
+    {
+     "at": "2026-12-22T16:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6b0732bf06b2adb5af0c4e63"
+    }
+   ]
+  },
+  {
+   "title": "It's a Wonderful Life",
+   "rating": null,
+   "runtime_min": 130,
+   "url": "https://parkcityfilm.eventive.org/films/673e2db72bf20c004825e50f",
+   "shows": [
+    {
+     "at": "2026-12-23T19:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6b07875cc549cbe180f0fadd"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

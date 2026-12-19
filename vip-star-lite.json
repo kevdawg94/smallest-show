@@ -1,0 +1,58 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "vip-star-lite",
+ "name": "VIP Star-Lite Drive-In",
+ "city": "montgomery",
+ "area": "Newton",
+ "region": "Dothan & Enterprise",
+ "url": "https://vipcinemas.com/star-lite-drive-in",
+ "films": [
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 158,
+   "url": "https://vipcinemas.com/star-lite-drive-in/movie/27504",
+   "shows": [
+    {
+     "at": "2026-12-19T18:45",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/star-lite-drive-in/tickets/2227"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://vipcinemas.com/star-lite-drive-in/movie/26079",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/star-lite-drive-in/tickets/1979"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 140,
+   "url": "https://vipcinemas.com/star-lite-drive-in/movie/27649",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/star-lite-drive-in/tickets/2118"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

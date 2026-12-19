@@ -1,0 +1,557 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "cinemapolis",
+ "name": "Cinemapolis",
+ "city": "ithaca",
+ "area": "Downtown Ithaca",
+ "region": "Ithaca",
+ "url": "https://www.cinemapolis.org/",
+ "films": [
+  {
+   "title": "National Theatre Live: Les Liaisons Dangereuses",
+   "rating": null,
+   "runtime_min": 180,
+   "url": "https://www.cinemapolis.org/movie/national-theatre-live-les-liaisons-dangereuses/",
+   "shows": [
+    {
+     "at": "2026-12-19T13:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/national-theatre-live-les-liaisons-dangereuses/4032268"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": null,
+   "runtime_min": 127,
+   "url": "https://www.cinemapolis.org/movie/behemoth/",
+   "shows": [
+    {
+     "at": "2026-12-19T14:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/behemoth/4515793"
+    },
+    {
+     "at": "2026-12-19T17:20",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/behemoth/4515794"
+    },
+    {
+     "at": "2026-12-20T17:20",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/behemoth/4515695"
+    },
+    {
+     "at": "2026-12-20T20:10",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/behemoth/4515696"
+    },
+    {
+     "at": "2026-12-21T14:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/behemoth/4515710"
+    },
+    {
+     "at": "2026-12-21T20:10",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/behemoth/4515712"
+    },
+    {
+     "at": "2026-12-22T14:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/behemoth/4515726"
+    },
+    {
+     "at": "2026-12-22T20:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/behemoth/4515728"
+    },
+    {
+     "at": "2026-12-23T14:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/behemoth/4515742"
+    },
+    {
+     "at": "2026-12-23T20:10",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/behemoth/4515744"
+    },
+    {
+     "at": "2026-12-24T20:10",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/behemoth/4515763"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part 3",
+   "rating": null,
+   "runtime_min": 150,
+   "url": "https://www.cinemapolis.org/movie/dune-part-3/",
+   "shows": [
+    {
+     "at": "2026-12-19T14:40",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/dune-part-3/4515784"
+    },
+    {
+     "at": "2026-12-19T17:35",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/dune-part-3/4515785"
+    },
+    {
+     "at": "2026-12-19T20:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/dune-part-3/4515786"
+    },
+    {
+     "at": "2026-12-20T14:40",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/dune-part-3/4515685"
+    },
+    {
+     "at": "2026-12-20T17:35",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/dune-part-3/4515686"
+    },
+    {
+     "at": "2026-12-20T20:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/dune-part-3/4515687"
+    },
+    {
+     "at": "2026-12-21T14:40",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/dune-part-3/4515701"
+    },
+    {
+     "at": "2026-12-21T17:35",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/dune-part-3/4515702"
+    },
+    {
+     "at": "2026-12-21T20:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/dune-part-3/4515703"
+    },
+    {
+     "at": "2026-12-22T14:40",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/dune-part-3/4515717"
+    },
+    {
+     "at": "2026-12-22T17:35",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/dune-part-3/4515718"
+    },
+    {
+     "at": "2026-12-22T20:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/dune-part-3/4515719"
+    },
+    {
+     "at": "2026-12-23T14:40",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/dune-part-3/4515733"
+    },
+    {
+     "at": "2026-12-23T17:35",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/dune-part-3/4515734"
+    },
+    {
+     "at": "2026-12-23T20:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/dune-part-3/4515735"
+    },
+    {
+     "at": "2026-12-24T14:20",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/dune-part-3/4515752"
+    },
+    {
+     "at": "2026-12-24T17:25",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/dune-part-3/4515753"
+    },
+    {
+     "at": "2026-12-24T20:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/dune-part-3/4515754"
+    }
+   ]
+  },
+  {
+   "title": "Wild Horse Nine",
+   "rating": null,
+   "runtime_min": 118,
+   "url": "https://www.cinemapolis.org/movie/wild-horse-nine/",
+   "shows": [
+    {
+     "at": "2026-12-19T14:40",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/wild-horse-nine/4515799"
+    },
+    {
+     "at": "2026-12-20T20:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/wild-horse-nine/4531559"
+    },
+    {
+     "at": "2026-12-21T17:20",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/wild-horse-nine/4531566"
+    },
+    {
+     "at": "2026-12-22T17:20",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/wild-horse-nine/4515731"
+    },
+    {
+     "at": "2026-12-23T14:40",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/wild-horse-nine/4515748"
+    },
+    {
+     "at": "2026-12-23T17:20",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/wild-horse-nine/4515747"
+    },
+    {
+     "at": "2026-12-24T17:20",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/wild-horse-nine/4531635"
+    }
+   ]
+  },
+  {
+   "title": "Elsinore",
+   "rating": null,
+   "runtime_min": 111,
+   "url": "https://www.cinemapolis.org/movie/elsinore/",
+   "shows": [
+    {
+     "at": "2026-12-19T14:50",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/elsinore/4515787"
+    },
+    {
+     "at": "2026-12-19T17:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/elsinore/4515788"
+    },
+    {
+     "at": "2026-12-19T20:10",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/elsinore/4515789"
+    },
+    {
+     "at": "2026-12-20T14:50",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/elsinore/4515688"
+    },
+    {
+     "at": "2026-12-20T17:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/elsinore/4515689"
+    },
+    {
+     "at": "2026-12-20T20:10",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/elsinore/4515690"
+    },
+    {
+     "at": "2026-12-21T14:50",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/elsinore/4515704"
+    },
+    {
+     "at": "2026-12-21T17:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/elsinore/4515705"
+    },
+    {
+     "at": "2026-12-21T20:10",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/elsinore/4515706"
+    },
+    {
+     "at": "2026-12-22T14:50",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/elsinore/4515720"
+    },
+    {
+     "at": "2026-12-22T17:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/elsinore/4515721"
+    },
+    {
+     "at": "2026-12-22T20:10",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/elsinore/4515722"
+    },
+    {
+     "at": "2026-12-23T14:50",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/elsinore/4515736"
+    },
+    {
+     "at": "2026-12-23T17:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/elsinore/4515737"
+    },
+    {
+     "at": "2026-12-23T20:10",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/elsinore/4515738"
+    },
+    {
+     "at": "2026-12-24T14:50",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/elsinore/4515755"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": null,
+   "runtime_min": 121,
+   "url": "https://www.cinemapolis.org/movie/club-kid/",
+   "shows": [
+    {
+     "at": "2026-12-19T17:20",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/club-kid/4515792"
+    },
+    {
+     "at": "2026-12-19T20:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/club-kid/4531581"
+    },
+    {
+     "at": "2026-12-20T17:50",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/club-kid/4515692"
+    },
+    {
+     "at": "2026-12-20T20:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/club-kid/4515693"
+    },
+    {
+     "at": "2026-12-21T17:50",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/club-kid/4531562"
+    },
+    {
+     "at": "2026-12-21T20:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/club-kid/4515709"
+    },
+    {
+     "at": "2026-12-22T14:50",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/club-kid/4531570"
+    },
+    {
+     "at": "2026-12-22T17:20",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/club-kid/4515724"
+    },
+    {
+     "at": "2026-12-23T17:20",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/club-kid/4515740"
+    },
+    {
+     "at": "2026-12-23T20:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/club-kid/4515741"
+    },
+    {
+     "at": "2026-12-24T17:20",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/club-kid/4532167"
+    }
+   ]
+  },
+  {
+   "title": "Nuisance Bear",
+   "rating": null,
+   "runtime_min": 88,
+   "url": "https://www.cinemapolis.org/movie/nuisance-bear/",
+   "shows": [
+    {
+     "at": "2026-12-19T17:50",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/nuisance-bear/4531579"
+    },
+    {
+     "at": "2026-12-19T20:15",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/nuisance-bear/4531580"
+    },
+    {
+     "at": "2026-12-20T14:40",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/nuisance-bear/4531561"
+    },
+    {
+     "at": "2026-12-20T17:50",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/nuisance-bear/4531560"
+    },
+    {
+     "at": "2026-12-21T14:40",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/nuisance-bear/4531565"
+    },
+    {
+     "at": "2026-12-21T17:50",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/nuisance-bear/4531564"
+    },
+    {
+     "at": "2026-12-22T14:40",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/nuisance-bear/4531569"
+    },
+    {
+     "at": "2026-12-22T17:50",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/nuisance-bear/4531568"
+    },
+    {
+     "at": "2026-12-22T20:15",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/nuisance-bear/4531567"
+    },
+    {
+     "at": "2026-12-23T14:40",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/nuisance-bear/4532165"
+    },
+    {
+     "at": "2026-12-23T17:50",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/nuisance-bear/4532166"
+    },
+    {
+     "at": "2026-12-24T14:40",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/nuisance-bear/4531575"
+    }
+   ]
+  },
+  {
+   "title": "You Can See Everything",
+   "rating": null,
+   "runtime_min": 174,
+   "url": "https://www.cinemapolis.org/movie/you-can-see-everything/",
+   "shows": [
+    {
+     "at": "2026-12-19T20:00",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/you-can-see-everything/4515797"
+    },
+    {
+     "at": "2026-12-20T14:20",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/you-can-see-everything/4515698"
+    },
+    {
+     "at": "2026-12-21T14:20",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/you-can-see-everything/4515713"
+    },
+    {
+     "at": "2026-12-21T20:00",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/you-can-see-everything/4531563"
+    },
+    {
+     "at": "2026-12-22T20:00",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/you-can-see-everything/4515730"
+    },
+    {
+     "at": "2026-12-23T20:00",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/you-can-see-everything/4515746"
+    },
+    {
+     "at": "2026-12-24T20:00",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/you-can-see-everything/4532168"
+    }
+   ]
+  },
+  {
+   "title": "A Christmas Story",
+   "rating": null,
+   "runtime_min": 93,
+   "url": "https://www.cinemapolis.org/movie/a-christmas-story-2/",
+   "shows": [
+    {
+     "at": "2026-12-20T14:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/a-christmas-story-2/4460869"
+    }
+   ]
+  },
+  {
+   "title": "The Debut",
+   "rating": null,
+   "runtime_min": 105,
+   "url": "https://www.cinemapolis.org/movie/the-debut/",
+   "shows": [
+    {
+     "at": "2026-12-24T14:20",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/the-debut/4531573"
+    },
+    {
+     "at": "2026-12-24T17:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/the-debut/4531574"
+    },
+    {
+     "at": "2026-12-24T20:00",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/the-debut/4515751"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://www.cinemapolis.org/movie/werwulf/",
+   "shows": [
+    {
+     "at": "2026-12-24T15:00",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/werwulf/4531571"
+    },
+    {
+     "at": "2026-12-24T17:40",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/werwulf/4531572"
+    },
+    {
+     "at": "2026-12-24T20:30",
+     "sold_out": false,
+     "url": "https://www.cinemapolis.org/checkout/showing/werwulf/4515749"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

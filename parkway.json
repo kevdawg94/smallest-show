@@ -1,0 +1,45 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "parkway",
+ "name": "Parkway",
+ "city": "msp",
+ "area": "South Minneapolis",
+ "region": "Minneapolis",
+ "url": "https://theparkwaytheater.com/",
+ "films": [
+  {
+   "title": "Elf (2003)",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://theparkwaytheater.com/all-events/elf-26",
+   "shows": [
+    {
+     "at": "2026-12-19T13:00",
+     "sold_out": false,
+     "url": "https://www.etix.com/ticket/p/54525716/elf-2003-minneapolis-the-parkway-theater-minneapolismn"
+    }
+   ]
+  },
+  {
+   "title": "Die Hard (1988)",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://theparkwaytheater.com/all-events/die-hard-26",
+   "shows": [
+    {
+     "at": "2026-12-23T19:30",
+     "sold_out": true,
+     "url": "https://www.etix.com/ticket/p/97448108/die-hard-1988-minneapolis-the-parkway-theater-minneapolismn"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

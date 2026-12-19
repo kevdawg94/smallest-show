@@ -1,0 +1,561 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "state-5-algona",
+ "name": "State 5 Theatre",
+ "city": "fairmont",
+ "area": "Algona",
+ "region": "Iowa Lakes",
+ "url": "https://www.fridleytheatres.com/movie-theater/algona-state5",
+ "films": [
+  {
+   "title": "The Polar Express",
+   "rating": "G",
+   "runtime_min": 100,
+   "url": "https://www.fridleytheatres.com/movie/Algona-State5/The-Polar-Express",
+   "shows": [
+    {
+     "at": "2026-12-19T11:00",
+     "sold_out": true,
+     "url": "https://www.fridleytheatres.com/movie/Algona-State5/The-Polar-Express"
+    },
+    {
+     "at": "2026-12-19T12:00",
+     "sold_out": true,
+     "url": "https://www.fridleytheatres.com/movie/Algona-State5/The-Polar-Express"
+    },
+    {
+     "at": "2026-12-20T12:00",
+     "sold_out": true,
+     "url": "https://www.fridleytheatres.com/movie/Algona-State5/The-Polar-Express"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 165,
+   "url": "https://www.fridleytheatres.com/movie/Algona-State5/Avengers-Doomsday",
+   "shows": [
+    {
+     "at": "2026-12-19T11:10",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093175000022/ticket-selection"
+    },
+    {
+     "at": "2026-12-19T14:50",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093168000021/ticket-selection"
+    },
+    {
+     "at": "2026-12-19T18:00",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093171000022/ticket-selection"
+    },
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093169000021/ticket-selection"
+    },
+    {
+     "at": "2026-12-19T20:20",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093176000010/ticket-selection"
+    },
+    {
+     "at": "2026-12-20T12:20",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093182000022/ticket-selection"
+    },
+    {
+     "at": "2026-12-20T14:30",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093190000021/ticket-selection"
+    },
+    {
+     "at": "2026-12-20T18:20",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093191000021/ticket-selection"
+    },
+    {
+     "at": "2026-12-20T19:10",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093185000022/ticket-selection"
+    },
+    {
+     "at": "2026-12-20T20:10",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093186000010/ticket-selection"
+    },
+    {
+     "at": "2026-12-21T12:00",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093243000021/ticket-selection"
+    },
+    {
+     "at": "2026-12-21T12:30",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093240000022/ticket-selection"
+    },
+    {
+     "at": "2026-12-21T15:50",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093244000021/ticket-selection"
+    },
+    {
+     "at": "2026-12-21T19:10",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093236000022/ticket-selection"
+    },
+    {
+     "at": "2026-12-21T19:50",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093239000021/ticket-selection"
+    },
+    {
+     "at": "2026-12-22T12:00",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093263000021/ticket-selection"
+    },
+    {
+     "at": "2026-12-22T12:30",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093254000022/ticket-selection"
+    },
+    {
+     "at": "2026-12-22T15:50",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093251000021/ticket-selection"
+    },
+    {
+     "at": "2026-12-22T19:10",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093253000022/ticket-selection"
+    },
+    {
+     "at": "2026-12-22T19:50",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093252000021/ticket-selection"
+    },
+    {
+     "at": "2026-12-23T12:10",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093271000021/ticket-selection"
+    },
+    {
+     "at": "2026-12-23T12:30",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093272000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-23T16:00",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093269000021/ticket-selection"
+    },
+    {
+     "at": "2026-12-23T19:10",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093280000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-23T19:50",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093270000021/ticket-selection"
+    },
+    {
+     "at": "2026-12-24T11:50",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Avengers-Doomsday/RS783521430129-093307000021/ticket-selection"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 103,
+   "url": "https://www.fridleytheatres.com/movie/Algona-State5/Hexed",
+   "shows": [
+    {
+     "at": "2026-12-19T11:30",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Hexed/RS337475847986-093154000010/ticket-selection"
+    },
+    {
+     "at": "2026-12-19T17:40",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Hexed/RS337475847986-093147000010/ticket-selection"
+    },
+    {
+     "at": "2026-12-20T14:50",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Hexed/RS337475847986-093177000010/ticket-selection"
+    },
+    {
+     "at": "2026-12-20T17:30",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Hexed/RS337475847986-093184000010/ticket-selection"
+    },
+    {
+     "at": "2026-12-21T15:40",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Hexed/RS337475847986-093233000010/ticket-selection"
+    },
+    {
+     "at": "2026-12-21T18:20",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Hexed/RS337475847986-093238000010/ticket-selection"
+    },
+    {
+     "at": "2026-12-22T15:40",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Hexed/RS337475847986-093259000010/ticket-selection"
+    },
+    {
+     "at": "2026-12-22T18:20",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Hexed/RS337475847986-093262000010/ticket-selection"
+    },
+    {
+     "at": "2026-12-23T13:00",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Hexed/RS337475847986-093277000010/ticket-selection"
+    },
+    {
+     "at": "2026-12-23T16:00",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Hexed/RS337475847986-093279000010/ticket-selection"
+    },
+    {
+     "at": "2026-12-24T11:10",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Hexed/RS337475847986-093315000004/ticket-selection"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 173,
+   "url": "https://www.fridleytheatres.com/movie/Algona-State5/The-Hunger-Games-Sunrise-on-the-Reaping",
+   "shows": [
+    {
+     "at": "2026-12-19T11:40",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/The-Hunger-Games-Sunrise-on-the-Reaping/RS976957520018-093145000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-19T14:10",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/The-Hunger-Games-Sunrise-on-the-Reaping/RS976957520018-093167000010/ticket-selection"
+    },
+    {
+     "at": "2026-12-20T11:50",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/The-Hunger-Games-Sunrise-on-the-Reaping/RS976957520018-093189000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-20T20:30",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/The-Hunger-Games-Sunrise-on-the-Reaping/RS976957520018-093178000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-21T12:10",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/The-Hunger-Games-Sunrise-on-the-Reaping/RS976957520018-093242000010/ticket-selection"
+    },
+    {
+     "at": "2026-12-21T20:30",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/The-Hunger-Games-Sunrise-on-the-Reaping/RS976957520018-093248000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-22T12:10",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/The-Hunger-Games-Sunrise-on-the-Reaping/RS976957520018-093257000010/ticket-selection"
+    },
+    {
+     "at": "2026-12-22T20:30",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/The-Hunger-Games-Sunrise-on-the-Reaping/RS976957520018-093267000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-23T18:50",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/The-Hunger-Games-Sunrise-on-the-Reaping/RS976957520018-093284000010/ticket-selection"
+    },
+    {
+     "at": "2026-12-24T13:50",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/The-Hunger-Games-Sunrise-on-the-Reaping/RS976957520018-093316000004/ticket-selection"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 140,
+   "url": "https://www.fridleytheatres.com/movie/Algona-State5/Dune-Part-Three",
+   "shows": [
+    {
+     "at": "2026-12-19T13:30",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Dune-Part-Three/RS766665064103-093172000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-19T17:30",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Dune-Part-Three/RS766665064103-093173000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-19T20:50",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Dune-Part-Three/RS766665064103-093174000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-20T13:10",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Dune-Part-Three/RS766665064103-093192000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-20T17:00",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Dune-Part-Three/RS766665064103-093193000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-20T20:20",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Dune-Part-Three/RS766665064103-093194000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-21T12:40",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Dune-Part-Three/RS766665064103-093245000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-21T16:15",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Dune-Part-Three/RS766665064103-093246000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-21T19:40",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Dune-Part-Three/RS766665064103-093247000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-22T12:40",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Dune-Part-Three/RS766665064103-093264000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-22T16:15",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Dune-Part-Three/RS766665064103-093265000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-22T19:40",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Dune-Part-Three/RS766665064103-093266000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-23T12:00",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Dune-Part-Three/RS766665064103-093281000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-23T15:40",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Dune-Part-Three/RS766665064103-093282000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-23T19:40",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Dune-Part-Three/RS766665064103-093283000007/ticket-selection"
+    },
+    {
+     "at": "2026-12-24T11:00",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Dune-Part-Three/RS766665064103-093308000010/ticket-selection"
+    },
+    {
+     "at": "2026-12-24T14:00",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Dune-Part-Three/RS766665064103-093310000022/ticket-selection"
+    }
+   ]
+  },
+  {
+   "title": "Zero A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": 130,
+   "url": "https://www.fridleytheatres.com/movie/Algona-State5/Zero-AD-The-Birth-of-Christ",
+   "shows": [
+    {
+     "at": "2026-12-19T15:00",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Zero-AD-The-Birth-of-Christ/RS456540202498-093161000022/ticket-selection"
+    },
+    {
+     "at": "2026-12-20T12:10",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Zero-AD-The-Birth-of-Christ/RS456540202498-093214000010/ticket-selection"
+    },
+    {
+     "at": "2026-12-20T16:10",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Zero-AD-The-Birth-of-Christ/RS456540202498-093183000022/ticket-selection"
+    },
+    {
+     "at": "2026-12-21T12:20",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Zero-AD-The-Birth-of-Christ/RS456540202498-093249000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-21T16:20",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Zero-AD-The-Birth-of-Christ/RS456540202498-093237000022/ticket-selection"
+    },
+    {
+     "at": "2026-12-22T12:20",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Zero-AD-The-Birth-of-Christ/RS456540202498-093256000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-22T16:20",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Zero-AD-The-Birth-of-Christ/RS456540202498-093258000022/ticket-selection"
+    },
+    {
+     "at": "2026-12-23T16:20",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Zero-AD-The-Birth-of-Christ/RS456540202498-093276000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-24T11:20",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Zero-AD-The-Birth-of-Christ/RS456540202498-093317000007/ticket-selection"
+    }
+   ]
+  },
+  {
+   "title": "Focker-in-Law",
+   "rating": "PG-13",
+   "runtime_min": 120,
+   "url": "https://www.fridleytheatres.com/movie/Algona-State5/Focker-in-Law",
+   "shows": [
+    {
+     "at": "2026-12-19T15:10",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Focker-in-Law/RS100964238025-093150000024/ticket-selection"
+    },
+    {
+     "at": "2026-12-19T17:50",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Focker-in-Law/RS100964238025-093151000024/ticket-selection"
+    },
+    {
+     "at": "2026-12-19T20:30",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Focker-in-Law/RS100964238025-093152000024/ticket-selection"
+    },
+    {
+     "at": "2026-12-20T15:20",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Focker-in-Law/RS100964238025-093179000024/ticket-selection"
+    },
+    {
+     "at": "2026-12-20T18:00",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Focker-in-Law/RS100964238025-093180000024/ticket-selection"
+    },
+    {
+     "at": "2026-12-21T15:20",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Focker-in-Law/RS100964238025-093234000024/ticket-selection"
+    },
+    {
+     "at": "2026-12-21T18:00",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Focker-in-Law/RS100964238025-093235000024/ticket-selection"
+    },
+    {
+     "at": "2026-12-21T21:00",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Focker-in-Law/RS100964238025-093250000026/ticket-selection"
+    },
+    {
+     "at": "2026-12-22T15:10",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Focker-in-Law/RS100964238025-093260000024/ticket-selection"
+    },
+    {
+     "at": "2026-12-22T21:00",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Focker-in-Law/RS100964238025-093255000026/ticket-selection"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": 113,
+   "url": "https://www.fridleytheatres.com/movie/Algona-State5/The-Angry-Birds-Movie-3",
+   "shows": [
+    {
+     "at": "2026-12-22T17:50",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/The-Angry-Birds-Movie-3/RS735402266419-093268000004/ticket-selection"
+    },
+    {
+     "at": "2026-12-23T12:20",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/The-Angry-Birds-Movie-3/RS735402266419-093286000022/ticket-selection"
+    },
+    {
+     "at": "2026-12-23T15:10",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/The-Angry-Birds-Movie-3/RS735402266419-093287000022/ticket-selection"
+    },
+    {
+     "at": "2026-12-23T17:50",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/The-Angry-Birds-Movie-3/RS735402266419-093288000022/ticket-selection"
+    },
+    {
+     "at": "2026-12-23T20:20",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/The-Angry-Birds-Movie-3/RS735402266419-093289000022/ticket-selection"
+    },
+    {
+     "at": "2026-12-24T11:30",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/The-Angry-Birds-Movie-3/RS735402266419-093313000022/ticket-selection"
+    },
+    {
+     "at": "2026-12-24T14:20",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/The-Angry-Birds-Movie-3/RS735402266419-093312000010/ticket-selection"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 136,
+   "url": "https://www.fridleytheatres.com/movie/Algona-State5/Jumanji-Open-World",
+   "shows": [
+    {
+     "at": "2026-12-24T14:10",
+     "sold_out": false,
+     "url": "https://www.fridleytheatres.com/movies/Algona-State5/Jumanji-Open-World/RS826690954419-093311000007/ticket-selection"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "egyptian",
+ "name": "Egyptian",
+ "city": "la",
+ "area": "Hollywood",
+ "region": "Hollywood & Los Feliz",
+ "url": "https://www.americancinematheque.com/now-showing/",
+ "films": [
+  {
+   "title": "DIE HARD in 70mm",
+   "rating": null,
+   "runtime_min": 132,
+   "url": "https://www.americancinematheque.com/now-showing/die-hard-in-70mm-12-24-2026/",
+   "shows": [
+    {
+     "at": "2026-12-23T19:00",
+     "sold_out": false,
+     "url": "https://www.americancinematheque.com/now-showing/die-hard-in-70mm-12-23-2026/"
+    },
+    {
+     "at": "2026-12-24T14:00",
+     "sold_out": false,
+     "url": "https://www.americancinematheque.com/now-showing/die-hard-in-70mm-12-24-2026/"
+    }
+   ]
+  },
+  {
+   "title": "It's A Wonderful Life",
+   "rating": null,
+   "runtime_min": 131,
+   "url": "https://www.americancinematheque.com/now-showing/its-a-wonderful-life-12-24-2026-egyptian-7pm/",
+   "shows": [
+    {
+     "at": "2026-12-24T19:00",
+     "sold_out": false,
+     "url": "https://www.americancinematheque.com/now-showing/its-a-wonderful-life-12-24-2026-egyptian-7pm/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

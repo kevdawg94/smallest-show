@@ -1,0 +1,63 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "richardson-theatre",
+ "name": "Richardson Theatre",
+ "city": "scobey",
+ "area": "Scobey",
+ "region": "Scobey",
+ "url": "https://richardsontheatre.com/",
+ "films": [
+  {
+   "title": "Focker In-Law",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://richardsontheatre.com/",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://richardsontheatre.com/"
+    },
+    {
+     "at": "2026-12-20T16:00",
+     "sold_out": false,
+     "url": "https://richardsontheatre.com/"
+    }
+   ]
+  },
+  {
+   "title": "Goat",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://richardsontheatre.com/",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://richardsontheatre.com/"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://richardsontheatre.com/",
+   "shows": [
+    {
+     "at": "2026-12-25T19:00",
+     "sold_out": false,
+     "url": "https://richardsontheatre.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

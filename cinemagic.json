@@ -1,0 +1,163 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "cinemagic",
+ "name": "Cinemagic",
+ "city": "portland",
+ "area": "Hawthorne",
+ "region": "East",
+ "url": "https://www.thecinemagictheater.com/",
+ "films": [
+  {
+   "title": "White Christmas",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://tickets.thecinemagictheater.com/movie/white-christmas/",
+   "shows": [
+    {
+     "at": "2026-12-19T16:25",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/white-christmas/4367487"
+    },
+    {
+     "at": "2026-12-22T19:00",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/white-christmas/4368952"
+    }
+   ]
+  },
+  {
+   "title": "The Muppet Christmas Carol",
+   "rating": "G",
+   "runtime_min": 85,
+   "url": "https://tickets.thecinemagictheater.com/movie/the-muppet-christmas-carol/",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/the-muppet-christmas-carol/4367483"
+    },
+    {
+     "at": "2026-12-23T17:00",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/the-muppet-christmas-carol/4368992"
+    },
+    {
+     "at": "2026-12-24T14:00",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/the-muppet-christmas-carol/4368993"
+    },
+    {
+     "at": "2026-12-24T18:00",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/the-muppet-christmas-carol/4408312"
+    }
+   ]
+  },
+  {
+   "title": "Die Hard",
+   "rating": "R",
+   "runtime_min": 131,
+   "url": "https://tickets.thecinemagictheater.com/movie/diehard/",
+   "shows": [
+    {
+     "at": "2026-12-19T21:00",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/diehard/4368994"
+    },
+    {
+     "at": "2026-12-21T19:00",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/diehard/4367485"
+    }
+   ]
+  },
+  {
+   "title": "March of the Wooden Soldiers (Babes in Toyland)",
+   "rating": null,
+   "runtime_min": 78,
+   "url": "https://tickets.thecinemagictheater.com/movie/march-of-the-wooden-soldiers-babes-in-toyland/",
+   "shows": [
+    {
+     "at": "2026-12-20T14:30",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/march-of-the-wooden-soldiers-babes-in-toyland/4469748"
+    }
+   ]
+  },
+  {
+   "title": "Tokyo Godfathers",
+   "rating": "PG-13",
+   "runtime_min": 93,
+   "url": "https://tickets.thecinemagictheater.com/movie/tokyo-godfathers/",
+   "shows": [
+    {
+     "at": "2026-12-20T17:15",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/tokyo-godfathers/4546545"
+    },
+    {
+     "at": "2026-12-20T19:30",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/tokyo-godfathers/4466135"
+    }
+   ]
+  },
+  {
+   "title": "The Holdovers",
+   "rating": "R",
+   "runtime_min": 133,
+   "url": "https://tickets.thecinemagictheater.com/movie/the-holdovers/",
+   "shows": [
+    {
+     "at": "2026-12-21T16:10",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/the-holdovers/4367507"
+    },
+    {
+     "at": "2026-12-23T19:00",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/the-holdovers/4368954"
+    }
+   ]
+  },
+  {
+   "title": "The Nightmare before Christmas",
+   "rating": "PG",
+   "runtime_min": 76,
+   "url": "https://tickets.thecinemagictheater.com/movie/the-nightmare-before-christmas/",
+   "shows": [
+    {
+     "at": "2026-12-22T17:00",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/the-nightmare-before-christmas/4408310"
+    },
+    {
+     "at": "2026-12-24T16:00",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/the-nightmare-before-christmas/4408309"
+    }
+   ]
+  },
+  {
+   "title": "Silent Night, Deadly Night Part 2",
+   "rating": "R",
+   "runtime_min": 88,
+   "url": "https://tickets.thecinemagictheater.com/movie/silent-night-deadly-night-part-2/",
+   "shows": [
+    {
+     "at": "2026-12-23T21:50",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/silent-night-deadly-night-part-2/4367509"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

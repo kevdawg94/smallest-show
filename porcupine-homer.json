@@ -1,0 +1,91 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "porcupine-homer",
+ "name": "The Porcupine Theater",
+ "city": "kenai",
+ "area": "Homer",
+ "region": "Homer",
+ "url": "https://porcupinetheater.com/",
+ "films": [
+  {
+   "title": "Gremlins",
+   "rating": null,
+   "runtime_min": 106,
+   "url": "https://porcupinetheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-19T15:00",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/327873/"
+    },
+    {
+     "at": "2026-12-21T17:30",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/327876/"
+    }
+   ]
+  },
+  {
+   "title": "Prince: 3121 Las Vegas Live",
+   "rating": null,
+   "runtime_min": 115,
+   "url": "https://porcupinetheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-19T18:00",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/318970/"
+    },
+    {
+     "at": "2026-12-20T19:00",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/318979/"
+    },
+    {
+     "at": "2026-12-21T20:30",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/318983/"
+    }
+   ]
+  },
+  {
+   "title": "Ebenezer",
+   "rating": null,
+   "runtime_min": 115,
+   "url": "https://porcupinetheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-19T21:00",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/318972/"
+    },
+    {
+     "at": "2026-12-20T16:00",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/318977/"
+    }
+   ]
+  },
+  {
+   "title": "Elf",
+   "rating": null,
+   "runtime_min": 97,
+   "url": "https://porcupinetheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-24T17:30",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/314274/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

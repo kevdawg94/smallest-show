@@ -1,0 +1,47 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "playhouse-randolph",
+ "name": "Playhouse Movie Theatre",
+ "city": "uppervalley",
+ "area": "Randolph",
+ "region": "Randolph",
+ "url": "https://playhouseflicks.com/showtimes/",
+ "films": [
+  {
+   "title": "Dune Part 3",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://playhouseflicks.com/showtime/dune-three/",
+   "shows": [
+    {
+     "at": "2026-12-19T19:30",
+     "sold_out": false,
+     "url": "https://playhouseflicks.com/showtime/dune-three/"
+    },
+    {
+     "at": "2026-12-20T14:00",
+     "sold_out": false,
+     "url": "https://playhouseflicks.com/showtime/dune-part-3-2/"
+    },
+    {
+     "at": "2026-12-23T19:30",
+     "sold_out": false,
+     "url": "https://playhouseflicks.com/showtime/dune-part-3-3/"
+    },
+    {
+     "at": "2026-12-24T19:30",
+     "sold_out": false,
+     "url": "https://playhouseflicks.com/showtime/dune-part-3-4/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

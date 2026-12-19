@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "webster-film-series",
+ "name": "Webster Film Series",
+ "city": "stl",
+ "area": "Webster Groves",
+ "region": "County & Metro East",
+ "url": "https://www.webster.edu/film-series/",
+ "films": [
+  {
+   "title": "Possible Love",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://events.webster.edu/event/possible-love",
+   "shows": [
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://events.webster.edu/event/possible-love"
+    },
+    {
+     "at": "2026-12-20T19:00",
+     "sold_out": false,
+     "url": "https://events.webster.edu/event/possible-love"
+    }
+   ]
+  },
+  {
+   "title": "The Magnificent Ambersons",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://events.webster.edu/event/the-magnificent-ambersons",
+   "shows": [
+    {
+     "at": "2026-12-22T19:00",
+     "sold_out": false,
+     "url": "https://events.webster.edu/event/the-magnificent-ambersons"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

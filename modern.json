@@ -1,0 +1,73 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "modern",
+ "name": "Magnolia at the Modern",
+ "city": "dfw",
+ "area": "Cultural District",
+ "region": "Fort Worth",
+ "url": "https://www.themodern.org/films",
+ "films": [
+  {
+   "title": "Once Upon a Time in Harlem",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.themodern.org/film/once-upon-time-harlem",
+   "shows": [
+    {
+     "at": "2026-12-19T17:00",
+     "sold_out": false,
+     "url": "https://www.themodern.org/film/once-upon-time-harlem"
+    },
+    {
+     "at": "2026-12-20T12:00",
+     "sold_out": false,
+     "url": "https://www.themodern.org/film/once-upon-time-harlem"
+    },
+    {
+     "at": "2026-12-20T14:00",
+     "sold_out": false,
+     "url": "https://www.themodern.org/film/once-upon-time-harlem"
+    },
+    {
+     "at": "2026-12-20T16:00",
+     "sold_out": false,
+     "url": "https://www.themodern.org/film/once-upon-time-harlem"
+    }
+   ]
+  },
+  {
+   "title": "This Christmas",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.themodern.org/film/christmas",
+   "shows": [
+    {
+     "at": "2026-12-22T18:30",
+     "sold_out": false,
+     "url": "https://www.themodern.org/film/christmas"
+    }
+   ]
+  },
+  {
+   "title": "Home Alone",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.themodern.org/film/home-alone",
+   "shows": [
+    {
+     "at": "2026-12-23T14:00",
+     "sold_out": false,
+     "url": "https://www.themodern.org/film/home-alone"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

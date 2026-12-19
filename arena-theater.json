@@ -1,0 +1,37 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "arena-theater",
+ "name": "Arena Theater",
+ "city": "mendocino",
+ "area": "Point Arena",
+ "region": "Mendocino Coast",
+ "url": "https://arenatheater.org/",
+ "films": [
+  {
+   "title": "Paper Tiger",
+   "rating": null,
+   "runtime_min": 115,
+   "url": "https://arenatheater.eventive.org/films/6b17151e6e52b1aa56e0082e",
+   "shows": [
+    {
+     "at": "2026-12-20T16:00",
+     "sold_out": false,
+     "url": "https://arenatheater.eventive.org/schedule /6b17208b7f99516d4ac1df01"
+    },
+    {
+     "at": "2026-12-24T19:00",
+     "sold_out": false,
+     "url": "https://arenatheater.eventive.org/schedule /6b1720e7289614ffe33722d7"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}

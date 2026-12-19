@@ -1,0 +1,45 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "plaza-maplewood",
+ "name": "Plaza Theater",
+ "city": "msp",
+ "area": "Maplewood",
+ "region": "Suburbs",
+ "url": "https://theplazatheater.com/",
+ "films": [
+  {
+   "title": "PAW Patrol: The Dino Movie",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://theplazatheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-19T16:00",
+     "sold_out": false,
+     "url": "https://theplazatheater.com/"
+    }
+   ]
+  },
+  {
+   "title": "Heart of the Beast",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://theplazatheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-19T18:15",
+     "sold_out": false,
+     "url": "https://theplazatheater.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

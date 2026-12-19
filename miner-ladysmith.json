@@ -1,0 +1,60 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "miner-ladysmith",
+ "name": "Miner Theatre",
+ "city": "eauclaire",
+ "area": "Ladysmith",
+ "region": "Ladysmith",
+ "url": "https://minertheatre.com/now-showing/",
+ "films": [
+  {
+   "title": "Hershey",
+   "rating": "PG",
+   "runtime_min": 108,
+   "url": "https://minertheatre.com/now-showing/",
+   "shows": [
+    {
+     "at": "2026-12-19T14:00",
+     "sold_out": false,
+     "url": "https://minertheatre.com/now-showing/"
+    },
+    {
+     "at": "2026-12-19T19:00",
+     "sold_out": false,
+     "url": "https://minertheatre.com/now-showing/"
+    },
+    {
+     "at": "2026-12-20T14:00",
+     "sold_out": false,
+     "url": "https://minertheatre.com/now-showing/"
+    },
+    {
+     "at": "2026-12-20T19:00",
+     "sold_out": false,
+     "url": "https://minertheatre.com/now-showing/"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 126,
+   "url": "https://minertheatre.com/now-showing/",
+   "shows": [
+    {
+     "at": "2026-12-25T19:00",
+     "sold_out": false,
+     "url": "https://minertheatre.com/now-showing/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-19T02:24",
+ "error": null,
+ "warning": null
+}

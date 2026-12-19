@@ -1,0 +1,784 @@
+{
+ "generated_at": "2026-12-19T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-19",
+  "2026-12-26"
+ ],
+ "id": "vip-roxy-ottawa",
+ "name": "VIP Roxy Cinemas",
+ "city": "chicago",
+ "area": "Ottawa",
+ "region": "Illinois Valley & Kankakee",
+ "url": "https://vipcinemas.com/roxy-cinemas",
+ "films": [
+  {
+   "title": "The Watcher",
+   "rating": "NR",
+   "runtime_min": 110,
+   "url": "https://vipcinemas.com/roxy-cinemas/movie/28542",
+   "shows": [
+    {
+     "at": "2026-12-19T09:45",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32950"
+    },
+    {
+     "at": "2026-12-20T09:45",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32976"
+    },
+    {
+     "at": "2026-12-21T09:45",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33020"
+    },
+    {
+     "at": "2026-12-22T09:45",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33043"
+    },
+    {
+     "at": "2026-12-23T09:45",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33063"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 140,
+   "url": "https://vipcinemas.com/roxy-cinemas/movie/27649",
+   "shows": [
+    {
+     "at": "2026-12-19T09:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32935"
+    },
+    {
+     "at": "2026-12-19T13:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32936"
+    },
+    {
+     "at": "2026-12-19T16:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32937"
+    },
+    {
+     "at": "2026-12-19T19:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32938"
+    },
+    {
+     "at": "2026-12-19T22:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32939"
+    },
+    {
+     "at": "2026-12-20T09:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32961"
+    },
+    {
+     "at": "2026-12-20T13:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32962"
+    },
+    {
+     "at": "2026-12-20T16:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32963"
+    },
+    {
+     "at": "2026-12-20T19:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32964"
+    },
+    {
+     "at": "2026-12-21T09:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33008"
+    },
+    {
+     "at": "2026-12-21T13:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33009"
+    },
+    {
+     "at": "2026-12-21T16:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33010"
+    },
+    {
+     "at": "2026-12-21T19:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33011"
+    },
+    {
+     "at": "2026-12-22T09:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33031"
+    },
+    {
+     "at": "2026-12-22T13:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33032"
+    },
+    {
+     "at": "2026-12-22T16:15",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33033"
+    },
+    {
+     "at": "2026-12-22T19:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33034"
+    },
+    {
+     "at": "2026-12-23T09:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33051"
+    },
+    {
+     "at": "2026-12-23T13:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33052"
+    },
+    {
+     "at": "2026-12-23T16:15",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33053"
+    },
+    {
+     "at": "2026-12-23T19:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33054"
+    },
+    {
+     "at": "2026-12-24T09:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/31575"
+    },
+    {
+     "at": "2026-12-24T13:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/31576"
+    },
+    {
+     "at": "2026-12-24T16:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/31577"
+    }
+   ]
+  },
+  {
+   "title": "National Lampoon's Christmas Vacation",
+   "rating": "PG-13",
+   "runtime_min": 97,
+   "url": "https://vipcinemas.com/roxy-cinemas/movie/10253",
+   "shows": [
+    {
+     "at": "2026-12-19T10:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/31991"
+    },
+    {
+     "at": "2026-12-20T10:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32959"
+    },
+    {
+     "at": "2026-12-21T10:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33006"
+    },
+    {
+     "at": "2026-12-22T10:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33029"
+    },
+    {
+     "at": "2026-12-23T10:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33049"
+    },
+    {
+     "at": "2026-12-24T10:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/31993"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 109,
+   "url": "https://vipcinemas.com/roxy-cinemas/movie/27505",
+   "shows": [
+    {
+     "at": "2026-12-19T10:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32955"
+    },
+    {
+     "at": "2026-12-19T15:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32953"
+    },
+    {
+     "at": "2026-12-19T18:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32951"
+    },
+    {
+     "at": "2026-12-20T10:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32981"
+    },
+    {
+     "at": "2026-12-20T15:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32979"
+    },
+    {
+     "at": "2026-12-20T18:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32977"
+    },
+    {
+     "at": "2026-12-21T10:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33024"
+    },
+    {
+     "at": "2026-12-21T15:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33022"
+    },
+    {
+     "at": "2026-12-21T18:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33021"
+    },
+    {
+     "at": "2026-12-22T10:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33044"
+    }
+   ]
+  },
+  {
+   "title": "Zero A.D: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://vipcinemas.com/roxy-cinemas/movie/27400",
+   "shows": [
+    {
+     "at": "2026-12-19T10:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32945"
+    },
+    {
+     "at": "2026-12-19T12:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32954"
+    },
+    {
+     "at": "2026-12-19T16:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32944"
+    },
+    {
+     "at": "2026-12-19T19:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32942"
+    },
+    {
+     "at": "2026-12-19T21:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32943"
+    },
+    {
+     "at": "2026-12-20T10:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32971"
+    },
+    {
+     "at": "2026-12-20T12:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32980"
+    },
+    {
+     "at": "2026-12-20T16:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32970"
+    },
+    {
+     "at": "2026-12-20T19:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32968"
+    },
+    {
+     "at": "2026-12-21T10:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33016"
+    },
+    {
+     "at": "2026-12-21T12:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33023"
+    },
+    {
+     "at": "2026-12-21T16:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33015"
+    },
+    {
+     "at": "2026-12-21T19:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33014"
+    },
+    {
+     "at": "2026-12-22T10:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33039"
+    },
+    {
+     "at": "2026-12-22T16:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33038"
+    },
+    {
+     "at": "2026-12-22T19:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33037"
+    },
+    {
+     "at": "2026-12-23T10:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33059"
+    },
+    {
+     "at": "2026-12-23T16:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33058"
+    },
+    {
+     "at": "2026-12-23T19:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33057"
+    },
+    {
+     "at": "2026-12-24T10:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33067"
+    },
+    {
+     "at": "2026-12-24T13:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33066"
+    },
+    {
+     "at": "2026-12-24T15:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33065"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://vipcinemas.com/roxy-cinemas/movie/26079",
+   "shows": [
+    {
+     "at": "2026-12-19T11:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/29292"
+    },
+    {
+     "at": "2026-12-19T12:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32941"
+    },
+    {
+     "at": "2026-12-19T14:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/29293"
+    },
+    {
+     "at": "2026-12-19T16:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32940"
+    },
+    {
+     "at": "2026-12-19T18:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/29294"
+    },
+    {
+     "at": "2026-12-19T20:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32934"
+    },
+    {
+     "at": "2026-12-19T21:00",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32952"
+    },
+    {
+     "at": "2026-12-19T22:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/29295"
+    },
+    {
+     "at": "2026-12-20T11:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/29296"
+    },
+    {
+     "at": "2026-12-20T12:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32967"
+    },
+    {
+     "at": "2026-12-20T14:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32957"
+    },
+    {
+     "at": "2026-12-20T16:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32966"
+    },
+    {
+     "at": "2026-12-20T18:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/29298"
+    },
+    {
+     "at": "2026-12-20T19:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32960"
+    },
+    {
+     "at": "2026-12-21T11:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33002"
+    },
+    {
+     "at": "2026-12-21T12:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33013"
+    },
+    {
+     "at": "2026-12-21T14:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33005"
+    },
+    {
+     "at": "2026-12-21T16:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33012"
+    },
+    {
+     "at": "2026-12-21T18:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33003"
+    },
+    {
+     "at": "2026-12-21T19:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33007"
+    },
+    {
+     "at": "2026-12-22T11:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33025"
+    },
+    {
+     "at": "2026-12-22T12:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33036"
+    },
+    {
+     "at": "2026-12-22T14:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33028"
+    },
+    {
+     "at": "2026-12-22T16:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33035"
+    },
+    {
+     "at": "2026-12-22T18:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33026"
+    },
+    {
+     "at": "2026-12-22T19:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33030"
+    },
+    {
+     "at": "2026-12-23T11:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33045"
+    },
+    {
+     "at": "2026-12-23T12:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33056"
+    },
+    {
+     "at": "2026-12-23T14:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33048"
+    },
+    {
+     "at": "2026-12-23T16:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33055"
+    },
+    {
+     "at": "2026-12-23T18:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33046"
+    },
+    {
+     "at": "2026-12-23T19:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33050"
+    },
+    {
+     "at": "2026-12-24T11:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/29312"
+    },
+    {
+     "at": "2026-12-24T14:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/29313"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 158,
+   "url": "https://vipcinemas.com/roxy-cinemas/movie/27504",
+   "shows": [
+    {
+     "at": "2026-12-19T12:15",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32949"
+    },
+    {
+     "at": "2026-12-19T15:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32948"
+    },
+    {
+     "at": "2026-12-19T18:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32946"
+    },
+    {
+     "at": "2026-12-19T22:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32947"
+    },
+    {
+     "at": "2026-12-20T12:15",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32975"
+    },
+    {
+     "at": "2026-12-20T15:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32974"
+    },
+    {
+     "at": "2026-12-20T18:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32972"
+    },
+    {
+     "at": "2026-12-21T12:15",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33019"
+    },
+    {
+     "at": "2026-12-21T15:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33018"
+    },
+    {
+     "at": "2026-12-21T18:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33017"
+    },
+    {
+     "at": "2026-12-22T12:15",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33042"
+    },
+    {
+     "at": "2026-12-22T15:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33041"
+    },
+    {
+     "at": "2026-12-22T18:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33040"
+    },
+    {
+     "at": "2026-12-23T12:15",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33062"
+    },
+    {
+     "at": "2026-12-23T15:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33061"
+    },
+    {
+     "at": "2026-12-23T18:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33060"
+    },
+    {
+     "at": "2026-12-24T10:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33068"
+    }
+   ]
+  },
+  {
+   "title": "It's A Wonderful Life 80th Anniversary",
+   "rating": "PG",
+   "runtime_min": 135,
+   "url": "https://vipcinemas.com/roxy-cinemas/movie/22348",
+   "shows": [
+    {
+     "at": "2026-12-19T13:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/23394"
+    },
+    {
+     "at": "2026-12-20T13:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32956"
+    },
+    {
+     "at": "2026-12-21T13:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33004"
+    },
+    {
+     "at": "2026-12-22T13:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33027"
+    },
+    {
+     "at": "2026-12-23T13:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33047"
+    },
+    {
+     "at": "2026-12-24T13:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/23402"
+    },
+    {
+     "at": "2026-12-24T16:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/33064"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": 98,
+   "url": "https://vipcinemas.com/roxy-cinemas/movie/28081",
+   "shows": [
+    {
+     "at": "2026-12-22T13:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32672"
+    },
+    {
+     "at": "2026-12-22T16:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32673"
+    },
+    {
+     "at": "2026-12-22T18:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32674"
+    },
+    {
+     "at": "2026-12-23T11:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32676"
+    },
+    {
+     "at": "2026-12-23T13:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32677"
+    },
+    {
+     "at": "2026-12-23T16:10",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32678"
+    },
+    {
+     "at": "2026-12-23T18:40",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32679"
+    },
+    {
+     "at": "2026-12-24T11:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32681"
+    },
+    {
+     "at": "2026-12-24T13:50",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32682"
+    },
+    {
+     "at": "2026-12-24T16:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32683"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 121,
+   "url": "https://vipcinemas.com/roxy-cinemas/movie/28207",
+   "shows": [
+    {
+     "at": "2026-12-24T12:30",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32721"
+    },
+    {
+     "at": "2026-12-24T15:20",
+     "sold_out": false,
+     "url": "https://vipcinemas.com/roxy-cinemas/tickets/32722"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-18T20:24",
+ "error": null,
+ "warning": null
+}
