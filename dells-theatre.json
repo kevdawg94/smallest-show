@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "dells-theatre",
+ "name": "Dells Theatre",
+ "city": "siouxfalls",
+ "area": "Dell Rapids",
+ "region": "Dell Rapids & Madison",
+ "url": "https://dellstheatre.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://dellstheatre.com/",
+   "shows": [
+    {
+     "at": "2026-12-26T15:30",
+     "sold_out": false,
+     "url": "https://dellstheatre.com/"
+    },
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://dellstheatre.com/"
+    },
+    {
+     "at": "2026-12-27T13:00",
+     "sold_out": false,
+     "url": "https://dellstheatre.com/"
+    },
+    {
+     "at": "2026-12-27T16:30",
+     "sold_out": false,
+     "url": "https://dellstheatre.com/"
+    },
+    {
+     "at": "2026-12-28T19:00",
+     "sold_out": false,
+     "url": "https://dellstheatre.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

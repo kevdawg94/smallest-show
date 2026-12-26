@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "world-kearney",
+ "name": "The World Theatre",
+ "city": "kearney",
+ "area": "Downtown Kearney",
+ "region": "Kearney",
+ "url": "https://www.theworldtheatre.org/",
+ "films": [
+  {
+   "title": "Elf",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theworldtheatre.org/movies/elf-2/",
+   "shows": [
+    {
+     "at": "2026-12-26T19:30",
+     "sold_out": false,
+     "url": "https://theworldtheatre.square.site/tickets-to-elf"
+    },
+    {
+     "at": "2026-12-27T14:00",
+     "sold_out": false,
+     "url": "https://theworldtheatre.square.site/tickets-to-elf"
+    }
+   ]
+  },
+  {
+   "title": "Paper Tiger",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theworldtheatre.org/movies/paper-tiger/",
+   "shows": [
+    {
+     "at": "2027-01-01T19:30",
+     "sold_out": false,
+     "url": "https://theworldtheatre.square.site/tickets-to-paper-tiger"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-26T02:24",
+ "error": null,
+ "warning": null
+}

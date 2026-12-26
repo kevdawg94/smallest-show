@@ -1,0 +1,101 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "ab-cinemas",
+ "name": "AB Cinemas",
+ "city": "nyc",
+ "area": "Mount Kisco",
+ "region": "Queens & beyond",
+ "url": "https://www.abcinemasny.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=99vj0ycs645yaq6r92v6t93m94",
+   "shows": [
+    {
+     "at": "2026-12-26T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20944?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    },
+    {
+     "at": "2026-12-26T17:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20952?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    },
+    {
+     "at": "2026-12-26T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20989?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=99vj0ycs645yaq6r92v6t93m94",
+   "shows": [
+    {
+     "at": "2026-12-26T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20943?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    },
+    {
+     "at": "2026-12-26T17:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20949?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    },
+    {
+     "at": "2026-12-26T20:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20990?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=99vj0ycs645yaq6r92v6t93m94",
+   "shows": [
+    {
+     "at": "2026-12-26T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20945?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    },
+    {
+     "at": "2026-12-26T18:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20950?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=99vj0ycs645yaq6r92v6t93m94",
+   "shows": [
+    {
+     "at": "2026-12-26T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20946?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    },
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20951?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

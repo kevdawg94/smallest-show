@@ -1,0 +1,60 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "savor-cinema",
+ "name": "Savor Cinema",
+ "city": "miami",
+ "area": "Fort Lauderdale",
+ "region": "Broward",
+ "url": "https://fliff.org/savor-cinema/",
+ "films": [
+  {
+   "title": "The Royal Ballet: The Nutcracker",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://fliff.org/events/theroyalballetthenutcracker/",
+   "shows": [
+    {
+     "at": "2026-12-26T14:00",
+     "sold_out": false,
+     "url": "https://fliff.org/events/theroyalballetthenutcracker/"
+    },
+    {
+     "at": "2026-12-26T18:00",
+     "sold_out": false,
+     "url": "https://fliff.org/events/theroyalballetthenutcracker/"
+    },
+    {
+     "at": "2026-12-27T13:00",
+     "sold_out": false,
+     "url": "https://fliff.org/events/theroyalballetthenutcracker/"
+    },
+    {
+     "at": "2026-12-27T17:00",
+     "sold_out": false,
+     "url": "https://fliff.org/events/theroyalballetthenutcracker/"
+    }
+   ]
+  },
+  {
+   "title": "Randy Bernsen & Friends Curious Minds",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://fliff.org/events/randybernsen/",
+   "shows": [
+    {
+     "at": "2026-12-28T19:00",
+     "sold_out": false,
+     "url": "https://fliff.org/events/randybernsen/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-24T02:24",
+ "error": true,
+ "warning": null
+}

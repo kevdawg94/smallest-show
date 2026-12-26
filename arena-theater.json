@@ -1,0 +1,42 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "arena-theater",
+ "name": "Arena Theater",
+ "city": "mendocino",
+ "area": "Point Arena",
+ "region": "Mendocino Coast",
+ "url": "https://arenatheater.org/",
+ "films": [
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": null,
+   "runtime_min": 159,
+   "url": "https://arenatheater.eventive.org/films/6b171588289614ffe3367982",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://arenatheater.eventive.org/schedule /6b2ae80a173abf5f301dc0b3"
+    },
+    {
+     "at": "2026-12-27T16:00",
+     "sold_out": false,
+     "url": "https://arenatheater.eventive.org/schedule /6b2ae85a21ef1612bc0dc04b"
+    },
+    {
+     "at": "2026-12-30T19:00",
+     "sold_out": false,
+     "url": "https://arenatheater.eventive.org/schedule /6b2ae85a21ef1612bc0dc046"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

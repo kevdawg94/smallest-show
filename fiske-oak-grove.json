@@ -1,0 +1,37 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "fiske-oak-grove",
+ "name": "Fiske Theatre",
+ "city": "jacksonms",
+ "area": "Oak Grove",
+ "region": "Oak Grove",
+ "url": "https://www.fisketheatre.com/",
+ "films": [
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 121,
+   "url": "https://www.fisketheatre.com/",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://www.fisketheatre.com/"
+    },
+    {
+     "at": "2026-12-27T14:30",
+     "sold_out": false,
+     "url": "https://www.fisketheatre.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

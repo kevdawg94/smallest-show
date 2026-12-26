@@ -1,0 +1,825 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "athol-cinemas",
+ "name": "Athol Cinemas",
+ "city": "westernmass",
+ "area": "Athol",
+ "region": "Franklin County & North Quabbin",
+ "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "NR",
+   "runtime_min": 175,
+   "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/movie/26225",
+   "shows": [
+    {
+     "at": "2026-12-26T12:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086276000002"
+    },
+    {
+     "at": "2026-12-26T12:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086267000001"
+    },
+    {
+     "at": "2026-12-26T15:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086283000002"
+    },
+    {
+     "at": "2026-12-26T15:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086268000001"
+    },
+    {
+     "at": "2026-12-26T15:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086269000005"
+    },
+    {
+     "at": "2026-12-26T18:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086282000002"
+    },
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086284000001"
+    },
+    {
+     "at": "2026-12-27T12:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086298000002"
+    },
+    {
+     "at": "2026-12-27T12:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086289000001"
+    },
+    {
+     "at": "2026-12-27T15:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086305000002"
+    },
+    {
+     "at": "2026-12-27T15:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086290000001"
+    },
+    {
+     "at": "2026-12-27T15:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086291000005"
+    },
+    {
+     "at": "2026-12-27T18:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086304000002"
+    },
+    {
+     "at": "2026-12-27T19:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086306000001"
+    },
+    {
+     "at": "2026-12-28T12:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086322000002"
+    },
+    {
+     "at": "2026-12-28T12:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086312000001"
+    },
+    {
+     "at": "2026-12-28T15:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086330000002"
+    },
+    {
+     "at": "2026-12-28T15:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086313000001"
+    },
+    {
+     "at": "2026-12-28T15:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086314000005"
+    },
+    {
+     "at": "2026-12-28T18:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086329000002"
+    },
+    {
+     "at": "2026-12-28T19:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086331000001"
+    },
+    {
+     "at": "2026-12-29T12:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086347000002"
+    },
+    {
+     "at": "2026-12-29T12:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086337000001"
+    },
+    {
+     "at": "2026-12-29T15:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086355000002"
+    },
+    {
+     "at": "2026-12-29T15:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086338000001"
+    },
+    {
+     "at": "2026-12-29T15:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086339000005"
+    },
+    {
+     "at": "2026-12-29T18:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086354000002"
+    },
+    {
+     "at": "2026-12-29T19:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086356000001"
+    },
+    {
+     "at": "2026-12-30T12:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086372000002"
+    },
+    {
+     "at": "2026-12-30T12:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086362000001"
+    },
+    {
+     "at": "2026-12-30T15:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086380000002"
+    },
+    {
+     "at": "2026-12-30T15:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086363000001"
+    },
+    {
+     "at": "2026-12-30T15:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086364000005"
+    },
+    {
+     "at": "2026-12-30T18:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086379000002"
+    },
+    {
+     "at": "2026-12-30T19:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086381000001"
+    },
+    {
+     "at": "2026-12-31T12:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086397000002"
+    },
+    {
+     "at": "2026-12-31T12:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086387000001"
+    },
+    {
+     "at": "2026-12-31T15:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086405000002"
+    },
+    {
+     "at": "2026-12-31T15:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086388000001"
+    },
+    {
+     "at": "2026-12-31T15:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086389000005"
+    },
+    {
+     "at": "2026-12-31T18:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086404000002"
+    },
+    {
+     "at": "2026-12-31T19:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086406000001"
+    }
+   ]
+  },
+  {
+   "title": "Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": 108,
+   "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/movie/28405",
+   "shows": [
+    {
+     "at": "2026-12-26T12:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086277000004"
+    },
+    {
+     "at": "2026-12-26T14:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086278000004"
+    },
+    {
+     "at": "2026-12-26T16:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086279000004"
+    },
+    {
+     "at": "2026-12-26T18:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086280000004"
+    },
+    {
+     "at": "2026-12-27T12:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086299000004"
+    },
+    {
+     "at": "2026-12-27T14:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086300000004"
+    },
+    {
+     "at": "2026-12-27T16:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086301000004"
+    },
+    {
+     "at": "2026-12-27T18:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086302000004"
+    },
+    {
+     "at": "2026-12-28T12:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086324000004"
+    },
+    {
+     "at": "2026-12-28T14:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086325000004"
+    },
+    {
+     "at": "2026-12-28T16:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086326000004"
+    },
+    {
+     "at": "2026-12-28T18:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086327000004"
+    },
+    {
+     "at": "2026-12-29T12:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086349000004"
+    },
+    {
+     "at": "2026-12-29T14:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086350000004"
+    },
+    {
+     "at": "2026-12-29T16:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086351000004"
+    },
+    {
+     "at": "2026-12-29T18:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086352000004"
+    },
+    {
+     "at": "2026-12-30T12:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086374000004"
+    },
+    {
+     "at": "2026-12-30T14:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086375000004"
+    },
+    {
+     "at": "2026-12-30T16:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086376000004"
+    },
+    {
+     "at": "2026-12-30T18:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086377000004"
+    },
+    {
+     "at": "2026-12-31T12:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086399000004"
+    },
+    {
+     "at": "2026-12-31T14:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086400000004"
+    },
+    {
+     "at": "2026-12-31T16:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086401000004"
+    },
+    {
+     "at": "2026-12-31T18:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086402000004"
+    }
+   ]
+  },
+  {
+   "title": "Dune Part Three",
+   "rating": "PG-13",
+   "runtime_min": 160,
+   "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/movie/27847",
+   "shows": [
+    {
+     "at": "2026-12-26T12:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086270000007"
+    },
+    {
+     "at": "2026-12-26T15:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086271000007"
+    },
+    {
+     "at": "2026-12-26T19:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086272000007"
+    },
+    {
+     "at": "2026-12-27T12:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086292000007"
+    },
+    {
+     "at": "2026-12-27T15:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086293000007"
+    },
+    {
+     "at": "2026-12-27T19:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086294000007"
+    },
+    {
+     "at": "2026-12-28T12:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086315000007"
+    },
+    {
+     "at": "2026-12-28T15:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086316000007"
+    },
+    {
+     "at": "2026-12-28T19:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086317000007"
+    },
+    {
+     "at": "2026-12-29T12:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086340000007"
+    },
+    {
+     "at": "2026-12-29T15:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086341000007"
+    },
+    {
+     "at": "2026-12-29T19:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086342000007"
+    },
+    {
+     "at": "2026-12-30T12:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086365000007"
+    },
+    {
+     "at": "2026-12-30T15:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086366000007"
+    },
+    {
+     "at": "2026-12-30T19:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086367000007"
+    },
+    {
+     "at": "2026-12-31T12:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086390000007"
+    },
+    {
+     "at": "2026-12-31T15:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086391000007"
+    },
+    {
+     "at": "2026-12-31T19:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086392000007"
+    }
+   ]
+  },
+  {
+   "title": "Avengers Doomsday 3D",
+   "rating": "NR",
+   "runtime_min": 175,
+   "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/movie/26224",
+   "shows": [
+    {
+     "at": "2026-12-26T12:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086264000006"
+    },
+    {
+     "at": "2026-12-26T18:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086281000006"
+    },
+    {
+     "at": "2026-12-27T12:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086286000006"
+    },
+    {
+     "at": "2026-12-27T18:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086303000006"
+    },
+    {
+     "at": "2026-12-28T12:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086309000006"
+    },
+    {
+     "at": "2026-12-28T18:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086328000006"
+    },
+    {
+     "at": "2026-12-29T12:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086334000006"
+    },
+    {
+     "at": "2026-12-29T18:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086353000006"
+    },
+    {
+     "at": "2026-12-30T12:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086359000006"
+    },
+    {
+     "at": "2026-12-30T18:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086378000006"
+    },
+    {
+     "at": "2026-12-31T12:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086384000006"
+    },
+    {
+     "at": "2026-12-31T18:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086403000006"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 121,
+   "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/movie/28509",
+   "shows": [
+    {
+     "at": "2026-12-26T12:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/085922000003"
+    },
+    {
+     "at": "2026-12-26T15:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/085923000003"
+    },
+    {
+     "at": "2026-12-26T18:15",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/085924000003"
+    },
+    {
+     "at": "2026-12-27T12:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/085925000003"
+    },
+    {
+     "at": "2026-12-27T15:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/085926000003"
+    },
+    {
+     "at": "2026-12-27T18:15",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/085927000003"
+    },
+    {
+     "at": "2026-12-28T12:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086323000003"
+    },
+    {
+     "at": "2026-12-28T15:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086308000003"
+    },
+    {
+     "at": "2026-12-28T18:15",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086318000003"
+    },
+    {
+     "at": "2026-12-29T12:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086348000003"
+    },
+    {
+     "at": "2026-12-29T15:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086333000003"
+    },
+    {
+     "at": "2026-12-29T18:15",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086343000003"
+    },
+    {
+     "at": "2026-12-30T12:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086373000003"
+    },
+    {
+     "at": "2026-12-30T15:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086358000003"
+    },
+    {
+     "at": "2026-12-30T18:15",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086368000003"
+    },
+    {
+     "at": "2026-12-31T12:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086398000003"
+    },
+    {
+     "at": "2026-12-31T15:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086383000003"
+    },
+    {
+     "at": "2026-12-31T18:15",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086393000003"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": "R",
+   "runtime_min": 130,
+   "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/movie/28406",
+   "shows": [
+    {
+     "at": "2026-12-26T13:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086273000005"
+    },
+    {
+     "at": "2026-12-26T16:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086275000006"
+    },
+    {
+     "at": "2026-12-26T19:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086274000005"
+    },
+    {
+     "at": "2026-12-27T13:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086295000005"
+    },
+    {
+     "at": "2026-12-27T16:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086297000006"
+    },
+    {
+     "at": "2026-12-27T19:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086296000005"
+    },
+    {
+     "at": "2026-12-28T13:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086319000005"
+    },
+    {
+     "at": "2026-12-28T16:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086321000006"
+    },
+    {
+     "at": "2026-12-28T19:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086320000005"
+    },
+    {
+     "at": "2026-12-29T13:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086344000005"
+    },
+    {
+     "at": "2026-12-29T16:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086346000006"
+    },
+    {
+     "at": "2026-12-29T19:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086345000005"
+    },
+    {
+     "at": "2026-12-30T13:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086369000005"
+    },
+    {
+     "at": "2026-12-30T16:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086371000006"
+    },
+    {
+     "at": "2026-12-30T19:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086370000005"
+    },
+    {
+     "at": "2026-12-31T13:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086394000005"
+    },
+    {
+     "at": "2026-12-31T16:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086396000006"
+    },
+    {
+     "at": "2026-12-31T19:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086395000005"
+    }
+   ]
+  },
+  {
+   "title": "Mr. Irrelevant",
+   "rating": "PG-13",
+   "runtime_min": 135,
+   "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/movie/28565",
+   "shows": [
+    {
+     "at": "2026-12-26T13:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086263000008"
+    },
+    {
+     "at": "2026-12-26T16:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086265000008"
+    },
+    {
+     "at": "2026-12-26T18:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086266000008"
+    },
+    {
+     "at": "2026-12-27T13:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086285000008"
+    },
+    {
+     "at": "2026-12-27T16:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086287000008"
+    },
+    {
+     "at": "2026-12-27T18:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086288000008"
+    },
+    {
+     "at": "2026-12-28T13:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086307000008"
+    },
+    {
+     "at": "2026-12-28T16:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086310000008"
+    },
+    {
+     "at": "2026-12-28T18:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086311000008"
+    },
+    {
+     "at": "2026-12-29T13:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086332000008"
+    },
+    {
+     "at": "2026-12-29T16:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086335000008"
+    },
+    {
+     "at": "2026-12-29T18:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086336000008"
+    },
+    {
+     "at": "2026-12-30T13:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086357000008"
+    },
+    {
+     "at": "2026-12-30T16:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086360000008"
+    },
+    {
+     "at": "2026-12-30T18:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086361000008"
+    },
+    {
+     "at": "2026-12-31T13:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086382000008"
+    },
+    {
+     "at": "2026-12-31T16:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086385000008"
+    },
+    {
+     "at": "2026-12-31T18:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086386000008"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

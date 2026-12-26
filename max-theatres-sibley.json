@@ -1,0 +1,95 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "max-theatres-sibley",
+ "name": "Max Theatres",
+ "city": "siouxcity",
+ "area": "Sibley",
+ "region": "Sibley",
+ "url": "https://www.maxtheatres.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 152,
+   "url": "https://movies.disney.com/avengers-doomsday",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/26"
+    },
+    {
+     "at": "2026-12-27T14:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/27"
+    },
+    {
+     "at": "2026-12-27T19:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/27"
+    },
+    {
+     "at": "2026-12-28T19:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/28"
+    },
+    {
+     "at": "2026-12-29T19:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/29"
+    },
+    {
+     "at": "2026-12-30T19:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/30"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 121,
+   "url": "https://jumanji.movie",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/26"
+    },
+    {
+     "at": "2026-12-27T14:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/27"
+    },
+    {
+     "at": "2026-12-27T19:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/27"
+    },
+    {
+     "at": "2026-12-28T19:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/28"
+    },
+    {
+     "at": "2026-12-29T19:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/29"
+    },
+    {
+     "at": "2026-12-30T19:00",
+     "sold_out": false,
+     "url": "https://www.maxtheatres.com/films/viewDay/2026/12/30"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-26T02:24",
+ "error": null,
+ "warning": null
+}

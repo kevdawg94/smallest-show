@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "window-rock-cinema",
+ "name": "Window Rock Cinema",
+ "city": "showlow",
+ "area": "Window Rock",
+ "region": "Navajo Nation",
+ "url": "https://wrcinema.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://wrcinema.com/",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://wrcinema.com/"
+    },
+    {
+     "at": "2026-12-27T19:00",
+     "sold_out": false,
+     "url": "https://wrcinema.com/"
+    },
+    {
+     "at": "2026-12-28T19:00",
+     "sold_out": false,
+     "url": "https://wrcinema.com/"
+    },
+    {
+     "at": "2026-12-31T19:00",
+     "sold_out": false,
+     "url": "https://wrcinema.com/"
+    },
+    {
+     "at": "2027-01-01T19:00",
+     "sold_out": false,
+     "url": "https://wrcinema.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-26T02:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,32 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "wealthy-theatre",
+ "name": "Wealthy Theatre",
+ "city": "grandrapids",
+ "area": "Uptown",
+ "region": "Grand Rapids",
+ "url": "https://grcmc.org/theatre",
+ "films": [
+  {
+   "title": "The Lighthouse",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://grcmc.org/event/the-lighthouse/1778",
+   "shows": [
+    {
+     "at": "2026-12-29T19:30",
+     "sold_out": false,
+     "url": "https://eventmanager.vbotickets.com/tickets.asp?Page=Event&eid=208611"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-26T02:24",
+ "error": null,
+ "warning": null
+}

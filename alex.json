@@ -1,0 +1,72 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "alex",
+ "name": "Alex Theatre",
+ "city": "la",
+ "area": "Glendale",
+ "region": "Valley & Pasadena",
+ "url": "https://cinema.thealex.com/",
+ "films": [
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://cinema.thealex.com/movie/dune-part-three/",
+   "shows": [
+    {
+     "at": "2026-12-26T13:10",
+     "sold_out": false,
+     "url": "https://cinema.thealex.com/checkout/showing/dune-part-three/3734603"
+    },
+    {
+     "at": "2026-12-26T16:05",
+     "sold_out": false,
+     "url": "https://cinema.thealex.com/checkout/showing/dune-part-three/3734604"
+    },
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://cinema.thealex.com/checkout/showing/dune-part-three/3734605"
+    },
+    {
+     "at": "2026-12-27T13:10",
+     "sold_out": false,
+     "url": "https://cinema.thealex.com/checkout/showing/dune-part-three/3734608"
+    },
+    {
+     "at": "2026-12-28T19:00",
+     "sold_out": false,
+     "url": "https://cinema.thealex.com/checkout/showing/dune-part-three/3734614"
+    },
+    {
+     "at": "2026-12-30T16:05",
+     "sold_out": false,
+     "url": "https://cinema.thealex.com/checkout/showing/dune-part-three/3734619"
+    },
+    {
+     "at": "2026-12-30T19:00",
+     "sold_out": false,
+     "url": "https://cinema.thealex.com/checkout/showing/dune-part-three/3734620"
+    },
+    {
+     "at": "2026-12-31T16:05",
+     "sold_out": false,
+     "url": "https://cinema.thealex.com/checkout/showing/dune-part-three/3734622"
+    },
+    {
+     "at": "2026-12-31T19:00",
+     "sold_out": false,
+     "url": "https://cinema.thealex.com/checkout/showing/dune-part-three/3734623"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

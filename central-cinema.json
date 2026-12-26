@@ -1,0 +1,133 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "central-cinema",
+ "name": "Central Cinema",
+ "city": "seattle",
+ "area": "Central District",
+ "region": "Capitol Hill & Downtown",
+ "url": "https://central-cinema.com/",
+ "films": [
+  {
+   "title": "Bāhubali: The Epic",
+   "rating": null,
+   "runtime_min": 224,
+   "url": "https://www.central-cinema.com/movie/bhubali-the-epic/",
+   "shows": [
+    {
+     "at": "2026-12-26T18:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/bhubali-the-epic/4402905"
+    }
+   ]
+  },
+  {
+   "title": "Speed Racer",
+   "rating": "PG",
+   "runtime_min": 135,
+   "url": "https://www.central-cinema.com/movie/speed-racer/",
+   "shows": [
+    {
+     "at": "2026-12-27T16:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/speed-racer/4402914"
+    },
+    {
+     "at": "2026-12-27T19:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/speed-racer/4402915"
+    }
+   ]
+  },
+  {
+   "title": "Kill Bill: The Whole Bloody Affair",
+   "rating": null,
+   "runtime_min": 254,
+   "url": "https://www.central-cinema.com/movie/kill-bill-the-whole-bloody-affair/",
+   "shows": [
+    {
+     "at": "2026-12-28T18:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/kill-bill-the-whole-bloody-affair/4402916"
+    }
+   ]
+  },
+  {
+   "title": "Southland Tales",
+   "rating": null,
+   "runtime_min": 145,
+   "url": "https://www.central-cinema.com/movie/southland-tales/",
+   "shows": [
+    {
+     "at": "2026-12-29T16:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/southland-tales/4402917"
+    },
+    {
+     "at": "2026-12-29T19:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/southland-tales/4402918"
+    }
+   ]
+  },
+  {
+   "title": "Waterworld",
+   "rating": "PG-13",
+   "runtime_min": 135,
+   "url": "https://www.central-cinema.com/movie/waterworld/",
+   "shows": [
+    {
+     "at": "2026-12-30T16:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/waterworld/4402919"
+    }
+   ]
+  },
+  {
+   "title": "Hecklevision: Waterworld",
+   "rating": "PG-13",
+   "runtime_min": 135,
+   "url": "https://www.central-cinema.com/movie/hecklevision-waterworld/",
+   "shows": [
+    {
+     "at": "2026-12-30T19:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/hecklevision-waterworld/4402920"
+    }
+   ]
+  },
+  {
+   "title": "Cartoon New Year's Eve",
+   "rating": "G",
+   "runtime_min": 120,
+   "url": "https://www.central-cinema.com/movie/cartoon-new-years-eve/",
+   "shows": [
+    {
+     "at": "2026-12-31T17:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/cartoon-new-years-eve/4595237"
+    }
+   ]
+  },
+  {
+   "title": "The Room NYE Edition",
+   "rating": "R",
+   "runtime_min": 99,
+   "url": "https://www.central-cinema.com/movie/the-room-nye-edition/",
+   "shows": [
+    {
+     "at": "2026-12-31T20:00",
+     "sold_out": false,
+     "url": "https://www.central-cinema.com/checkout/showing/the-room-nye-edition/4402921"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "ideal-theatre-clare",
+ "name": "Ideal Theatre",
+ "city": "saginaw",
+ "area": "Clare",
+ "region": "Clare & Gladwin",
+ "url": "https://idealtheatre.com/",
+ "films": [
+  {
+   "title": "Avengers Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/IDECLA/start?film=141",
+   "shows": [
+    {
+     "at": "2026-12-26T15:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/IDECLA/book?perfcode=1419"
+    },
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/IDECLA/book?perfcode=1420"
+    },
+    {
+     "at": "2026-12-27T15:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/IDECLA/book?perfcode=1421"
+    },
+    {
+     "at": "2026-12-27T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/IDECLA/book?perfcode=1422"
+    },
+    {
+     "at": "2026-12-30T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/IDECLA/book?perfcode=1423"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-26T02:24",
+ "error": null,
+ "warning": null
+}

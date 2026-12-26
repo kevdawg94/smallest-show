@@ -1,0 +1,62 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "robey-theatre",
+ "name": "Robey Theatre",
+ "city": "charlestonwv",
+ "area": "Spencer",
+ "region": "Spencer",
+ "url": "https://www.robeytheatre.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=9pjabxw8gaxd0a5vebddc35mmc",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/5595?siteToken=9pjabxw8gaxd0a5vebddc35mmc"
+    },
+    {
+     "at": "2026-12-27T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/5601?siteToken=9pjabxw8gaxd0a5vebddc35mmc"
+    },
+    {
+     "at": "2026-12-27T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/5596?siteToken=9pjabxw8gaxd0a5vebddc35mmc"
+    },
+    {
+     "at": "2026-12-28T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/5597?siteToken=9pjabxw8gaxd0a5vebddc35mmc"
+    },
+    {
+     "at": "2026-12-29T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/5598?siteToken=9pjabxw8gaxd0a5vebddc35mmc"
+    },
+    {
+     "at": "2026-12-30T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/5599?siteToken=9pjabxw8gaxd0a5vebddc35mmc"
+    },
+    {
+     "at": "2026-12-31T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/5600?siteToken=9pjabxw8gaxd0a5vebddc35mmc"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

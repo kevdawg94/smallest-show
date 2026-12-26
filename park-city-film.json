@@ -1,0 +1,81 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "park-city-film",
+ "name": "Park City Film",
+ "city": "slc",
+ "area": "Park City",
+ "region": "Park City",
+ "url": "https://parkcityfilm.org/showtimes/",
+ "films": [
+  {
+   "title": "I Play Rocky",
+   "rating": null,
+   "runtime_min": 128,
+   "url": "https://parkcityfilm.eventive.org/films/6b10604675986d4a84dcec88",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6b16f31928649b4bff59e702"
+    },
+    {
+     "at": "2026-12-27T18:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6b16f3504d1ab5dc649aaab9"
+    },
+    {
+     "at": "2026-12-28T19:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6b16f3504d1ab5dc649aaabe"
+    }
+   ]
+  },
+  {
+   "title": "Arco",
+   "rating": null,
+   "runtime_min": 89,
+   "url": "https://parkcityfilm.eventive.org/films/6b00723271f84455026d7024",
+   "shows": [
+    {
+     "at": "2026-12-28T16:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6b0073a5c841e46bba4952fd"
+    }
+   ]
+  },
+  {
+   "title": "Coyote vs. Acme",
+   "rating": null,
+   "runtime_min": 103,
+   "url": "https://parkcityfilm.eventive.org/films/6b0072778ecdeb92544af471",
+   "shows": [
+    {
+     "at": "2026-12-29T16:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6b0073ce5cdd869516d40730"
+    }
+   ]
+  },
+  {
+   "title": "Project Hail Mary",
+   "rating": null,
+   "runtime_min": 157,
+   "url": "https://parkcityfilm.eventive.org/films/6b00729d65a9c4dd8baa35ac",
+   "shows": [
+    {
+     "at": "2026-12-30T16:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6b007401e048de6b0ef9ea21"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

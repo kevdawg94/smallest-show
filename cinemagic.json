@@ -1,0 +1,137 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "cinemagic",
+ "name": "Cinemagic",
+ "city": "portland",
+ "area": "Hawthorne",
+ "region": "East",
+ "url": "https://www.thecinemagictheater.com/",
+ "films": [
+  {
+   "title": "Coyote vs. ACME",
+   "rating": "PG",
+   "runtime_min": 103,
+   "url": "https://tickets.thecinemagictheater.com/movie/coyote-vs-acme/",
+   "shows": [
+    {
+     "at": "2026-12-26T14:15",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/coyote-vs-acme/4513022"
+    },
+    {
+     "at": "2026-12-27T13:00",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/coyote-vs-acme/4513023"
+    }
+   ]
+  },
+  {
+   "title": "The History of Concrete",
+   "rating": null,
+   "runtime_min": 101,
+   "url": "https://tickets.thecinemagictheater.com/movie/the-history-of-concrete/",
+   "shows": [
+    {
+     "at": "2026-12-26T16:40",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/the-history-of-concrete/4513018"
+    },
+    {
+     "at": "2026-12-27T19:00",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/the-history-of-concrete/4513217"
+    },
+    {
+     "at": "2026-12-29T16:40",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/the-history-of-concrete/4513222"
+    }
+   ]
+  },
+  {
+   "title": "You Can See Everything",
+   "rating": null,
+   "runtime_min": 175,
+   "url": "https://tickets.thecinemagictheater.com/movie/you-can-see-everything/",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/you-can-see-everything/4513213"
+    },
+    {
+     "at": "2026-12-27T15:20",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/you-can-see-everything/4513019"
+    },
+    {
+     "at": "2026-12-31T15:00",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/you-can-see-everything/4513020"
+    }
+   ]
+  },
+  {
+   "title": "Primetime",
+   "rating": "R",
+   "runtime_min": 110,
+   "url": "https://tickets.thecinemagictheater.com/movie/primetime/",
+   "shows": [
+    {
+     "at": "2026-12-27T21:15",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/primetime/4513346"
+    },
+    {
+     "at": "2026-12-29T19:00",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/primetime/4513345"
+    },
+    {
+     "at": "2026-12-30T16:30",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/primetime/4513025"
+    }
+   ]
+  },
+  {
+   "title": "Your Mother Your Mother Your Mother",
+   "rating": "R",
+   "runtime_min": 112,
+   "url": "https://tickets.thecinemagictheater.com/movie/your-mother-your-mother-your-mother/",
+   "shows": [
+    {
+     "at": "2026-12-28T15:30",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/your-mother-your-mother-your-mother/4513347"
+    },
+    {
+     "at": "2026-12-30T19:00",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/your-mother-your-mother-your-mother/4513021"
+    }
+   ]
+  },
+  {
+   "title": "The Movie Quiz",
+   "rating": null,
+   "runtime_min": 180,
+   "url": "https://tickets.thecinemagictheater.com/movie/the-movie-quiz/",
+   "shows": [
+    {
+     "at": "2026-12-28T19:00",
+     "sold_out": false,
+     "url": "https://tickets.thecinemagictheater.com/checkout/showing/the-movie-quiz/4055950"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

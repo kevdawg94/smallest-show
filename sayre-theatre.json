@@ -1,0 +1,78 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "sayre-theatre",
+ "name": "Sayre Theatre",
+ "city": "nepa",
+ "area": "Sayre",
+ "region": "Sayre",
+ "url": "https://www.bradfordcountymovies.com/sayre-theatre/",
+ "films": [
+  {
+   "title": "Jumanji: Open World",
+   "rating": "TBC",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=xm9r7y8029ttaj1g0xd1y2xyz0",
+   "shows": [
+    {
+     "at": "2026-12-26T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/29340?siteToken=xm9r7y8029ttaj1g0xd1y2xyz0"
+    },
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/29338?siteToken=xm9r7y8029ttaj1g0xd1y2xyz0"
+    },
+    {
+     "at": "2026-12-27T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/29339?siteToken=xm9r7y8029ttaj1g0xd1y2xyz0"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=xm9r7y8029ttaj1g0xd1y2xyz0",
+   "shows": [
+    {
+     "at": "2026-12-26T14:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/29351?siteToken=xm9r7y8029ttaj1g0xd1y2xyz0"
+    },
+    {
+     "at": "2026-12-26T19:10",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/29352?siteToken=xm9r7y8029ttaj1g0xd1y2xyz0"
+    },
+    {
+     "at": "2026-12-27T14:10",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/29353?siteToken=xm9r7y8029ttaj1g0xd1y2xyz0"
+    }
+   ]
+  },
+  {
+   "title": "The Star",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=xm9r7y8029ttaj1g0xd1y2xyz0",
+   "shows": [
+    {
+     "at": "2026-12-28T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/29361?siteToken=xm9r7y8029ttaj1g0xd1y2xyz0"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

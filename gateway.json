@@ -1,0 +1,762 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "gateway",
+ "name": "Gateway Film Center",
+ "city": "columbus",
+ "area": "Campus",
+ "region": "Campus & Downtown",
+ "url": "https://gatewayfilmcenter.org/",
+ "films": [
+  {
+   "title": "The Debut (2026)",
+   "rating": "R",
+   "runtime_min": 105,
+   "url": "https://gatewayfilmcenter.org/",
+   "shows": [
+    {
+     "at": "2026-12-26T11:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5917980/"
+    },
+    {
+     "at": "2026-12-26T12:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985200/"
+    },
+    {
+     "at": "2026-12-26T14:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5917993/"
+    },
+    {
+     "at": "2026-12-26T15:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985176/"
+    },
+    {
+     "at": "2026-12-26T16:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5917978/"
+    },
+    {
+     "at": "2026-12-26T18:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985196/"
+    },
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5917991/"
+    },
+    {
+     "at": "2026-12-26T21:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5917992/"
+    },
+    {
+     "at": "2026-12-27T11:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918034/"
+    },
+    {
+     "at": "2026-12-27T12:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985765/"
+    },
+    {
+     "at": "2026-12-27T14:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918038/"
+    },
+    {
+     "at": "2026-12-27T15:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985766/"
+    },
+    {
+     "at": "2026-12-27T16:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918042/"
+    },
+    {
+     "at": "2026-12-27T18:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985772/"
+    },
+    {
+     "at": "2026-12-27T19:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918047/"
+    },
+    {
+     "at": "2026-12-28T16:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918116/"
+    },
+    {
+     "at": "2026-12-28T17:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985899/"
+    },
+    {
+     "at": "2026-12-28T18:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985891/"
+    },
+    {
+     "at": "2026-12-28T19:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918122/"
+    },
+    {
+     "at": "2026-12-29T16:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986128/"
+    },
+    {
+     "at": "2026-12-29T17:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986101/"
+    },
+    {
+     "at": "2026-12-29T18:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986129/"
+    },
+    {
+     "at": "2026-12-29T19:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918133/"
+    },
+    {
+     "at": "2026-12-30T16:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918138/"
+    },
+    {
+     "at": "2026-12-30T18:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986160/"
+    },
+    {
+     "at": "2026-12-30T19:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918141/"
+    },
+    {
+     "at": "2026-12-31T13:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986193/"
+    },
+    {
+     "at": "2026-12-31T14:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986230/"
+    },
+    {
+     "at": "2026-12-31T15:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986207/"
+    },
+    {
+     "at": "2026-12-31T16:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918150/"
+    },
+    {
+     "at": "2026-12-31T18:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986208/"
+    },
+    {
+     "at": "2026-12-31T19:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918151/"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three (2026)",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://gatewayfilmcenter.org/",
+   "shows": [
+    {
+     "at": "2026-12-26T11:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5917972/"
+    },
+    {
+     "at": "2026-12-26T14:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5917973/"
+    },
+    {
+     "at": "2026-12-26T17:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5917974/"
+    },
+    {
+     "at": "2026-12-26T19:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5917976/"
+    },
+    {
+     "at": "2026-12-26T21:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918000/"
+    },
+    {
+     "at": "2026-12-27T11:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918033/"
+    },
+    {
+     "at": "2026-12-27T14:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918041/"
+    },
+    {
+     "at": "2026-12-27T17:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918044/"
+    },
+    {
+     "at": "2026-12-27T19:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918046/"
+    },
+    {
+     "at": "2026-12-28T16:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918111/"
+    },
+    {
+     "at": "2026-12-28T19:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918110/"
+    },
+    {
+     "at": "2026-12-29T16:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918128/"
+    },
+    {
+     "at": "2026-12-29T19:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918132/"
+    },
+    {
+     "at": "2026-12-30T16:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918137/"
+    },
+    {
+     "at": "2026-12-30T19:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918142/"
+    },
+    {
+     "at": "2026-12-31T13:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986189/"
+    },
+    {
+     "at": "2026-12-31T16:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918145/"
+    },
+    {
+     "at": "2026-12-31T19:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918148/"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf (2026)",
+   "rating": null,
+   "runtime_min": 120,
+   "url": "https://gatewayfilmcenter.org/",
+   "shows": [
+    {
+     "at": "2026-12-26T11:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5917966/"
+    },
+    {
+     "at": "2026-12-26T14:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5917968/"
+    },
+    {
+     "at": "2026-12-26T17:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5917969/"
+    },
+    {
+     "at": "2026-12-26T18:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985179/"
+    },
+    {
+     "at": "2026-12-26T19:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5917970/"
+    },
+    {
+     "at": "2026-12-26T21:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5917975/"
+    },
+    {
+     "at": "2026-12-27T11:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918035/"
+    },
+    {
+     "at": "2026-12-27T14:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918039/"
+    },
+    {
+     "at": "2026-12-27T17:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918043/"
+    },
+    {
+     "at": "2026-12-27T18:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985756/"
+    },
+    {
+     "at": "2026-12-27T19:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918049/"
+    },
+    {
+     "at": "2026-12-28T17:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918105/"
+    },
+    {
+     "at": "2026-12-28T18:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918155/"
+    },
+    {
+     "at": "2026-12-28T19:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918106/"
+    },
+    {
+     "at": "2026-12-29T17:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918130/"
+    },
+    {
+     "at": "2026-12-29T18:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986113/"
+    },
+    {
+     "at": "2026-12-29T20:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918135/"
+    },
+    {
+     "at": "2026-12-30T17:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918140/"
+    },
+    {
+     "at": "2026-12-30T18:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986158/"
+    },
+    {
+     "at": "2026-12-30T19:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918143/"
+    },
+    {
+     "at": "2026-12-31T14:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986218/"
+    },
+    {
+     "at": "2026-12-31T17:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918146/"
+    },
+    {
+     "at": "2026-12-31T18:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986201/"
+    },
+    {
+     "at": "2026-12-31T19:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918149/"
+    }
+   ]
+  },
+  {
+   "title": "Nuisance Bear (2026)",
+   "rating": "NR",
+   "runtime_min": 89,
+   "url": "https://gatewayfilmcenter.org/",
+   "shows": [
+    {
+     "at": "2026-12-26T11:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985139/"
+    },
+    {
+     "at": "2026-12-26T15:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985128/"
+    },
+    {
+     "at": "2026-12-27T12:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985331/"
+    },
+    {
+     "at": "2026-12-28T17:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985913/"
+    },
+    {
+     "at": "2026-12-29T16:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986112/"
+    },
+    {
+     "at": "2026-12-30T16:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986159/"
+    },
+    {
+     "at": "2026-12-31T13:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986205/"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday (2026)",
+   "rating": "PG-13",
+   "runtime_min": 149,
+   "url": "https://gatewayfilmcenter.org/",
+   "shows": [
+    {
+     "at": "2026-12-26T12:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918012/"
+    },
+    {
+     "at": "2026-12-26T15:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918004/"
+    },
+    {
+     "at": "2026-12-26T19:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5917988/"
+    },
+    {
+     "at": "2026-12-26T20:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918001/"
+    },
+    {
+     "at": "2026-12-27T11:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918037/"
+    },
+    {
+     "at": "2026-12-27T15:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918040/"
+    },
+    {
+     "at": "2026-12-27T19:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918045/"
+    },
+    {
+     "at": "2026-12-28T16:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918115/"
+    },
+    {
+     "at": "2026-12-28T19:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918118/"
+    },
+    {
+     "at": "2026-12-29T16:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986100/"
+    },
+    {
+     "at": "2026-12-29T19:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918134/"
+    },
+    {
+     "at": "2026-12-30T16:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918136/"
+    },
+    {
+     "at": "2026-12-30T19:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918139/"
+    },
+    {
+     "at": "2026-12-31T13:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986191/"
+    },
+    {
+     "at": "2026-12-31T16:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918144/"
+    },
+    {
+     "at": "2026-12-31T19:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918147/"
+    }
+   ]
+  },
+  {
+   "title": "Wild Horse Nine (2026)",
+   "rating": "R",
+   "runtime_min": 117,
+   "url": "https://gatewayfilmcenter.org/",
+   "shows": [
+    {
+     "at": "2026-12-26T12:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985169/"
+    },
+    {
+     "at": "2026-12-26T16:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985152/"
+    },
+    {
+     "at": "2026-12-26T18:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985119/"
+    },
+    {
+     "at": "2026-12-26T21:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985116/"
+    },
+    {
+     "at": "2026-12-27T12:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985744/"
+    },
+    {
+     "at": "2026-12-27T14:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985781/"
+    },
+    {
+     "at": "2026-12-27T16:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985320/"
+    },
+    {
+     "at": "2026-12-27T18:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985794/"
+    },
+    {
+     "at": "2026-12-28T16:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985895/"
+    },
+    {
+     "at": "2026-12-28T19:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985900/"
+    },
+    {
+     "at": "2026-12-29T16:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986110/"
+    },
+    {
+     "at": "2026-12-29T19:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986133/"
+    },
+    {
+     "at": "2026-12-30T16:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986157/"
+    },
+    {
+     "at": "2026-12-30T19:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986153/"
+    },
+    {
+     "at": "2026-12-31T13:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986199/"
+    },
+    {
+     "at": "2026-12-31T15:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986200/"
+    },
+    {
+     "at": "2026-12-31T19:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986197/"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid (2026)",
+   "rating": "R",
+   "runtime_min": 121,
+   "url": "https://gatewayfilmcenter.org/",
+   "shows": [
+    {
+     "at": "2026-12-26T12:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985131/"
+    },
+    {
+     "at": "2026-12-26T15:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985205/"
+    },
+    {
+     "at": "2026-12-27T12:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985779/"
+    },
+    {
+     "at": "2026-12-27T15:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985750/"
+    },
+    {
+     "at": "2026-12-28T19:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5985905/"
+    },
+    {
+     "at": "2026-12-29T16:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986132/"
+    },
+    {
+     "at": "2026-12-30T16:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986163/"
+    },
+    {
+     "at": "2026-12-30T19:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986164/"
+    },
+    {
+     "at": "2026-12-31T13:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986183/"
+    },
+    {
+     "at": "2026-12-31T16:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986184/"
+    },
+    {
+     "at": "2026-12-31T19:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5986185/"
+    }
+   ]
+  },
+  {
+   "title": "Holiday Classics 2026: White Christmas (1954) 4K Restoration",
+   "rating": "NR",
+   "runtime_min": 120,
+   "url": "https://gatewayfilmcenter.org/",
+   "shows": [
+    {
+     "at": "2026-12-26T13:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5917971/"
+    }
+   ]
+  },
+  {
+   "title": "Holiday Classics 2026: In Bruges (2008)",
+   "rating": "R",
+   "runtime_min": 107,
+   "url": "https://gatewayfilmcenter.org/",
+   "shows": [
+    {
+     "at": "2026-12-27T13:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918036/"
+    },
+    {
+     "at": "2026-12-28T16:00",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918153/"
+    }
+   ]
+  },
+  {
+   "title": "Holiday Classics 2026: When Harry Met Sally... (1989) 4K Restoration",
+   "rating": "R",
+   "runtime_min": 96,
+   "url": "https://gatewayfilmcenter.org/",
+   "shows": [
+    {
+     "at": "2026-12-29T19:30",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918160/"
+    },
+    {
+     "at": "2026-12-30T17:15",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918185/"
+    }
+   ]
+  },
+  {
+   "title": "Holiday Classics 2026: The Apartment (1960) 4K Restoration",
+   "rating": "NR",
+   "runtime_min": 125,
+   "url": "https://gatewayfilmcenter.org/",
+   "shows": [
+    {
+     "at": "2026-12-31T16:45",
+     "sold_out": false,
+     "url": "https://gatewayfilmcenter.org/purchase/5918202/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

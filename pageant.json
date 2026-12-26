@@ -1,0 +1,55 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "pageant",
+ "name": "Pageant Theatre",
+ "city": "chico",
+ "area": "Chico",
+ "region": "Chico",
+ "url": "http://www.pageantchico.com/",
+ "films": [
+  {
+   "title": "The Wizard of Oz",
+   "rating": "G",
+   "runtime_min": 102,
+   "url": "http://www.pageantchico.com/comingSoon.html#oz",
+   "shows": [
+    {
+     "at": "2026-12-26T16:30",
+     "sold_out": false,
+     "url": "http://www.pageantchico.com/comingSoon.html#oz"
+    },
+    {
+     "at": "2026-12-27T15:00",
+     "sold_out": false,
+     "url": "http://www.pageantchico.com/comingSoon.html#oz"
+    }
+   ]
+  },
+  {
+   "title": "2001: A Space Odyssey",
+   "rating": "G",
+   "runtime_min": 149,
+   "url": "http://www.pageantchico.com/comingSoon.html#2001",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "http://www.pageantchico.com/comingSoon.html#2001"
+    },
+    {
+     "at": "2026-12-27T17:30",
+     "sold_out": false,
+     "url": "http://www.pageantchico.com/comingSoon.html#2001"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-26T02:24",
+ "error": null,
+ "warning": null
+}

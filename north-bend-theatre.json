@@ -1,0 +1,55 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "north-bend-theatre",
+ "name": "North Bend Theatre",
+ "city": "seattle",
+ "area": "North Bend",
+ "region": "West Seattle & South",
+ "url": "https://tix.northbendtheatre.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://tix.northbendtheatre.com/",
+   "shows": [
+    {
+     "at": "2026-12-26T15:00",
+     "sold_out": false,
+     "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-saturday-dec-26th-3pm"
+    },
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-saturday-dec-26th-7pm"
+    },
+    {
+     "at": "2026-12-27T19:00",
+     "sold_out": false,
+     "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-sunday-dec-27th-7pm"
+    }
+   ]
+  },
+  {
+   "title": "Accessibility Screening! Avengers: Doomsday",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://tix.northbendtheatre.com/",
+   "shows": [
+    {
+     "at": "2026-12-27T15:00",
+     "sold_out": false,
+     "url": "https://tix.northbendtheatre.com/event/accessibility-screening-avengers-doomsday-sunday-dec-27th-3pm"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-22T14:24",
+ "error": true,
+ "warning": null
+}

@@ -1,0 +1,65 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "worm-creek",
+ "name": "Worm Creek Opera House",
+ "city": "logan",
+ "area": "Preston",
+ "region": "Preston & Franklin County",
+ "url": "https://wormcreek.org/",
+ "films": [
+  {
+   "title": "Private Event",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://wormcreek.org/event/private-event-55/",
+   "shows": [
+    {
+     "at": "2026-12-26T14:00",
+     "sold_out": false,
+     "url": "https://wormcreek.org/event/private-event-55/"
+    },
+    {
+     "at": "2026-12-29T14:00",
+     "sold_out": false,
+     "url": "https://wormcreek.org/event/private-event-25/"
+    },
+    {
+     "at": "2026-12-29T16:30",
+     "sold_out": false,
+     "url": "https://wormcreek.org/event/private-event-26/"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://wormcreek.org/event/avengers-doomsday-5/",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://boxoffice.adventuretix.com/franklintheatrearts/events"
+    },
+    {
+     "at": "2026-12-28T19:00",
+     "sold_out": false,
+     "url": "https://boxoffice.adventuretix.com/franklintheatrearts/events"
+    },
+    {
+     "at": "2027-01-01T19:00",
+     "sold_out": false,
+     "url": "https://boxoffice.adventuretix.com/franklintheatrearts/events"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-26T02:24",
+ "error": null,
+ "warning": null
+}

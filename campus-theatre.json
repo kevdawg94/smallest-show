@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "campus-theatre",
+ "name": "Campus Theatre",
+ "city": "statecollege",
+ "area": "Lewisburg",
+ "region": "Lewisburg & Williamsport",
+ "url": "https://www.campustheatre.org/",
+ "films": [
+  {
+   "title": "The Cat In The Hat",
+   "rating": null,
+   "runtime_min": 108,
+   "url": "https://www.campustheatre.org/movies/the-cat-in-the-hat/",
+   "shows": [
+    {
+     "at": "2026-12-26T14:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=671437~a8d2c224-3940-468a-a418-c3647615ec55"
+    },
+    {
+     "at": "2026-12-27T14:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=671437~a8d2c224-3940-468a-a418-c3647615ec55"
+    }
+   ]
+  },
+  {
+   "title": "The Only Living Pickpocket In New York",
+   "rating": "R",
+   "runtime_min": 88,
+   "url": "https://www.campustheatre.org/movies/the-only-living-pickpocket-in-new-york/",
+   "shows": [
+    {
+     "at": "2026-12-27T17:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=673345~a8d2c224-3940-468a-a418-c3647615ec55"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-26T02:24",
+ "error": null,
+ "warning": null
+}

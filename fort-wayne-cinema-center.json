@@ -1,0 +1,111 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "fort-wayne-cinema-center",
+ "name": "Cinema Center",
+ "city": "fortwayne",
+ "area": "Downtown Fort Wayne",
+ "region": "Fort Wayne",
+ "url": "https://cinemacenter.org/",
+ "films": [
+  {
+   "title": "The Debut",
+   "rating": null,
+   "runtime_min": 105,
+   "url": "https://cinemacenter.eventive.org/films/6b0b30f827cb27a5aa27ccb9",
+   "shows": [
+    {
+     "at": "2026-12-26T13:00",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b0b315528077f08ec4ef59e"
+    },
+    {
+     "at": "2026-12-26T15:45",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b0b321bcac9fc51b59c5826"
+    },
+    {
+     "at": "2026-12-26T18:30",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b0b31eab5210394b9a3e878"
+    },
+    {
+     "at": "2026-12-31T19:20",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b0b339834ca1786bf3cd898"
+    }
+   ]
+  },
+  {
+   "title": "Orfeo",
+   "rating": null,
+   "runtime_min": 74,
+   "url": "https://cinemacenter.eventive.org/films/6b2432b4d32232a738bab942",
+   "shows": [
+    {
+     "at": "2026-12-26T13:30",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b243364086061495efccf17"
+    },
+    {
+     "at": "2026-12-26T15:30",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b2432e7c625a65b9b8ba08b"
+    },
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b2433e7eb778649f4f84b5c"
+    },
+    {
+     "at": "2026-12-27T14:30",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b243444391960b650d75890"
+    },
+    {
+     "at": "2026-12-27T16:30",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b24349e2ed2171554403e6e"
+    }
+   ]
+  },
+  {
+   "title": "The Debut (Subtitles)",
+   "rating": null,
+   "runtime_min": 105,
+   "url": "https://cinemacenter.eventive.org/films/6b0b30f827cb27a5aa27ccb9",
+   "shows": [
+    {
+     "at": "2026-12-27T14:00",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b0b3255d9cd333a317c397f"
+    },
+    {
+     "at": "2026-12-27T16:45",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b0b3333df6ae4a42676389e"
+    }
+   ]
+  },
+  {
+   "title": "Boogie Nights (30th Anniversary) - FREE for Members",
+   "rating": null,
+   "runtime_min": 156,
+   "url": "https://cinemacenter.eventive.org/films/6b2613a28417e4d3fae77c49",
+   "shows": [
+    {
+     "at": "2026-12-31T19:00",
+     "sold_out": false,
+     "url": "https://cinemacenter.eventive.org/schedule/6b2614845f9e73f52c03a710"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

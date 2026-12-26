@@ -1,0 +1,42 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "aurora-grand",
+ "name": "Aurora Grand Theater",
+ "city": "southeastak",
+ "area": "Downtown Juneau",
+ "region": "Juneau",
+ "url": "https://auroragrandtheater.com/",
+ "films": [
+  {
+   "title": "Monty Python and the Holy Grail",
+   "rating": null,
+   "runtime_min": 91,
+   "url": "https://auroragrandtheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://auroragrandtheater.com/purchase/18823/"
+    },
+    {
+     "at": "2026-12-27T15:30",
+     "sold_out": false,
+     "url": "https://auroragrandtheater.com/purchase/20761/"
+    },
+    {
+     "at": "2026-12-27T18:00",
+     "sold_out": false,
+     "url": "https://auroragrandtheater.com/purchase/18824/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

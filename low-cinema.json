@@ -1,0 +1,67 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "low-cinema",
+ "name": "Low Cinema",
+ "city": "nyc",
+ "area": "Ridgewood",
+ "region": "Queens & beyond",
+ "url": "https://lowcinema.com/tickets/",
+ "films": [
+  {
+   "title": "HOPE",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lowcinema.com/tickets/",
+   "shows": [
+    {
+     "at": "2026-12-26T17:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/3fc93171-5008-4ec2-b4cc-5b390072e446/"
+    },
+    {
+     "at": "2026-12-26T20:30",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/7a19fe87-be95-4e5c-bdf0-8d35bbe402f8/"
+    },
+    {
+     "at": "2026-12-27T17:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/7f3d1485-2490-465a-a3a1-390ec54bc939/"
+    },
+    {
+     "at": "2026-12-27T20:30",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/09cd3365-0cae-4884-9687-1e70a8ee083c/"
+    },
+    {
+     "at": "2026-12-28T18:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/371d9214-328a-4c82-ad7d-9569027c5e7a/"
+    },
+    {
+     "at": "2026-12-29T14:30",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/cd837eb2-8498-4ca1-9097-8f7c11531eb7/"
+    },
+    {
+     "at": "2026-12-29T18:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/c93479ba-87b4-40d2-97c2-73822efd6309/"
+    },
+    {
+     "at": "2026-12-30T14:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/775e55ea-a4b7-4083-b728-73f3ba99cb1c/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-26T02:24",
+ "error": null,
+ "warning": null
+}

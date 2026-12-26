@@ -1,0 +1,42 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "vickers",
+ "name": "Vickers Theatre",
+ "city": "kalamazoo",
+ "area": "Three Oaks",
+ "region": "Lakeshore",
+ "url": "https://vickerstheatre.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 165,
+   "url": "https://vickerstheatre.com/film/avengers-doomsday",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://vickerstheatre.easy-ware-ticketing.com/generaladmission/67YycA5xBTjMX47FpjrkYg"
+    },
+    {
+     "at": "2026-12-27T13:00",
+     "sold_out": false,
+     "url": "https://vickerstheatre.easy-ware-ticketing.com/generaladmission/2RW0mTfDocwmBqEOGR4qMg"
+    },
+    {
+     "at": "2027-01-01T19:00",
+     "sold_out": false,
+     "url": "https://vickerstheatre.easy-ware-ticketing.com/generaladmission/_UHDN48Ict26n38cgbvXdQ"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-26T02:24",
+ "error": null,
+ "warning": null
+}

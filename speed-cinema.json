@@ -1,0 +1,45 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "speed-cinema",
+ "name": "Speed Cinema",
+ "city": "louisville",
+ "area": "Old Louisville, Louisville",
+ "region": "Old Louisville & Downtown",
+ "url": "https://www.speedmuseum.org/cinema/",
+ "films": [
+  {
+   "title": "The Last Picture Shows",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.speedmuseum.org/event/the-last-picture-shows-at-speed-cinema/",
+   "shows": [
+    {
+     "at": "2026-12-31T13:00",
+     "sold_out": false,
+     "url": "https://9620.blackbaudhosting.com/9620/tickets?tab=2&txobjid=d4acf217-064d-483a-b334-34508bd6059b"
+    }
+   ]
+  },
+  {
+   "title": "Nuisance Bear",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.speedmuseum.org/event/nuisance-bear-at-speed-cinema/",
+   "shows": [
+    {
+     "at": "2027-01-01T18:00",
+     "sold_out": false,
+     "url": "https://9620.blackbaudhosting.com/9620/tickets?tab=2&txobjid=ab098cd7-a388-4fe6-a8c7-865a1df3ada8"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-26T02:24",
+ "error": null,
+ "warning": null
+}

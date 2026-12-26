@@ -1,0 +1,52 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "times-cinema",
+ "name": "Times",
+ "city": "milwaukee",
+ "area": "Washington Heights",
+ "region": "South & West",
+ "url": "https://www.ntg-wi.com/times",
+ "films": [
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://www.ntg-wi.com/movies/dune-part-three-2026-1?location=times&locationKey=6",
+   "shows": [
+    {
+     "at": "2026-12-26T15:00",
+     "sold_out": false,
+     "url": "https://www.ntg-wi.com/movies/dune-part-three-2026-1/showtimes/2026-12-26/times/select-tickets?showtime=UXh2NkZ2ZWEyb0NMN3JWZ0lwYUZDdz09"
+    },
+    {
+     "at": "2026-12-26T18:30",
+     "sold_out": false,
+     "url": "https://www.ntg-wi.com/movies/dune-part-three-2026-1/showtimes/2026-12-26/times/select-tickets?showtime=RHI1Y1k4UEtKcEIxbEFQdWhUNitiQT09"
+    },
+    {
+     "at": "2026-12-27T15:00",
+     "sold_out": false,
+     "url": "https://www.ntg-wi.com/movies/dune-part-three-2026-1/showtimes/2026-12-27/times/select-tickets?showtime=L05XeGhqQkR0Z3BxVVBtNjNHSXpWZz09"
+    },
+    {
+     "at": "2026-12-27T18:30",
+     "sold_out": false,
+     "url": "https://www.ntg-wi.com/movies/dune-part-three-2026-1/showtimes/2026-12-27/times/select-tickets?showtime=STUwQk9Hb1RqS0pZdVJFZGZVZjdNZz09"
+    },
+    {
+     "at": "2026-12-31T18:30",
+     "sold_out": false,
+     "url": "https://www.ntg-wi.com/movies/dune-part-three-2026-1/showtimes/2026-12-31/times/select-tickets?showtime=R2hJNTRHaU5zSFFRVlFFdVV2dWxCUT09"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

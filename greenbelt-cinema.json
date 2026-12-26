@@ -1,0 +1,125 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "greenbelt-cinema",
+ "name": "Greenbelt Cinema",
+ "city": "dc",
+ "area": "Greenbelt",
+ "region": "Maryland",
+ "url": "https://www.greenbeltcinema.org/",
+ "films": [
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://greenbeltcinema.org/movie/dune-part-three/",
+   "shows": [
+    {
+     "at": "2026-12-26T17:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/dune-part-three/4547133"
+    },
+    {
+     "at": "2026-12-26T20:15",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/dune-part-three/4547134"
+    },
+    {
+     "at": "2026-12-27T13:40",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/dune-part-three/4547135"
+    },
+    {
+     "at": "2026-12-27T17:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/dune-part-three/4547136"
+    },
+    {
+     "at": "2026-12-28T13:40",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/dune-part-three/4547138"
+    },
+    {
+     "at": "2026-12-28T17:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/dune-part-three/4547140"
+    },
+    {
+     "at": "2026-12-29T19:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/dune-part-three/4547142"
+    },
+    {
+     "at": "2026-12-30T19:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/dune-part-three/4547144"
+    },
+    {
+     "at": "2026-12-31T18:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/dune-part-three/4547145"
+    }
+   ]
+  },
+  {
+   "title": "The Debut",
+   "rating": "R",
+   "runtime_min": 105,
+   "url": "https://greenbeltcinema.org/movie/the-debut/",
+   "shows": [
+    {
+     "at": "2026-12-26T17:15",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-debut/4547128"
+    },
+    {
+     "at": "2026-12-26T20:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-debut/4547129"
+    },
+    {
+     "at": "2026-12-27T14:15",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-debut/4547131"
+    },
+    {
+     "at": "2026-12-27T17:15",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-debut/4547130"
+    },
+    {
+     "at": "2026-12-28T14:15",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-debut/4547137"
+    },
+    {
+     "at": "2026-12-28T17:15",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-debut/4547139"
+    },
+    {
+     "at": "2026-12-29T19:30",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-debut/4547141"
+    },
+    {
+     "at": "2026-12-30T19:30",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-debut/4547143"
+    },
+    {
+     "at": "2026-12-31T18:30",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-debut/4547146"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

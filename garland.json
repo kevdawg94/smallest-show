@@ -1,0 +1,37 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "garland",
+ "name": "Garland Theater",
+ "city": "spokane",
+ "area": "Garland District",
+ "region": "Garland & North Spokane",
+ "url": "https://garlandtheater.org/showtimes/",
+ "films": [
+  {
+   "title": "Toy Story 5",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://garlandtheater.org/showtimes/",
+   "shows": [
+    {
+     "at": "2026-12-28T14:00",
+     "sold_out": false,
+     "url": "https://garlandtheater.org/event/toy-story-5-sponsored-by-washington-trust-bank-free-admission/"
+    },
+    {
+     "at": "2026-12-29T14:00",
+     "sold_out": false,
+     "url": "https://garlandtheater.org/event/toy-story-5-sponsored-by-washington-trust-bank-free-admission-2/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-26T02:24",
+ "error": null,
+ "warning": true
+}

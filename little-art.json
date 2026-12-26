@@ -1,0 +1,65 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "little-art",
+ "name": "Little Art Theatre",
+ "city": "dayton",
+ "area": "Yellow Springs",
+ "region": "Yellow Springs & Greene County",
+ "url": "https://www.littleart.com/",
+ "films": [
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": 128,
+   "url": "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1049239~7b829e11-136b-4535-af29-fa29ce9a8a6c&",
+   "shows": [
+    {
+     "at": "2026-12-26T16:00",
+     "sold_out": false,
+     "url": "https://prod3.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049240~7b829e11-136b-4535-af29-fa29ce9a8a6c&"
+    },
+    {
+     "at": "2026-12-26T20:00",
+     "sold_out": false,
+     "url": "https://prod3.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049241~7b829e11-136b-4535-af29-fa29ce9a8a6c&"
+    },
+    {
+     "at": "2026-12-27T14:00",
+     "sold_out": false,
+     "url": "https://prod3.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049242~7b829e11-136b-4535-af29-fa29ce9a8a6c&"
+    },
+    {
+     "at": "2026-12-27T17:00",
+     "sold_out": false,
+     "url": "https://prod3.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049243~7b829e11-136b-4535-af29-fa29ce9a8a6c&"
+    },
+    {
+     "at": "2026-12-28T19:00",
+     "sold_out": false,
+     "url": "https://prod3.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049244~7b829e11-136b-4535-af29-fa29ce9a8a6c&"
+    }
+   ]
+  },
+  {
+   "title": "The Rocky Horror Picture Show",
+   "rating": "R",
+   "runtime_min": 100,
+   "url": "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1049921~7b829e11-136b-4535-af29-fa29ce9a8a6c&",
+   "shows": [
+    {
+     "at": "2026-12-31T20:00",
+     "sold_out": false,
+     "url": "https://prod3.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049925~7b829e11-136b-4535-af29-fa29ce9a8a6c&"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

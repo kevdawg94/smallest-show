@@ -1,0 +1,37 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "kenda-drive-in",
+ "name": "Kenda Drive-In",
+ "city": "littlerock",
+ "area": "Marshall",
+ "region": "Marshall",
+ "url": "https://kendadrivein.com/",
+ "films": [
+  {
+   "title": "We will be closed Friday, December 25! Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://kendadrivein.com/now-showing",
+   "shows": [
+    {
+     "at": "2026-12-26T19:30",
+     "sold_out": false,
+     "url": "https://kendadrivein.com/now-showing"
+    },
+    {
+     "at": "2026-12-27T19:30",
+     "sold_out": false,
+     "url": "https://kendadrivein.com/now-showing"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-26T02:24",
+ "error": null,
+ "warning": null
+}

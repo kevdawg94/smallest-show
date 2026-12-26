@@ -1,0 +1,42 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "odeon-mason",
+ "name": "Odeon Theater",
+ "city": "austin",
+ "area": "Mason",
+ "region": "Mason",
+ "url": "https://www.theodeontheater.com/movies",
+ "films": [
+  {
+   "title": "Flavia: Girl Detective",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theodeontheater.com/movies/2026/12/28/flavia-girl-detective",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/26/flavia-girl-detective"
+    },
+    {
+     "at": "2026-12-27T19:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/27/flavia-girl-detective"
+    },
+    {
+     "at": "2026-12-28T19:00",
+     "sold_out": false,
+     "url": "https://www.theodeontheater.com/movies/2026/12/28/flavia-girl-detective"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

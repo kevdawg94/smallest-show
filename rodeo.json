@@ -1,0 +1,97 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "rodeo",
+ "name": "Rodeo Cinema",
+ "city": "okc",
+ "area": "Stockyards City",
+ "region": "Downtown & Midtown",
+ "url": "https://rodeocinema.org/cinema/",
+ "films": [
+  {
+   "title": "A Charlie Brown Christmas",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://rodeocinema.org/events/a-charlie-brown-christmas/",
+   "shows": [
+    {
+     "at": "2026-12-26T13:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/a-charlie-brown-christmas/"
+    }
+   ]
+  },
+  {
+   "title": "The One",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://rodeocinema.org/events/the-one/",
+   "shows": [
+    {
+     "at": "2026-12-26T16:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/the-one/"
+    }
+   ]
+  },
+  {
+   "title": "Silent Cinema Film Series – December",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://rodeocinema.org/events/silent-cinema-film-series-december/",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/silent-cinema-film-series-december/"
+    }
+   ]
+  },
+  {
+   "title": "Silent Friday Film Series – December",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://rodeocinema.org/events/silent-friday-film-series-december/",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/silent-friday-film-series-december/"
+    }
+   ]
+  },
+  {
+   "title": "When Harry Met Sally",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://rodeocinema.org/events/when-harry-met-sally/",
+   "shows": [
+    {
+     "at": "2026-12-31T19:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/when-harry-met-sally/"
+    }
+   ]
+  },
+  {
+   "title": "The Matrix",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://rodeocinema.org/events/the-matrix/",
+   "shows": [
+    {
+     "at": "2027-01-01T19:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/the-matrix/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-26T02:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "fowler-theatre",
+ "name": "Fowler Theatre",
+ "city": "indianapolis",
+ "area": "Fowler",
+ "region": "Fowler",
+ "url": "https://fowlertheater.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.xtremeticketing.com/fowlertheater/upcomingevents",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://www.xtremeticketing.com/fowlertheater/Event/avengers-doomsday-saturday-12-26-26-only-377391"
+    },
+    {
+     "at": "2026-12-27T19:00",
+     "sold_out": false,
+     "url": "https://www.xtremeticketing.com/fowlertheater/Event/avengers-doomsday-sunday-12-27-26-only-377392"
+    }
+   ]
+  },
+  {
+   "title": "Vision Board Class - 12/30/26",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.xtremeticketing.com/fowlertheater/upcomingevents",
+   "shows": [
+    {
+     "at": "2026-12-30T18:00",
+     "sold_out": false,
+     "url": "https://www.xtremeticketing.com/fowlertheater/Event/vision-board-class-12-30-26-375815"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

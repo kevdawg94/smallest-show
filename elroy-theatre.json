@@ -1,0 +1,47 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "elroy-theatre",
+ "name": "Elroy Theatre",
+ "city": "madison",
+ "area": "Elroy",
+ "region": "Southwest Wisconsin",
+ "url": "https://www.elroytheatre.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.elroytheatre.com/",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://www.elroytheatre.com/"
+    },
+    {
+     "at": "2026-12-27T13:30",
+     "sold_out": false,
+     "url": "https://www.elroytheatre.com/"
+    },
+    {
+     "at": "2026-12-30T19:00",
+     "sold_out": false,
+     "url": "https://www.elroytheatre.com/"
+    },
+    {
+     "at": "2027-01-01T19:00",
+     "sold_out": false,
+     "url": "https://www.elroytheatre.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-26T02:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,103 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "bay-theatre-suttons",
+ "name": "Bay Theatre",
+ "city": "traversecity",
+ "area": "Suttons Bay",
+ "region": "Leelanau",
+ "url": "https://thebaytheatre.org/",
+ "films": [
+  {
+   "title": "The Polar Express",
+   "rating": "G",
+   "runtime_min": 100,
+   "url": "https://thebaytheatre.org/movie/the-polar-express/",
+   "shows": [
+    {
+     "at": "2026-12-26T16:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/the-polar-express/4465694"
+    },
+    {
+     "at": "2026-12-28T16:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/the-polar-express/4465695"
+    },
+    {
+     "at": "2026-12-30T16:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/the-polar-express/4465696"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 126,
+   "url": "https://thebaytheatre.org/movie/jumanji-open-world/",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/jumanji-open-world/4456430"
+    },
+    {
+     "at": "2026-12-27T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/jumanji-open-world/4465700"
+    },
+    {
+     "at": "2026-12-28T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/jumanji-open-world/4456433"
+    },
+    {
+     "at": "2026-12-29T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/jumanji-open-world/4456436"
+    },
+    {
+     "at": "2026-12-30T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/jumanji-open-world/4456434"
+    },
+    {
+     "at": "2026-12-31T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/jumanji-open-world/4456435"
+    }
+   ]
+  },
+  {
+   "title": "Arthur Christmas",
+   "rating": "PG",
+   "runtime_min": 97,
+   "url": "https://thebaytheatre.org/movie/arthur-christmas/",
+   "shows": [
+    {
+     "at": "2026-12-27T16:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/arthur-christmas/4465697"
+    },
+    {
+     "at": "2026-12-29T16:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/arthur-christmas/4465698"
+    },
+    {
+     "at": "2026-12-31T16:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/arthur-christmas/4465699"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

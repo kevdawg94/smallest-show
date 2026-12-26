@@ -1,0 +1,58 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "gentry-cinema",
+ "name": "Gentry Cinema",
+ "city": "fayettevillear",
+ "area": "Checotah",
+ "region": "Checotah",
+ "url": "https://gentry-cinema.com/",
+ "films": [
+  {
+   "title": "The Polar Express",
+   "rating": "G",
+   "runtime_min": 100,
+   "url": "https://gentry-cinema.com/",
+   "shows": [
+    {
+     "at": "2026-12-26T13:00",
+     "sold_out": false,
+     "url": "https://gentry-cinema.com/"
+    }
+   ]
+  },
+  {
+   "title": "Christmas Vacation",
+   "rating": "PG-13",
+   "runtime_min": 97,
+   "url": "https://gentry-cinema.com/",
+   "shows": [
+    {
+     "at": "2026-12-26T20:00",
+     "sold_out": false,
+     "url": "https://gentry-cinema.com/"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://gentry-cinema.com/",
+   "shows": [
+    {
+     "at": "2026-12-27T13:00",
+     "sold_out": false,
+     "url": "https://gentry-cinema.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-26T02:24",
+ "error": null,
+ "warning": null
+}

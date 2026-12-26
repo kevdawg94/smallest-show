@@ -1,0 +1,37 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "waynesboro-theatre",
+ "name": "Waynesboro Theatre",
+ "city": "hagerstown",
+ "area": "Waynesboro",
+ "region": "Hagerstown & Waynesboro",
+ "url": "https://www.waynesborotheatre.org/",
+ "films": [
+  {
+   "title": "Toy Story 5",
+   "rating": "PG",
+   "runtime_min": 102,
+   "url": "https://www.waynesborotheatre.org/now-showing",
+   "shows": [
+    {
+     "at": "2026-12-26T16:00",
+     "sold_out": false,
+     "url": "https://www.zeffy.com/en-US/ticketing/toy-story-5-saturday"
+    },
+    {
+     "at": "2026-12-27T16:00",
+     "sold_out": false,
+     "url": "https://www.zeffy.com/en-US/ticketing/toy-story-5-sunday"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-26T02:24",
+ "error": null,
+ "warning": null
+}

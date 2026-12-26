@@ -1,0 +1,45 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "gathering-cinema",
+ "name": "The Gathering Cinema",
+ "city": "chico",
+ "area": "Paradise",
+ "region": "Oroville & Paradise",
+ "url": "https://thegatheringcinema.com/",
+ "films": [
+  {
+   "title": "The Santa Clause",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://www.thegatheringcinema.com/",
+   "shows": [
+    {
+     "at": "2026-12-26T18:30",
+     "sold_out": false,
+     "url": "https://www.thegatheringcinema.com/"
+    }
+   ]
+  },
+  {
+   "title": "Miracle on 34th Street",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.thegatheringcinema.com/",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://www.thegatheringcinema.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-26T02:24",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,57 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "acme-riverton",
+ "name": "Acme Theatre",
+ "city": "riverton",
+ "area": "Riverton",
+ "region": "Riverton",
+ "url": "https://barrycinemas.com/acme-theater-riverton",
+ "films": [
+  {
+   "title": "The Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": 98,
+   "url": "https://barrycinemas.com/acme-theater-riverton/movie/28649",
+   "shows": [
+    {
+     "at": "2026-12-26T18:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/acme-theater-riverton/tickets/fc90f7fd-8afe-f111-b19f-002248ba2885"
+    },
+    {
+     "at": "2026-12-27T18:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/acme-theater-riverton/tickets/fa90f7fd-8afe-f111-b19f-002248ba2885"
+    },
+    {
+     "at": "2026-12-28T18:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/acme-theater-riverton/tickets/f690f7fd-8afe-f111-b19f-002248ba2885"
+    },
+    {
+     "at": "2026-12-29T18:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/acme-theater-riverton/tickets/f790f7fd-8afe-f111-b19f-002248ba2885"
+    },
+    {
+     "at": "2026-12-30T18:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/acme-theater-riverton/tickets/f890f7fd-8afe-f111-b19f-002248ba2885"
+    },
+    {
+     "at": "2026-12-31T18:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/acme-theater-riverton/tickets/f990f7fd-8afe-f111-b19f-002248ba2885"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

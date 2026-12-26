@@ -1,0 +1,37 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "avery-garner",
+ "name": "Avery Theater",
+ "city": "rochestermn",
+ "area": "Garner, IA",
+ "region": "Mason City & North Iowa",
+ "url": "https://averytheater.org/",
+ "films": [
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://averytheater.org/",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "https://averytheater.org/"
+    },
+    {
+     "at": "2026-12-27T16:00",
+     "sold_out": false,
+     "url": "https://averytheater.org/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T14:24",
+ "error": true,
+ "warning": null
+}

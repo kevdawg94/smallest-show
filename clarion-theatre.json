@@ -1,0 +1,42 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "clarion-theatre",
+ "name": "Clarion Theatre",
+ "city": "desmoines",
+ "area": "Clarion",
+ "region": "Clarion",
+ "url": "http://www.clariontheater.com/",
+ "films": [
+  {
+   "title": "(Closed December 25Th)",
+   "rating": null,
+   "runtime_min": 122,
+   "url": "http://www.clariontheater.com/",
+   "shows": [
+    {
+     "at": "2026-12-26T19:00",
+     "sold_out": false,
+     "url": "http://www.clariontheater.com/"
+    },
+    {
+     "at": "2026-12-27T14:30",
+     "sold_out": false,
+     "url": "http://www.clariontheater.com/"
+    },
+    {
+     "at": "2026-12-27T19:00",
+     "sold_out": false,
+     "url": "http://www.clariontheater.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-26T02:24",
+ "error": null,
+ "warning": null
+}

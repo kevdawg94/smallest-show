@@ -1,0 +1,32 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "showroom",
+ "name": "ShowRoom",
+ "city": "jerseyshore",
+ "area": "Asbury Park",
+ "region": "Monmouth Shore",
+ "url": "https://showroomcinemas.com/",
+ "films": [
+  {
+   "title": "Carol",
+   "rating": null,
+   "runtime_min": 118,
+   "url": "https://showroomcinemas.com/",
+   "shows": [
+    {
+     "at": "2026-12-27T15:00",
+     "sold_out": false,
+     "url": "https://showroomcinemas.com/purchase/254491/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,660 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "south-bay-cinemas",
+ "name": "South Bay Cinemas",
+ "city": "longisland",
+ "area": "West Babylon",
+ "region": "South Shore & Patchogue",
+ "url": "https://www.southbaymovies.com/",
+ "films": [
+  {
+   "title": "Disney's Hexed",
+   "rating": "PG",
+   "runtime_min": 106,
+   "url": "https://www.southbaymovies.com/",
+   "shows": [
+    {
+     "at": "2026-12-26T10:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032121000005"
+    },
+    {
+     "at": "2026-12-26T12:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032144000005"
+    },
+    {
+     "at": "2026-12-27T12:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032118000005"
+    },
+    {
+     "at": "2026-12-28T12:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032094000005"
+    },
+    {
+     "at": "2026-12-29T10:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032120000005"
+    },
+    {
+     "at": "2026-12-29T12:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031977000005"
+    },
+    {
+     "at": "2026-12-30T12:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032168000005"
+    }
+   ]
+  },
+  {
+   "title": "Elf",
+   "rating": "PG",
+   "runtime_min": 97,
+   "url": "https://www.southbaymovies.com/",
+   "shows": [
+    {
+     "at": "2026-12-26T10:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032138000003"
+    },
+    {
+     "at": "2026-12-26T12:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032139000003"
+    },
+    {
+     "at": "2026-12-27T10:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032110000003"
+    },
+    {
+     "at": "2026-12-27T12:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032117000003"
+    },
+    {
+     "at": "2026-12-28T10:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032087000003"
+    },
+    {
+     "at": "2026-12-28T12:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032093000003"
+    },
+    {
+     "at": "2026-12-29T10:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031971000003"
+    },
+    {
+     "at": "2026-12-29T12:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031972000003"
+    },
+    {
+     "at": "2026-12-30T10:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032160000003"
+    },
+    {
+     "at": "2026-12-30T12:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032167000003"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 121,
+   "url": "https://www.southbaymovies.com/",
+   "shows": [
+    {
+     "at": "2026-12-26T10:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032133000002"
+    },
+    {
+     "at": "2026-12-26T13:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032134000002"
+    },
+    {
+     "at": "2026-12-26T15:45",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032135000002"
+    },
+    {
+     "at": "2026-12-26T18:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032124000002"
+    },
+    {
+     "at": "2026-12-26T21:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032125000002"
+    },
+    {
+     "at": "2026-12-27T10:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032105000002"
+    },
+    {
+     "at": "2026-12-27T13:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032106000002"
+    },
+    {
+     "at": "2026-12-27T15:45",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032107000002"
+    },
+    {
+     "at": "2026-12-27T18:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032097000002"
+    },
+    {
+     "at": "2026-12-27T21:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032098000002"
+    },
+    {
+     "at": "2026-12-28T10:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032082000002"
+    },
+    {
+     "at": "2026-12-28T13:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032083000002"
+    },
+    {
+     "at": "2026-12-28T15:45",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032084000002"
+    },
+    {
+     "at": "2026-12-28T18:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032073000002"
+    },
+    {
+     "at": "2026-12-28T21:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032074000002"
+    },
+    {
+     "at": "2026-12-29T10:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031966000002"
+    },
+    {
+     "at": "2026-12-29T13:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031967000002"
+    },
+    {
+     "at": "2026-12-29T15:45",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031968000002"
+    },
+    {
+     "at": "2026-12-29T18:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031957000002"
+    },
+    {
+     "at": "2026-12-29T21:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031958000002"
+    },
+    {
+     "at": "2026-12-30T10:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032155000002"
+    },
+    {
+     "at": "2026-12-30T13:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032156000002"
+    },
+    {
+     "at": "2026-12-30T15:45",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032157000002"
+    },
+    {
+     "at": "2026-12-30T18:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032147000002"
+    },
+    {
+     "at": "2026-12-30T21:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032148000002"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://www.southbaymovies.com/",
+   "shows": [
+    {
+     "at": "2026-12-26T10:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032140000004"
+    },
+    {
+     "at": "2026-12-26T13:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032141000004"
+    },
+    {
+     "at": "2026-12-26T15:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032143000005"
+    },
+    {
+     "at": "2026-12-26T16:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032142000004"
+    },
+    {
+     "at": "2026-12-26T19:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032122000004"
+    },
+    {
+     "at": "2026-12-26T21:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032123000005"
+    },
+    {
+     "at": "2026-12-27T10:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032111000004"
+    },
+    {
+     "at": "2026-12-27T13:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032112000004"
+    },
+    {
+     "at": "2026-12-27T15:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032114000005"
+    },
+    {
+     "at": "2026-12-27T16:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032113000004"
+    },
+    {
+     "at": "2026-12-27T19:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032095000004"
+    },
+    {
+     "at": "2026-12-27T21:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032096000005"
+    },
+    {
+     "at": "2026-12-28T10:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032088000004"
+    },
+    {
+     "at": "2026-12-28T13:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032089000004"
+    },
+    {
+     "at": "2026-12-28T15:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032091000005"
+    },
+    {
+     "at": "2026-12-28T16:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032090000004"
+    },
+    {
+     "at": "2026-12-28T19:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032071000004"
+    },
+    {
+     "at": "2026-12-28T21:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032072000005"
+    },
+    {
+     "at": "2026-12-29T10:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031973000004"
+    },
+    {
+     "at": "2026-12-29T13:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031974000004"
+    },
+    {
+     "at": "2026-12-29T15:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031976000005"
+    },
+    {
+     "at": "2026-12-29T16:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031975000004"
+    },
+    {
+     "at": "2026-12-29T19:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031955000004"
+    },
+    {
+     "at": "2026-12-29T21:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031956000005"
+    },
+    {
+     "at": "2026-12-30T10:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032161000004"
+    },
+    {
+     "at": "2026-12-30T13:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032162000004"
+    },
+    {
+     "at": "2026-12-30T15:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032164000005"
+    },
+    {
+     "at": "2026-12-30T16:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032163000004"
+    },
+    {
+     "at": "2026-12-30T19:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032145000004"
+    },
+    {
+     "at": "2026-12-30T21:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032146000005"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": 98,
+   "url": "https://www.southbaymovies.com/",
+   "shows": [
+    {
+     "at": "2026-12-26T10:45",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032132000006"
+    },
+    {
+     "at": "2026-12-26T13:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032130000006"
+    },
+    {
+     "at": "2026-12-26T15:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032131000006"
+    },
+    {
+     "at": "2026-12-26T18:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032126000006"
+    },
+    {
+     "at": "2026-12-26T20:40",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032127000006"
+    },
+    {
+     "at": "2026-12-27T10:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032116000005"
+    },
+    {
+     "at": "2026-12-27T13:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032103000006"
+    },
+    {
+     "at": "2026-12-27T15:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032104000006"
+    },
+    {
+     "at": "2026-12-27T18:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032099000006"
+    },
+    {
+     "at": "2026-12-27T20:40",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032100000006"
+    },
+    {
+     "at": "2026-12-28T10:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032081000005"
+    },
+    {
+     "at": "2026-12-28T13:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032079000006"
+    },
+    {
+     "at": "2026-12-28T15:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032080000006"
+    },
+    {
+     "at": "2026-12-28T18:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032075000006"
+    },
+    {
+     "at": "2026-12-28T20:40",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032076000006"
+    },
+    {
+     "at": "2026-12-29T10:45",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031965000006"
+    },
+    {
+     "at": "2026-12-29T13:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031963000006"
+    },
+    {
+     "at": "2026-12-29T15:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031964000006"
+    },
+    {
+     "at": "2026-12-29T18:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031959000006"
+    },
+    {
+     "at": "2026-12-29T20:40",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031960000006"
+    },
+    {
+     "at": "2026-12-30T10:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032166000005"
+    },
+    {
+     "at": "2026-12-30T13:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032153000006"
+    },
+    {
+     "at": "2026-12-30T15:30",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032154000006"
+    },
+    {
+     "at": "2026-12-30T18:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032149000006"
+    },
+    {
+     "at": "2026-12-30T20:40",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032150000006"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://www.southbaymovies.com/",
+   "shows": [
+    {
+     "at": "2026-12-26T14:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032136000003"
+    },
+    {
+     "at": "2026-12-26T17:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032137000003"
+    },
+    {
+     "at": "2026-12-26T20:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032128000003"
+    },
+    {
+     "at": "2026-12-27T14:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032108000003"
+    },
+    {
+     "at": "2026-12-27T17:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032109000003"
+    },
+    {
+     "at": "2026-12-27T20:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032101000003"
+    },
+    {
+     "at": "2026-12-28T14:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032085000003"
+    },
+    {
+     "at": "2026-12-28T17:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032086000003"
+    },
+    {
+     "at": "2026-12-28T20:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032077000003"
+    },
+    {
+     "at": "2026-12-29T14:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031969000003"
+    },
+    {
+     "at": "2026-12-29T17:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031970000003"
+    },
+    {
+     "at": "2026-12-29T20:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031961000003"
+    },
+    {
+     "at": "2026-12-30T14:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032158000003"
+    },
+    {
+     "at": "2026-12-30T17:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032159000003"
+    },
+    {
+     "at": "2026-12-30T20:15",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032151000003"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": 128,
+   "url": "https://www.southbaymovies.com/",
+   "shows": [
+    {
+     "at": "2026-12-26T18:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032129000005"
+    },
+    {
+     "at": "2026-12-27T18:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032102000005"
+    },
+    {
+     "at": "2026-12-28T18:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032078000005"
+    },
+    {
+     "at": "2026-12-29T18:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/031962000005"
+    },
+    {
+     "at": "2026-12-30T18:00",
+     "sold_out": false,
+     "url": "https://booking.southbaymovies.com/startticketing/544859/032152000005"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

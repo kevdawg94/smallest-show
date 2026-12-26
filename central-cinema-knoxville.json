@@ -1,0 +1,96 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "central-cinema-knoxville",
+ "name": "Central Cinema",
+ "city": "knoxville",
+ "area": "Happy Holler, Knoxville",
+ "region": "North Knoxville & Downtown",
+ "url": "https://centralcinema865.com/",
+ "films": [
+  {
+   "title": "Marie Antoinette (2006)",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=brd5cq6qy5qwkt64vvy66s0ca8",
+   "shows": [
+    {
+     "at": "2026-12-26T17:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6133?siteToken=brd5cq6qy5qwkt64vvy66s0ca8"
+    },
+    {
+     "at": "2026-12-28T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6137?siteToken=brd5cq6qy5qwkt64vvy66s0ca8"
+    },
+    {
+     "at": "2026-12-29T20:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6140?siteToken=brd5cq6qy5qwkt64vvy66s0ca8"
+    }
+   ]
+  },
+  {
+   "title": "Edward Scissorhands",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=brd5cq6qy5qwkt64vvy66s0ca8",
+   "shows": [
+    {
+     "at": "2026-12-26T19:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6134?siteToken=brd5cq6qy5qwkt64vvy66s0ca8"
+    },
+    {
+     "at": "2026-12-27T16:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6135?siteToken=brd5cq6qy5qwkt64vvy66s0ca8"
+    }
+   ]
+  },
+  {
+   "title": "Raise The Red Lantern (35th Anniversary)",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=brd5cq6qy5qwkt64vvy66s0ca8",
+   "shows": [
+    {
+     "at": "2026-12-27T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6136?siteToken=brd5cq6qy5qwkt64vvy66s0ca8"
+    },
+    {
+     "at": "2026-12-29T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6139?siteToken=brd5cq6qy5qwkt64vvy66s0ca8"
+    },
+    {
+     "at": "2026-12-31T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6132?siteToken=brd5cq6qy5qwkt64vvy66s0ca8"
+    }
+   ]
+  },
+  {
+   "title": "Series: Skate Video Night",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=brd5cq6qy5qwkt64vvy66s0ca8",
+   "shows": [
+    {
+     "at": "2026-12-28T20:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6138?siteToken=brd5cq6qy5qwkt64vvy66s0ca8"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

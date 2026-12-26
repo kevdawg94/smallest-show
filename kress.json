@@ -1,0 +1,105 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "kress",
+ "name": "Kress",
+ "city": "denver",
+ "area": "Greeley",
+ "region": "Boulder & Front Range",
+ "url": "https://www.kresscinema.com/",
+ "films": [
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://www.kresscinema.com/movie/dune-part-three/",
+   "shows": [
+    {
+     "at": "2026-12-26T16:00",
+     "sold_out": false,
+     "url": "https://www.kresscinema.com/checkout/showing/dune-part-three/4553675"
+    },
+    {
+     "at": "2026-12-26T19:45",
+     "sold_out": false,
+     "url": "https://www.kresscinema.com/checkout/showing/dune-part-three/4553676"
+    },
+    {
+     "at": "2026-12-27T12:45",
+     "sold_out": false,
+     "url": "https://www.kresscinema.com/checkout/showing/dune-part-three/4575535"
+    },
+    {
+     "at": "2026-12-27T15:15",
+     "sold_out": false,
+     "url": "https://www.kresscinema.com/checkout/showing/dune-part-three/4575536"
+    },
+    {
+     "at": "2026-12-29T18:15",
+     "sold_out": false,
+     "url": "https://www.kresscinema.com/checkout/showing/dune-part-three/4575537"
+    },
+    {
+     "at": "2026-12-30T18:15",
+     "sold_out": false,
+     "url": "https://www.kresscinema.com/checkout/showing/dune-part-three/4575538"
+    },
+    {
+     "at": "2026-12-31T18:00",
+     "sold_out": false,
+     "url": "https://www.kresscinema.com/checkout/showing/dune-part-three/4575539"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://www.kresscinema.com/movie/avengers-doomsday/",
+   "shows": [
+    {
+     "at": "2026-12-26T16:30",
+     "sold_out": false,
+     "url": "https://www.kresscinema.com/checkout/showing/avengers-doomsday/4553677"
+    },
+    {
+     "at": "2026-12-26T19:15",
+     "sold_out": false,
+     "url": "https://www.kresscinema.com/checkout/showing/avengers-doomsday/4553678"
+    },
+    {
+     "at": "2026-12-27T12:00",
+     "sold_out": false,
+     "url": "https://www.kresscinema.com/checkout/showing/avengers-doomsday/4575533"
+    },
+    {
+     "at": "2026-12-27T16:00",
+     "sold_out": false,
+     "url": "https://www.kresscinema.com/checkout/showing/avengers-doomsday/4575534"
+    },
+    {
+     "at": "2026-12-29T17:45",
+     "sold_out": false,
+     "url": "https://www.kresscinema.com/checkout/showing/avengers-doomsday/4575540"
+    },
+    {
+     "at": "2026-12-30T17:45",
+     "sold_out": false,
+     "url": "https://www.kresscinema.com/checkout/showing/avengers-doomsday/4575541"
+    },
+    {
+     "at": "2026-12-31T17:30",
+     "sold_out": false,
+     "url": "https://www.kresscinema.com/checkout/showing/avengers-doomsday/4575542"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,108 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "starlight-room",
+ "name": "Starlight Room",
+ "city": "olympic",
+ "area": "Port Townsend",
+ "region": "Port Townsend",
+ "url": "https://www.starlightroomtheatre.com/",
+ "films": [
+  {
+   "title": "The Debut",
+   "rating": "R",
+   "runtime_min": 105,
+   "url": "https://www.starlightroomtheatre.com/movie/the-debut/",
+   "shows": [
+    {
+     "at": "2026-12-26T12:00",
+     "sold_out": false,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/the-debut/4553840"
+    },
+    {
+     "at": "2026-12-26T15:00",
+     "sold_out": true,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/the-debut/4553839"
+    },
+    {
+     "at": "2026-12-26T18:00",
+     "sold_out": false,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/the-debut/4553838"
+    },
+    {
+     "at": "2026-12-27T13:00",
+     "sold_out": false,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/the-debut/4553845"
+    },
+    {
+     "at": "2026-12-27T16:00",
+     "sold_out": false,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/the-debut/4553846"
+    },
+    {
+     "at": "2026-12-27T19:00",
+     "sold_out": false,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/the-debut/4553847"
+    },
+    {
+     "at": "2026-12-28T15:30",
+     "sold_out": false,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/the-debut/4579323"
+    },
+    {
+     "at": "2026-12-31T16:00",
+     "sold_out": false,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/the-debut/4579325"
+    },
+    {
+     "at": "2026-12-31T19:30",
+     "sold_out": false,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/the-debut/4579324"
+    }
+   ]
+  },
+  {
+   "title": "Gremlins",
+   "rating": "PG",
+   "runtime_min": 106,
+   "url": "https://www.starlightroomtheatre.com/movie/gremlins/",
+   "shows": [
+    {
+     "at": "2026-12-26T21:00",
+     "sold_out": false,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/gremlins/4487334"
+    },
+    {
+     "at": "2026-12-28T18:30",
+     "sold_out": false,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/gremlins/4487335"
+    }
+   ]
+  },
+  {
+   "title": "Rent The Starlight",
+   "rating": null,
+   "runtime_min": 180,
+   "url": "https://www.starlightroomtheatre.com/movie/rent-the-starlight/",
+   "shows": [
+    {
+     "at": "2026-12-29T18:00",
+     "sold_out": true,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/rent-the-starlight/4568024"
+    },
+    {
+     "at": "2026-12-30T18:00",
+     "sold_out": true,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/rent-the-starlight/4568025"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

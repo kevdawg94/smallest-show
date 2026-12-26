@@ -1,0 +1,126 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "gigglewaters",
+ "name": "Gigglewaters",
+ "city": "tampa",
+ "area": "Safety Harbor",
+ "region": "Pinellas & Pasco",
+ "url": "https://tickets.gigglewaters.com/movies",
+ "films": [
+  {
+   "title": "Gremlins",
+   "rating": "PG",
+   "runtime_min": 106,
+   "url": "https://tickets.gigglewaters.com/movies/gremlins",
+   "shows": [
+    {
+     "at": "2026-12-26T11:00",
+     "sold_out": false,
+     "url": "https://tickets.gigglewaters.com/movies/gremlins/st/768"
+    },
+    {
+     "at": "2026-12-26T14:30",
+     "sold_out": false,
+     "url": "https://tickets.gigglewaters.com/movies/gremlins/st/766"
+    },
+    {
+     "at": "2026-12-26T17:00",
+     "sold_out": true,
+     "url": "https://tickets.gigglewaters.com/movies/gremlins/st/767"
+    },
+    {
+     "at": "2026-12-26T20:00",
+     "sold_out": true,
+     "url": "https://tickets.gigglewaters.com/movies/gremlins/st/769"
+    }
+   ]
+  },
+  {
+   "title": "Grease Sing-A-Long",
+   "rating": "PG",
+   "runtime_min": 110,
+   "url": "https://tickets.gigglewaters.com/movies/grease-sing-a-long-2",
+   "shows": [
+    {
+     "at": "2026-12-27T10:00",
+     "sold_out": false,
+     "url": "https://tickets.gigglewaters.com/movies/grease-sing-a-long-2/st/770"
+    },
+    {
+     "at": "2026-12-27T12:30",
+     "sold_out": false,
+     "url": "https://tickets.gigglewaters.com/movies/grease-sing-a-long-2/st/771"
+    },
+    {
+     "at": "2026-12-27T15:30",
+     "sold_out": true,
+     "url": "https://tickets.gigglewaters.com/movies/grease-sing-a-long-2/st/773"
+    },
+    {
+     "at": "2026-12-27T18:30",
+     "sold_out": true,
+     "url": "https://tickets.gigglewaters.com/movies/grease-sing-a-long-2/st/772"
+    }
+   ]
+  },
+  {
+   "title": "Trading Places",
+   "rating": "R",
+   "runtime_min": 116,
+   "url": "https://tickets.gigglewaters.com/movies/trading-places",
+   "shows": [
+    {
+     "at": "2026-12-29T12:00",
+     "sold_out": false,
+     "url": "https://tickets.gigglewaters.com/movies/trading-places/st/775"
+    },
+    {
+     "at": "2026-12-29T15:00",
+     "sold_out": false,
+     "url": "https://tickets.gigglewaters.com/movies/trading-places/st/774"
+    },
+    {
+     "at": "2026-12-29T18:30",
+     "sold_out": true,
+     "url": "https://tickets.gigglewaters.com/movies/trading-places/st/776"
+    }
+   ]
+  },
+  {
+   "title": "When Harry Met Sally...",
+   "rating": "R",
+   "runtime_min": 96,
+   "url": "https://tickets.gigglewaters.com/movies/when-harry-met-sally",
+   "shows": [
+    {
+     "at": "2026-12-30T11:30",
+     "sold_out": false,
+     "url": "https://tickets.gigglewaters.com/movies/when-harry-met-sally/st/777"
+    },
+    {
+     "at": "2026-12-30T14:00",
+     "sold_out": false,
+     "url": "https://tickets.gigglewaters.com/movies/when-harry-met-sally/st/778"
+    },
+    {
+     "at": "2026-12-30T16:30",
+     "sold_out": false,
+     "url": "https://tickets.gigglewaters.com/movies/when-harry-met-sally/st/780"
+    },
+    {
+     "at": "2026-12-30T19:00",
+     "sold_out": false,
+     "url": "https://tickets.gigglewaters.com/movies/when-harry-met-sally/st/779"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

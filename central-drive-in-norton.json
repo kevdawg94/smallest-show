@@ -1,0 +1,37 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "central-drive-in-norton",
+ "name": "Central Drive-In",
+ "city": "bristol",
+ "area": "Norton, VA",
+ "region": "Norton",
+ "url": "https://www.nortoncinema.com/theaters/x061v-central-drive-in-norton",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://www.nortoncinema.com/",
+   "shows": [
+    {
+     "at": "2026-12-26T17:45",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/CENNOR/book?perfcode=50916"
+    },
+    {
+     "at": "2026-12-26T21:00",
+     "sold_out": false,
+     "url": "https://internet-ticketing.com/websales/sales/CENNOR/book?perfcode=50917"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}

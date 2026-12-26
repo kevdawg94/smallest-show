@@ -1,0 +1,114 @@
+{
+ "generated_at": "2026-12-26T02:24",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2026-12-26",
+  "2027-01-02"
+ ],
+ "id": "four-star",
+ "name": "4 Star",
+ "city": "bay",
+ "area": "Richmond",
+ "region": "San Francisco",
+ "url": "https://www.4-star-movies.com/",
+ "films": [
+  {
+   "title": "The Thing",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=d2atbcege5knqsavntt91g1250",
+   "shows": [
+    {
+     "at": "2026-12-26T12:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20518?siteToken=d2atbcege5knqsavntt91g1250"
+    },
+    {
+     "at": "2026-12-26T19:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20513?siteToken=d2atbcege5knqsavntt91g1250"
+    },
+    {
+     "at": "2026-12-27T16:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20519?siteToken=d2atbcege5knqsavntt91g1250"
+    }
+   ]
+  },
+  {
+   "title": "Doctor Zhivago",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=d2atbcege5knqsavntt91g1250",
+   "shows": [
+    {
+     "at": "2026-12-26T15:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20517?siteToken=d2atbcege5knqsavntt91g1250"
+    },
+    {
+     "at": "2026-12-27T12:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20828?siteToken=d2atbcege5knqsavntt91g1250"
+    },
+    {
+     "at": "2026-12-28T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20522?siteToken=d2atbcege5knqsavntt91g1250"
+    }
+   ]
+  },
+  {
+   "title": "Fargo",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=d2atbcege5knqsavntt91g1250",
+   "shows": [
+    {
+     "at": "2026-12-27T19:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20564?siteToken=d2atbcege5knqsavntt91g1250"
+    },
+    {
+     "at": "2026-12-28T16:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20582?siteToken=d2atbcege5knqsavntt91g1250"
+    },
+    {
+     "at": "2026-12-30T17:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20581?siteToken=d2atbcege5knqsavntt91g1250"
+    }
+   ]
+  },
+  {
+   "title": "Dead Mountaineer's Hotel",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=d2atbcege5knqsavntt91g1250",
+   "shows": [
+    {
+     "at": "2026-12-30T19:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20524?siteToken=d2atbcege5knqsavntt91g1250"
+    }
+   ]
+  },
+  {
+   "title": "LIVE MUSIC: Dead Set 805 (NYE Party!)",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=d2atbcege5knqsavntt91g1250",
+   "shows": [
+    {
+     "at": "2026-12-31T21:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/20596?siteToken=d2atbcege5knqsavntt91g1250"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2026-12-25T20:23",
+ "error": null,
+ "warning": null
+}
