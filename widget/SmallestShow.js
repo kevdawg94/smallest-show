@@ -18,7 +18,7 @@
 // unbinds its widgets), and the Keychain keys and cache files keep the marquee prefix, so an
 // update changes nothing on the phone but the code.
 
-const VERSION = "2026.11.09"; // YYYY.MM.DD[.n], later than the published one; package.py reads it
+const VERSION = "2026.12.29.1"; // YYYY.MM.DD[.n], later than the published one; package.py reads it
 const BASE = "https://raw.githubusercontent.com/kevdawg94/smallest-show/feeds/";
 const VERSION_URL = "https://raw.githubusercontent.com/kevdawg94/smallest-show/main/docs/version.json";
 const PICKED_KEY = "marquee.theaters"; // Keychain: shared between the app and its widgets
@@ -29,7 +29,10 @@ const AFTERNOON = 12; // before this hour, "tonight" means the whole day
 // Lines that fit at this type size: a theater's name is one, each film one. If the bottom of the
 // large widget is clipped on your phone, lower LARGE; if there's a blank band, raise it.
 const ROWS = {large: 20, medium: 6};
-const MAX_FILMS = 4; // per theater, then "+N more" on its last line
+const MAX_FILMS = 4; // per theater while lines are short, then "+N more" on its last line
+// How far down the card the films past MAX_FILMS may go. Seventeen lines is what a 363 pt large
+// card holds whatever the mix (a film's line is 18 pt, a name's 19; measured Dec 29).
+const FILL = {large: 17, medium: 6};
 const MAX_TIMES = 4; // chips per film, then "+N"
 
 // ---------- data ----------
@@ -153,10 +156,12 @@ function fmtStamp(s, now) { // feed's "YYYY-MM-DDTHH:MM" -> "4:20pm" today, "Fri
 }
 
 // How many films each theater gets to show in `budget` lines: every theater with shows gets its
-// name and first film, then extra films go round the theaters one at a time. When even one line
-// per theater won't fit, the ones that fit are kept in order and the rest are counted in
-// `overflow`, with a line reserved to say so (a widget can't scroll).
-function allocate(perTheater, budget, withHeaders) {
+// name and first film, then extra films go round the theaters one at a time, up to MAX_FILMS each.
+// Lines still free after that, down to the `fill` line and less the large card's "nothing tonight"
+// lines, go round again to the films past MAX_FILMS, so a card with room doesn't end in "+N more".
+// When even one line per theater won't fit, the ones that fit are kept in order and the rest are
+// counted in `overflow`, with a line reserved to say so (a widget can't scroll).
+function allocate(perTheater, budget, withHeaders, fill) {
   const per = withHeaders ? 2 : 1;
   const withShows = perTheater.map((x, i) => (x.films.length ? i : -1)).filter(i => i >= 0);
   let fit = withShows.length;
@@ -165,14 +170,19 @@ function allocate(perTheater, budget, withHeaders) {
   const counts = perTheater.map(() => 0);
   withShows.slice(0, fit).forEach(i => { counts[i] = 1; });
   let used = fit * per + (overflow ? 1 : 0);
-  for (let more = true; more && used < budget;) {
-    more = false;
-    perTheater.forEach((x, i) => {
-      if (used < budget && counts[i] && counts[i] < Math.min(x.films.length, MAX_FILMS)) {
-        counts[i] += 1; used += 1; more = true;
-      }
-    });
-  }
+  const deal = (limit, cap) => { // one more film each, round the theaters, until `limit` lines are used
+    for (let more = true; more && used < limit;) {
+      more = false;
+      perTheater.forEach((x, i) => {
+        if (used < limit && counts[i] && counts[i] < Math.min(x.films.length, cap)) {
+          counts[i] += 1; used += 1; more = true;
+        }
+      });
+    }
+  };
+  deal(budget, MAX_FILMS);
+  const quiet = withHeaders ? perTheater.length - withShows.length : 0; // their "nothing tonight" lines
+  deal(Math.min(budget, fill) - quiet, Infinity);
   return {counts, used, overflow};
 }
 
@@ -194,15 +204,40 @@ const CHIP = Color.dynamic(new Color("#e0e2dc"), new Color("#181d29"));
 const CHIP_OUT = Color.dynamic(new Color("#f4f4f0"), new Color("#0a0d14")); // sold out: a light that is off, the paper's own colour
 const ACCENT = Color.dynamic(new Color("#8a5000"), new Color("#ffb84a")); // text: ember on matinee paper, amber at night
 
+// How wide a time or a count draws at the chips' type size (10 pt), a shade over: each digit, the
+// colon, "am" or "pm", "+" and " more", measured on a screenshot (Dec 29). A row is laid out
+// narrowest-first and its texts share what's left, so a time that only asks for its width loses
+// its end ("12:15p…") while the title keeps all of its own. A stack with a set width isn't asked:
+// the times and counts take theirs first, and the title shrinks, then shortens, in what remains.
+const DIGIT = [6.5, 4.9, 6.4, 6.6, 6.7, 6.4, 6.7, 5.9, 6.7, 6.5];
+function textWidth(s) {
+  let w = 0;
+  for (const part of s.match(/\d|:|[ap]m|\+| more/g) || []) {
+    w += part.length > 2 ? 27 : part.length === 2 ? 16 : part === ":" ? 3.3 : part === "+" ? 6 : DIGIT[Number(part)];
+  }
+  return w;
+}
+
+function addCount(row, text, url) { // "+3" after the times, "+2 more" after those: muted, whole
+  row.addSpacer(3);
+  const box = row.addStack();
+  box.size = new Size(textWidth(text) + 0.8, 0);
+  box.url = url;
+  const t = box.addText(text);
+  t.font = Font.systemFont(10);
+  t.textColor = MUTED;
+  t.lineLimit = 1;
+}
+
 function addFilmRow(w, f, fallbackUrl, more, prefix) {
   const row = w.addStack();
   row.centerAlignContent();
-  row.spacing = 4;
   if (prefix) {
     const p = row.addText(prefix);
     p.font = Font.systemFont(10);
     p.textColor = MUTED;
     p.lineLimit = 1;
+    row.addSpacer(4);
   }
   const title = row.addText(f.title);
   title.font = Font.systemFont(11.5);
@@ -210,35 +245,25 @@ function addFilmRow(w, f, fallbackUrl, more, prefix) {
   title.lineLimit = 1;
   title.minimumScaleFactor = 0.75;
   if (f.url) title.url = f.url;
-  row.addSpacer(4);
-  const times = row.addStack();
-  times.spacing = 3;
-  times.centerAlignContent();
+  row.addSpacer(12);
   const list = f.shows.slice(0, MAX_TIMES);
-  for (const s of list) {
-    const chip = times.addStack();
+  list.forEach((s, i) => {
+    if (i) row.addSpacer(3);
+    const label = fmtTime(s.at);
+    const chip = row.addStack();
     chip.url = s.url;
-    chip.setPadding(2, 5, 2, 5);
+    chip.size = new Size(textWidth(label) + 10, 0); // the text and 5 pt a side; the padding claims 4, so the text has 2 pt in hand
+    chip.setPadding(2, 4, 2, 4);
     chip.cornerRadius = 4;
     chip.backgroundColor = s.sold_out ? CHIP_OUT : CHIP;
     if (s.sold_out) { chip.borderWidth = 1; chip.borderColor = FAINT; } // the ring is all that's left of it
-    const tx = chip.addText(fmtTime(s.at));
+    const tx = chip.addText(label);
     tx.font = s.sold_out ? Font.systemFont(10) : Font.mediumSystemFont(10);
     tx.textColor = s.sold_out ? MUTED : INK;
     tx.lineLimit = 1;
-  }
-  if (f.shows.length > list.length) {
-    const t = times.addText(`+${f.shows.length - list.length}`);
-    t.font = Font.systemFont(10);
-    t.textColor = MUTED;
-    t.url = f.url || fallbackUrl;
-  }
-  if (more) { // films this theater didn't get a line for
-    const t = times.addText(`+${more} more`);
-    t.font = Font.systemFont(10);
-    t.textColor = MUTED;
-    t.url = fallbackUrl;
-  }
+  });
+  if (f.shows.length > list.length) addCount(row, `+${f.shows.length - list.length}`, f.url || fallbackUrl);
+  if (more) addCount(row, `+${more} more`, fallbackUrl); // films this theater didn't get a line for
   w.addSpacer(2);
 }
 
@@ -308,7 +333,7 @@ function buildWidget(data, offline, family) {
   w.addSpacer(6);
 
   if (family === "medium") { // no theater headers: each line starts with the theater's name
-    const {counts, overflow} = allocate(perTheater, ROWS.medium, false);
+    const {counts, overflow} = allocate(perTheater, ROWS.medium, false, FILL.medium);
     perTheater.forEach(({t, films}, i) => {
       films.slice(0, counts[i]).forEach((f, j) => {
         const last = j === counts[i] - 1;
@@ -325,7 +350,7 @@ function buildWidget(data, offline, family) {
     return w;
   }
 
-  const {counts, used, overflow} = allocate(perTheater, ROWS.large, true);
+  const {counts, used, overflow} = allocate(perTheater, ROWS.large, true, FILL.large);
   let spare = ROWS.large - used; // lines left for "nothing tonight" at the theaters with no shows
   perTheater.forEach(({t, films}, i) => {
     if (films.length && !counts[i]) return; // didn't fit; the overflow line counts it
