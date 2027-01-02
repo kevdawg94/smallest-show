@@ -1,0 +1,95 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "abcinema",
+ "name": "ABCinema",
+ "city": "fortwayne",
+ "area": "Decatur",
+ "region": "Decatur & Adams County",
+ "url": "https://abcinemainc.com",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://abcinemainc.com/",
+   "shows": [
+    {
+     "at": "2027-01-02T12:00",
+     "sold_out": false,
+     "url": "https://abcinemainc.com/"
+    },
+    {
+     "at": "2027-01-02T15:10",
+     "sold_out": false,
+     "url": "https://abcinemainc.com/"
+    },
+    {
+     "at": "2027-01-02T18:15",
+     "sold_out": false,
+     "url": "https://abcinemainc.com/"
+    },
+    {
+     "at": "2027-01-02T21:30",
+     "sold_out": false,
+     "url": "https://abcinemainc.com/"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://abcinemainc.com/"
+    },
+    {
+     "at": "2027-01-03T17:10",
+     "sold_out": false,
+     "url": "https://abcinemainc.com/"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://abcinemainc.com/",
+   "shows": [
+    {
+     "at": "2027-01-02T12:20",
+     "sold_out": false,
+     "url": "https://abcinemainc.com/"
+    },
+    {
+     "at": "2027-01-02T15:30",
+     "sold_out": false,
+     "url": "https://abcinemainc.com/"
+    },
+    {
+     "at": "2027-01-02T18:40",
+     "sold_out": false,
+     "url": "https://abcinemainc.com/"
+    },
+    {
+     "at": "2027-01-02T21:40",
+     "sold_out": false,
+     "url": "https://abcinemainc.com/"
+    },
+    {
+     "at": "2027-01-03T14:20",
+     "sold_out": false,
+     "url": "https://abcinemainc.com/"
+    },
+    {
+     "at": "2027-01-03T17:30",
+     "sold_out": false,
+     "url": "https://abcinemainc.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

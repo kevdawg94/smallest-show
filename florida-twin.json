@@ -1,0 +1,75 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "florida-twin",
+ "name": "Florida Twin Theatre",
+ "city": "gainesville",
+ "area": "Starke",
+ "region": "Gainesville",
+ "url": "https://www.floridatwintheatre.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.floridatwintheatre.com/",
+   "shows": [
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://www.floridatwintheatre.com/"
+    },
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://www.floridatwintheatre.com/"
+    },
+    {
+     "at": "2027-01-03T16:00",
+     "sold_out": false,
+     "url": "https://www.floridatwintheatre.com/"
+    },
+    {
+     "at": "2027-01-03T19:30",
+     "sold_out": false,
+     "url": "https://www.floridatwintheatre.com/"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.floridatwintheatre.com/",
+   "shows": [
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://www.floridatwintheatre.com/"
+    },
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://www.floridatwintheatre.com/"
+    },
+    {
+     "at": "2027-01-03T16:00",
+     "sold_out": false,
+     "url": "https://www.floridatwintheatre.com/"
+    },
+    {
+     "at": "2027-01-03T19:30",
+     "sold_out": false,
+     "url": "https://www.floridatwintheatre.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

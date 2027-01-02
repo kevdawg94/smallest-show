@@ -1,0 +1,50 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "rose-audubon",
+ "name": "Rose Theatre",
+ "city": "omaha",
+ "area": "Audubon, IA",
+ "region": "Audubon",
+ "url": "https://www.rosemovietheater.com/",
+ "films": [
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=ap997e0dqg1ramf7fh0a5g6mzw",
+   "shows": [
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1234?siteToken=ap997e0dqg1ramf7fh0a5g6mzw"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1235?siteToken=ap997e0dqg1ramf7fh0a5g6mzw"
+    }
+   ]
+  },
+  {
+   "title": "Focker-in-Law",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=ap997e0dqg1ramf7fh0a5g6mzw",
+   "shows": [
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1236?siteToken=ap997e0dqg1ramf7fh0a5g6mzw"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,65 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "majestic-hebron",
+ "name": "Majestic Theatre",
+ "city": "lincoln",
+ "area": "Hebron",
+ "region": "Fairbury & Hebron",
+ "url": "https://www.hebronmajestic.com/showtimes/",
+ "films": [
+  {
+   "title": "The Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://www.hebronmajestic.com/showtimes/",
+   "shows": [
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://www.hebronmajestic.com/showtimes/"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://www.hebronmajestic.com/showtimes/"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://www.hebronmajestic.com/showtimes/"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.hebronmajestic.com/showtimes/",
+   "shows": [
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://www.hebronmajestic.com/showtimes/"
+    },
+    {
+     "at": "2027-01-03T14:30",
+     "sold_out": false,
+     "url": "https://www.hebronmajestic.com/showtimes/"
+    },
+    {
+     "at": "2027-01-03T19:30",
+     "sold_out": false,
+     "url": "https://www.hebronmajestic.com/showtimes/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

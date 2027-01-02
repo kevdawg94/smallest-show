@@ -1,0 +1,32 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "showroom",
+ "name": "ShowRoom",
+ "city": "jerseyshore",
+ "area": "Asbury Park",
+ "region": "Monmouth Shore",
+ "url": "https://showroomcinemas.com/",
+ "films": [
+  {
+   "title": "Ziggy Stardust and the Spiders from Mars",
+   "rating": null,
+   "runtime_min": 90,
+   "url": "https://showroomcinemas.com/",
+   "shows": [
+    {
+     "at": "2027-01-08T19:30",
+     "sold_out": false,
+     "url": "https://showroomcinemas.com/purchase/277049/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

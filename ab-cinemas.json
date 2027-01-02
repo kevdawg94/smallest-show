@@ -1,0 +1,123 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "ab-cinemas",
+ "name": "AB Cinemas",
+ "city": "nyc",
+ "area": "Mount Kisco",
+ "region": "Queens & beyond",
+ "url": "https://www.abcinemasny.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=99vj0ycs645yaq6r92v6t93m94",
+   "shows": [
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/21033?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    },
+    {
+     "at": "2027-01-02T17:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/21036?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    },
+    {
+     "at": "2027-01-02T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/21038?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    },
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/21043?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    },
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/21046?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    },
+    {
+     "at": "2027-01-03T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/21048?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=99vj0ycs645yaq6r92v6t93m94",
+   "shows": [
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/21032?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    },
+    {
+     "at": "2027-01-02T17:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/21037?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    },
+    {
+     "at": "2027-01-02T19:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/21041?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    },
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/21042?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    },
+    {
+     "at": "2027-01-03T17:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/21047?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    },
+    {
+     "at": "2027-01-03T19:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/21051?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=99vj0ycs645yaq6r92v6t93m94",
+   "shows": [
+    {
+     "at": "2027-01-02T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/21034?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    },
+    {
+     "at": "2027-01-02T18:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/21039?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    },
+    {
+     "at": "2027-01-03T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/21044?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    },
+    {
+     "at": "2027-01-03T18:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/21049?siteToken=99vj0ycs645yaq6r92v6t93m94"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

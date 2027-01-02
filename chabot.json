@@ -1,0 +1,57 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "chabot",
+ "name": "Chabot",
+ "city": "bay",
+ "area": "Castro Valley",
+ "region": "East Bay",
+ "url": "https://www.thechabot.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=s363yqg3kgmg8act7cek4j9ffw",
+   "shows": [
+    {
+     "at": "2027-01-02T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2661?siteToken=s363yqg3kgmg8act7cek4j9ffw"
+    },
+    {
+     "at": "2027-01-02T19:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2663?siteToken=s363yqg3kgmg8act7cek4j9ffw"
+    },
+    {
+     "at": "2027-01-03T13:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2664?siteToken=s363yqg3kgmg8act7cek4j9ffw"
+    },
+    {
+     "at": "2027-01-03T17:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2665?siteToken=s363yqg3kgmg8act7cek4j9ffw"
+    },
+    {
+     "at": "2027-01-05T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2666?siteToken=s363yqg3kgmg8act7cek4j9ffw"
+    },
+    {
+     "at": "2027-01-06T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2667?siteToken=s363yqg3kgmg8act7cek4j9ffw"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

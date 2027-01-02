@@ -1,0 +1,60 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "playhouse-randolph",
+ "name": "Playhouse Movie Theatre",
+ "city": "uppervalley",
+ "area": "Randolph",
+ "region": "Randolph",
+ "url": "https://playhouseflicks.com/showtimes/",
+ "films": [
+  {
+   "title": "Behemoth",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://playhouseflicks.com/showtime/behemoth-2/",
+   "shows": [
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://playhouseflicks.com/showtime/behemoth-2/"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://playhouseflicks.com/showtime/behemoth-3/"
+    },
+    {
+     "at": "2027-01-06T19:30",
+     "sold_out": false,
+     "url": "https://playhouseflicks.com/showtime/behemoth-4/"
+    },
+    {
+     "at": "2027-01-07T19:30",
+     "sold_out": false,
+     "url": "https://playhouseflicks.com/showtime/behemoth-5/"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://playhouseflicks.com/showtime/avengers-doomsday/",
+   "shows": [
+    {
+     "at": "2027-01-08T19:30",
+     "sold_out": false,
+     "url": "https://playhouseflicks.com/showtime/avengers-doomsday/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

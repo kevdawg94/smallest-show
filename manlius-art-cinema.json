@@ -1,0 +1,57 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "manlius-art-cinema",
+ "name": "Manlius Art Cinema",
+ "city": "syracuse",
+ "area": "Manlius",
+ "region": "Syracuse & Manlius",
+ "url": "https://www.manliuscinema.com/",
+ "films": [
+  {
+   "title": "Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://manliuscinema.com/movie/doomsday/",
+   "shows": [
+    {
+     "at": "2027-01-02T14:30",
+     "sold_out": false,
+     "url": "https://manliuscinema.com/checkout/showing/doomsday/4586852"
+    },
+    {
+     "at": "2027-01-02T18:45",
+     "sold_out": false,
+     "url": "https://manliuscinema.com/checkout/showing/doomsday/4586851"
+    },
+    {
+     "at": "2027-01-03T12:00",
+     "sold_out": false,
+     "url": "https://manliuscinema.com/checkout/showing/doomsday/4586853"
+    },
+    {
+     "at": "2027-01-04T18:45",
+     "sold_out": false,
+     "url": "https://manliuscinema.com/checkout/showing/doomsday/4586854"
+    },
+    {
+     "at": "2027-01-06T18:45",
+     "sold_out": false,
+     "url": "https://manliuscinema.com/checkout/showing/doomsday/4586855"
+    },
+    {
+     "at": "2027-01-07T18:45",
+     "sold_out": false,
+     "url": "https://manliuscinema.com/checkout/showing/doomsday/4586856"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

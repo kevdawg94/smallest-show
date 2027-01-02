@@ -1,0 +1,62 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "bay-theatre-suttons",
+ "name": "Bay Theatre",
+ "city": "traversecity",
+ "area": "Suttons Bay",
+ "region": "Leelanau",
+ "url": "https://thebaytheatre.org/",
+ "films": [
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 126,
+   "url": "https://thebaytheatre.org/movie/jumanji-open-world/",
+   "shows": [
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/jumanji-open-world/4456462"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/jumanji-open-world/4456461"
+    },
+    {
+     "at": "2027-01-03T16:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/jumanji-open-world/4456463"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/jumanji-open-world/4456464"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/jumanji-open-world/4456467"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/jumanji-open-world/4456465"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://thebaytheatre.org/checkout/showing/jumanji-open-world/4456466"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

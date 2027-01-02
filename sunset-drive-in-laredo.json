@@ -1,0 +1,45 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "sunset-drive-in-laredo",
+ "name": "Sunset Drive-in Cinema",
+ "city": "laredo",
+ "area": "Laredo",
+ "region": "Laredo",
+ "url": "https://moviesatsunset.simpletix.com/",
+ "films": [
+  {
+   "title": "(Double Feature) The Fifth Element & The Matrix",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.simpletix.com/e/double-feature-the-fifth-element-the-matri-tickets-306518",
+   "shows": [
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://www.simpletix.com/e/double-feature-the-fifth-element-the-matri-tickets-306518"
+    }
+   ]
+  },
+  {
+   "title": "(Double Feature) Indiana Jones and the Temple of Doom & The Hunger Games",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.simpletix.com/e/double-feature-indiana-jones-and-the-templ-tickets-306805",
+   "shows": [
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://www.simpletix.com/e/double-feature-indiana-jones-and-the-templ-tickets-306805"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

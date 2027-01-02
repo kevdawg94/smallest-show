@@ -1,0 +1,47 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "marathon-cinema",
+ "name": "Marathon Community Cinema",
+ "city": "keys",
+ "area": "Marathon",
+ "region": "Middle Keys",
+ "url": "https://marathoncinema.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=ww01g7eknyxw3kppmcy6fhej6r",
+   "shows": [
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1576?siteToken=ww01g7eknyxw3kppmcy6fhej6r"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1579?siteToken=ww01g7eknyxw3kppmcy6fhej6r"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1577?siteToken=ww01g7eknyxw3kppmcy6fhej6r"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1578?siteToken=ww01g7eknyxw3kppmcy6fhej6r"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

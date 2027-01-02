@@ -1,0 +1,50 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "park-city-film",
+ "name": "Park City Film",
+ "city": "slc",
+ "area": "Park City",
+ "region": "Park City",
+ "url": "https://parkcityfilm.org/showtimes/",
+ "films": [
+  {
+   "title": "Club Kid",
+   "rating": null,
+   "runtime_min": 122,
+   "url": "https://parkcityfilm.eventive.org/films/6b106027eabb4f1d5e249890",
+   "shows": [
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6b1060c82504a7d4502fc3d0"
+    },
+    {
+     "at": "2027-01-03T18:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6b1060c82504a7d4502fc3d5"
+    }
+   ]
+  },
+  {
+   "title": "Elsinore",
+   "rating": null,
+   "runtime_min": 111,
+   "url": "https://parkcityfilm.eventive.org/films/6b197f48405d0ab05423a2cc",
+   "shows": [
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://parkcityfilm.eventive.org/Film schedule/6b19802c36b4245c2b27186f"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

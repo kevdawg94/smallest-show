@@ -1,0 +1,47 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "joylan",
+ "name": "Joylan Theatre",
+ "city": "buffalo",
+ "area": "Springville",
+ "region": "Southtowns",
+ "url": "https://www.joylantheatre.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=std6pkc5v2n270ph95ss8ep93r",
+   "shows": [
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1811?siteToken=std6pkc5v2n270ph95ss8ep93r"
+    },
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1812?siteToken=std6pkc5v2n270ph95ss8ep93r"
+    },
+    {
+     "at": "2027-01-03T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1813?siteToken=std6pkc5v2n270ph95ss8ep93r"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/1810?siteToken=std6pkc5v2n270ph95ss8ep93r"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

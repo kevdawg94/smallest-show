@@ -1,0 +1,88 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "fort-kent-cinema",
+ "name": "Fort Kent Cinema",
+ "city": "aroostook",
+ "area": "Fort Kent",
+ "region": "St. John Valley",
+ "url": "https://www.fortkentcinema.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.fortkentcinema.com/",
+   "shows": [
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://www.fortkentcinema.com/"
+    },
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://www.fortkentcinema.com/"
+    },
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://www.fortkentcinema.com/"
+    },
+    {
+     "at": "2027-01-07T19:30",
+     "sold_out": false,
+     "url": "https://www.fortkentcinema.com/"
+    },
+    {
+     "at": "2027-01-08T19:30",
+     "sold_out": false,
+     "url": "https://www.fortkentcinema.com/"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.fortkentcinema.com/",
+   "shows": [
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://www.fortkentcinema.com/"
+    },
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://www.fortkentcinema.com/"
+    },
+    {
+     "at": "2027-01-07T19:30",
+     "sold_out": false,
+     "url": "https://www.fortkentcinema.com/"
+    }
+   ]
+  },
+  {
+   "title": "The Debut",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.fortkentcinema.com/",
+   "shows": [
+    {
+     "at": "2027-01-08T19:30",
+     "sold_out": false,
+     "url": "https://www.fortkentcinema.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,95 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "blanchester-movie-theater",
+ "name": "Blanchester Movie Theater",
+ "city": "cincinnati",
+ "area": "Blanchester",
+ "region": "Lebanon & Wilmington",
+ "url": "https://blanchestermovietheater.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://www.blanchestermovietheater.com/movie/avengers-doomsday/",
+   "shows": [
+    {
+     "at": "2027-01-02T17:00",
+     "sold_out": false,
+     "url": "https://www.blanchestermovietheater.com/checkout/showing/avengers-doomsday/4630629"
+    },
+    {
+     "at": "2027-01-02T20:00",
+     "sold_out": false,
+     "url": "https://www.blanchestermovietheater.com/checkout/showing/avengers-doomsday/4630630"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://www.blanchestermovietheater.com/checkout/showing/avengers-doomsday/4630633"
+    },
+    {
+     "at": "2027-01-04T18:00",
+     "sold_out": false,
+     "url": "https://www.blanchestermovietheater.com/checkout/showing/avengers-doomsday/4630635"
+    },
+    {
+     "at": "2027-01-05T18:00",
+     "sold_out": false,
+     "url": "https://www.blanchestermovietheater.com/checkout/showing/avengers-doomsday/4630637"
+    },
+    {
+     "at": "2027-01-08T18:00",
+     "sold_out": false,
+     "url": "https://www.blanchestermovietheater.com/checkout/showing/avengers-doomsday/4630639"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": 98,
+   "url": "https://www.blanchestermovietheater.com/movie/the-angry-birds-movie-3/",
+   "shows": [
+    {
+     "at": "2027-01-02T18:00",
+     "sold_out": false,
+     "url": "https://www.blanchestermovietheater.com/checkout/showing/the-angry-birds-movie-3/4630631"
+    },
+    {
+     "at": "2027-01-02T20:30",
+     "sold_out": false,
+     "url": "https://www.blanchestermovietheater.com/checkout/showing/the-angry-birds-movie-3/4630632"
+    },
+    {
+     "at": "2027-01-03T14:30",
+     "sold_out": false,
+     "url": "https://www.blanchestermovietheater.com/checkout/showing/the-angry-birds-movie-3/4630634"
+    },
+    {
+     "at": "2027-01-04T18:30",
+     "sold_out": false,
+     "url": "https://www.blanchestermovietheater.com/checkout/showing/the-angry-birds-movie-3/4630636"
+    },
+    {
+     "at": "2027-01-05T18:30",
+     "sold_out": false,
+     "url": "https://www.blanchestermovietheater.com/checkout/showing/the-angry-birds-movie-3/4630638"
+    },
+    {
+     "at": "2027-01-08T18:30",
+     "sold_out": false,
+     "url": "https://www.blanchestermovietheater.com/checkout/showing/the-angry-birds-movie-3/4630640"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

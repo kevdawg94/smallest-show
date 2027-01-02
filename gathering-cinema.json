@@ -1,0 +1,45 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "gathering-cinema",
+ "name": "The Gathering Cinema",
+ "city": "chico",
+ "area": "Paradise",
+ "region": "Oroville & Paradise",
+ "url": "https://thegatheringcinema.com/",
+ "films": [
+  {
+   "title": "Animal Farm",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://www.thegatheringcinema.com/",
+   "shows": [
+    {
+     "at": "2027-01-02T17:30",
+     "sold_out": false,
+     "url": "https://www.thegatheringcinema.com/"
+    }
+   ]
+  },
+  {
+   "title": "Supergirl",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.thegatheringcinema.com/",
+   "shows": [
+    {
+     "at": "2027-01-02T18:00",
+     "sold_out": false,
+     "url": "https://www.thegatheringcinema.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

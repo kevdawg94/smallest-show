@@ -1,0 +1,875 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "richland-cinemas",
+ "name": "Richland Cinemas",
+ "city": "westernpa",
+ "area": "Richland, Johnstown",
+ "region": "Johnstown",
+ "url": "https://www.richlandcinemas.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday Dolby Atmos",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://www.richlandcinemas.com/movie/avengers-doomsday/",
+   "shows": [
+    {
+     "at": "2027-01-02T12:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4566595"
+    },
+    {
+     "at": "2027-01-02T15:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4566596"
+    },
+    {
+     "at": "2027-01-02T18:40",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4566597"
+    },
+    {
+     "at": "2027-01-03T12:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4566440"
+    },
+    {
+     "at": "2027-01-03T15:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4566441"
+    },
+    {
+     "at": "2027-01-03T18:40",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4566442"
+    },
+    {
+     "at": "2027-01-04T12:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4566469"
+    },
+    {
+     "at": "2027-01-04T15:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4566470"
+    },
+    {
+     "at": "2027-01-04T18:40",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4566471"
+    },
+    {
+     "at": "2027-01-05T12:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4566498"
+    },
+    {
+     "at": "2027-01-05T15:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4566499"
+    },
+    {
+     "at": "2027-01-05T18:40",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4566500"
+    },
+    {
+     "at": "2027-01-06T12:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4566527"
+    },
+    {
+     "at": "2027-01-06T15:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4566528"
+    },
+    {
+     "at": "2027-01-06T18:40",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday/4566529"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://www.richlandcinemas.com/movie/dune-part-three/",
+   "shows": [
+    {
+     "at": "2027-01-02T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4566604"
+    },
+    {
+     "at": "2027-01-02T15:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4566605"
+    },
+    {
+     "at": "2027-01-02T18:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4566606"
+    },
+    {
+     "at": "2027-01-02T21:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4566607"
+    },
+    {
+     "at": "2027-01-03T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4566448"
+    },
+    {
+     "at": "2027-01-03T15:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4566449"
+    },
+    {
+     "at": "2027-01-03T18:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4566450"
+    },
+    {
+     "at": "2027-01-04T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4566477"
+    },
+    {
+     "at": "2027-01-04T15:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4566478"
+    },
+    {
+     "at": "2027-01-04T18:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4566479"
+    },
+    {
+     "at": "2027-01-05T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4566506"
+    },
+    {
+     "at": "2027-01-05T15:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4566507"
+    },
+    {
+     "at": "2027-01-05T18:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4566508"
+    },
+    {
+     "at": "2027-01-06T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4566535"
+    },
+    {
+     "at": "2027-01-06T15:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4566536"
+    },
+    {
+     "at": "2027-01-06T18:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/dune-part-three/4566537"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 110,
+   "url": "https://www.richlandcinemas.com/movie/hexed-2/",
+   "shows": [
+    {
+     "at": "2027-01-02T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hexed-2/4566587"
+    },
+    {
+     "at": "2027-01-03T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hexed-2/4566434"
+    },
+    {
+     "at": "2027-01-04T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hexed-2/4566463"
+    },
+    {
+     "at": "2027-01-05T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hexed-2/4566492"
+    },
+    {
+     "at": "2027-01-06T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/hexed-2/4566521"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": 98,
+   "url": "https://www.richlandcinemas.com/movie/the-angry-birds-movie-3/",
+   "shows": [
+    {
+     "at": "2027-01-02T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3/4566581"
+    },
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3/4566582"
+    },
+    {
+     "at": "2027-01-02T18:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3/4566583"
+    },
+    {
+     "at": "2027-01-02T20:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3/4566584"
+    },
+    {
+     "at": "2027-01-03T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3/4566429"
+    },
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3/4566430"
+    },
+    {
+     "at": "2027-01-03T18:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3/4566431"
+    },
+    {
+     "at": "2027-01-04T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3/4566458"
+    },
+    {
+     "at": "2027-01-04T15:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3/4566459"
+    },
+    {
+     "at": "2027-01-04T18:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3/4566460"
+    },
+    {
+     "at": "2027-01-05T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3/4566487"
+    },
+    {
+     "at": "2027-01-05T15:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3/4566488"
+    },
+    {
+     "at": "2027-01-05T18:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3/4566489"
+    },
+    {
+     "at": "2027-01-06T12:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3/4566516"
+    },
+    {
+     "at": "2027-01-06T15:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3/4566517"
+    },
+    {
+     "at": "2027-01-06T18:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3/4566518"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday RealD 3D Dolby 7.1",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://www.richlandcinemas.com/movie/avengers-doomsday-reald-3d-dolby-71/",
+   "shows": [
+    {
+     "at": "2027-01-02T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4566602"
+    },
+    {
+     "at": "2027-01-02T15:50",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4566603"
+    },
+    {
+     "at": "2027-01-03T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4566446"
+    },
+    {
+     "at": "2027-01-03T15:50",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4566447"
+    },
+    {
+     "at": "2027-01-04T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4566475"
+    },
+    {
+     "at": "2027-01-04T15:50",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4566476"
+    },
+    {
+     "at": "2027-01-05T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4566504"
+    },
+    {
+     "at": "2027-01-05T15:50",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4566505"
+    },
+    {
+     "at": "2027-01-06T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4566533"
+    },
+    {
+     "at": "2027-01-06T15:50",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-reald-3d-dolby-71/4566534"
+    }
+   ]
+  },
+  {
+   "title": "Ebenezer",
+   "rating": "PG-13",
+   "runtime_min": 116,
+   "url": "https://www.richlandcinemas.com/movie/ebenezer/",
+   "shows": [
+    {
+     "at": "2027-01-02T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4566608"
+    },
+    {
+     "at": "2027-01-02T15:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4625711"
+    },
+    {
+     "at": "2027-01-02T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4566609"
+    },
+    {
+     "at": "2027-01-02T21:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4566610"
+    },
+    {
+     "at": "2027-01-03T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4566451"
+    },
+    {
+     "at": "2027-01-03T15:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4625707"
+    },
+    {
+     "at": "2027-01-03T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4566452"
+    },
+    {
+     "at": "2027-01-04T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4566480"
+    },
+    {
+     "at": "2027-01-04T15:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4625708"
+    },
+    {
+     "at": "2027-01-04T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4566481"
+    },
+    {
+     "at": "2027-01-05T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4566509"
+    },
+    {
+     "at": "2027-01-05T15:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4625709"
+    },
+    {
+     "at": "2027-01-05T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4566510"
+    },
+    {
+     "at": "2027-01-06T12:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4566538"
+    },
+    {
+     "at": "2027-01-06T15:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4625710"
+    },
+    {
+     "at": "2027-01-06T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/ebenezer/4566539"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 121,
+   "url": "https://www.richlandcinemas.com/movie/jumanji-open-world/",
+   "shows": [
+    {
+     "at": "2027-01-02T12:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world/4566589"
+    },
+    {
+     "at": "2027-01-02T15:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world/4566590"
+    },
+    {
+     "at": "2027-01-02T18:50",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world/4566591"
+    },
+    {
+     "at": "2027-01-02T21:40",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world/4566592"
+    },
+    {
+     "at": "2027-01-03T12:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world/4566436"
+    },
+    {
+     "at": "2027-01-03T15:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world/4566437"
+    },
+    {
+     "at": "2027-01-03T18:50",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world/4566438"
+    },
+    {
+     "at": "2027-01-04T12:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world/4566465"
+    },
+    {
+     "at": "2027-01-04T15:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world/4566466"
+    },
+    {
+     "at": "2027-01-04T18:50",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world/4566467"
+    },
+    {
+     "at": "2027-01-05T12:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world/4566494"
+    },
+    {
+     "at": "2027-01-05T15:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world/4566495"
+    },
+    {
+     "at": "2027-01-05T18:50",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world/4566496"
+    },
+    {
+     "at": "2027-01-06T12:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world/4566523"
+    },
+    {
+     "at": "2027-01-06T15:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world/4566524"
+    },
+    {
+     "at": "2027-01-06T18:50",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world/4566525"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3 RealD3D",
+   "rating": "PG",
+   "runtime_min": 98,
+   "url": "https://www.richlandcinemas.com/movie/the-angry-birds-movie-3-reald3d/",
+   "shows": [
+    {
+     "at": "2027-01-02T12:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3-reald3d/4566585"
+    },
+    {
+     "at": "2027-01-02T18:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3-reald3d/4566586"
+    },
+    {
+     "at": "2027-01-03T12:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3-reald3d/4566432"
+    },
+    {
+     "at": "2027-01-03T18:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3-reald3d/4566433"
+    },
+    {
+     "at": "2027-01-04T12:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3-reald3d/4566461"
+    },
+    {
+     "at": "2027-01-04T18:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3-reald3d/4566462"
+    },
+    {
+     "at": "2027-01-05T12:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3-reald3d/4566490"
+    },
+    {
+     "at": "2027-01-05T18:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3-reald3d/4566491"
+    },
+    {
+     "at": "2027-01-06T12:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3-reald3d/4566519"
+    },
+    {
+     "at": "2027-01-06T18:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/the-angry-birds-movie-3-reald3d/4566520"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday Dolby 7.1",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://www.richlandcinemas.com/movie/avengers-doomsday-dolby-71/",
+   "shows": [
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4566598"
+    },
+    {
+     "at": "2027-01-02T16:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4566599"
+    },
+    {
+     "at": "2027-01-02T19:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4566600"
+    },
+    {
+     "at": "2027-01-02T21:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4566601"
+    },
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4566443"
+    },
+    {
+     "at": "2027-01-03T16:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4566444"
+    },
+    {
+     "at": "2027-01-03T19:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4566445"
+    },
+    {
+     "at": "2027-01-04T13:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4566472"
+    },
+    {
+     "at": "2027-01-04T16:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4566473"
+    },
+    {
+     "at": "2027-01-04T19:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4566474"
+    },
+    {
+     "at": "2027-01-05T13:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4566501"
+    },
+    {
+     "at": "2027-01-05T16:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4566502"
+    },
+    {
+     "at": "2027-01-05T19:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4566503"
+    },
+    {
+     "at": "2027-01-06T13:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4566530"
+    },
+    {
+     "at": "2027-01-06T16:20",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4566531"
+    },
+    {
+     "at": "2027-01-06T19:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/avengers-doomsday-dolby-71/4566532"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": "R",
+   "runtime_min": 120,
+   "url": "https://www.richlandcinemas.com/movie/werwulf/",
+   "shows": [
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/werwulf/4566613"
+    },
+    {
+     "at": "2027-01-02T15:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/werwulf/4566614"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/werwulf/4566615"
+    },
+    {
+     "at": "2027-01-02T21:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/werwulf/4566616"
+    },
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/werwulf/4566455"
+    },
+    {
+     "at": "2027-01-03T15:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/werwulf/4566456"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/werwulf/4566457"
+    },
+    {
+     "at": "2027-01-04T13:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/werwulf/4566484"
+    },
+    {
+     "at": "2027-01-04T15:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/werwulf/4566485"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/werwulf/4566486"
+    },
+    {
+     "at": "2027-01-05T13:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/werwulf/4566513"
+    },
+    {
+     "at": "2027-01-05T15:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/werwulf/4566514"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/werwulf/4566515"
+    },
+    {
+     "at": "2027-01-06T13:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/werwulf/4566542"
+    },
+    {
+     "at": "2027-01-06T15:45",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/werwulf/4566543"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/werwulf/4566544"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World RealD 3D",
+   "rating": "PG-13",
+   "runtime_min": 121,
+   "url": "https://www.richlandcinemas.com/movie/jumanji-open-world-reald-3d/",
+   "shows": [
+    {
+     "at": "2027-01-02T15:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world-reald-3d/4566593"
+    },
+    {
+     "at": "2027-01-02T21:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world-reald-3d/4566594"
+    },
+    {
+     "at": "2027-01-03T15:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world-reald-3d/4566439"
+    },
+    {
+     "at": "2027-01-04T15:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world-reald-3d/4566468"
+    },
+    {
+     "at": "2027-01-05T15:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world-reald-3d/4566497"
+    },
+    {
+     "at": "2027-01-06T15:10",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/jumanji-open-world-reald-3d/4566526"
+    }
+   ]
+  },
+  {
+   "title": "Zero A.D. The Birth Of Christ",
+   "rating": "PG-13",
+   "runtime_min": 115,
+   "url": "https://www.richlandcinemas.com/movie/zero-ad-the-birth-of-christ/",
+   "shows": [
+    {
+     "at": "2027-01-02T15:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4566611"
+    },
+    {
+     "at": "2027-01-02T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4566612"
+    },
+    {
+     "at": "2027-01-03T15:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4566453"
+    },
+    {
+     "at": "2027-01-03T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4566454"
+    },
+    {
+     "at": "2027-01-04T15:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4566482"
+    },
+    {
+     "at": "2027-01-04T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4566483"
+    },
+    {
+     "at": "2027-01-05T15:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4566511"
+    },
+    {
+     "at": "2027-01-05T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4566512"
+    },
+    {
+     "at": "2027-01-06T15:15",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4566540"
+    },
+    {
+     "at": "2027-01-06T18:30",
+     "sold_out": false,
+     "url": "https://www.richlandcinemas.com/checkout/showing/zero-ad-the-birth-of-christ/4566541"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

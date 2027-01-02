@@ -1,0 +1,85 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "independence-cinemas",
+ "name": "Independence Cinemas",
+ "city": "joplin",
+ "area": "Independence",
+ "region": "Parsons & Independence",
+ "url": "https://independencecinemas.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://independencecinemas.com/",
+   "shows": [
+    {
+     "at": "2027-01-02T12:00",
+     "sold_out": false,
+     "url": "https://independencecinemas.com/"
+    },
+    {
+     "at": "2027-01-02T15:30",
+     "sold_out": false,
+     "url": "https://independencecinemas.com/"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://independencecinemas.com/"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://independencecinemas.com/"
+    },
+    {
+     "at": "2027-01-03T17:30",
+     "sold_out": false,
+     "url": "https://independencecinemas.com/"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 126,
+   "url": "https://independencecinemas.com/",
+   "shows": [
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://independencecinemas.com/"
+    },
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://independencecinemas.com/"
+    },
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://independencecinemas.com/"
+    },
+    {
+     "at": "2027-01-03T14:30",
+     "sold_out": false,
+     "url": "https://independencecinemas.com/"
+    },
+    {
+     "at": "2027-01-03T18:00",
+     "sold_out": false,
+     "url": "https://independencecinemas.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,55 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "pierres-victor",
+ "name": "Pierre's Theatre",
+ "city": "idahofalls",
+ "area": "Victor",
+ "region": "Teton Valley",
+ "url": "https://pierrestheatre.com",
+ "films": [
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=z0tkk47nezsg3hkhx4d4t9he2w",
+   "shows": [
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/298?siteToken=z0tkk47nezsg3hkhx4d4t9he2w"
+    },
+    {
+     "at": "2027-01-03T16:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/299?siteToken=z0tkk47nezsg3hkhx4d4t9he2w"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=z0tkk47nezsg3hkhx4d4t9he2w",
+   "shows": [
+    {
+     "at": "2027-01-08T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/292?siteToken=z0tkk47nezsg3hkhx4d4t9he2w"
+    },
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/293?siteToken=z0tkk47nezsg3hkhx4d4t9he2w"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

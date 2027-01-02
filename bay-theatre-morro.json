@@ -1,0 +1,111 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "bay-theatre-morro",
+ "name": "Bay Theatre",
+ "city": "slo",
+ "area": "Morro Bay",
+ "region": "Coast",
+ "url": "https://www.morrobaymovie.com/",
+ "films": [
+  {
+   "title": "Three Stooges Shorts",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.morrobaymovie.com/the-three-stooges",
+   "shows": [
+    {
+     "at": "2027-01-02T12:30",
+     "sold_out": false,
+     "url": "https://www.morrobaymovie.com/the-three-stooges"
+    }
+   ]
+  },
+  {
+   "title": "Wild Horse Nine",
+   "rating": "R",
+   "runtime_min": 116,
+   "url": "https://www.morrobaymovie.com/wild-horse-nine",
+   "shows": [
+    {
+     "at": "2027-01-02T16:15",
+     "sold_out": false,
+     "url": "https://www.morrobaymovie.com/wild-horse-nine"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://www.morrobaymovie.com/wild-horse-nine"
+    },
+    {
+     "at": "2027-01-03T13:15",
+     "sold_out": false,
+     "url": "https://www.morrobaymovie.com/wild-horse-nine"
+    },
+    {
+     "at": "2027-01-03T16:00",
+     "sold_out": false,
+     "url": "https://www.morrobaymovie.com/wild-horse-nine"
+    },
+    {
+     "at": "2027-01-05T16:15",
+     "sold_out": false,
+     "url": "https://www.morrobaymovie.com/wild-horse-nine"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://www.morrobaymovie.com/wild-horse-nine"
+    },
+    {
+     "at": "2027-01-06T16:15",
+     "sold_out": false,
+     "url": "https://www.morrobaymovie.com/wild-horse-nine"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://www.morrobaymovie.com/wild-horse-nine"
+    }
+   ]
+  },
+  {
+   "title": "The Breakfast Club",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.morrobaymovie.com/the-breakfast-club",
+   "shows": [
+    {
+     "at": "2027-01-04T17:30",
+     "sold_out": false,
+     "url": "https://www.morrobaymovie.com/the-breakfast-club"
+    }
+   ]
+  },
+  {
+   "title": "The Debut",
+   "rating": "R",
+   "runtime_min": 105,
+   "url": "https://www.morrobaymovie.com/the-debut",
+   "shows": [
+    {
+     "at": "2027-01-08T16:15",
+     "sold_out": false,
+     "url": "https://www.morrobaymovie.com/the-debut"
+    },
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://www.morrobaymovie.com/the-debut"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

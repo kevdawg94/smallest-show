@@ -1,0 +1,47 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "depere-cinema",
+ "name": "De Pere Cinema",
+ "city": "centralwi",
+ "area": "De Pere",
+ "region": "Green Bay & Fox Valley",
+ "url": "https://www.getreelcinemas.com/de-pere-cinema",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.getreelcinemas.com/de-pere-cinema",
+   "shows": [
+    {
+     "at": "2027-01-02T13:15",
+     "sold_out": false,
+     "url": "https://www.getreelcinemas.com/de-pere-cinema"
+    },
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://www.getreelcinemas.com/de-pere-cinema"
+    },
+    {
+     "at": "2027-01-02T19:15",
+     "sold_out": false,
+     "url": "https://www.getreelcinemas.com/de-pere-cinema"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://www.getreelcinemas.com/de-pere-cinema"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

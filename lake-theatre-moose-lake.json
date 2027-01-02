@@ -1,0 +1,37 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "lake-theatre-moose-lake",
+ "name": "Lake Theatre",
+ "city": "duluth",
+ "area": "Moose Lake",
+ "region": "Cloquet",
+ "url": "https://mooselaketheater.com/",
+ "films": [
+  {
+   "title": "Avengers Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://mooselaketheater.com/",
+   "shows": [
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://mooselaketheater.com/"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://mooselaketheater.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

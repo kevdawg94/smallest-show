@@ -1,0 +1,50 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "world-kearney",
+ "name": "The World Theatre",
+ "city": "kearney",
+ "area": "Downtown Kearney",
+ "region": "Kearney",
+ "url": "https://www.theworldtheatre.org/",
+ "films": [
+  {
+   "title": "Paper Tiger",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theworldtheatre.org/movies/paper-tiger/",
+   "shows": [
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://theworldtheatre.square.site/tickets-to-paper-tiger"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://theworldtheatre.square.site/tickets-to-paper-tiger"
+    }
+   ]
+  },
+  {
+   "title": "Road House",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.theworldtheatre.org/movies/road-house/",
+   "shows": [
+    {
+     "at": "2027-01-08T19:30",
+     "sold_out": false,
+     "url": "https://theworldtheatre.square.site/tickets-to-road-house"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

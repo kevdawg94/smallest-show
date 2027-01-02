@@ -1,0 +1,42 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "grand-lander",
+ "name": "Grand Theatre",
+ "city": "lander",
+ "area": "Lander",
+ "region": "Lander",
+ "url": "https://barrycinemas.com/grand-theater-lander",
+ "films": [
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 121,
+   "url": "https://barrycinemas.com/grand-theater-lander/movie/28647",
+   "shows": [
+    {
+     "at": "2027-01-02T18:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/grand-theater-lander/tickets/4cd6077d-8e04-f211-98e6-002248bb5887"
+    },
+    {
+     "at": "2027-01-03T18:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/grand-theater-lander/tickets/4bd6077d-8e04-f211-98e6-002248bb5887"
+    },
+    {
+     "at": "2027-01-05T18:00",
+     "sold_out": false,
+     "url": "https://barrycinemas.com/grand-theater-lander/tickets/49d6077d-8e04-f211-98e6-002248bb5887"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

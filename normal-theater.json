@@ -1,0 +1,37 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "normal-theater",
+ "name": "Normal Theater",
+ "city": "peoria",
+ "area": "Uptown Normal",
+ "region": "Bloomington–Normal",
+ "url": "https://www.normaltheater.com/",
+ "films": [
+  {
+   "title": "Paper Tiger",
+   "rating": "R",
+   "runtime_min": 115,
+   "url": "https://tickets.normaltheater.com/websales/pages/info.aspx?evtinfo=594151~35dbfdce-d79f-4fa0-875c-6ed7bfd29434&",
+   "shows": [
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://tickets.normaltheater.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=594154~35dbfdce-d79f-4fa0-875c-6ed7bfd29434&"
+    },
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://tickets.normaltheater.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=594155~35dbfdce-d79f-4fa0-875c-6ed7bfd29434&"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

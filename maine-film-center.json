@@ -1,0 +1,370 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "maine-film-center",
+ "name": "Maine Film Center",
+ "city": "centralme",
+ "area": "Waterville",
+ "region": "Waterville",
+ "url": "https://www.watervillecreates.org/mainefilmcenter/home/",
+ "films": [
+  {
+   "title": "Balto",
+   "rating": null,
+   "runtime_min": 78,
+   "url": null,
+   "shows": [
+    {
+     "at": "2027-01-02T12:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=874201AQHQHCHMNQGJLKPVKVBBRGJNTPH"
+    },
+    {
+     "at": "2027-01-03T12:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=874202AKPTRDRPCCHRMQDBQBCDDSBCQQN"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": null,
+   "runtime_min": 150,
+   "url": null,
+   "shows": [
+    {
+     "at": "2027-01-02T13:20",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879002AVGSVVMNTGPPPBRCBLRJRNJDMBS"
+    },
+    {
+     "at": "2027-01-02T16:15",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879403AKKCVDTTDKSLBMMJMQLRJBBVTBG"
+    },
+    {
+     "at": "2027-01-02T19:10",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879404ATMTDPCTJLSRHDLNDJBVQTCSBLV"
+    },
+    {
+     "at": "2027-01-03T13:20",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879003AKGRNJNKRCVNVGJTTRCBRLVMVLD"
+    },
+    {
+     "at": "2027-01-03T16:15",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879405AQKGTKRSNNHDPRDQKCCRSBGHTNQ"
+    },
+    {
+     "at": "2027-01-03T19:10",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879406ASHMSNVLKPCLKVKRJCCBSJKHLLB"
+    },
+    {
+     "at": "2027-01-04T13:20",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879004APKCTJKQKGDQLTMRGDDLGNRKCRJ"
+    },
+    {
+     "at": "2027-01-04T16:15",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879407ANQSVSDBSCRKDBNVKMGQKPQNTJK"
+    },
+    {
+     "at": "2027-01-04T19:10",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879408ADRGPGJDJNTBVHCNKGRHVHCCCQJ"
+    },
+    {
+     "at": "2027-01-05T13:20",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879005ALKBRGLKSRGKNLDMHQBBVVTKSJT"
+    },
+    {
+     "at": "2027-01-05T16:15",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879201AHVDSLGBJVKSQMPKHBHMLLDMQMR"
+    },
+    {
+     "at": "2027-01-05T19:10",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879202ARBMMQLMJMHPDJSHBGTJGCMRBMC"
+    },
+    {
+     "at": "2027-01-06T13:20",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879006AJBBMBSRNCVLVBVJVJBTRLDGMKT"
+    },
+    {
+     "at": "2027-01-06T16:15",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879409AMTCQPGTHCTMNBNQLTTRHKMBHKH"
+    },
+    {
+     "at": "2027-01-06T19:10",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879410AKNNRCTBMBBPGVJVLJHDTTMCCRL"
+    },
+    {
+     "at": "2027-01-07T13:20",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879007AVRDDVTSCVBVNPLCNMCDGKRSRBM"
+    },
+    {
+     "at": "2027-01-07T16:15",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879411AJLBSGCCRLDKKTRQPLHMKRBTSVV"
+    },
+    {
+     "at": "2027-01-07T19:10",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879412ACRNSVBMLSSSQNHGSTLBHDQSLHV"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": null,
+   "runtime_min": 120,
+   "url": null,
+   "shows": [
+    {
+     "at": "2027-01-02T13:40",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=878402AKTDNCNQVBSPQRKNTVQNBTSNCMR"
+    },
+    {
+     "at": "2027-01-02T16:20",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=878803AMHMHGRMJQSNTSDSSRDLLSHGBMM"
+    },
+    {
+     "at": "2027-01-02T18:50",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=878804APCVRHMSQBDNBMHLDSCCDQKGTGQ"
+    },
+    {
+     "at": "2027-01-03T13:40",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=878403AJBTHHDNLMVGJKPGDVQDTBLTPGM"
+    },
+    {
+     "at": "2027-01-03T16:20",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=878805AQCKLCRQLLPVGDNLBQJKPBTJGLQ"
+    },
+    {
+     "at": "2027-01-03T18:50",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=878806ANCSPLRCNHMHPCQCDTPLDHQGGQN"
+    },
+    {
+     "at": "2027-01-04T13:40",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=878404APQSSMHHKCVQMHVPGKDTTGKVPLS"
+    },
+    {
+     "at": "2027-01-04T16:20",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=878807ASHDPHKHPSVHMDHVQHMTSBBLHND"
+    },
+    {
+     "at": "2027-01-04T18:50",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=878808ADMPHGPCTCGBCRCRLDRPSNKJCHQ"
+    },
+    {
+     "at": "2027-01-05T13:40",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=878405AQNLCLGDLDRVRTCQLGCLHJSTLQG"
+    },
+    {
+     "at": "2027-01-05T16:20",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=878601APQCVTVTJDRTQDGJBCDVPMSNPQS"
+    },
+    {
+     "at": "2027-01-05T18:50",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=878602ATHJPMLSJJRGBHQGPTTMKRGKRKR"
+    },
+    {
+     "at": "2027-01-06T13:40",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=878406AKQCVSGVPTBJSSDBSQMRTNCQTCT"
+    },
+    {
+     "at": "2027-01-06T16:20",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=878809ATGJPHPLVBLCJRNHNKQTMBSLRNV"
+    },
+    {
+     "at": "2027-01-06T18:50",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=878810ASRHKLCMNJMTJMJVRGRVHGRKVSK"
+    },
+    {
+     "at": "2027-01-07T13:40",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=878407ARQKVQVJCCDRVHPPBVRLKRTSBDL"
+    },
+    {
+     "at": "2027-01-07T16:20",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=878811AKRBLKKPDHVQPGMDRRRTVBGDVMC"
+    },
+    {
+     "at": "2027-01-07T18:50",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=878812AMTJKDSSHTHBJNCDSKJCVTJQBMC"
+    }
+   ]
+  },
+  {
+   "title": "Elsinore",
+   "rating": null,
+   "runtime_min": 111,
+   "url": null,
+   "shows": [
+    {
+     "at": "2027-01-02T14:30",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879602AKVMDTCDCHNJGCKNHJBVVRBQQKM"
+    },
+    {
+     "at": "2027-01-02T16:45",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=880003ATSKBRBSKNKJVTGLJKDTQJHLMGR"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=880004ABLBVMJSPLLRSCRLSHVGGRRBLMD"
+    },
+    {
+     "at": "2027-01-03T14:30",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879603ASGBHSTNCSJKCDHJNNMQRMLQSCP"
+    },
+    {
+     "at": "2027-01-03T16:45",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=880005ACHDBKJHHJSLMPHMHMMCMQTMHVD"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=880006AVBTKPGGJRKNHTDLPPLBNKSQHLT"
+    },
+    {
+     "at": "2027-01-04T14:30",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879604AHCNJBQCCMQLKLVJBTGBLSDLKMQ"
+    },
+    {
+     "at": "2027-01-04T16:45",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=880007ARKVQKJVHPBKRRGMCNKHKVQTGTL"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=880008ALTCDCLMHKNCNBLRGSBDVPNKNTM"
+    },
+    {
+     "at": "2027-01-05T14:30",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879605ARCSGHSNVGRKSVDNPVDGVRLSJPK"
+    },
+    {
+     "at": "2027-01-05T16:45",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879801ADDHMKVTDNLRNJCHDGMBHMMHHLN"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879802AHRCJJPLTDPSGCPBQRMLHBPPGSK"
+    },
+    {
+     "at": "2027-01-06T14:30",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879606AHTJRLBHDRQTLGNDHCSRVDQRTLM"
+    },
+    {
+     "at": "2027-01-06T16:45",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=880009ALGDMGSCDHDMTJKBKHVJTTTQCGR"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=880010AQPSLBBPSTVHTMKPCCDPHJDMVHS"
+    },
+    {
+     "at": "2027-01-07T14:30",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=879607APRCKPBBDSVNCMPKJKCCTSBMMRT"
+    },
+    {
+     "at": "2027-01-07T16:45",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=880011AHNLQQMCMMVDNTBQGSHVGDSLLHR"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=880012ACRQBJMSNGKSBGHBJVRPGHVNMKP"
+    }
+   ]
+  },
+  {
+   "title": "Artificial",
+   "rating": null,
+   "runtime_min": 140,
+   "url": null,
+   "shows": [
+    {
+     "at": "2027-01-08T12:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=870001AGHQQLLTRGBGHVNRGPTNNNNLTJS"
+    }
+   ]
+  },
+  {
+   "title": "Tender Loving Care",
+   "rating": null,
+   "runtime_min": 107,
+   "url": null,
+   "shows": [
+    {
+     "at": "2027-01-08T12:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=869801ADLVVSRSQCQBVGQPBVLRLVHDSTT"
+    }
+   ]
+  },
+  {
+   "title": "The Debut",
+   "rating": null,
+   "runtime_min": 105,
+   "url": null,
+   "shows": [
+    {
+     "at": "2027-01-08T12:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/watervillecreates/website/ChooseSeats.aspx?EventInstanceId=869601AVBMVDMPNPPTSPCGKJQTNPGQHTB"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

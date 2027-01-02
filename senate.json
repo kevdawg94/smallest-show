@@ -1,0 +1,32 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "senate",
+ "name": "Senate",
+ "city": "detroit",
+ "area": "Southwest Detroit",
+ "region": "Detroit",
+ "url": "https://www.senatetheater.com/movies",
+ "films": [
+  {
+   "title": "M (1931) A Fritz Lang Film",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.senatetheater.com/events-input/m-1931-a-fritz-lang-film",
+   "shows": [
+    {
+     "at": "2027-01-02T20:00",
+     "sold_out": false,
+     "url": "https://app.gopassage.com/events/m-1931-a-fritz-lang-film"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

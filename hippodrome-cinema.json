@@ -1,0 +1,93 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "hippodrome-cinema",
+ "name": "Hippodrome Cinema",
+ "city": "gainesville",
+ "area": "Downtown Gainesville",
+ "region": "Gainesville",
+ "url": "https://thehipp.org/cinema",
+ "films": [
+  {
+   "title": "Bitter Christmas",
+   "rating": null,
+   "runtime_min": 122,
+   "url": null,
+   "shows": [
+    {
+     "at": "2027-01-02T15:30",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/hippodromestatetheatre/website/ChooseSeats.aspx?EventInstanceId=99805AJVSRHNLQGSRPLNCGGJCMJSBJQDR"
+    },
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/hippodromestatetheatre/website/ChooseSeats.aspx?EventInstanceId=99806APBNQRJSVPMGCBRCGDHNCSKCKKSP"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": null,
+   "runtime_min": 122,
+   "url": null,
+   "shows": [
+    {
+     "at": "2027-01-02T18:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/hippodromestatetheatre/website/ChooseSeats.aspx?EventInstanceId=101801AVSHLGMPQTDNPMVCVCDQQRKRTVP"
+    },
+    {
+     "at": "2027-01-03T18:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/hippodromestatetheatre/website/ChooseSeats.aspx?EventInstanceId=101802ANJVCSDRDTVNJGLTJDPNLVQCPLM"
+    },
+    {
+     "at": "2027-01-07T18:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/hippodromestatetheatre/website/ChooseSeats.aspx?EventInstanceId=101803AKGGDCHVKDSSRNLQSPQJVDPBQVN"
+    },
+    {
+     "at": "2027-01-08T20:30",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/hippodromestatetheatre/website/ChooseSeats.aspx?EventInstanceId=101804AVCQBBNVPPTBNNVQRLTPPTTSTDC"
+    }
+   ]
+  },
+  {
+   "title": "Paper Tiger",
+   "rating": null,
+   "runtime_min": 114,
+   "url": null,
+   "shows": [
+    {
+     "at": "2027-01-02T20:30",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/hippodromestatetheatre/website/ChooseSeats.aspx?EventInstanceId=102201ANHKQVJDDHJNTBVQRLJSSQSBBSQ"
+    },
+    {
+     "at": "2027-01-03T15:30",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/hippodromestatetheatre/website/ChooseSeats.aspx?EventInstanceId=102202AKDRNVNQLLVGJHVNQVDCHJNPDGH"
+    },
+    {
+     "at": "2027-01-07T20:30",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/hippodromestatetheatre/website/ChooseSeats.aspx?EventInstanceId=102203AQVDKHVPBCKJRNLJTMQRCNTQJDH"
+    },
+    {
+     "at": "2027-01-08T18:00",
+     "sold_out": false,
+     "url": "https://system.spektrix.com/hippodromestatetheatre/website/ChooseSeats.aspx?EventInstanceId=102204APPJVPVGQLHDMQLBBPJMGCRQGVM"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

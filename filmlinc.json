@@ -1,0 +1,477 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "filmlinc",
+ "name": "Film at Lincoln Center",
+ "city": "nyc",
+ "area": "Upper West Side",
+ "region": "Uptown Manhattan",
+ "url": "https://www.filmlinc.org/now-playing/",
+ "films": [
+  {
+   "title": "All of a Sudden",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.filmlinc.org/films/all-of-a-sudden/",
+   "shows": [
+    {
+     "at": "2027-01-02T12:10",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85820/85823",
+     "venue": "Howard Gilman"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85820/85824",
+     "venue": "Howard Gilman"
+    },
+    {
+     "at": "2027-01-03T12:10",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85820/85825",
+     "venue": "Howard Gilman"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85820/85826",
+     "venue": "Howard Gilman"
+    },
+    {
+     "at": "2027-01-04T12:10",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85820/85827",
+     "venue": "Howard Gilman"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85820/85828",
+     "venue": "Howard Gilman"
+    },
+    {
+     "at": "2027-01-05T14:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85820/85829",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-06T12:10",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85820/85850",
+     "venue": "Howard Gilman"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85820/85851",
+     "venue": "Howard Gilman"
+    },
+    {
+     "at": "2027-01-07T12:10",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85820/85852",
+     "venue": "Howard Gilman"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85820/85853",
+     "venue": "Howard Gilman"
+    }
+   ]
+  },
+  {
+   "title": "Minotaur",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.filmlinc.org/films/minotaur/",
+   "shows": [
+    {
+     "at": "2027-01-02T12:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85810/85812",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85810/85816",
+     "venue": "Howard Gilman"
+    },
+    {
+     "at": "2027-01-03T12:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85810/85813",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-03T16:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85810/85817",
+     "venue": "Howard Gilman"
+    },
+    {
+     "at": "2027-01-04T12:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85810/85814",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-04T16:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85810/85818",
+     "venue": "Howard Gilman"
+    },
+    {
+     "at": "2027-01-05T12:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85810/85819",
+     "venue": "Howard Gilman"
+    },
+    {
+     "at": "2027-01-06T12:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85810/85846",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-06T16:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85810/85847",
+     "venue": "Howard Gilman"
+    },
+    {
+     "at": "2027-01-07T12:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85810/85848",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-07T16:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85810/85849",
+     "venue": "Howard Gilman"
+    }
+   ]
+  },
+  {
+   "title": "Goodbye South, Goodbye",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.filmlinc.org/films/goodbye-south-goodbye/",
+   "shows": [
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85311",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-02T15:30",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85312",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-02T18:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85313",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-02T20:30",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85314",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85315",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-03T15:30",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85316",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-03T18:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85317",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-03T20:30",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85318",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-04T13:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85319",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-04T15:30",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85320",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-04T18:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85321",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-04T20:30",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85322",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-05T13:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85323",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-05T15:30",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85324",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-05T18:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85325",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-05T20:30",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85326",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-06T13:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85327",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-06T15:30",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85328",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-06T18:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85329",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-06T20:30",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85330",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-07T13:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85331",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-07T15:30",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85332",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-07T18:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85333",
+     "venue": "Walter Reade"
+    },
+    {
+     "at": "2027-01-07T20:30",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85306/85334",
+     "venue": "Walter Reade"
+    }
+   ]
+  },
+  {
+   "title": "La Gradiva",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.filmlinc.org/films/la-gradiva/",
+   "shows": [
+    {
+     "at": "2027-01-02T15:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85830/85834",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-02T18:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85830/85835",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-02T21:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85830/85836",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-03T15:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85830/85837",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-03T18:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85830/85838",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-03T21:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85830/85839",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-04T15:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85830/85840",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-04T18:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85830/85841",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-04T21:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85830/85842",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-05T15:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85830/85843",
+     "venue": "Howard Gilman"
+    },
+    {
+     "at": "2027-01-05T18:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85830/85844",
+     "venue": "Howard Gilman"
+    },
+    {
+     "at": "2027-01-05T21:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85830/85845",
+     "venue": "Howard Gilman"
+    },
+    {
+     "at": "2027-01-06T15:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85830/85854",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-06T18:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85830/85855",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-06T21:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85830/85856",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-07T15:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85830/85857",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-07T18:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85830/85858",
+     "venue": "Francesca Beale"
+    },
+    {
+     "at": "2027-01-07T21:15",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85830/85859",
+     "venue": "Francesca Beale"
+    }
+   ]
+  },
+  {
+   "title": "Day in Country + La Pivellina",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.filmlinc.org/films/day-in-country-la-pivellina/",
+   "shows": [
+    {
+     "at": "2027-01-08T15:00",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85692/85693",
+     "venue": "Walter Reade"
+    }
+   ]
+  },
+  {
+   "title": "Melvin and Howard",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.filmlinc.org/films/melvin-and-howard/",
+   "shows": [
+    {
+     "at": "2027-01-08T18:00",
+     "sold_out": true,
+     "url": "https://purchase.filmlinc.org/85694/85695",
+     "venue": "Walter Reade"
+    }
+   ]
+  },
+  {
+   "title": "I Can No Longer Hear Guitar",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.filmlinc.org/films/i-can-no-longer-hear-guitar/",
+   "shows": [
+    {
+     "at": "2027-01-08T20:45",
+     "sold_out": false,
+     "url": "https://purchase.filmlinc.org/85696/85697",
+     "venue": "Walter Reade"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

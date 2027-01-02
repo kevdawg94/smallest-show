@@ -1,0 +1,62 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "joy-cinema",
+ "name": "Joy Cinema & Pub",
+ "city": "portland",
+ "area": "Tigard",
+ "region": "Suburbs",
+ "url": "https://www.thejoycinema.com/",
+ "films": [
+  {
+   "title": "AVENGERS: DOOMSDAY",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.thejoycinema.com/",
+   "shows": [
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://www.thejoycinema.com/"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://www.thejoycinema.com/"
+    },
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://www.thejoycinema.com/"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://www.thejoycinema.com/"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://www.thejoycinema.com/"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://www.thejoycinema.com/"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://www.thejoycinema.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

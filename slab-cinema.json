@@ -1,0 +1,37 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "slab-cinema",
+ "name": "Slab Cinema ArtHouse",
+ "city": "sanantonio",
+ "area": "Blue Star, Southtown",
+ "region": "Southtown & Downtown",
+ "url": "https://www.slabcinemaarthouse.com/",
+ "films": [
+  {
+   "title": "Uncut Gems",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.slabcinemaarthouse.com/event-details/uncut-gems",
+   "shows": [
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://www.slabcinemaarthouse.com/event-details/uncut-gems"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://www.slabcinemaarthouse.com/event-details/uncut-gems-2"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

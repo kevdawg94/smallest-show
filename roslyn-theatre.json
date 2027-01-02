@@ -1,0 +1,45 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "roslyn-theatre",
+ "name": "Roslyn Theatre",
+ "city": "yakima",
+ "area": "Roslyn",
+ "region": "Kittitas Valley",
+ "url": "https://www.roslyntheatre.com/",
+ "films": [
+  {
+   "title": "Avengers Doomsday",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.simpletix.com/e/avengers-doomsday-tickets-293230",
+   "shows": [
+    {
+     "at": "2027-01-02T18:00",
+     "sold_out": false,
+     "url": "https://www.simpletix.com/e/avengers-doomsday-tickets-293230"
+    }
+   ]
+  },
+  {
+   "title": "Dune Part Three",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.simpletix.com/e/dune-part-three-tickets-306373",
+   "shows": [
+    {
+     "at": "2027-01-08T18:00",
+     "sold_out": false,
+     "url": "https://www.simpletix.com/e/dune-part-three-tickets-306373"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

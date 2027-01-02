@@ -1,0 +1,73 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "lincoln-theatre-mount-vernon",
+ "name": "Lincoln Theatre",
+ "city": "northsound",
+ "area": "Mount Vernon",
+ "region": "Mount Vernon & Anacortes",
+ "url": "https://lincolntheatre.org/calendar",
+ "films": [
+  {
+   "title": "The Odyssey",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lincolntheatre.org/calendar",
+   "shows": [
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://lincolntheatre.org/film-odyssey"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://lincolntheatre.org/film-odyssey"
+    },
+    {
+     "at": "2027-01-03T17:45",
+     "sold_out": false,
+     "url": "https://lincolntheatre.org/film-odyssey"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://lincolntheatre.org/film-odyssey"
+    }
+   ]
+  },
+  {
+   "title": "The Producers",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lincolntheatre.org/calendar",
+   "shows": [
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://lincolntheatre.org/film-producers"
+    }
+   ]
+  },
+  {
+   "title": "Wild Horse Nine",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lincolntheatre.org/calendar",
+   "shows": [
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://lincolntheatre.org/film-wild-horse-nine"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,42 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "canton-rialto",
+ "name": "Rialto Theatre",
+ "city": "nepa",
+ "area": "Canton",
+ "region": "Sayre",
+ "url": "https://cantonrialto.org/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=661vs0s0xs66jpbt8q5ksvc1tc",
+   "shows": [
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/972?siteToken=661vs0s0xs66jpbt8q5ksvc1tc"
+    },
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/973?siteToken=661vs0s0xs66jpbt8q5ksvc1tc"
+    },
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/975?siteToken=661vs0s0xs66jpbt8q5ksvc1tc"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,37 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "green-light",
+ "name": "Green Light Cinema",
+ "city": "tampa",
+ "area": "Downtown St. Petersburg",
+ "region": "St. Petersburg & the beaches",
+ "url": "https://greenlightstpete.com/",
+ "films": [
+  {
+   "title": "Tender Loving Care",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=kegxkyy004b7bm6apwhtgcm274",
+   "shows": [
+    {
+     "at": "2027-01-08T15:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3737?siteToken=kegxkyy004b7bm6apwhtgcm274"
+    },
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3738?siteToken=kegxkyy004b7bm6apwhtgcm274"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,68 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "historic-howell",
+ "name": "Historic Howell Theater",
+ "city": "detroit",
+ "area": "Howell",
+ "region": "Suburbs",
+ "url": "https://www.historichowelltheater.com/",
+ "films": [
+  {
+   "title": "A Clockwork Orange (1972)",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://www.historichowelltheater.com/showtimes-/2027/1/4/a-clockwork-orange-1972",
+   "shows": [
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://www.historichowelltheater.com/showtimes-/2027/1/4/a-clockwork-orange-1972"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.historichowelltheater.com/showtimes-/2027/1/8/jumanji-open-world",
+   "shows": [
+    {
+     "at": "2027-01-08T16:00",
+     "sold_out": false,
+     "url": "https://www.historichowelltheater.com/showtimes-/2027/1/8/jumanji-open-world"
+    },
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://www.historichowelltheater.com/showtimes-/2027/1/8/jumanji-open-world"
+    }
+   ]
+  },
+  {
+   "title": "The Debut",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://www.historichowelltheater.com/showtimes-/2027/1/8/the-debut",
+   "shows": [
+    {
+     "at": "2027-01-08T16:00",
+     "sold_out": false,
+     "url": "https://www.historichowelltheater.com/showtimes-/2027/1/8/the-debut"
+    },
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://www.historichowelltheater.com/showtimes-/2027/1/8/the-debut"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

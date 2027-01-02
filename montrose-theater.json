@@ -1,0 +1,55 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "montrose-theater",
+ "name": "Montrose Theater",
+ "city": "nepa",
+ "area": "Montrose",
+ "region": "Tunkhannock & the Endless Mountains",
+ "url": "https://www.historicmontrosetheater.org/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.historicmontrosetheater.org/event-details/avengers-doomsday-2027-01-02-15-00",
+   "shows": [
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://www.historicmontrosetheater.org/event-details/avengers-doomsday-2027-01-02-15-00"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://www.historicmontrosetheater.org/event-details/avengers-doomsday-2027-01-02-19-00"
+    },
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://www.historicmontrosetheater.org/event-details/avengers-doomsday-2027-01-03-15-00"
+    }
+   ]
+  },
+  {
+   "title": "HERSHEY",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.historicmontrosetheater.org/event-details/hershey-2027-01-08-18-00",
+   "shows": [
+    {
+     "at": "2027-01-08T18:00",
+     "sold_out": false,
+     "url": "https://www.historicmontrosetheater.org/event-details/hershey-2027-01-08-18-00"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

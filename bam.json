@@ -1,0 +1,586 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "bam",
+ "name": "BAM Rose Cinemas",
+ "city": "nyc",
+ "area": "Fort Greene",
+ "region": "Brooklyn",
+ "url": "https://www.bam.org/film",
+ "films": [
+  {
+   "title": "All of a Sudden",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.bam.org/film/2026/all-of-a-sudden",
+   "shows": [
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/all-of-a-sudden#performanceHeader"
+    },
+    {
+     "at": "2027-01-02T19:15",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/all-of-a-sudden#performanceHeader"
+    },
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/all-of-a-sudden#performanceHeader"
+    },
+    {
+     "at": "2027-01-03T19:15",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/all-of-a-sudden#performanceHeader"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/all-of-a-sudden#performanceHeader"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/all-of-a-sudden#performanceHeader"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/all-of-a-sudden#performanceHeader"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.bam.org/film/2026/dune-part-three",
+   "shows": [
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/59536"
+    },
+    {
+     "at": "2027-01-02T16:20",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/59536"
+    },
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/59536"
+    },
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/59536"
+    },
+    {
+     "at": "2027-01-03T16:20",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/59536"
+    },
+    {
+     "at": "2027-01-03T19:30",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/59536"
+    },
+    {
+     "at": "2027-01-04T16:00",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/59536"
+    },
+    {
+     "at": "2027-01-04T19:15",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/59536"
+    },
+    {
+     "at": "2027-01-05T16:00",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/59536"
+    },
+    {
+     "at": "2027-01-05T19:15",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/59536"
+    },
+    {
+     "at": "2027-01-06T16:00",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/59536"
+    },
+    {
+     "at": "2027-01-06T19:15",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/59536"
+    }
+   ]
+  },
+  {
+   "title": "Tender Loving Care",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.bam.org/film/2026/tender-loving-care",
+   "shows": [
+    {
+     "at": "2027-01-02T13:10",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60397"
+    },
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60397"
+    },
+    {
+     "at": "2027-01-02T18:40",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60397"
+    },
+    {
+     "at": "2027-01-02T21:10",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60397"
+    },
+    {
+     "at": "2027-01-03T13:10",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60397"
+    },
+    {
+     "at": "2027-01-03T16:00",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60397"
+    },
+    {
+     "at": "2027-01-03T18:40",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60397"
+    },
+    {
+     "at": "2027-01-03T21:10",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60397"
+    },
+    {
+     "at": "2027-01-04T16:20",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60397"
+    },
+    {
+     "at": "2027-01-04T18:50",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60397"
+    },
+    {
+     "at": "2027-01-04T21:30",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60397"
+    },
+    {
+     "at": "2027-01-05T16:20",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60397"
+    },
+    {
+     "at": "2027-01-05T18:50",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60397"
+    },
+    {
+     "at": "2027-01-05T21:30",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60397"
+    },
+    {
+     "at": "2027-01-06T16:20",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60397"
+    },
+    {
+     "at": "2027-01-06T18:50",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60397"
+    },
+    {
+     "at": "2027-01-06T21:30",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60397"
+    }
+   ]
+  },
+  {
+   "title": "Wild Horse Nine",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.bam.org/film/2026/wild-horse-nine",
+   "shows": [
+    {
+     "at": "2027-01-02T13:15",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/wild-horse-nine#performanceHeader"
+    },
+    {
+     "at": "2027-01-02T16:15",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/wild-horse-nine#performanceHeader"
+    },
+    {
+     "at": "2027-01-03T13:15",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/wild-horse-nine#performanceHeader"
+    },
+    {
+     "at": "2027-01-03T16:15",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/wild-horse-nine#performanceHeader"
+    },
+    {
+     "at": "2027-01-04T16:15",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/wild-horse-nine#performanceHeader"
+    },
+    {
+     "at": "2027-01-04T21:15",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/wild-horse-nine#performanceHeader"
+    },
+    {
+     "at": "2027-01-05T16:15",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/wild-horse-nine#performanceHeader"
+    },
+    {
+     "at": "2027-01-05T21:15",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/wild-horse-nine#performanceHeader"
+    },
+    {
+     "at": "2027-01-06T16:15",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/wild-horse-nine#performanceHeader"
+    },
+    {
+     "at": "2027-01-06T21:15",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/wild-horse-nine#performanceHeader"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.bam.org/film/2026/werwulf",
+   "shows": [
+    {
+     "at": "2027-01-02T13:20",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60020"
+    },
+    {
+     "at": "2027-01-02T16:10",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60020"
+    },
+    {
+     "at": "2027-01-02T18:50",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60020"
+    },
+    {
+     "at": "2027-01-02T21:30",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60020"
+    },
+    {
+     "at": "2027-01-03T13:20",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60020"
+    },
+    {
+     "at": "2027-01-03T16:10",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60020"
+    },
+    {
+     "at": "2027-01-03T18:50",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60020"
+    },
+    {
+     "at": "2027-01-03T21:30",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60020"
+    },
+    {
+     "at": "2027-01-04T16:10",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60020"
+    },
+    {
+     "at": "2027-01-04T18:40",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60020"
+    },
+    {
+     "at": "2027-01-04T21:10",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60020"
+    },
+    {
+     "at": "2027-01-05T16:10",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60020"
+    },
+    {
+     "at": "2027-01-05T18:40",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60020"
+    },
+    {
+     "at": "2027-01-05T21:10",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60020"
+    },
+    {
+     "at": "2027-01-06T16:10",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60020"
+    },
+    {
+     "at": "2027-01-06T18:40",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60020"
+    },
+    {
+     "at": "2027-01-06T21:10",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60020"
+    }
+   ]
+  },
+  {
+   "title": "The Debut",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.bam.org/film/2026/the-debut",
+   "shows": [
+    {
+     "at": "2027-01-02T13:30",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60211"
+    },
+    {
+     "at": "2027-01-02T16:30",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60211"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60211"
+    },
+    {
+     "at": "2027-01-02T21:20",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60211"
+    },
+    {
+     "at": "2027-01-03T13:30",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60211"
+    },
+    {
+     "at": "2027-01-03T16:30",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60211"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60211"
+    },
+    {
+     "at": "2027-01-03T21:20",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60211"
+    },
+    {
+     "at": "2027-01-04T16:30",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60211"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60211"
+    },
+    {
+     "at": "2027-01-04T21:20",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60211"
+    },
+    {
+     "at": "2027-01-05T16:30",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60211"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60211"
+    },
+    {
+     "at": "2027-01-05T21:20",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60211"
+    },
+    {
+     "at": "2027-01-06T16:30",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60211"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60211"
+    },
+    {
+     "at": "2027-01-06T21:20",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60211"
+    }
+   ]
+  },
+  {
+   "title": "Elsinore",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.bam.org/film/2026/elsinore",
+   "shows": [
+    {
+     "at": "2027-01-02T16:50",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60272"
+    },
+    {
+     "at": "2027-01-03T16:50",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60272"
+    },
+    {
+     "at": "2027-01-04T16:30",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60272"
+    },
+    {
+     "at": "2027-01-05T16:30",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60272"
+    },
+    {
+     "at": "2027-01-06T16:30",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60272"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.bam.org/film/2026/club-kid",
+   "shows": [
+    {
+     "at": "2027-01-02T18:45",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/club-kid#performanceHeader"
+    },
+    {
+     "at": "2027-01-02T21:15",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/club-kid#performanceHeader"
+    },
+    {
+     "at": "2027-01-03T18:45",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/club-kid#performanceHeader"
+    },
+    {
+     "at": "2027-01-03T21:15",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/club-kid#performanceHeader"
+    },
+    {
+     "at": "2027-01-04T18:45",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/club-kid#performanceHeader"
+    },
+    {
+     "at": "2027-01-05T18:45",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/club-kid#performanceHeader"
+    },
+    {
+     "at": "2027-01-06T18:45",
+     "sold_out": false,
+     "url": "https://www.bam.org/film/2026/club-kid#performanceHeader"
+    }
+   ]
+  },
+  {
+   "title": "Artificial",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.bam.org/film/2026/artificial",
+   "shows": [
+    {
+     "at": "2027-01-07T16:10",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60523"
+    },
+    {
+     "at": "2027-01-07T18:40",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60523"
+    },
+    {
+     "at": "2027-01-07T21:15",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60523"
+    },
+    {
+     "at": "2027-01-08T13:10",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60523"
+    },
+    {
+     "at": "2027-01-08T16:10",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60523"
+    },
+    {
+     "at": "2027-01-08T18:40",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60523"
+    },
+    {
+     "at": "2027-01-08T21:15",
+     "sold_out": false,
+     "url": "https://commerce.bam.org/production/60523"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

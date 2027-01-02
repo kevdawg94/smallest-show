@@ -1,0 +1,88 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "morris-theatre",
+ "name": "Morris Theatre",
+ "city": "msp",
+ "area": "Morris",
+ "region": "Western Minnesota",
+ "url": "https://morristheatre.net/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=ns6gdetcv1d6wrqwkt0789kgw8",
+   "shows": [
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9164?siteToken=ns6gdetcv1d6wrqwkt0789kgw8"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9173?siteToken=ns6gdetcv1d6wrqwkt0789kgw8"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9165?siteToken=ns6gdetcv1d6wrqwkt0789kgw8"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9166?siteToken=ns6gdetcv1d6wrqwkt0789kgw8"
+    }
+   ]
+  },
+  {
+   "title": "Drummer Boy",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=ns6gdetcv1d6wrqwkt0789kgw8",
+   "shows": [
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9168?siteToken=ns6gdetcv1d6wrqwkt0789kgw8"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9174?siteToken=ns6gdetcv1d6wrqwkt0789kgw8"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9169?siteToken=ns6gdetcv1d6wrqwkt0789kgw8"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9170?siteToken=ns6gdetcv1d6wrqwkt0789kgw8"
+    }
+   ]
+  },
+  {
+   "title": "The Cabin in the Woods",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=ns6gdetcv1d6wrqwkt0789kgw8",
+   "shows": [
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/9143?siteToken=ns6gdetcv1d6wrqwkt0789kgw8"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

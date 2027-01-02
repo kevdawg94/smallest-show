@@ -1,0 +1,37 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "riviera-emmetsburg",
+ "name": "Riviera Theatre",
+ "city": "fairmont",
+ "area": "Emmetsburg, IA",
+ "region": "Iowa Lakes",
+ "url": "https://www.emmetsburgtheater.com/",
+ "films": [
+  {
+   "title": "Super Mario Galaxy Movie",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://www.emmetsburgtheater.com/",
+   "shows": [
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://www.emmetsburgtheater.com/"
+    },
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://www.emmetsburgtheater.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

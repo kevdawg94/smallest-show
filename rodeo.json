@@ -1,0 +1,76 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "rodeo",
+ "name": "Rodeo Cinema",
+ "city": "okc",
+ "area": "Stockyards City",
+ "region": "Downtown & Midtown",
+ "url": "https://rodeocinema.org/cinema/",
+ "films": [
+  {
+   "title": "Saturday Shorts – January",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://rodeocinema.org/events/saturday-shorts-january/",
+   "shows": [
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/saturday-shorts-january/"
+    }
+   ]
+  },
+  {
+   "title": "When Harry Met Sally",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://rodeocinema.org/events/when-harry-met-sally/",
+   "shows": [
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/when-harry-met-sally/"
+    }
+   ]
+  },
+  {
+   "title": "The Matrix",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://rodeocinema.org/events/the-matrix/",
+   "shows": [
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/the-matrix/"
+    }
+   ]
+  },
+  {
+   "title": "The Italian Job (1969)",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://rodeocinema.org/events/the-italian-job-1969/",
+   "shows": [
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/the-italian-job-1969/"
+    },
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://rodeocinema.org/events/the-italian-job-1969/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

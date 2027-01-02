@@ -1,0 +1,337 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "cinelounge-tiburon",
+ "name": "Cinelounge Tiburon",
+ "city": "bay",
+ "area": "Tiburon",
+ "region": "North Bay",
+ "url": "https://www.cineloungefilm.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://www.cineloungefilm.com/movie/avengers-doomsday/",
+   "shows": [
+    {
+     "at": "2027-01-02T10:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/avengers-doomsday/4546195"
+    },
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/avengers-doomsday/4546196"
+    },
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/avengers-doomsday/4546197"
+    },
+    {
+     "at": "2027-01-02T19:05",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/avengers-doomsday/4546198"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/avengers-doomsday/4546221"
+    },
+    {
+     "at": "2027-01-03T17:05",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/avengers-doomsday/4546222"
+    },
+    {
+     "at": "2027-01-03T20:10",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/avengers-doomsday/4546223"
+    },
+    {
+     "at": "2027-01-05T16:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/avengers-doomsday/4546231"
+    },
+    {
+     "at": "2027-01-05T19:15",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/avengers-doomsday/4546232"
+    },
+    {
+     "at": "2027-01-06T16:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/avengers-doomsday/4593746"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/avengers-doomsday/4593747"
+    },
+    {
+     "at": "2027-01-07T16:15",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/avengers-doomsday/4593754"
+    },
+    {
+     "at": "2027-01-07T19:40",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/avengers-doomsday/4593755"
+    }
+   ]
+  },
+  {
+   "title": "Dune Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://www.cineloungefilm.com/movie/dune-three/",
+   "shows": [
+    {
+     "at": "2027-01-02T10:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/dune-three/4546191"
+    },
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/dune-three/4546192"
+    },
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/dune-three/4546193"
+    },
+    {
+     "at": "2027-01-02T19:15",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/dune-three/4546194"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/dune-three/4546228"
+    },
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/dune-three/4546229"
+    },
+    {
+     "at": "2027-01-03T20:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/dune-three/4546230"
+    },
+    {
+     "at": "2027-01-05T16:05",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/dune-three/4546236"
+    },
+    {
+     "at": "2027-01-05T19:15",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/dune-three/4546237"
+    },
+    {
+     "at": "2027-01-06T16:10",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/dune-three/4593744"
+    },
+    {
+     "at": "2027-01-06T19:15",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/dune-three/4593745"
+    }
+   ]
+  },
+  {
+   "title": "The Debut",
+   "rating": "R",
+   "runtime_min": 105,
+   "url": "https://www.cineloungefilm.com/movie/the-debut-2/",
+   "shows": [
+    {
+     "at": "2027-01-02T10:30",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4546199"
+    },
+    {
+     "at": "2027-01-02T12:55",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4546200"
+    },
+    {
+     "at": "2027-01-02T15:15",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4546201"
+    },
+    {
+     "at": "2027-01-02T17:35",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4546202"
+    },
+    {
+     "at": "2027-01-02T19:55",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4546203"
+    },
+    {
+     "at": "2027-01-03T14:15",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4546224"
+    },
+    {
+     "at": "2027-01-03T16:30",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4546225"
+    },
+    {
+     "at": "2027-01-03T18:45",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4546226"
+    },
+    {
+     "at": "2027-01-03T21:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4546227"
+    },
+    {
+     "at": "2027-01-05T15:25",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4546233"
+    },
+    {
+     "at": "2027-01-05T17:40",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4546234"
+    },
+    {
+     "at": "2027-01-05T20:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4546235"
+    },
+    {
+     "at": "2027-01-06T15:25",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4593743"
+    },
+    {
+     "at": "2027-01-06T17:35",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4593742"
+    },
+    {
+     "at": "2027-01-06T19:55",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4593741"
+    },
+    {
+     "at": "2027-01-07T16:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4593751"
+    },
+    {
+     "at": "2027-01-07T18:20",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4593752"
+    },
+    {
+     "at": "2027-01-07T20:40",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4593753"
+    },
+    {
+     "at": "2027-01-08T13:45",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4593706"
+    },
+    {
+     "at": "2027-01-08T16:05",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4593707"
+    },
+    {
+     "at": "2027-01-08T18:15",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4593708"
+    },
+    {
+     "at": "2027-01-08T20:30",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-2/4593709"
+    }
+   ]
+  },
+  {
+   "title": "Dune Three CRYBABY MOMS",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://www.cineloungefilm.com/movie/dune-three-crybaby-moms/",
+   "shows": [
+    {
+     "at": "2027-01-05T11:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/dune-three-crybaby-moms/4632864"
+    }
+   ]
+  },
+  {
+   "title": "The Debut CRYBABY MOMS",
+   "rating": "R",
+   "runtime_min": 105,
+   "url": "https://www.cineloungefilm.com/movie/the-debut-crybaby-moms/",
+   "shows": [
+    {
+     "at": "2027-01-06T11:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-crybaby-moms/4636732"
+    },
+    {
+     "at": "2027-01-06T13:15",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/the-debut-crybaby-moms/4636733"
+    }
+   ]
+  },
+  {
+   "title": "Artificial",
+   "rating": null,
+   "runtime_min": 141,
+   "url": "https://www.cineloungefilm.com/movie/artificial/",
+   "shows": [
+    {
+     "at": "2027-01-07T16:25",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/artificial/4593749"
+    },
+    {
+     "at": "2027-01-07T19:40",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/artificial/4593750"
+    },
+    {
+     "at": "2027-01-08T14:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/artificial/4593705"
+    },
+    {
+     "at": "2027-01-08T17:05",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/artificial/4593704"
+    },
+    {
+     "at": "2027-01-08T20:00",
+     "sold_out": false,
+     "url": "https://www.cineloungefilm.com/checkout/showing/artificial/4593703"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

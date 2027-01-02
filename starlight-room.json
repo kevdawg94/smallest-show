@@ -1,0 +1,67 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "starlight-room",
+ "name": "Starlight Room",
+ "city": "olympic",
+ "area": "Port Townsend",
+ "region": "Port Townsend",
+ "url": "https://www.starlightroomtheatre.com/",
+ "films": [
+  {
+   "title": "The Debut",
+   "rating": "R",
+   "runtime_min": 105,
+   "url": "https://www.starlightroomtheatre.com/movie/the-debut/",
+   "shows": [
+    {
+     "at": "2027-01-02T12:45",
+     "sold_out": true,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/the-debut/4601618"
+    },
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": true,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/the-debut/4601616"
+    },
+    {
+     "at": "2027-01-02T19:15",
+     "sold_out": true,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/the-debut/4601617"
+    },
+    {
+     "at": "2027-01-03T12:45",
+     "sold_out": true,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/the-debut/4601621"
+    },
+    {
+     "at": "2027-01-03T16:00",
+     "sold_out": true,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/the-debut/4601619"
+    },
+    {
+     "at": "2027-01-03T19:15",
+     "sold_out": true,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/the-debut/4601620"
+    },
+    {
+     "at": "2027-01-07T16:00",
+     "sold_out": true,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/the-debut/4601622"
+    },
+    {
+     "at": "2027-01-07T19:15",
+     "sold_out": false,
+     "url": "https://www.starlightroomtheatre.com/checkout/showing/the-debut/4601623"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

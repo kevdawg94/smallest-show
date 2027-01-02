@@ -1,0 +1,329 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "salem-cinema",
+ "name": "Salem Cinema",
+ "city": "salem",
+ "area": "Grant",
+ "region": "Salem",
+ "url": "https://www.salemcinema.com/",
+ "films": [
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": 127,
+   "url": "https://www.salemcinema.com/movie/behemoth/",
+   "shows": [
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/behemoth/4599220"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/behemoth/4599221"
+    },
+    {
+     "at": "2027-01-05T16:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/behemoth/4599224"
+    },
+    {
+     "at": "2027-01-06T16:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/behemoth/4599222"
+    },
+    {
+     "at": "2027-01-07T12:30",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/behemoth/4599223"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": "R",
+   "runtime_min": 120,
+   "url": "https://www.salemcinema.com/movie/werwulf/",
+   "shows": [
+    {
+     "at": "2027-01-02T14:30",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/werwulf/4580010"
+    },
+    {
+     "at": "2027-01-02T17:15",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/werwulf/4580011"
+    },
+    {
+     "at": "2027-01-02T20:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/werwulf/4580012"
+    },
+    {
+     "at": "2027-01-03T13:15",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/werwulf/4580013"
+    },
+    {
+     "at": "2027-01-03T16:15",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/werwulf/4580014"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/werwulf/4580015"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/werwulf/4580016"
+    },
+    {
+     "at": "2027-01-05T15:30",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/werwulf/4580017"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/werwulf/4580018"
+    },
+    {
+     "at": "2027-01-06T13:15",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/werwulf/4580020"
+    },
+    {
+     "at": "2027-01-06T15:30",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/werwulf/4580019"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/werwulf/4580009"
+    },
+    {
+     "at": "2027-01-07T13:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/werwulf/4580021"
+    },
+    {
+     "at": "2027-01-07T16:45",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/werwulf/4580022"
+    },
+    {
+     "at": "2027-01-07T19:30",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/werwulf/4580023"
+    }
+   ]
+  },
+  {
+   "title": "All Of A Sudden",
+   "rating": "PG-13",
+   "runtime_min": 197,
+   "url": "https://www.salemcinema.com/movie/all-of-a-sudden/",
+   "shows": [
+    {
+     "at": "2027-01-02T14:45",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/all-of-a-sudden/4580025"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/all-of-a-sudden/4580024"
+    },
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/all-of-a-sudden/4580026"
+    },
+    {
+     "at": "2027-01-04T18:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/all-of-a-sudden/4580027"
+    },
+    {
+     "at": "2027-01-05T18:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/all-of-a-sudden/4580029"
+    },
+    {
+     "at": "2027-01-06T13:45",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/all-of-a-sudden/4580030"
+    },
+    {
+     "at": "2027-01-06T18:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/all-of-a-sudden/4580031"
+    },
+    {
+     "at": "2027-01-07T12:45",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/all-of-a-sudden/4580032"
+    },
+    {
+     "at": "2027-01-07T15:30",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/all-of-a-sudden/4580033"
+    }
+   ]
+  },
+  {
+   "title": "The Friend's House Is Here",
+   "rating": null,
+   "runtime_min": 97,
+   "url": "https://www.salemcinema.com/movie/the-friends-house-is-here/",
+   "shows": [
+    {
+     "at": "2027-01-02T17:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/the-friends-house-is-here/4580035"
+    },
+    {
+     "at": "2027-01-03T12:30",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/the-friends-house-is-here/4580036"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/the-friends-house-is-here/4580038"
+    },
+    {
+     "at": "2027-01-05T15:30",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/the-friends-house-is-here/4580039"
+    },
+    {
+     "at": "2027-01-06T13:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/the-friends-house-is-here/4580040"
+    },
+    {
+     "at": "2027-01-07T19:30",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/the-friends-house-is-here/4580043"
+    }
+   ]
+  },
+  {
+   "title": "Magnolia",
+   "rating": "R",
+   "runtime_min": 189,
+   "url": "https://www.salemcinema.com/movie/magnolia/",
+   "shows": [
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/magnolia/4393171"
+    },
+    {
+     "at": "2027-01-06T18:30",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/magnolia/4393172"
+    }
+   ]
+  },
+  {
+   "title": "Once Upon A Time In Harlem",
+   "rating": null,
+   "runtime_min": 100,
+   "url": "https://www.salemcinema.com/movie/once-upon-a-time-in-harlem/",
+   "shows": [
+    {
+     "at": "2027-01-03T12:30",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/once-upon-a-time-in-harlem/4393173"
+    }
+   ]
+  },
+  {
+   "title": "Crumb",
+   "rating": "R",
+   "runtime_min": 121,
+   "url": "https://www.salemcinema.com/movie/crumb/",
+   "shows": [
+    {
+     "at": "2027-01-03T15:30",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/crumb/4407836"
+    }
+   ]
+  },
+  {
+   "title": "A Fox Under A Pink Moon",
+   "rating": null,
+   "runtime_min": 76,
+   "url": "https://www.salemcinema.com/movie/a-fox-under-a-pink-moon/",
+   "shows": [
+    {
+     "at": "2027-01-03T18:30",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/a-fox-under-a-pink-moon/4450874"
+    }
+   ]
+  },
+  {
+   "title": "Surprise Cinema 1/5/2027",
+   "rating": null,
+   "runtime_min": 118,
+   "url": "https://www.salemcinema.com/movie/surprise-cinema-152027/",
+   "shows": [
+    {
+     "at": "2027-01-05T18:30",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/surprise-cinema-152027/4393174"
+    }
+   ]
+  },
+  {
+   "title": "Artificial",
+   "rating": "PG-13",
+   "runtime_min": 141,
+   "url": "https://www.salemcinema.com/movie/artificial/",
+   "shows": [
+    {
+     "at": "2027-01-07T15:45",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/artificial/4576338"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/artificial/4517143"
+    },
+    {
+     "at": "2027-01-08T13:30",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/artificial/4546250"
+    },
+    {
+     "at": "2027-01-08T16:45",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/artificial/4546251"
+    },
+    {
+     "at": "2027-01-08T20:00",
+     "sold_out": false,
+     "url": "https://www.salemcinema.com/checkout/showing/artificial/4546252"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

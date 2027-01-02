@@ -1,0 +1,57 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "times-cinema",
+ "name": "Times",
+ "city": "milwaukee",
+ "area": "Washington Heights",
+ "region": "South & West",
+ "url": "https://www.ntg-wi.com/times",
+ "films": [
+  {
+   "title": "Werwulf",
+   "rating": "R",
+   "runtime_min": 121,
+   "url": "https://www.ntg-wi.com/movies/werwulf-2026?location=times&locationKey=6",
+   "shows": [
+    {
+     "at": "2027-01-02T15:30",
+     "sold_out": false,
+     "url": "https://www.ntg-wi.com/movies/werwulf-2026/showtimes/2027-01-02/times/select-tickets?showtime=dUNnbzcvNGdYRE5oQmxHb1RmTWVnZz09"
+    },
+    {
+     "at": "2027-01-02T18:30",
+     "sold_out": false,
+     "url": "https://www.ntg-wi.com/movies/werwulf-2026/showtimes/2027-01-02/times/select-tickets?showtime=d0ZMQnBKd1d0TFkvU1podE9RQUg5Zz09"
+    },
+    {
+     "at": "2027-01-03T15:30",
+     "sold_out": false,
+     "url": "https://www.ntg-wi.com/movies/werwulf-2026/showtimes/2027-01-03/times/select-tickets?showtime=aVJmNnRpajJDMnNyaXdpMnZXUUxuZz09"
+    },
+    {
+     "at": "2027-01-03T18:30",
+     "sold_out": false,
+     "url": "https://www.ntg-wi.com/movies/werwulf-2026/showtimes/2027-01-03/times/select-tickets?showtime=a0kxQmVqZWJnd2JtankyZmhlRzg1QT09"
+    },
+    {
+     "at": "2027-01-07T18:30",
+     "sold_out": false,
+     "url": "https://www.ntg-wi.com/movies/werwulf-2026/showtimes/2027-01-07/times/select-tickets?showtime=aHhOSmVpcUtzQWpDSkpMVDY3Q3Jkdz09"
+    },
+    {
+     "at": "2027-01-08T18:30",
+     "sold_out": false,
+     "url": "https://www.ntg-wi.com/movies/werwulf-2026/showtimes/2027-01-08/times/select-tickets?showtime=YUNhUTBSakpLaXBLY1ArbkZOdzlXZz09"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

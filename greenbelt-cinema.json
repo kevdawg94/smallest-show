@@ -1,0 +1,143 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "greenbelt-cinema",
+ "name": "Greenbelt Cinema",
+ "city": "dc",
+ "area": "Greenbelt",
+ "region": "Maryland",
+ "url": "https://www.greenbeltcinema.org/",
+ "films": [
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://greenbeltcinema.org/movie/dune-part-three/",
+   "shows": [
+    {
+     "at": "2027-01-02T17:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/dune-part-three/4547223"
+    },
+    {
+     "at": "2027-01-02T20:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/dune-part-three/4547222"
+    },
+    {
+     "at": "2027-01-03T13:40",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/dune-part-three/4547227"
+    },
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/dune-part-three/4547226"
+    },
+    {
+     "at": "2027-01-04T15:20",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/dune-part-three/4547231"
+    },
+    {
+     "at": "2027-01-04T18:35",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/dune-part-three/4547232"
+    },
+    {
+     "at": "2027-01-05T19:20",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/dune-part-three/4547234"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/dune-part-three/4547236"
+    },
+    {
+     "at": "2027-01-07T16:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/dune-part-three/4547237"
+    }
+   ]
+  },
+  {
+   "title": "The Debut",
+   "rating": "R",
+   "runtime_min": 105,
+   "url": "https://greenbeltcinema.org/movie/the-debut/",
+   "shows": [
+    {
+     "at": "2027-01-02T17:15",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-debut/4547221"
+    },
+    {
+     "at": "2027-01-02T20:15",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-debut/4547224"
+    },
+    {
+     "at": "2027-01-03T14:15",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-debut/4547225"
+    },
+    {
+     "at": "2027-01-03T17:15",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-debut/4547228"
+    },
+    {
+     "at": "2027-01-04T16:15",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-debut/4547229"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-debut/4547230"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-debut/4547233"
+    },
+    {
+     "at": "2027-01-06T19:30",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-debut/4547235"
+    },
+    {
+     "at": "2027-01-07T19:30",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-debut/4547238"
+    }
+   ]
+  },
+  {
+   "title": "The Italian Job",
+   "rating": "G",
+   "runtime_min": 99,
+   "url": "https://greenbeltcinema.org/movie/the-italian-job/",
+   "shows": [
+    {
+     "at": "2027-01-04T13:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-italian-job/4565956"
+    },
+    {
+     "at": "2027-01-07T20:00",
+     "sold_out": false,
+     "url": "https://greenbeltcinema.org/checkout/showing/the-italian-job/4566003"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

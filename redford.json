@@ -1,0 +1,32 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "redford",
+ "name": "Redford",
+ "city": "detroit",
+ "area": "Old Redford",
+ "region": "Detroit",
+ "url": "https://redfordtheatre.com/",
+ "films": [
+  {
+   "title": "The Lodger: A Story of the London Fog",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=ks2qqa1sp218n79f3jdn2r6qy0",
+   "shows": [
+    {
+     "at": "2027-01-08T20:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/130?siteToken=ks2qqa1sp218n79f3jdn2r6qy0"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

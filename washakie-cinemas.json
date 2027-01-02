@@ -1,0 +1,75 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "washakie-cinemas",
+ "name": "Washakie Cinemas",
+ "city": "cody",
+ "area": "Worland",
+ "region": "Worland",
+ "url": "https://worlandmovies.com/now-playing",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://worlandmovies.com/now-playing",
+   "shows": [
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://worlandmovies.com/now-playing"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://worlandmovies.com/now-playing"
+    },
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://worlandmovies.com/now-playing"
+    },
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://worlandmovies.com/now-playing"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://worlandmovies.com/now-playing",
+   "shows": [
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://worlandmovies.com/now-playing"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://worlandmovies.com/now-playing"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://worlandmovies.com/now-playing"
+    },
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://worlandmovies.com/now-playing"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

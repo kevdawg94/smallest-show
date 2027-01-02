@@ -1,0 +1,793 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "athol-cinemas",
+ "name": "Athol Cinemas",
+ "city": "westernmass",
+ "area": "Athol",
+ "region": "Franklin County & North Quabbin",
+ "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "NR",
+   "runtime_min": 175,
+   "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/movie/26225",
+   "shows": [
+    {
+     "at": "2027-01-02T12:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086434000002"
+    },
+    {
+     "at": "2027-01-02T12:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086436000001"
+    },
+    {
+     "at": "2027-01-02T15:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086443000002"
+    },
+    {
+     "at": "2027-01-02T15:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086445000001"
+    },
+    {
+     "at": "2027-01-02T15:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086447000005"
+    },
+    {
+     "at": "2027-01-02T18:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086452000002"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086456000001"
+    },
+    {
+     "at": "2027-01-03T12:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086459000002"
+    },
+    {
+     "at": "2027-01-03T12:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086461000001"
+    },
+    {
+     "at": "2027-01-03T15:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086468000002"
+    },
+    {
+     "at": "2027-01-03T15:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086470000001"
+    },
+    {
+     "at": "2027-01-03T15:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086472000005"
+    },
+    {
+     "at": "2027-01-03T18:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086477000002"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086481000001"
+    },
+    {
+     "at": "2027-01-04T12:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086486000001"
+    },
+    {
+     "at": "2027-01-04T15:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086493000002"
+    },
+    {
+     "at": "2027-01-04T15:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086495000001"
+    },
+    {
+     "at": "2027-01-04T15:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086497000005"
+    },
+    {
+     "at": "2027-01-04T18:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086502000002"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086506000001"
+    },
+    {
+     "at": "2027-01-05T12:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086510000001"
+    },
+    {
+     "at": "2027-01-05T15:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086516000002"
+    },
+    {
+     "at": "2027-01-05T15:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086518000001"
+    },
+    {
+     "at": "2027-01-05T15:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086520000005"
+    },
+    {
+     "at": "2027-01-05T18:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086525000002"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086529000001"
+    },
+    {
+     "at": "2027-01-06T12:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086533000001"
+    },
+    {
+     "at": "2027-01-06T15:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086539000002"
+    },
+    {
+     "at": "2027-01-06T15:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086541000001"
+    },
+    {
+     "at": "2027-01-06T15:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086543000005"
+    },
+    {
+     "at": "2027-01-06T18:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086548000002"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086552000001"
+    },
+    {
+     "at": "2027-01-07T12:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086556000001"
+    },
+    {
+     "at": "2027-01-07T15:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086562000002"
+    },
+    {
+     "at": "2027-01-07T15:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086564000001"
+    },
+    {
+     "at": "2027-01-07T18:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086571000002"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086575000001"
+    }
+   ]
+  },
+  {
+   "title": "Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": 108,
+   "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/movie/28405",
+   "shows": [
+    {
+     "at": "2027-01-02T12:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086435000004"
+    },
+    {
+     "at": "2027-01-02T14:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086442000004"
+    },
+    {
+     "at": "2027-01-02T16:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086450000004"
+    },
+    {
+     "at": "2027-01-02T18:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086453000004"
+    },
+    {
+     "at": "2027-01-03T12:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086460000004"
+    },
+    {
+     "at": "2027-01-03T14:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086467000004"
+    },
+    {
+     "at": "2027-01-03T16:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086475000004"
+    },
+    {
+     "at": "2027-01-03T18:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086478000004"
+    },
+    {
+     "at": "2027-01-04T13:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086485000004"
+    },
+    {
+     "at": "2027-01-04T15:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086500000004"
+    },
+    {
+     "at": "2027-01-04T18:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086503000004"
+    },
+    {
+     "at": "2027-01-05T13:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086509000004"
+    },
+    {
+     "at": "2027-01-05T15:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086523000004"
+    },
+    {
+     "at": "2027-01-05T18:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086526000004"
+    },
+    {
+     "at": "2027-01-06T13:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086532000004"
+    },
+    {
+     "at": "2027-01-06T15:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086546000004"
+    },
+    {
+     "at": "2027-01-06T18:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086549000004"
+    },
+    {
+     "at": "2027-01-07T13:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086555000004"
+    },
+    {
+     "at": "2027-01-07T15:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086569000004"
+    },
+    {
+     "at": "2027-01-07T18:20",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086572000004"
+    }
+   ]
+  },
+  {
+   "title": "Dune Part Three",
+   "rating": "PG-13",
+   "runtime_min": 160,
+   "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/movie/27847",
+   "shows": [
+    {
+     "at": "2027-01-02T12:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086437000007"
+    },
+    {
+     "at": "2027-01-02T15:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086446000007"
+    },
+    {
+     "at": "2027-01-02T19:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086458000007"
+    },
+    {
+     "at": "2027-01-03T12:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086462000007"
+    },
+    {
+     "at": "2027-01-03T15:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086471000007"
+    },
+    {
+     "at": "2027-01-03T19:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086483000007"
+    },
+    {
+     "at": "2027-01-04T12:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086487000007"
+    },
+    {
+     "at": "2027-01-04T15:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086496000007"
+    },
+    {
+     "at": "2027-01-04T19:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086508000007"
+    },
+    {
+     "at": "2027-01-05T12:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086511000007"
+    },
+    {
+     "at": "2027-01-05T15:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086519000007"
+    },
+    {
+     "at": "2027-01-05T19:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086531000007"
+    },
+    {
+     "at": "2027-01-06T12:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086534000007"
+    },
+    {
+     "at": "2027-01-06T15:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086542000007"
+    },
+    {
+     "at": "2027-01-06T19:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086554000007"
+    },
+    {
+     "at": "2027-01-07T12:35",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086557000007"
+    },
+    {
+     "at": "2027-01-07T15:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086565000007"
+    },
+    {
+     "at": "2027-01-07T19:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086577000007"
+    }
+   ]
+  },
+  {
+   "title": "Avengers Doomsday 3D",
+   "rating": "NR",
+   "runtime_min": 175,
+   "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/movie/26224",
+   "shows": [
+    {
+     "at": "2027-01-02T12:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086438000006"
+    },
+    {
+     "at": "2027-01-02T18:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086454000006"
+    },
+    {
+     "at": "2027-01-03T12:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086463000006"
+    },
+    {
+     "at": "2027-01-03T18:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086479000006"
+    },
+    {
+     "at": "2027-01-04T12:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086488000006"
+    },
+    {
+     "at": "2027-01-04T18:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086504000006"
+    },
+    {
+     "at": "2027-01-05T12:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086512000006"
+    },
+    {
+     "at": "2027-01-05T18:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086527000006"
+    },
+    {
+     "at": "2027-01-06T12:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086535000006"
+    },
+    {
+     "at": "2027-01-06T18:45",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086550000006"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 121,
+   "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/movie/28509",
+   "shows": [
+    {
+     "at": "2027-01-02T12:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086439000003"
+    },
+    {
+     "at": "2027-01-02T15:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086444000003"
+    },
+    {
+     "at": "2027-01-02T18:15",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086451000003"
+    },
+    {
+     "at": "2027-01-03T12:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086464000003"
+    },
+    {
+     "at": "2027-01-03T15:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086469000003"
+    },
+    {
+     "at": "2027-01-03T18:15",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086476000003"
+    },
+    {
+     "at": "2027-01-04T12:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086489000003"
+    },
+    {
+     "at": "2027-01-04T15:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086494000003"
+    },
+    {
+     "at": "2027-01-04T18:15",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086501000003"
+    },
+    {
+     "at": "2027-01-05T12:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086513000003"
+    },
+    {
+     "at": "2027-01-05T15:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086517000003"
+    },
+    {
+     "at": "2027-01-05T18:15",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086524000003"
+    },
+    {
+     "at": "2027-01-06T12:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086536000003"
+    },
+    {
+     "at": "2027-01-06T15:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086540000003"
+    },
+    {
+     "at": "2027-01-06T18:15",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086547000003"
+    },
+    {
+     "at": "2027-01-07T12:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086559000003"
+    },
+    {
+     "at": "2027-01-07T15:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086563000003"
+    },
+    {
+     "at": "2027-01-07T18:15",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086570000003"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": "R",
+   "runtime_min": 130,
+   "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/movie/28406",
+   "shows": [
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086440000005"
+    },
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086448000006"
+    },
+    {
+     "at": "2027-01-02T19:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086457000005"
+    },
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086465000005"
+    },
+    {
+     "at": "2027-01-03T16:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086473000006"
+    },
+    {
+     "at": "2027-01-03T19:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086482000005"
+    },
+    {
+     "at": "2027-01-04T13:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086490000005"
+    },
+    {
+     "at": "2027-01-04T16:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086498000006"
+    },
+    {
+     "at": "2027-01-04T19:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086507000005"
+    },
+    {
+     "at": "2027-01-05T13:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086514000005"
+    },
+    {
+     "at": "2027-01-05T16:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086521000006"
+    },
+    {
+     "at": "2027-01-05T19:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086530000005"
+    },
+    {
+     "at": "2027-01-06T13:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086537000005"
+    },
+    {
+     "at": "2027-01-06T16:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086544000006"
+    },
+    {
+     "at": "2027-01-06T19:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086553000005"
+    },
+    {
+     "at": "2027-01-07T13:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086560000005"
+    },
+    {
+     "at": "2027-01-07T16:00",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086567000005"
+    },
+    {
+     "at": "2027-01-07T19:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086576000005"
+    }
+   ]
+  },
+  {
+   "title": "Mr. Irrelevant",
+   "rating": "PG-13",
+   "runtime_min": 135,
+   "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/movie/28565",
+   "shows": [
+    {
+     "at": "2027-01-02T13:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086441000008"
+    },
+    {
+     "at": "2027-01-02T16:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086449000008"
+    },
+    {
+     "at": "2027-01-02T18:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086455000008"
+    },
+    {
+     "at": "2027-01-03T13:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086466000008"
+    },
+    {
+     "at": "2027-01-03T16:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086474000008"
+    },
+    {
+     "at": "2027-01-03T18:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086480000008"
+    },
+    {
+     "at": "2027-01-04T13:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086491000008"
+    },
+    {
+     "at": "2027-01-04T16:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086499000008"
+    },
+    {
+     "at": "2027-01-04T18:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086505000008"
+    },
+    {
+     "at": "2027-01-05T13:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086515000008"
+    },
+    {
+     "at": "2027-01-05T16:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086522000008"
+    },
+    {
+     "at": "2027-01-05T18:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086528000008"
+    },
+    {
+     "at": "2027-01-06T13:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086538000008"
+    },
+    {
+     "at": "2027-01-06T16:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086545000008"
+    },
+    {
+     "at": "2027-01-06T18:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086551000008"
+    },
+    {
+     "at": "2027-01-07T13:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086561000008"
+    },
+    {
+     "at": "2027-01-07T16:05",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086568000008"
+    },
+    {
+     "at": "2027-01-07T18:50",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086574000008"
+    }
+   ]
+  },
+  {
+   "title": "The Debut",
+   "rating": "R",
+   "runtime_min": 105,
+   "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/movie/28683",
+   "shows": [
+    {
+     "at": "2027-01-07T13:30",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086578000006"
+    },
+    {
+     "at": "2027-01-07T16:10",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086579000006"
+    },
+    {
+     "at": "2027-01-07T18:40",
+     "sold_out": false,
+     "url": "https://www.yourneighborhoodtheatre.com/athol-cinema-8/tickets/086580000006"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

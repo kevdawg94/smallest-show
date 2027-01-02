@@ -1,0 +1,761 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "pony-village-cinema",
+ "name": "Pony Village Cinema",
+ "city": "coosbay",
+ "area": "North Bend",
+ "region": "North Bend",
+ "url": "https://catheatres.com/pony-village-cinema/",
+ "films": [
+  {
+   "title": "Zero A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPON/start?film=3379",
+   "shows": [
+    {
+     "at": "2027-01-02T11:15",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185345"
+    },
+    {
+     "at": "2027-01-02T17:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185350"
+    },
+    {
+     "at": "2027-01-03T11:15",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185376"
+    },
+    {
+     "at": "2027-01-03T17:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185381"
+    },
+    {
+     "at": "2027-01-04T17:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185412"
+    },
+    {
+     "at": "2027-01-05T17:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185435"
+    },
+    {
+     "at": "2027-01-06T17:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185453"
+    },
+    {
+     "at": "2027-01-07T17:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185471"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World 2D",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPON/start?film=3397",
+   "shows": [
+    {
+     "at": "2027-01-02T11:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185359"
+    },
+    {
+     "at": "2027-01-02T14:05",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185360"
+    },
+    {
+     "at": "2027-01-02T16:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185361"
+    },
+    {
+     "at": "2027-01-02T19:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185362"
+    },
+    {
+     "at": "2027-01-03T11:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185390"
+    },
+    {
+     "at": "2027-01-03T14:05",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185391"
+    },
+    {
+     "at": "2027-01-03T16:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185392"
+    },
+    {
+     "at": "2027-01-03T19:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185393"
+    },
+    {
+     "at": "2027-01-04T15:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185422"
+    },
+    {
+     "at": "2027-01-04T16:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185423"
+    },
+    {
+     "at": "2027-01-04T19:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185424"
+    },
+    {
+     "at": "2027-01-05T15:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185440"
+    },
+    {
+     "at": "2027-01-05T16:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185441"
+    },
+    {
+     "at": "2027-01-05T19:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185442"
+    },
+    {
+     "at": "2027-01-06T15:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185458"
+    },
+    {
+     "at": "2027-01-06T16:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185459"
+    },
+    {
+     "at": "2027-01-06T19:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185460"
+    },
+    {
+     "at": "2027-01-07T15:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185476"
+    },
+    {
+     "at": "2027-01-07T16:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185477"
+    },
+    {
+     "at": "2027-01-07T19:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185478"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday 2D",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPON/start?film=3279",
+   "shows": [
+    {
+     "at": "2027-01-02T11:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185354"
+    },
+    {
+     "at": "2027-01-02T12:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185332"
+    },
+    {
+     "at": "2027-01-02T13:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185338"
+    },
+    {
+     "at": "2027-01-02T15:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185333"
+    },
+    {
+     "at": "2027-01-02T17:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185339"
+    },
+    {
+     "at": "2027-01-02T19:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185334"
+    },
+    {
+     "at": "2027-01-02T20:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185340"
+    },
+    {
+     "at": "2027-01-03T11:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185385"
+    },
+    {
+     "at": "2027-01-03T12:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185363"
+    },
+    {
+     "at": "2027-01-03T13:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185369"
+    },
+    {
+     "at": "2027-01-03T15:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185364"
+    },
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185370"
+    },
+    {
+     "at": "2027-01-03T19:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185365"
+    },
+    {
+     "at": "2027-01-03T20:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185371"
+    },
+    {
+     "at": "2027-01-04T15:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185395"
+    },
+    {
+     "at": "2027-01-04T17:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185401"
+    },
+    {
+     "at": "2027-01-04T19:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185396"
+    },
+    {
+     "at": "2027-01-04T20:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185402"
+    },
+    {
+     "at": "2027-01-05T15:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185425"
+    },
+    {
+     "at": "2027-01-05T17:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185429"
+    },
+    {
+     "at": "2027-01-05T19:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185426"
+    },
+    {
+     "at": "2027-01-05T20:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185430"
+    },
+    {
+     "at": "2027-01-06T15:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185443"
+    },
+    {
+     "at": "2027-01-06T17:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185447"
+    },
+    {
+     "at": "2027-01-06T19:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185444"
+    },
+    {
+     "at": "2027-01-06T20:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185448"
+    },
+    {
+     "at": "2027-01-07T15:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185461"
+    },
+    {
+     "at": "2027-01-07T17:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185465"
+    },
+    {
+     "at": "2027-01-07T19:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185462"
+    },
+    {
+     "at": "2027-01-07T20:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185466"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPON/start?film=3402",
+   "shows": [
+    {
+     "at": "2027-01-02T11:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185355"
+    },
+    {
+     "at": "2027-01-02T14:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185356"
+    },
+    {
+     "at": "2027-01-02T17:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185357"
+    },
+    {
+     "at": "2027-01-02T20:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185358"
+    },
+    {
+     "at": "2027-01-03T11:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185386"
+    },
+    {
+     "at": "2027-01-03T14:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185387"
+    },
+    {
+     "at": "2027-01-03T17:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185388"
+    },
+    {
+     "at": "2027-01-03T20:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185389"
+    },
+    {
+     "at": "2027-01-04T17:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185419"
+    },
+    {
+     "at": "2027-01-04T20:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185420"
+    },
+    {
+     "at": "2027-01-05T17:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185438"
+    },
+    {
+     "at": "2027-01-05T20:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185439"
+    },
+    {
+     "at": "2027-01-06T17:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185456"
+    },
+    {
+     "at": "2027-01-06T20:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185457"
+    },
+    {
+     "at": "2027-01-07T17:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185474"
+    },
+    {
+     "at": "2027-01-07T20:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185475"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3 2D",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPON/start?film=3399",
+   "shows": [
+    {
+     "at": "2027-01-02T11:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185346"
+    },
+    {
+     "at": "2027-01-02T14:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185347"
+    },
+    {
+     "at": "2027-01-02T16:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185348"
+    },
+    {
+     "at": "2027-01-02T19:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185349"
+    },
+    {
+     "at": "2027-01-03T11:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185377"
+    },
+    {
+     "at": "2027-01-03T14:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185378"
+    },
+    {
+     "at": "2027-01-03T16:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185379"
+    },
+    {
+     "at": "2027-01-03T19:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185380"
+    },
+    {
+     "at": "2027-01-04T16:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185410"
+    },
+    {
+     "at": "2027-01-04T19:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185411"
+    },
+    {
+     "at": "2027-01-05T16:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185433"
+    },
+    {
+     "at": "2027-01-05T19:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185434"
+    },
+    {
+     "at": "2027-01-06T16:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185451"
+    },
+    {
+     "at": "2027-01-06T19:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185452"
+    },
+    {
+     "at": "2027-01-07T16:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185469"
+    },
+    {
+     "at": "2027-01-07T19:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185470"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPON/start?film=3360",
+   "shows": [
+    {
+     "at": "2027-01-02T12:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185335"
+    },
+    {
+     "at": "2027-01-02T15:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185336"
+    },
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185337"
+    },
+    {
+     "at": "2027-01-03T12:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185366"
+    },
+    {
+     "at": "2027-01-03T15:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185367"
+    },
+    {
+     "at": "2027-01-03T19:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185368"
+    },
+    {
+     "at": "2027-01-04T15:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185398"
+    },
+    {
+     "at": "2027-01-04T19:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185399"
+    },
+    {
+     "at": "2027-01-05T15:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185427"
+    },
+    {
+     "at": "2027-01-05T19:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185428"
+    },
+    {
+     "at": "2027-01-06T15:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185445"
+    },
+    {
+     "at": "2027-01-06T19:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185446"
+    },
+    {
+     "at": "2027-01-07T15:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185463"
+    },
+    {
+     "at": "2027-01-07T19:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185464"
+    }
+   ]
+  },
+  {
+   "title": "Mr. Irrelevant",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPON/start?film=3403",
+   "shows": [
+    {
+     "at": "2027-01-02T12:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185351"
+    },
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185352"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185353"
+    },
+    {
+     "at": "2027-01-03T12:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185382"
+    },
+    {
+     "at": "2027-01-03T16:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185383"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185384"
+    },
+    {
+     "at": "2027-01-04T16:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185414"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185415"
+    },
+    {
+     "at": "2027-01-05T16:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185436"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185437"
+    },
+    {
+     "at": "2027-01-06T16:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185454"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185455"
+    },
+    {
+     "at": "2027-01-07T16:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185472"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185473"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping 2D",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPON/start?film=3371",
+   "shows": [
+    {
+     "at": "2027-01-02T13:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185344"
+    },
+    {
+     "at": "2027-01-02T19:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185343"
+    },
+    {
+     "at": "2027-01-03T13:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185375"
+    },
+    {
+     "at": "2027-01-03T19:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185374"
+    },
+    {
+     "at": "2027-01-04T19:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185405"
+    },
+    {
+     "at": "2027-01-05T19:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185432"
+    },
+    {
+     "at": "2027-01-06T19:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185450"
+    },
+    {
+     "at": "2027-01-07T19:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185468"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday 3D",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPON/start?film=3280",
+   "shows": [
+    {
+     "at": "2027-01-02T14:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185341"
+    },
+    {
+     "at": "2027-01-02T18:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185342"
+    },
+    {
+     "at": "2027-01-03T14:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185372"
+    },
+    {
+     "at": "2027-01-03T18:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185373"
+    },
+    {
+     "at": "2027-01-04T18:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185404"
+    },
+    {
+     "at": "2027-01-05T18:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185431"
+    },
+    {
+     "at": "2027-01-06T18:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185449"
+    },
+    {
+     "at": "2027-01-07T18:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPON/book?perfcode=185467"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,55 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "north-bend-theatre",
+ "name": "North Bend Theatre",
+ "city": "seattle",
+ "area": "North Bend",
+ "region": "West Seattle & South",
+ "url": "https://tix.northbendtheatre.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://tix.northbendtheatre.com/",
+   "shows": [
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-saturday-jan-2nd-3pm"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-saturday-jan-2nd-7pm"
+    },
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-sunday-jan-3rd-3pm"
+    }
+   ]
+  },
+  {
+   "title": "Last Show! Avengers: Doomsday",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://tix.northbendtheatre.com/",
+   "shows": [
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://tix.northbendtheatre.com/event/last-show-avengers-doomsday-sunday-jan-3rd-7pm"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

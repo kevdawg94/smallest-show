@@ -1,0 +1,90 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "narberth",
+ "name": "Narberth Theater",
+ "city": "philly",
+ "area": "Narberth",
+ "region": "Suburbs",
+ "url": "https://www.reelcinemaspa.com/narberth",
+ "films": [
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 121,
+   "url": "https://reelcinemaspa.com/narberth/movie/jumanji-open-world/",
+   "shows": [
+    {
+     "at": "2027-01-02T13:45",
+     "sold_out": false,
+     "url": "https://reelcinemaspa.com/narberth/checkout/showing/jumanji-open-world/4596378"
+    },
+    {
+     "at": "2027-01-02T16:30",
+     "sold_out": false,
+     "url": "https://reelcinemaspa.com/narberth/checkout/showing/jumanji-open-world/4596380"
+    },
+    {
+     "at": "2027-01-02T18:45",
+     "sold_out": false,
+     "url": "https://reelcinemaspa.com/narberth/checkout/showing/jumanji-open-world/4596381"
+    },
+    {
+     "at": "2027-01-03T12:00",
+     "sold_out": false,
+     "url": "https://reelcinemaspa.com/narberth/checkout/showing/jumanji-open-world/4634481"
+    },
+    {
+     "at": "2027-01-03T15:10",
+     "sold_out": false,
+     "url": "https://reelcinemaspa.com/narberth/checkout/showing/jumanji-open-world/4634482"
+    },
+    {
+     "at": "2027-01-03T18:15",
+     "sold_out": false,
+     "url": "https://reelcinemaspa.com/narberth/checkout/showing/jumanji-open-world/4634483"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 152,
+   "url": "https://reelcinemaspa.com/narberth/movie/avengers-doomsday/",
+   "shows": [
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://reelcinemaspa.com/narberth/checkout/showing/avengers-doomsday/4596379"
+    },
+    {
+     "at": "2027-01-02T19:15",
+     "sold_out": false,
+     "url": "https://reelcinemaspa.com/narberth/checkout/showing/avengers-doomsday/4596382"
+    },
+    {
+     "at": "2027-01-03T12:00",
+     "sold_out": false,
+     "url": "https://reelcinemaspa.com/narberth/checkout/showing/avengers-doomsday/4634478"
+    },
+    {
+     "at": "2027-01-03T15:25",
+     "sold_out": false,
+     "url": "https://reelcinemaspa.com/narberth/checkout/showing/avengers-doomsday/4634479"
+    },
+    {
+     "at": "2027-01-03T18:45",
+     "sold_out": false,
+     "url": "https://reelcinemaspa.com/narberth/checkout/showing/avengers-doomsday/4634480"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

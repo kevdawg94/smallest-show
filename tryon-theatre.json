@@ -1,0 +1,65 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "tryon-theatre",
+ "name": "Tryon Theatre",
+ "city": "asheville",
+ "area": "Tryon",
+ "region": "Hendersonville–Flat Rock–Brevard",
+ "url": "https://tryontheatre.com/",
+ "films": [
+  {
+   "title": "Ebenezer: A Christmas Carol",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=hwhc2662w8gykfq7yqh9wn1hr8",
+   "shows": [
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2552?siteToken=hwhc2662w8gykfq7yqh9wn1hr8"
+    },
+    {
+     "at": "2027-01-03T14:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2553?siteToken=hwhc2662w8gykfq7yqh9wn1hr8"
+    }
+   ]
+  },
+  {
+   "title": "Paper Tiger",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=hwhc2662w8gykfq7yqh9wn1hr8",
+   "shows": [
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2554?siteToken=hwhc2662w8gykfq7yqh9wn1hr8"
+    },
+    {
+     "at": "2027-01-07T14:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2556?siteToken=hwhc2662w8gykfq7yqh9wn1hr8"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2555?siteToken=hwhc2662w8gykfq7yqh9wn1hr8"
+    },
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2557?siteToken=hwhc2662w8gykfq7yqh9wn1hr8"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

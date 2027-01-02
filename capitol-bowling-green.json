@@ -1,0 +1,50 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "capitol-bowling-green",
+ "name": "The Capitol",
+ "city": "nashville",
+ "area": "Bowling Green, KY",
+ "region": "Clarksville & Bowling Green",
+ "url": "https://capitolbg.org/movies/",
+ "films": [
+  {
+   "title": "Muppet Treasure Island",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://capitolbg.org/event/muppet-treasure-island/the-capitol/",
+   "shows": [
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://capitolbg.org/event/muppet-treasure-island/the-capitol/"
+    }
+   ]
+  },
+  {
+   "title": "Charade (subtitled)",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://capitolbg.org/event/charade-subtitled/the-capitol/",
+   "shows": [
+    {
+     "at": "2027-01-04T14:00",
+     "sold_out": false,
+     "url": "https://capitolbg.org/event/charade-subtitled/the-capitol/"
+    },
+    {
+     "at": "2027-01-04T18:30",
+     "sold_out": false,
+     "url": "https://capitolbg.org/event/charade-subtitled-2/the-capitol/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

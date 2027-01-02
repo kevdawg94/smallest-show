@@ -1,0 +1,65 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "ashland-theatre",
+ "name": "Ashland Theatre",
+ "city": "richmond",
+ "area": "Ashland",
+ "region": "Ashland",
+ "url": "https://www.ashlandtheatre.org/",
+ "films": [
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 121,
+   "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=674983~5314ae15-9abf-478b-934a-9eb1a9f033ad&",
+   "shows": [
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675005~5314ae15-9abf-478b-934a-9eb1a9f033ad&"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675006~5314ae15-9abf-478b-934a-9eb1a9f033ad&"
+    },
+    {
+     "at": "2027-01-03T10:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675007~5314ae15-9abf-478b-934a-9eb1a9f033ad&"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675008~5314ae15-9abf-478b-934a-9eb1a9f033ad&"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=675009~5314ae15-9abf-478b-934a-9eb1a9f033ad&"
+    }
+   ]
+  },
+  {
+   "title": "Cool Runnings",
+   "rating": "PG",
+   "runtime_min": 98,
+   "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=679850~5314ae15-9abf-478b-934a-9eb1a9f033ad&",
+   "shows": [
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=679851~5314ae15-9abf-478b-934a-9eb1a9f033ad&"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

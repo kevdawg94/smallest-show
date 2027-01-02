@@ -1,0 +1,82 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "cinema-paradiso",
+ "name": "Cinema Paradiso",
+ "city": "miami",
+ "area": "Hollywood",
+ "region": "Broward",
+ "url": "https://www.cinemahollywood.org/",
+ "films": [
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://www.cinemahollywood.org/movie/dune-part-three/",
+   "shows": [
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://www.cinemahollywood.org/checkout/showing/dune-part-three/4458756"
+    },
+    {
+     "at": "2027-01-02T17:15",
+     "sold_out": false,
+     "url": "https://www.cinemahollywood.org/checkout/showing/dune-part-three/4458757"
+    },
+    {
+     "at": "2027-01-02T20:30",
+     "sold_out": false,
+     "url": "https://www.cinemahollywood.org/checkout/showing/dune-part-three/4458758"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://www.cinemahollywood.org/checkout/showing/dune-part-three/4458759"
+    },
+    {
+     "at": "2027-01-03T17:15",
+     "sold_out": false,
+     "url": "https://www.cinemahollywood.org/checkout/showing/dune-part-three/4458760"
+    },
+    {
+     "at": "2027-01-05T15:00",
+     "sold_out": false,
+     "url": "https://www.cinemahollywood.org/checkout/showing/dune-part-three/4458761"
+    },
+    {
+     "at": "2027-01-05T18:30",
+     "sold_out": false,
+     "url": "https://www.cinemahollywood.org/checkout/showing/dune-part-three/4458762"
+    },
+    {
+     "at": "2027-01-06T15:00",
+     "sold_out": false,
+     "url": "https://www.cinemahollywood.org/checkout/showing/dune-part-three/4458763"
+    },
+    {
+     "at": "2027-01-06T18:30",
+     "sold_out": false,
+     "url": "https://www.cinemahollywood.org/checkout/showing/dune-part-three/4458764"
+    },
+    {
+     "at": "2027-01-07T15:00",
+     "sold_out": false,
+     "url": "https://www.cinemahollywood.org/checkout/showing/dune-part-three/4458765"
+    },
+    {
+     "at": "2027-01-07T18:30",
+     "sold_out": false,
+     "url": "https://www.cinemahollywood.org/checkout/showing/dune-part-three/4458766"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,583 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "jacob-burns",
+ "name": "Jacob Burns Film Center",
+ "city": "nyc",
+ "area": "Pleasantville",
+ "region": "Queens & beyond",
+ "url": "https://burnsfilmcenter.org/",
+ "films": [
+  {
+   "title": "Ponyo",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://burnsfilmcenter.org/booking/ponyo/",
+   "shows": [
+    {
+     "at": "2027-01-02T11:00",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73630/73655"
+    },
+    {
+     "at": "2027-01-03T11:00",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73630/73656"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://burnsfilmcenter.org/booking/dune-part-three/",
+   "shows": [
+    {
+     "at": "2027-01-02T11:10",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73711/74243"
+    },
+    {
+     "at": "2027-01-02T16:20",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73711/74239"
+    },
+    {
+     "at": "2027-01-02T19:40",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73711/74240"
+    },
+    {
+     "at": "2027-01-03T11:10",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73711/74254"
+    },
+    {
+     "at": "2027-01-03T16:20",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73711/74241"
+    },
+    {
+     "at": "2027-01-03T19:40",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73711/74242"
+    },
+    {
+     "at": "2027-01-04T16:30",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73711/74251"
+    },
+    {
+     "at": "2027-01-04T19:45",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73711/74252"
+    },
+    {
+     "at": "2027-01-05T16:30",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73711/74244"
+    },
+    {
+     "at": "2027-01-05T19:45",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73711/74247"
+    },
+    {
+     "at": "2027-01-06T13:15",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73711/74253"
+    },
+    {
+     "at": "2027-01-06T16:30",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73711/74245"
+    },
+    {
+     "at": "2027-01-06T19:45",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73711/74248"
+    },
+    {
+     "at": "2027-01-07T13:15",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73711/74250"
+    },
+    {
+     "at": "2027-01-07T16:30",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73711/74246"
+    },
+    {
+     "at": "2027-01-07T19:40",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73711/74249"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://burnsfilmcenter.org/booking/werwulf/",
+   "shows": [
+    {
+     "at": "2027-01-02T11:15",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72780/74205"
+    },
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72780/74206"
+    },
+    {
+     "at": "2027-01-02T16:55",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72780/74201"
+    },
+    {
+     "at": "2027-01-02T19:45",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72780/74202"
+    },
+    {
+     "at": "2027-01-03T11:15",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72780/74195"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72780/74207"
+    },
+    {
+     "at": "2027-01-03T16:55",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72780/74203"
+    },
+    {
+     "at": "2027-01-03T19:45",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72780/74204"
+    },
+    {
+     "at": "2027-01-04T16:50",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72780/74192"
+    },
+    {
+     "at": "2027-01-04T19:55",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72780/74193"
+    },
+    {
+     "at": "2027-01-05T16:55",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72780/74208"
+    },
+    {
+     "at": "2027-01-05T19:40",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72780/74209"
+    },
+    {
+     "at": "2027-01-06T14:00",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72780/74194"
+    },
+    {
+     "at": "2027-01-06T16:55",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72780/74212"
+    },
+    {
+     "at": "2027-01-06T19:40",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72780/74213"
+    },
+    {
+     "at": "2027-01-07T13:30",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72780/74210"
+    },
+    {
+     "at": "2027-01-07T16:15",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72780/74211"
+    },
+    {
+     "at": "2027-01-07T19:45",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72780/74196"
+    }
+   ]
+  },
+  {
+   "title": "Tender Loving Care",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://burnsfilmcenter.org/booking/tender-loving-care/",
+   "shows": [
+    {
+     "at": "2027-01-02T11:20",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/74079/74220"
+    },
+    {
+     "at": "2027-01-02T13:50",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/74079/74221"
+    },
+    {
+     "at": "2027-01-02T17:00",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/74079/74223"
+    },
+    {
+     "at": "2027-01-02T19:35",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/74079/74217"
+    },
+    {
+     "at": "2027-01-03T11:20",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/74079/74235"
+    },
+    {
+     "at": "2027-01-03T13:50",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/74079/74222"
+    },
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/74079/74224"
+    },
+    {
+     "at": "2027-01-03T19:35",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/74079/74218"
+    },
+    {
+     "at": "2027-01-04T17:00",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/74079/74232"
+    },
+    {
+     "at": "2027-01-04T19:35",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/74079/74233"
+    },
+    {
+     "at": "2027-01-05T17:00",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/74079/74225"
+    },
+    {
+     "at": "2027-01-05T19:35",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/74079/74226"
+    },
+    {
+     "at": "2027-01-06T13:00",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/74079/74234"
+    },
+    {
+     "at": "2027-01-06T16:10",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/74079/74227"
+    },
+    {
+     "at": "2027-01-06T19:35",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/74079/74230"
+    },
+    {
+     "at": "2027-01-07T13:50",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/74079/74228"
+    },
+    {
+     "at": "2027-01-07T17:00",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/74079/74229"
+    },
+    {
+     "at": "2027-01-07T19:35",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/74079/74231"
+    }
+   ]
+  },
+  {
+   "title": "The Debut",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://burnsfilmcenter.org/booking/the-debut/",
+   "shows": [
+    {
+     "at": "2027-01-02T11:30",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74167"
+    },
+    {
+     "at": "2027-01-02T14:10",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74169"
+    },
+    {
+     "at": "2027-01-02T16:50",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74172"
+    },
+    {
+     "at": "2027-01-02T17:10",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74177"
+    },
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74175"
+    },
+    {
+     "at": "2027-01-03T11:30",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74191"
+    },
+    {
+     "at": "2027-01-03T14:10",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74170"
+    },
+    {
+     "at": "2027-01-03T16:50",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74173"
+    },
+    {
+     "at": "2027-01-03T17:10",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74178"
+    },
+    {
+     "at": "2027-01-03T19:30",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74176"
+    },
+    {
+     "at": "2027-01-04T16:15",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74189"
+    },
+    {
+     "at": "2027-01-04T19:30",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74188"
+    },
+    {
+     "at": "2027-01-05T16:20",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74184"
+    },
+    {
+     "at": "2027-01-05T19:30",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74181"
+    },
+    {
+     "at": "2027-01-06T14:10",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74190"
+    },
+    {
+     "at": "2027-01-06T16:50",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74185"
+    },
+    {
+     "at": "2027-01-06T19:30",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74182"
+    },
+    {
+     "at": "2027-01-07T14:10",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74187"
+    },
+    {
+     "at": "2027-01-07T16:50",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74186"
+    },
+    {
+     "at": "2027-01-07T19:30",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73383/74183"
+    }
+   ]
+  },
+  {
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://burnsfilmcenter.org/booking/the-further-mis-adventures-of-cliff-booth/",
+   "shows": [
+    {
+     "at": "2027-01-02T13:30",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73523/73629"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://burnsfilmcenter.org/booking/behemoth/",
+   "shows": [
+    {
+     "at": "2027-01-02T14:15",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73530/74261"
+    },
+    {
+     "at": "2027-01-03T14:15",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73530/74262"
+    },
+    {
+     "at": "2027-01-05T16:40",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73530/74265"
+    },
+    {
+     "at": "2027-01-06T13:20",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73530/74267"
+    },
+    {
+     "at": "2027-01-07T16:55",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73530/74266"
+    }
+   ]
+  },
+  {
+   "title": "All of a Sudden",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://burnsfilmcenter.org/booking/all-of-a-sudden/",
+   "shows": [
+    {
+     "at": "2027-01-02T19:25",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72924/74255"
+    },
+    {
+     "at": "2027-01-03T19:25",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72924/74256"
+    },
+    {
+     "at": "2027-01-04T16:00",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72924/74260"
+    },
+    {
+     "at": "2027-01-06T15:30",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72924/74259"
+    },
+    {
+     "at": "2027-01-07T13:00",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/72924/74258"
+    }
+   ]
+  },
+  {
+   "title": "La Bola Negra",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://burnsfilmcenter.org/booking/la-bola-negra/",
+   "shows": [
+    {
+     "at": "2027-01-03T13:30",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73528/73628"
+    }
+   ]
+  },
+  {
+   "title": "Wild Inside",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://burnsfilmcenter.org/booking/wild-inside/",
+   "shows": [
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73525/73527"
+    }
+   ]
+  },
+  {
+   "title": "Birds of War",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://burnsfilmcenter.org/booking/birds-of-war/",
+   "shows": [
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73999/74000"
+    }
+   ]
+  },
+  {
+   "title": "Ken Russell's The Devils",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://burnsfilmcenter.org/booking/ken-russells-the-devils/",
+   "shows": [
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73694/73709"
+    }
+   ]
+  },
+  {
+   "title": "Artificial",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://burnsfilmcenter.org/booking/artificial/",
+   "shows": [
+    {
+     "at": "2027-01-08T13:25",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73713/73828"
+    },
+    {
+     "at": "2027-01-08T16:25",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73713/73829"
+    },
+    {
+     "at": "2027-01-08T19:35",
+     "sold_out": false,
+     "url": "https://shop.burnsfilmcenter.org/73713/73830"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

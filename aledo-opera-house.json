@@ -1,0 +1,70 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "aledo-opera-house",
+ "name": "Aledo Opera House",
+ "city": "quadcities",
+ "area": "Aledo",
+ "region": "Aledo & Mercer County",
+ "url": "https://www.aledooperahouse.com/",
+ "films": [
+  {
+   "title": "Frozen",
+   "rating": "PG",
+   "runtime_min": 102,
+   "url": "https://www.AledoOperaHouse.com/movie/frozen/",
+   "shows": [
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/frozen/4407648"
+    },
+    {
+     "at": "2027-01-02T18:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/frozen/4407649"
+    },
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/frozen/4407650"
+    },
+    {
+     "at": "2027-01-03T18:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/frozen/4407651"
+    },
+    {
+     "at": "2027-01-04T18:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/frozen/4407652"
+    },
+    {
+     "at": "2027-01-05T18:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/frozen/4407653"
+    }
+   ]
+  },
+  {
+   "title": "Project Hail Mary",
+   "rating": "PG-13",
+   "runtime_min": 156,
+   "url": "https://www.AledoOperaHouse.com/movie/project-hail-mary/",
+   "shows": [
+    {
+     "at": "2027-01-08T18:00",
+     "sold_out": false,
+     "url": "https://www.AledoOperaHouse.com/checkout/showing/project-hail-mary/4407655"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,830 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "sun-ray",
+ "name": "Sun-Ray Cinema",
+ "city": "tampa",
+ "area": "University Mall",
+ "region": "Tampa",
+ "url": "https://sunraycinema.com/",
+ "films": [
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://sunraycinema.com/movie/dune-part-three/",
+   "shows": [
+    {
+     "at": "2027-01-02T13:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4599998"
+    },
+    {
+     "at": "2027-01-02T16:50",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4600009"
+    },
+    {
+     "at": "2027-01-02T20:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4600015"
+    },
+    {
+     "at": "2027-01-03T13:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4599988"
+    },
+    {
+     "at": "2027-01-03T16:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4599989"
+    },
+    {
+     "at": "2027-01-03T19:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4599990"
+    },
+    {
+     "at": "2027-01-04T13:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4600026"
+    },
+    {
+     "at": "2027-01-04T16:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4600036"
+    },
+    {
+     "at": "2027-01-04T19:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4600042"
+    },
+    {
+     "at": "2027-01-05T13:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4600048"
+    },
+    {
+     "at": "2027-01-05T16:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4600058"
+    },
+    {
+     "at": "2027-01-05T19:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4600063"
+    },
+    {
+     "at": "2027-01-06T13:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4600073"
+    },
+    {
+     "at": "2027-01-06T16:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4600083"
+    },
+    {
+     "at": "2027-01-06T19:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4600088"
+    },
+    {
+     "at": "2027-01-07T13:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4600094"
+    },
+    {
+     "at": "2027-01-07T16:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4600104"
+    },
+    {
+     "at": "2027-01-07T19:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/dune-part-three/4600109"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 121,
+   "url": "https://sunraycinema.com/movie/jumanji-open-world/",
+   "shows": [
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4600002"
+    },
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4600024"
+    },
+    {
+     "at": "2027-01-02T16:35",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4600006"
+    },
+    {
+     "at": "2027-01-02T19:10",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4600011"
+    },
+    {
+     "at": "2027-01-02T21:40",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4600021"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4599985"
+    },
+    {
+     "at": "2027-01-03T16:20",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4599986"
+    },
+    {
+     "at": "2027-01-03T19:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4599987"
+    },
+    {
+     "at": "2027-01-04T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4600027"
+    },
+    {
+     "at": "2027-01-04T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4600033"
+    },
+    {
+     "at": "2027-01-04T19:10",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4600041"
+    },
+    {
+     "at": "2027-01-05T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4600052"
+    },
+    {
+     "at": "2027-01-05T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4600055"
+    },
+    {
+     "at": "2027-01-05T19:10",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4600062"
+    },
+    {
+     "at": "2027-01-05T21:35",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4600069"
+    },
+    {
+     "at": "2027-01-06T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4600077"
+    },
+    {
+     "at": "2027-01-06T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4600080"
+    },
+    {
+     "at": "2027-01-06T19:10",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4600087"
+    },
+    {
+     "at": "2027-01-07T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4600098"
+    },
+    {
+     "at": "2027-01-07T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4600101"
+    },
+    {
+     "at": "2027-01-07T19:10",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/jumanji-open-world/4600108"
+    }
+   ]
+  },
+  {
+   "title": "Rebelle",
+   "rating": null,
+   "runtime_min": 65,
+   "url": "https://sunraycinema.com/movie/rebelle/",
+   "shows": [
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/rebelle/4519329"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": 98,
+   "url": "https://sunraycinema.com/movie/the-angry-birds-movie-3/",
+   "shows": [
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4600001"
+    },
+    {
+     "at": "2027-01-02T16:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4600004"
+    },
+    {
+     "at": "2027-01-02T18:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4600010"
+    },
+    {
+     "at": "2027-01-02T21:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4600017"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4599994"
+    },
+    {
+     "at": "2027-01-03T16:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4599995"
+    },
+    {
+     "at": "2027-01-03T18:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4599996"
+    },
+    {
+     "at": "2027-01-04T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4600029"
+    },
+    {
+     "at": "2027-01-04T16:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4600032"
+    },
+    {
+     "at": "2027-01-04T18:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4600038"
+    },
+    {
+     "at": "2027-01-05T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4600051"
+    },
+    {
+     "at": "2027-01-05T16:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4600054"
+    },
+    {
+     "at": "2027-01-05T18:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4600059"
+    },
+    {
+     "at": "2027-01-05T21:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4600071"
+    },
+    {
+     "at": "2027-01-06T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4600076"
+    },
+    {
+     "at": "2027-01-06T16:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4600079"
+    },
+    {
+     "at": "2027-01-06T18:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4600084"
+    },
+    {
+     "at": "2027-01-07T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4600097"
+    },
+    {
+     "at": "2027-01-07T16:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4600100"
+    },
+    {
+     "at": "2027-01-07T18:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-angry-birds-movie-3/4600105"
+    }
+   ]
+  },
+  {
+   "title": "The Debut",
+   "rating": "R",
+   "runtime_min": 105,
+   "url": "https://sunraycinema.com/movie/the-debut/",
+   "shows": [
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4599999"
+    },
+    {
+     "at": "2027-01-02T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4600007"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4600013"
+    },
+    {
+     "at": "2027-01-02T21:25",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4600018"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4599991"
+    },
+    {
+     "at": "2027-01-03T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4599992"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4599993"
+    },
+    {
+     "at": "2027-01-04T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4600030"
+    },
+    {
+     "at": "2027-01-04T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4600034"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4600039"
+    },
+    {
+     "at": "2027-01-05T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4600050"
+    },
+    {
+     "at": "2027-01-05T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4600056"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4600060"
+    },
+    {
+     "at": "2027-01-05T21:25",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4600070"
+    },
+    {
+     "at": "2027-01-06T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4600075"
+    },
+    {
+     "at": "2027-01-06T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4600081"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4600085"
+    },
+    {
+     "at": "2027-01-07T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4600096"
+    },
+    {
+     "at": "2027-01-07T16:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4600102"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-debut/4600106"
+    }
+   ]
+  },
+  {
+   "title": "The History Of Concrete",
+   "rating": null,
+   "runtime_min": 101,
+   "url": "https://sunraycinema.com/movie/the-history-of-concrete/",
+   "shows": [
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-history-of-concrete/4600000"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-history-of-concrete/4599997"
+    },
+    {
+     "at": "2027-01-04T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-history-of-concrete/4600028"
+    },
+    {
+     "at": "2027-01-05T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-history-of-concrete/4600049"
+    },
+    {
+     "at": "2027-01-06T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-history-of-concrete/4600074"
+    },
+    {
+     "at": "2027-01-07T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-history-of-concrete/4600095"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise On The Reaping",
+   "rating": "PG-13",
+   "runtime_min": 158,
+   "url": "https://sunraycinema.com/movie/the-hunger-games-sunrise-on-the-reaping/",
+   "shows": [
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4602961"
+    },
+    {
+     "at": "2027-01-02T17:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4602962"
+    },
+    {
+     "at": "2027-01-02T20:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4602963"
+    },
+    {
+     "at": "2027-01-03T14:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4602951"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4602952"
+    },
+    {
+     "at": "2027-01-04T14:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4602953"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-hunger-games-sunrise-on-the-reaping/4602954"
+    }
+   ]
+  },
+  {
+   "title": "The Night of the Hunter (35MM)",
+   "rating": null,
+   "runtime_min": 93,
+   "url": "https://sunraycinema.com/movie/the-night-of-the-hunter-35mm/",
+   "shows": [
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-night-of-the-hunter-35mm/4599978"
+    },
+    {
+     "at": "2027-01-06T19:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/the-night-of-the-hunter-35mm/4600204"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": "R",
+   "runtime_min": 120,
+   "url": "https://sunraycinema.com/movie/werwulf/",
+   "shows": [
+    {
+     "at": "2027-01-02T16:20",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/werwulf/4600005"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/werwulf/4600014"
+    },
+    {
+     "at": "2027-01-02T21:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/werwulf/4600022"
+    },
+    {
+     "at": "2027-01-03T13:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/werwulf/4600203"
+    },
+    {
+     "at": "2027-01-03T16:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/werwulf/4599980"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/werwulf/4599981"
+    },
+    {
+     "at": "2027-01-04T13:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/werwulf/4600044"
+    },
+    {
+     "at": "2027-01-04T16:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/werwulf/4600031"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/werwulf/4600040"
+    },
+    {
+     "at": "2027-01-05T13:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/werwulf/4600065"
+    },
+    {
+     "at": "2027-01-05T16:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/werwulf/4600053"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/werwulf/4600061"
+    },
+    {
+     "at": "2027-01-05T21:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/werwulf/4600068"
+    },
+    {
+     "at": "2027-01-06T13:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/werwulf/4600090"
+    },
+    {
+     "at": "2027-01-06T16:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/werwulf/4600078"
+    },
+    {
+     "at": "2027-01-07T13:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/werwulf/4600111"
+    },
+    {
+     "at": "2027-01-07T16:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/werwulf/4600099"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/werwulf/4600107"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://sunraycinema.com/movie/avengers-doomsday-2/",
+   "shows": [
+    {
+     "at": "2027-01-02T16:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600008"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600023"
+    },
+    {
+     "at": "2027-01-02T20:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600016"
+    },
+    {
+     "at": "2027-01-03T13:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4599982"
+    },
+    {
+     "at": "2027-01-03T16:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4599983"
+    },
+    {
+     "at": "2027-01-03T20:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4599984"
+    },
+    {
+     "at": "2027-01-04T13:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600025"
+    },
+    {
+     "at": "2027-01-04T16:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600046"
+    },
+    {
+     "at": "2027-01-04T16:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600035"
+    },
+    {
+     "at": "2027-01-04T19:20",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600045"
+    },
+    {
+     "at": "2027-01-04T20:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600043"
+    },
+    {
+     "at": "2027-01-05T13:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600047"
+    },
+    {
+     "at": "2027-01-05T16:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600067"
+    },
+    {
+     "at": "2027-01-05T16:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600057"
+    },
+    {
+     "at": "2027-01-05T19:20",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600066"
+    },
+    {
+     "at": "2027-01-05T20:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600064"
+    },
+    {
+     "at": "2027-01-06T13:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600072"
+    },
+    {
+     "at": "2027-01-06T16:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600092"
+    },
+    {
+     "at": "2027-01-06T16:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600082"
+    },
+    {
+     "at": "2027-01-06T19:20",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600091"
+    },
+    {
+     "at": "2027-01-06T20:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600089"
+    },
+    {
+     "at": "2027-01-07T13:30",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600093"
+    },
+    {
+     "at": "2027-01-07T16:15",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600113"
+    },
+    {
+     "at": "2027-01-07T16:45",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600103"
+    },
+    {
+     "at": "2027-01-07T19:20",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600112"
+    },
+    {
+     "at": "2027-01-07T20:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/avengers-doomsday-2/4600110"
+    }
+   ]
+  },
+  {
+   "title": "Vadavision Presents: Castration Movie III",
+   "rating": null,
+   "runtime_min": 311,
+   "url": "https://sunraycinema.com/movie/vadavision-presents-castration-movie-iii-2/",
+   "shows": [
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/vadavision-presents-castration-movie-iii-2/4512372"
+    }
+   ]
+  },
+  {
+   "title": "Artificial",
+   "rating": "PG-13",
+   "runtime_min": 140,
+   "url": "https://sunraycinema.com/movie/artificial/",
+   "shows": [
+    {
+     "at": "2027-01-07T14:10",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/artificial/4600997"
+    },
+    {
+     "at": "2027-01-07T17:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/artificial/4600998"
+    },
+    {
+     "at": "2027-01-07T20:00",
+     "sold_out": false,
+     "url": "https://sunraycinema.com/checkout/showing/artificial/4600999"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

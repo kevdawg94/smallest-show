@@ -1,0 +1,379 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "triplex",
+ "name": "Triplex Cinema",
+ "city": "westernmass",
+ "area": "Great Barrington",
+ "region": "Berkshires",
+ "url": "https://www.thetriplex.org/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 165,
+   "url": "https://www.thetriplex.org/movie/avengers-doomsday/",
+   "shows": [
+    {
+     "at": "2027-01-02T12:30",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/avengers-doomsday/4551243"
+    },
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/avengers-doomsday/4551248"
+    },
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/avengers-doomsday/4551252"
+    },
+    {
+     "at": "2027-01-03T12:30",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/avengers-doomsday/4551256"
+    },
+    {
+     "at": "2027-01-03T16:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/avengers-doomsday/4551261"
+    },
+    {
+     "at": "2027-01-03T19:30",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/avengers-doomsday/4551265"
+    },
+    {
+     "at": "2027-01-04T16:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/avengers-doomsday/4551270"
+    },
+    {
+     "at": "2027-01-04T19:30",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/avengers-doomsday/4551274"
+    },
+    {
+     "at": "2027-01-06T16:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/avengers-doomsday/4551279"
+    },
+    {
+     "at": "2027-01-06T19:30",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/avengers-doomsday/4551283"
+    },
+    {
+     "at": "2027-01-07T12:30",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/avengers-doomsday/4551290"
+    },
+    {
+     "at": "2027-01-07T16:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/avengers-doomsday/4551291"
+    },
+    {
+     "at": "2027-01-07T19:30",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/avengers-doomsday/4551292"
+    }
+   ]
+  },
+  {
+   "title": "The Debut",
+   "rating": "R",
+   "runtime_min": 105,
+   "url": "https://www.thetriplex.org/movie/the-debut/",
+   "shows": [
+    {
+     "at": "2027-01-02T12:45",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551244"
+    },
+    {
+     "at": "2027-01-02T15:15",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551247"
+    },
+    {
+     "at": "2027-01-02T17:45",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551251"
+    },
+    {
+     "at": "2027-01-02T20:15",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551255"
+    },
+    {
+     "at": "2027-01-03T12:45",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551257"
+    },
+    {
+     "at": "2027-01-03T15:15",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551260"
+    },
+    {
+     "at": "2027-01-03T17:45",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551264"
+    },
+    {
+     "at": "2027-01-03T20:15",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551268"
+    },
+    {
+     "at": "2027-01-04T15:15",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551269"
+    },
+    {
+     "at": "2027-01-04T17:45",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551273"
+    },
+    {
+     "at": "2027-01-04T20:15",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551277"
+    },
+    {
+     "at": "2027-01-06T15:15",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551278"
+    },
+    {
+     "at": "2027-01-06T17:45",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551282"
+    },
+    {
+     "at": "2027-01-06T20:15",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551286"
+    },
+    {
+     "at": "2027-01-07T12:45",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551287"
+    },
+    {
+     "at": "2027-01-07T15:15",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551288"
+    },
+    {
+     "at": "2027-01-07T17:45",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551296"
+    },
+    {
+     "at": "2027-01-07T20:15",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551289"
+    },
+    {
+     "at": "2027-01-08T12:45",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551310"
+    },
+    {
+     "at": "2027-01-08T15:15",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551311"
+    },
+    {
+     "at": "2027-01-08T17:45",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551314"
+    },
+    {
+     "at": "2027-01-08T20:15",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/the-debut/4551312"
+    }
+   ]
+  },
+  {
+   "title": "Dune Part Three",
+   "rating": "PG-13",
+   "runtime_min": 140,
+   "url": "https://www.thetriplex.org/movie/dune-part-three/",
+   "shows": [
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/dune-part-three/4551245"
+    },
+    {
+     "at": "2027-01-02T16:15",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/dune-part-three/4551249"
+    },
+    {
+     "at": "2027-01-02T19:45",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/dune-part-three/4551253"
+    },
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/dune-part-three/4551258"
+    },
+    {
+     "at": "2027-01-03T16:15",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/dune-part-three/4551262"
+    },
+    {
+     "at": "2027-01-03T19:45",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/dune-part-three/4551266"
+    },
+    {
+     "at": "2027-01-04T16:15",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/dune-part-three/4551271"
+    },
+    {
+     "at": "2027-01-04T19:45",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/dune-part-three/4551275"
+    },
+    {
+     "at": "2027-01-06T16:15",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/dune-part-three/4551280"
+    },
+    {
+     "at": "2027-01-06T19:45",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/dune-part-three/4551284"
+    },
+    {
+     "at": "2027-01-07T13:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/dune-part-three/4551293"
+    },
+    {
+     "at": "2027-01-07T16:15",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/dune-part-three/4551294"
+    },
+    {
+     "at": "2027-01-07T19:45",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/dune-part-three/4551295"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": "R",
+   "runtime_min": 120,
+   "url": "https://www.thetriplex.org/movie/werwulf/",
+   "shows": [
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/werwulf/4551246"
+    },
+    {
+     "at": "2027-01-02T17:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/werwulf/4551250"
+    },
+    {
+     "at": "2027-01-02T20:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/werwulf/4551254"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/werwulf/4551259"
+    },
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/werwulf/4551263"
+    },
+    {
+     "at": "2027-01-03T20:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/werwulf/4551267"
+    },
+    {
+     "at": "2027-01-04T17:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/werwulf/4551272"
+    },
+    {
+     "at": "2027-01-04T20:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/werwulf/4551276"
+    },
+    {
+     "at": "2027-01-06T17:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/werwulf/4551281"
+    },
+    {
+     "at": "2027-01-06T20:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/werwulf/4551285"
+    },
+    {
+     "at": "2027-01-07T14:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/werwulf/4551297"
+    },
+    {
+     "at": "2027-01-07T17:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/werwulf/4551298"
+    },
+    {
+     "at": "2027-01-07T20:00",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/werwulf/4551299"
+    }
+   ]
+  },
+  {
+   "title": "Artificial",
+   "rating": null,
+   "runtime_min": 140,
+   "url": "https://www.thetriplex.org/movie/artificial/",
+   "shows": [
+    {
+     "at": "2027-01-08T13:30",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/artificial/4551307"
+    },
+    {
+     "at": "2027-01-08T16:30",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/artificial/4551308"
+    },
+    {
+     "at": "2027-01-08T19:30",
+     "sold_out": false,
+     "url": "https://www.thetriplex.org/checkout/showing/artificial/4551309"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

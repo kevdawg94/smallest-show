@@ -1,0 +1,111 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "barnyard-cinema",
+ "name": "The Barnyard Cinema",
+ "city": "wenatchee",
+ "area": "Winthrop",
+ "region": "Methow Valley",
+ "url": "https://thebarnyardcinema.com/",
+ "films": [
+  {
+   "title": "Elsinore",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg",
+   "shows": [
+    {
+     "at": "2027-01-02T16:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6588?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6593?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    },
+    {
+     "at": "2027-01-06T16:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6596?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    }
+   ]
+  },
+  {
+   "title": "Wild Horse Nine",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg",
+   "shows": [
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6589?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    },
+    {
+     "at": "2027-01-04T16:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6592?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6597?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    }
+   ]
+  },
+  {
+   "title": "Mouse",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg",
+   "shows": [
+    {
+     "at": "2027-01-03T16:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6590?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6595?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    },
+    {
+     "at": "2027-01-07T16:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6598?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg",
+   "shows": [
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6591?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    },
+    {
+     "at": "2027-01-05T16:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6594?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/6599?siteToken=a9ga64fs8a7e6jqgy2anvb4fpg"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

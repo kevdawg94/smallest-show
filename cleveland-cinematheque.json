@@ -1,0 +1,63 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "cleveland-cinematheque",
+ "name": "Cinematheque",
+ "city": "cleveland",
+ "area": "University Circle",
+ "region": "East Side",
+ "url": "https://cinematheque.cia.edu/",
+ "films": [
+  {
+   "title": "Cameron Winter at Carnegie Hall",
+   "rating": null,
+   "runtime_min": 75,
+   "url": "https://cinematheque.cia.edu/",
+   "shows": [
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://cinematheque.cia.edu/purchase/269679/"
+    },
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://cinematheque.cia.edu/purchase/269680/"
+    }
+   ]
+  },
+  {
+   "title": "Alien (Director's Cut)",
+   "rating": null,
+   "runtime_min": 116,
+   "url": "https://cinematheque.cia.edu/",
+   "shows": [
+    {
+     "at": "2027-01-07T20:45",
+     "sold_out": false,
+     "url": "https://cinematheque.cia.edu/purchase/306856/"
+    }
+   ]
+  },
+  {
+   "title": "Coward",
+   "rating": null,
+   "runtime_min": 127,
+   "url": "https://cinematheque.cia.edu/",
+   "shows": [
+    {
+     "at": "2027-01-08T20:45",
+     "sold_out": false,
+     "url": "https://cinematheque.cia.edu/purchase/306858/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

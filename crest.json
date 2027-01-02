@@ -1,0 +1,71 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "crest",
+ "name": "Crest Theatre",
+ "city": "sacramento",
+ "area": "Downtown",
+ "region": "Downtown & Midtown",
+ "url": "https://cresttheater.com/",
+ "films": [
+  {
+   "title": "Adaptation",
+   "rating": null,
+   "runtime_min": 114,
+   "url": "https://cresttheater.com",
+   "shows": [
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://www.ticketmaster.com/event/1C00658BCE264A52"
+    }
+   ]
+  },
+  {
+   "title": "Ninja Scroll",
+   "rating": null,
+   "runtime_min": 99,
+   "url": "https://cresttheater.com",
+   "shows": [
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://www.ticketmaster.com/event/1C00658DE737E13D"
+    }
+   ]
+  },
+  {
+   "title": "High Plains Drifter",
+   "rating": "R",
+   "runtime_min": 104,
+   "url": "https://cresttheater.com",
+   "shows": [
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://www.ticketmaster.com/event/1C006597D1AABC1D"
+    }
+   ]
+  },
+  {
+   "title": "Cannibal! The Musical",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://cresttheater.com",
+   "shows": [
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://www.ticketmaster.com/event/1C00658BEE07AD1F"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

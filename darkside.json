@@ -1,0 +1,171 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "darkside",
+ "name": "Darkside Cinema",
+ "city": "corvallis",
+ "area": "Corvallis",
+ "region": "Corvallis",
+ "url": "https://darksidecinema.com/",
+ "films": [
+  {
+   "title": "All Of A Sudden",
+   "rating": "PG-13",
+   "runtime_min": 197,
+   "url": "https://darksidecinema.com/movie/all-of-a-sudden/",
+   "shows": [
+    {
+     "at": "2027-01-02T18:30",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/all-of-a-sudden/4517524"
+    },
+    {
+     "at": "2027-01-03T18:30",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/all-of-a-sudden/4517527"
+    },
+    {
+     "at": "2027-01-04T18:30",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/all-of-a-sudden/4517530"
+    },
+    {
+     "at": "2027-01-05T18:00",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/all-of-a-sudden/4517533"
+    },
+    {
+     "at": "2027-01-06T18:30",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/all-of-a-sudden/4517536"
+    },
+    {
+     "at": "2027-01-07T18:30",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/all-of-a-sudden/4517539"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": "R",
+   "runtime_min": 120,
+   "url": "https://darksidecinema.com/movie/werwulf/",
+   "shows": [
+    {
+     "at": "2027-01-02T18:30",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/werwulf/4602181"
+    },
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/werwulf/4517525"
+    },
+    {
+     "at": "2027-01-03T18:30",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/werwulf/4602182"
+    },
+    {
+     "at": "2027-01-03T19:30",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/werwulf/4517528"
+    },
+    {
+     "at": "2027-01-04T18:30",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/werwulf/4602193"
+    },
+    {
+     "at": "2027-01-04T19:30",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/werwulf/4517531"
+    },
+    {
+     "at": "2027-01-05T18:00",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/werwulf/4602194"
+    },
+    {
+     "at": "2027-01-05T19:30",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/werwulf/4517534"
+    },
+    {
+     "at": "2027-01-06T18:30",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/werwulf/4602195"
+    },
+    {
+     "at": "2027-01-06T19:30",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/werwulf/4517537"
+    },
+    {
+     "at": "2027-01-07T18:30",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/werwulf/4602196"
+    },
+    {
+     "at": "2027-01-07T19:30",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/werwulf/4517540"
+    }
+   ]
+  },
+  {
+   "title": "23rd Annual Animation Show of Shows",
+   "rating": null,
+   "runtime_min": 96,
+   "url": "https://darksidecinema.com/movie/23rd-annual-animation-show-of-shows/",
+   "shows": [
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/23rd-annual-animation-show-of-shows/4602158"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/23rd-annual-animation-show-of-shows/4602159"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/23rd-annual-animation-show-of-shows/4602162"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/23rd-annual-animation-show-of-shows/4602165"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/23rd-annual-animation-show-of-shows/4602166"
+    }
+   ]
+  },
+  {
+   "title": "CMNYK Presents: Frankenstein",
+   "rating": null,
+   "runtime_min": 70,
+   "url": "https://darksidecinema.com/movie/cmnyk-presents-frankenstein/",
+   "shows": [
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://darksidecinema.com/checkout/showing/cmnyk-presents-frankenstein/4607207"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

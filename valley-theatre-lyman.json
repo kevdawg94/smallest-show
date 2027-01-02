@@ -1,0 +1,42 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "valley-theatre-lyman",
+ "name": "Valley Theatre",
+ "city": "lyman",
+ "area": "Lyman",
+ "region": "Lyman",
+ "url": "https://www.bridgervalleytheatre.com/",
+ "films": [
+  {
+   "title": "Jumanji: Open World",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.bridgervalleytheatre.com/",
+   "shows": [
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://www.bridgervalleytheatre.com/"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://www.bridgervalleytheatre.com/"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://www.bridgervalleytheatre.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

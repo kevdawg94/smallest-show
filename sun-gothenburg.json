@@ -1,0 +1,50 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "sun-gothenburg",
+ "name": "Sun Theatre",
+ "city": "kearney",
+ "area": "Gothenburg",
+ "region": "Lexington, Cozad & Gothenburg",
+ "url": "https://www.gothenburgsun.com/",
+ "films": [
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 121,
+   "url": "https://app.formovietickets.com/index.html?chain=suntheatregothenburg&rtn=154027&page=picktitle&showTitle=JUMANJI%3A%20OPEN%20WORLD",
+   "shows": [
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=suntheatregothenburg&rtn=154027&page=picktitle&showTitle=JUMANJI%3A%20OPEN%20WORLD"
+    },
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=suntheatregothenburg&rtn=154027&page=picktitle&showTitle=JUMANJI%3A%20OPEN%20WORLD"
+    }
+   ]
+  },
+  {
+   "title": "Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": 98,
+   "url": "https://app.formovietickets.com/index.html?chain=suntheatregothenburg&rtn=154027&page=picktitle&showTitle=ANGRY%20BIRDS%20MOVIE%203",
+   "shows": [
+    {
+     "at": "2027-01-08T19:30",
+     "sold_out": false,
+     "url": "https://app.formovietickets.com/index.html?chain=suntheatregothenburg&rtn=154027&page=picktitle&showTitle=ANGRY%20BIRDS%20MOVIE%203"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

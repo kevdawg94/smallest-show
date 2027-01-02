@@ -1,0 +1,83 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "mv-film-center",
+ "name": "MV Film Center",
+ "city": "capecod",
+ "area": "Vineyard Haven",
+ "region": "Martha's Vineyard",
+ "url": "https://mvfilmsociety.com/",
+ "films": [
+  {
+   "title": "Behemoth!",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://app.arts-people.com/index.php?show=388633",
+   "shows": [
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://app.arts-people.com/index.php?performance=955611"
+    },
+    {
+     "at": "2027-01-03T16:00",
+     "sold_out": false,
+     "url": "https://app.arts-people.com/index.php?performance=955612"
+    },
+    {
+     "at": "2027-01-06T19:30",
+     "sold_out": false,
+     "url": "https://app.arts-people.com/index.php?performance=956436"
+    }
+   ]
+  },
+  {
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://app.arts-people.com/index.php?show=389824",
+   "shows": [
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://app.arts-people.com/index.php?performance=955659"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://app.arts-people.com/index.php?performance=955660"
+    },
+    {
+     "at": "2027-01-07T16:00",
+     "sold_out": false,
+     "url": "https://app.arts-people.com/index.php?performance=956437"
+    }
+   ]
+  },
+  {
+   "title": "Elsinore",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://app.arts-people.com/index.php?show=388103",
+   "shows": [
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://app.arts-people.com/index.php?performance=955615"
+    },
+    {
+     "at": "2027-01-07T19:30",
+     "sold_out": false,
+     "url": "https://app.arts-people.com/index.php?performance=956435"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

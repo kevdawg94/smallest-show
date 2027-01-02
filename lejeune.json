@@ -1,0 +1,285 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "lejeune",
+ "name": "LeJeune Cinemas",
+ "city": "miami",
+ "area": "Flagami",
+ "region": "Miami",
+ "url": "https://www.oceancinemas.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://oceancinemas.com/movie/avengers-doomsday/",
+   "shows": [
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/avengers-doomsday/4539090"
+    },
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/avengers-doomsday/4539107"
+    },
+    {
+     "at": "2027-01-02T18:00",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/avengers-doomsday/4539108"
+    },
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/avengers-doomsday/4539100"
+    },
+    {
+     "at": "2027-01-02T21:30",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/avengers-doomsday/4539109"
+    },
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/avengers-doomsday/4539111"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/avengers-doomsday/4539128"
+    },
+    {
+     "at": "2027-01-03T18:00",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/avengers-doomsday/4539129"
+    },
+    {
+     "at": "2027-01-03T19:30",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/avengers-doomsday/4539121"
+    },
+    {
+     "at": "2027-01-03T21:30",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/avengers-doomsday/4539130"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://oceancinemas.com/movie/dune-part-three/",
+   "shows": [
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/dune-part-three/4539089"
+    },
+    {
+     "at": "2027-01-02T16:10",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/dune-part-three/4539094"
+    },
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/dune-part-three/4539101"
+    },
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/dune-part-three/4539110"
+    },
+    {
+     "at": "2027-01-03T16:10",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/dune-part-three/4539115"
+    },
+    {
+     "at": "2027-01-03T19:30",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/dune-part-three/4539122"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 126,
+   "url": "https://oceancinemas.com/movie/jumanji-open-world/",
+   "shows": [
+    {
+     "at": "2027-01-02T13:30",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/jumanji-open-world/4539091"
+    },
+    {
+     "at": "2027-01-02T19:20",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/jumanji-open-world/4539098"
+    },
+    {
+     "at": "2027-01-02T22:00",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/jumanji-open-world/4539103"
+    },
+    {
+     "at": "2027-01-03T13:30",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/jumanji-open-world/4539112"
+    },
+    {
+     "at": "2027-01-03T19:20",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/jumanji-open-world/4539119"
+    },
+    {
+     "at": "2027-01-03T22:00",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/jumanji-open-world/4539124"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": 96,
+   "url": "https://oceancinemas.com/movie/the-angry-birds-movie-3/",
+   "shows": [
+    {
+     "at": "2027-01-02T13:45",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/the-angry-birds-movie-3/4539092"
+    },
+    {
+     "at": "2027-01-02T16:20",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/the-angry-birds-movie-3/4539095"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/the-angry-birds-movie-3/4539097"
+    },
+    {
+     "at": "2027-01-02T21:20",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/the-angry-birds-movie-3/4539102"
+    },
+    {
+     "at": "2027-01-03T13:45",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/the-angry-birds-movie-3/4539113"
+    },
+    {
+     "at": "2027-01-03T16:20",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/the-angry-birds-movie-3/4539116"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/the-angry-birds-movie-3/4539118"
+    },
+    {
+     "at": "2027-01-03T21:20",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/the-angry-birds-movie-3/4539123"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": "R",
+   "runtime_min": 121,
+   "url": "https://oceancinemas.com/movie/werwulf/",
+   "shows": [
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/werwulf/4539093"
+    },
+    {
+     "at": "2027-01-02T16:40",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/werwulf/4539096"
+    },
+    {
+     "at": "2027-01-02T19:20",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/werwulf/4539099"
+    },
+    {
+     "at": "2027-01-02T22:00",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/werwulf/4539104"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/werwulf/4539114"
+    },
+    {
+     "at": "2027-01-03T16:40",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/werwulf/4539117"
+    },
+    {
+     "at": "2027-01-03T19:20",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/werwulf/4539120"
+    },
+    {
+     "at": "2027-01-03T22:00",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/werwulf/4539125"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday 3D",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://oceancinemas.com/movie/avengers-doomsday-2/",
+   "shows": [
+    {
+     "at": "2027-01-02T16:15",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/avengers-doomsday-2/4539105"
+    },
+    {
+     "at": "2027-01-03T16:15",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/avengers-doomsday-2/4539126"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World 3D",
+   "rating": "PG-13",
+   "runtime_min": 121,
+   "url": "https://oceancinemas.com/movie/jumanji-open-world-2/",
+   "shows": [
+    {
+     "at": "2027-01-02T16:15",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/jumanji-open-world-2/4539106"
+    },
+    {
+     "at": "2027-01-03T16:15",
+     "sold_out": false,
+     "url": "https://oceancinemas.com/checkout/showing/jumanji-open-world-2/4539127"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

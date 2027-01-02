@@ -1,0 +1,75 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "art-center-cinema-salina",
+ "name": "Salina Art Center Cinema",
+ "city": "salina",
+ "area": "Salina",
+ "region": "Salina",
+ "url": "https://www.salinaartcenter.org/comingsoon",
+ "films": [
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": 128,
+   "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=676396~324e763b-503c-450c-8c59-54007b851949&",
+   "shows": [
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676399~324e763b-503c-450c-8c59-54007b851949&"
+    },
+    {
+     "at": "2027-01-02T18:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676400~324e763b-503c-450c-8c59-54007b851949&"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676402~324e763b-503c-450c-8c59-54007b851949&"
+    },
+    {
+     "at": "2027-01-03T18:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676401~324e763b-503c-450c-8c59-54007b851949&"
+    },
+    {
+     "at": "2027-01-04T18:30",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676403~324e763b-503c-450c-8c59-54007b851949&"
+    },
+    {
+     "at": "2027-01-06T18:30",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676404~324e763b-503c-450c-8c59-54007b851949&"
+    }
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "rating": "R",
+   "runtime_min": 127,
+   "url": "https://prod5.agileticketing.net/websales/pages/info.aspx?evtinfo=676405~324e763b-503c-450c-8c59-54007b851949&",
+   "shows": [
+    {
+     "at": "2027-01-08T15:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676406~324e763b-503c-450c-8c59-54007b851949&"
+    },
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://prod5.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=676407~324e763b-503c-450c-8c59-54007b851949&"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

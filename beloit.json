@@ -1,0 +1,1380 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "beloit",
+ "name": "Beloit",
+ "city": "chicago",
+ "area": "Beloit, WI",
+ "region": "Southern Wisconsin",
+ "url": "https://www.classiccinemas.com/program?location=beloit",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://www.classiccinemas.com/f/avengers-doomsday/2525",
+   "shows": [
+    {
+     "at": "2027-01-02T09:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c1317700-5385-4275-b48b-ff366d457ffe"
+    },
+    {
+     "at": "2027-01-02T09:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/67723331-5ef9-4e7e-aab5-57832fc4cb35"
+    },
+    {
+     "at": "2027-01-02T10:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c0a29dbd-f8bc-4eb7-8ecc-0cb758c07f4e"
+    },
+    {
+     "at": "2027-01-02T11:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/53ca2912-77ae-4679-9309-16dfb1d264ce"
+    },
+    {
+     "at": "2027-01-02T12:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/223c89ea-7f8a-4bbc-a8aa-72ec011dee0e"
+    },
+    {
+     "at": "2027-01-02T12:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/1a7f9312-0d2d-4d47-b249-db015072cea6"
+    },
+    {
+     "at": "2027-01-02T13:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/2d02fd1f-d9bb-4ea4-b166-26047c8265c8"
+    },
+    {
+     "at": "2027-01-02T14:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/11d20c2f-f815-4b4f-9878-f76ceffa0f92"
+    },
+    {
+     "at": "2027-01-02T15:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/71ca77d0-4cb4-4ea8-8664-a2e034f3891e"
+    },
+    {
+     "at": "2027-01-02T16:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/15f5e78f-5e74-4c92-bddc-150b1aaea9d9"
+    },
+    {
+     "at": "2027-01-02T16:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b1a34a0b-13bc-45d2-a2f4-4435fc839ba6"
+    },
+    {
+     "at": "2027-01-02T17:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/836f7a56-3af3-4f39-868f-f653b40d4a6b"
+    },
+    {
+     "at": "2027-01-02T18:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9fe4ef64-feb9-40f8-8725-74d3d26f843d"
+    },
+    {
+     "at": "2027-01-02T19:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/8dacd551-e5ba-4c8e-b4ef-439840121d4e"
+    },
+    {
+     "at": "2027-01-02T20:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/84f704bb-5e4c-4642-8950-8089ada3e183"
+    },
+    {
+     "at": "2027-01-02T20:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f97586eb-2cfd-420b-b895-b502cf1e5d5f"
+    },
+    {
+     "at": "2027-01-02T21:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f2d99397-d588-444a-94d0-defda0f74ca2"
+    },
+    {
+     "at": "2027-01-02T22:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7f1f71e4-aa81-467d-ab42-7239d1cab400"
+    },
+    {
+     "at": "2027-01-03T09:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e27d2566-e6d2-4186-8d27-62a8464c2623"
+    },
+    {
+     "at": "2027-01-03T09:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9183f0d9-bf9b-4ea3-8f0b-bee8a90c1551"
+    },
+    {
+     "at": "2027-01-03T10:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/55729c3b-082b-497e-819a-f49deff3ff0b"
+    },
+    {
+     "at": "2027-01-03T11:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/2a050652-e661-4aa5-a2aa-80aa7a956131"
+    },
+    {
+     "at": "2027-01-03T12:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/a7d86e48-5fb9-4e21-839e-4c90db218a4c"
+    },
+    {
+     "at": "2027-01-03T12:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b36c9037-70ed-422f-be93-63978662bcbf"
+    },
+    {
+     "at": "2027-01-03T13:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/166325a3-c239-4beb-aa22-89054979f52d"
+    },
+    {
+     "at": "2027-01-03T14:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/cd82fcb2-1073-4337-9a15-c59776d3f7ff"
+    },
+    {
+     "at": "2027-01-03T15:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/39c918a2-bee3-4da7-aaca-a3668fead662"
+    },
+    {
+     "at": "2027-01-03T16:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/3fa93e9c-e739-4224-b180-824f89744eb4"
+    },
+    {
+     "at": "2027-01-03T16:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/5b95669c-9e46-4a0a-8720-e5523803f7f2"
+    },
+    {
+     "at": "2027-01-03T17:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/446636a2-b9b1-4708-889e-7ff236dd33f6"
+    },
+    {
+     "at": "2027-01-03T18:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/02868841-77fd-43af-a30c-c44449780f28"
+    },
+    {
+     "at": "2027-01-03T19:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/66e315ab-8b16-439f-b607-cddb0069f618"
+    },
+    {
+     "at": "2027-01-03T20:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/1395a315-f933-4c0e-b066-975ccf17846d"
+    },
+    {
+     "at": "2027-01-03T20:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d23618ec-0630-4c9a-ba4b-6489b6446c11"
+    },
+    {
+     "at": "2027-01-03T21:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/08d2bc86-f377-48c8-b8da-3e5b44b394b1"
+    },
+    {
+     "at": "2027-01-03T22:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/69df5383-3f2a-4f3a-acd9-9d916f352408"
+    },
+    {
+     "at": "2027-01-04T09:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/16dd90b6-04eb-47c6-b11d-35e970b3d005"
+    },
+    {
+     "at": "2027-01-04T09:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7d10177f-da4b-4d89-8bb9-4f7070d3159b"
+    },
+    {
+     "at": "2027-01-04T10:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/428d8a56-f5cc-44ea-98e0-431bdc9c4450"
+    },
+    {
+     "at": "2027-01-04T11:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f9f02f1e-8461-4247-b853-654144095d81"
+    },
+    {
+     "at": "2027-01-04T12:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/fe5ada58-4e17-4d63-8e36-7f3af2ee2203"
+    },
+    {
+     "at": "2027-01-04T12:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/885a397c-47e4-45ca-8bf4-92b408e0910e"
+    },
+    {
+     "at": "2027-01-04T13:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/04837d4b-5226-4e9f-a80c-f7588ba60e17"
+    },
+    {
+     "at": "2027-01-04T14:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f08a4eb5-41a4-431a-8e6d-fe1e9bb54668"
+    },
+    {
+     "at": "2027-01-04T15:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/a00a5760-689a-43e0-91da-684a45d08ec6"
+    },
+    {
+     "at": "2027-01-04T16:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c3c7dd3c-740a-4055-997b-527711f37ba6"
+    },
+    {
+     "at": "2027-01-04T16:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/36974e38-7758-4c82-a917-f133bfc16e5c"
+    },
+    {
+     "at": "2027-01-04T17:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/1885b82a-50b2-4cf8-9d05-70bf7e152582"
+    },
+    {
+     "at": "2027-01-04T18:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/877c685a-517f-4cdf-8ee8-2a766e5c307e"
+    },
+    {
+     "at": "2027-01-04T19:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/abbcd0c8-0d42-4d9a-8fb6-b118c75a2ae3"
+    },
+    {
+     "at": "2027-01-04T20:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/ca3bec67-aecc-4822-b864-a4735ef155cc"
+    },
+    {
+     "at": "2027-01-04T20:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/856f982f-dc88-4bfb-bff7-c40bb98a04c1"
+    },
+    {
+     "at": "2027-01-04T21:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/42572708-92f4-4b5f-9b55-ad634adde5bc"
+    },
+    {
+     "at": "2027-01-04T22:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/1e1f3e2d-bee4-415a-946b-cbe070efe305"
+    },
+    {
+     "at": "2027-01-05T10:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/70541662-cf87-4ea4-87de-ccc710afcf03"
+    },
+    {
+     "at": "2027-01-05T11:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/639ae85e-708d-4b96-a306-e71324ca90ed"
+    },
+    {
+     "at": "2027-01-05T12:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/28509ad7-4fc2-48f2-bfab-4eab0dcd10d2"
+    },
+    {
+     "at": "2027-01-05T12:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f85f7488-c102-4d3e-a54a-fd54cfc0a65f"
+    },
+    {
+     "at": "2027-01-05T13:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/027db896-7c2d-494c-8993-d5f967226c0d"
+    },
+    {
+     "at": "2027-01-05T14:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/8d0f97f6-8a97-4a08-a440-57c39164ea60"
+    },
+    {
+     "at": "2027-01-05T15:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b351e50e-1fcc-4df9-b056-e5a37effacb3"
+    },
+    {
+     "at": "2027-01-05T16:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/98897167-c008-4ee8-8ca8-16211c6e8169"
+    },
+    {
+     "at": "2027-01-05T16:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/1bdd52fc-f475-44bb-9ee4-606e41904933"
+    },
+    {
+     "at": "2027-01-05T17:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9d1d4365-43ad-40f6-a57e-e25a7edf1149"
+    },
+    {
+     "at": "2027-01-05T18:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e9143a03-5664-4234-a384-dc30ea9b4db3"
+    },
+    {
+     "at": "2027-01-05T19:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/2a1a8bc4-51cb-429b-9b45-a6217faf9fa8"
+    },
+    {
+     "at": "2027-01-05T20:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/0d3efc61-af47-4f88-b695-5f8bc96d361b"
+    },
+    {
+     "at": "2027-01-05T20:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/fa7b6ebc-67ba-4104-bca8-5682c3d4f918"
+    },
+    {
+     "at": "2027-01-05T21:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/5d2f3cfb-22e9-413e-9193-92cfc87302fa"
+    },
+    {
+     "at": "2027-01-05T22:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/98ee5cb4-3a04-4fe4-85ed-900c557f8fb0"
+    },
+    {
+     "at": "2027-01-06T10:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9435b471-ba92-4b26-851e-23f28be961b0"
+    },
+    {
+     "at": "2027-01-06T11:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/efda3244-153d-47a7-adfb-8054bf343d97"
+    },
+    {
+     "at": "2027-01-06T12:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b51a3b63-f013-495f-9e34-3d4a9839f968"
+    },
+    {
+     "at": "2027-01-06T12:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e1f25663-95a9-4b07-b56e-098459b7c034"
+    },
+    {
+     "at": "2027-01-06T13:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f4868db3-a8fb-495f-a55e-04c94a10647b"
+    },
+    {
+     "at": "2027-01-06T14:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/0589899a-5a45-4d8c-ab6f-96f09242e6e4"
+    },
+    {
+     "at": "2027-01-06T15:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/33c6adf9-5187-4e3f-ad4e-bc781a5c0ecb"
+    },
+    {
+     "at": "2027-01-06T16:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/34a3c5a9-9fd7-4e0f-a69d-d1d1b667da83"
+    },
+    {
+     "at": "2027-01-06T16:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/0249dc7f-a671-4a2f-8087-542509fda687"
+    },
+    {
+     "at": "2027-01-06T17:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/cf110ee3-3048-4d6b-920f-b896ced44a43"
+    },
+    {
+     "at": "2027-01-06T18:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/ee3c0f61-1f29-4e3f-b248-f44a943b059f"
+    },
+    {
+     "at": "2027-01-06T19:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/16faf9b5-95b7-4b00-9a4c-2e8f2541eb2d"
+    },
+    {
+     "at": "2027-01-06T20:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/6094b050-587b-4e9d-b71c-2ec5f04e8e05"
+    },
+    {
+     "at": "2027-01-06T20:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/67245ee3-5b38-4113-8170-86da9b49ff2f"
+    },
+    {
+     "at": "2027-01-06T21:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c0245a76-d5f9-4497-ba23-0b3363e5793b"
+    },
+    {
+     "at": "2027-01-06T22:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/68250831-23a3-4f71-82db-9a1a5ef16e50"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 121,
+   "url": "https://www.classiccinemas.com/f/jumanji-open-world/2754",
+   "shows": [
+    {
+     "at": "2027-01-02T09:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c02e7baf-1cc5-4f6a-878c-590ae6d7d1be"
+    },
+    {
+     "at": "2027-01-02T10:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b2fbc90e-019c-4f72-88ac-400be7612cb5"
+    },
+    {
+     "at": "2027-01-02T11:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/4933c5e0-2c1d-41c2-83a6-ad21f0aac31a"
+    },
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/da74b11a-5867-4432-8313-6595949d2673"
+    },
+    {
+     "at": "2027-01-02T14:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b1a38eef-1b72-4686-ac78-09683c916ff3"
+    },
+    {
+     "at": "2027-01-02T15:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/97a60c02-0138-4c75-b05e-f13df02a2244"
+    },
+    {
+     "at": "2027-01-02T17:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9499e4bd-1eba-409e-b018-e5f047d51393"
+    },
+    {
+     "at": "2027-01-02T18:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e8761af7-ccd1-41bf-8914-afac2e85300b"
+    },
+    {
+     "at": "2027-01-02T19:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d4ea2ceb-873b-424c-a351-25b552169b95"
+    },
+    {
+     "at": "2027-01-02T21:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b6e3674a-5859-42f9-a337-671e3819bcfd"
+    },
+    {
+     "at": "2027-01-02T22:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/ada16247-616f-46a7-838f-d82015ac1350"
+    },
+    {
+     "at": "2027-01-03T09:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e23faf4d-1103-4f4f-af8f-60e8d3c569f2"
+    },
+    {
+     "at": "2027-01-03T10:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/506bba1e-501c-4c3e-a443-b6d99c263199"
+    },
+    {
+     "at": "2027-01-03T11:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/4a6aac39-2cd3-4555-9571-e57201f49c07"
+    },
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/27cd26a9-1de9-4c2a-972f-9809b0fb80d2"
+    },
+    {
+     "at": "2027-01-03T14:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/4653bc0e-6b4a-4c1b-96b7-8a793f1e20a4"
+    },
+    {
+     "at": "2027-01-03T15:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/857afba7-5275-4182-83b8-08db12ae1baa"
+    },
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/166975ed-c784-4d8f-87a2-ce2aee0e5375"
+    },
+    {
+     "at": "2027-01-03T18:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7ebaf2a7-5a9f-40f1-8464-2955ac24abbf"
+    },
+    {
+     "at": "2027-01-03T19:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e0f5a8c6-7453-45cd-9b8d-654673afe9d5"
+    },
+    {
+     "at": "2027-01-03T21:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/ea4e91fb-938b-481e-909d-622463751ef8"
+    },
+    {
+     "at": "2027-01-03T22:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/27ed5dae-0d5c-471c-b32b-8315c9739ca1"
+    },
+    {
+     "at": "2027-01-04T09:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/0581dc87-c2c8-4b5c-b8a1-68797dca277c"
+    },
+    {
+     "at": "2027-01-04T10:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/883b892e-e491-415d-865b-080282140057"
+    },
+    {
+     "at": "2027-01-04T11:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/227f634f-7aa4-40cb-9b8f-91dc26eabaa6"
+    },
+    {
+     "at": "2027-01-04T13:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e1b840bb-03a0-474b-b16c-849abd77d0e8"
+    },
+    {
+     "at": "2027-01-04T14:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/610fc343-3869-4b6e-ac1e-741884b93537"
+    },
+    {
+     "at": "2027-01-04T15:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/5fa5e667-9f66-4a94-80dc-1563090542bf"
+    },
+    {
+     "at": "2027-01-04T17:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/14a10a24-0a7b-4236-a978-bf784557c6e4"
+    },
+    {
+     "at": "2027-01-04T18:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/3bade1e2-725f-48a4-9036-cb37684d4af5"
+    },
+    {
+     "at": "2027-01-04T19:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/3ab6e39d-154d-405e-8b1c-a82ae6365283"
+    },
+    {
+     "at": "2027-01-04T21:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e57f90f0-306c-4bc5-aaf1-e05c18f17a28"
+    },
+    {
+     "at": "2027-01-04T22:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/fc008095-117b-40db-b705-b22ac2a25490"
+    },
+    {
+     "at": "2027-01-05T10:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7278522c-8f7d-47eb-adc3-ee8435f969d6"
+    },
+    {
+     "at": "2027-01-05T11:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/225725d3-45e4-4052-8504-30455a12b074"
+    },
+    {
+     "at": "2027-01-05T13:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/ae2abb3e-42c1-4255-88a1-71f89d660bbc"
+    },
+    {
+     "at": "2027-01-05T14:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/337dafb7-a21a-4f5b-a90d-4e8833e6908f"
+    },
+    {
+     "at": "2027-01-05T15:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/cc14c80c-d326-4103-80e6-deb6706e0215"
+    },
+    {
+     "at": "2027-01-05T17:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7030ae53-04d7-4c0a-a390-950d61014759"
+    },
+    {
+     "at": "2027-01-05T18:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f6f578eb-a71d-41e1-8380-1f9892597adf"
+    },
+    {
+     "at": "2027-01-05T19:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/29a15a25-56a6-4e33-af1d-82125b453618"
+    },
+    {
+     "at": "2027-01-05T21:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/18802cbd-1d5a-46f6-a105-caf537c81f3c"
+    },
+    {
+     "at": "2027-01-05T22:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/38fce6cc-2e49-4c90-86be-80b105a6b00e"
+    },
+    {
+     "at": "2027-01-06T10:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f12f4b2e-daf0-45e2-990a-849cc4538487"
+    },
+    {
+     "at": "2027-01-06T11:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/2a3eaad4-52b6-4303-968e-2bc5cdbfe891"
+    },
+    {
+     "at": "2027-01-06T13:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/abf39b08-d6f9-4d57-b60c-05478e2bb9a2"
+    },
+    {
+     "at": "2027-01-06T14:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/dc195d4e-7644-42cf-a6a3-77c3be9abffb"
+    },
+    {
+     "at": "2027-01-06T15:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/30a35060-36a6-4614-a882-467e33abdd40"
+    },
+    {
+     "at": "2027-01-06T17:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/6ba68e61-13c7-4326-a24d-619de38d5cc1"
+    },
+    {
+     "at": "2027-01-06T18:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e1d55b84-5684-430c-875d-4bc981b5dc5a"
+    },
+    {
+     "at": "2027-01-06T19:40",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/604460d3-2887-4c81-8f63-89f3b2ca037a"
+    },
+    {
+     "at": "2027-01-06T21:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f6950d16-2746-43be-87e7-766ffbe221ae"
+    },
+    {
+     "at": "2027-01-06T22:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/32f5033c-89ba-4279-ab6e-0d02aeaa8598"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": 98,
+   "url": "https://www.classiccinemas.com/f/the-angry-birds-movie-3/2763",
+   "shows": [
+    {
+     "at": "2027-01-02T09:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/56d9cf80-71c2-44ea-b6c2-54240909758c"
+    },
+    {
+     "at": "2027-01-02T10:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/ce56ee0a-3c7d-4066-9c49-b0f0244956b4"
+    },
+    {
+     "at": "2027-01-02T12:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/443fe9db-6782-4820-9a2c-cd00083a1941"
+    },
+    {
+     "at": "2027-01-02T14:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e01f6924-9a31-404e-bfb6-0d264c95d882"
+    },
+    {
+     "at": "2027-01-02T16:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/35dc2013-6b8e-499e-b9e4-92d89a2dadfd"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/087b3e34-3c14-4b52-8347-7ac34f374a96"
+    },
+    {
+     "at": "2027-01-02T21:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/125198e4-87fd-4696-8595-8cf2b216a3dc"
+    },
+    {
+     "at": "2027-01-03T09:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/2a148d84-1198-4da1-ae7a-149e8c117247"
+    },
+    {
+     "at": "2027-01-03T10:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b47a5445-0bee-4a10-b9de-e5a7b5195d90"
+    },
+    {
+     "at": "2027-01-03T12:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/6121c986-b8b6-436f-8996-cea386d8e99a"
+    },
+    {
+     "at": "2027-01-03T14:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e6d08937-daa5-44fd-b42b-96d6887c553d"
+    },
+    {
+     "at": "2027-01-03T16:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c2d0b546-e670-4cb9-a52b-229dd73fb802"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/fc393898-1a6c-4e1d-9b8e-e61042dd26ee"
+    },
+    {
+     "at": "2027-01-03T21:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/988125e7-bfd2-428e-9cfc-8daa42807d2e"
+    },
+    {
+     "at": "2027-01-04T09:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d4da1e7b-4dd7-4d9f-87eb-a5c5de44b3b3"
+    },
+    {
+     "at": "2027-01-04T10:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d68088d9-8dc2-4799-96a1-e0ed34032a20"
+    },
+    {
+     "at": "2027-01-04T12:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/70d8e23b-60e4-407a-99a7-9a13cd36a28e"
+    },
+    {
+     "at": "2027-01-04T14:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/39ee84dd-9ac2-4f3f-9159-52af67eec68c"
+    },
+    {
+     "at": "2027-01-04T16:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e446fa20-1ff7-43e2-b305-7702469d5e4e"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/cf2c0978-59b8-406e-bc27-8473060c14cb"
+    },
+    {
+     "at": "2027-01-04T21:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/aae5fd73-b24d-4d9a-92a4-7291e50e447e"
+    },
+    {
+     "at": "2027-01-05T10:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c7285b92-3846-4bbc-af0c-d21bf032d996"
+    },
+    {
+     "at": "2027-01-05T12:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f353fff2-2cc6-43aa-9c27-964028937d97"
+    },
+    {
+     "at": "2027-01-05T14:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/62452a22-fb47-4ac9-920c-a75e6b6564bb"
+    },
+    {
+     "at": "2027-01-05T16:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b5da6320-5c1a-48c9-9f54-cc530cedd115"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/59dea60a-5ffe-4d4b-81fd-5b8df19fb809"
+    },
+    {
+     "at": "2027-01-05T21:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9b2eb864-8365-4b7a-8c9f-8000e8375d95"
+    },
+    {
+     "at": "2027-01-06T10:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c860ce7c-d2dd-43da-aea7-b55a81f1b939"
+    },
+    {
+     "at": "2027-01-06T12:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9308ab89-1249-4ce1-b293-6ed3f71909fc"
+    },
+    {
+     "at": "2027-01-06T14:30",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c3bca667-1da8-4337-aee3-bb0138281775"
+    },
+    {
+     "at": "2027-01-06T16:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e94c0baf-0820-4c66-b781-d00d0280c93f"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/a71738d5-a33a-479f-b43a-1ff2bae95f82"
+    },
+    {
+     "at": "2027-01-06T21:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/cc112618-ccde-4f96-969c-0c96c91e9fb4"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": "R",
+   "runtime_min": 120,
+   "url": "https://www.classiccinemas.com/f/werwulf/2753",
+   "shows": [
+    {
+     "at": "2027-01-02T09:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b3cfc24a-ad59-407c-ad18-eec16ca4caf7"
+    },
+    {
+     "at": "2027-01-02T11:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/2b3b663f-8ade-4f47-9dc5-25d0b5a3e3c3"
+    },
+    {
+     "at": "2027-01-02T14:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/70669710-f05a-4d95-b43e-d7d9f6eee127"
+    },
+    {
+     "at": "2027-01-02T16:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b2cffb21-09e3-4465-b86a-cadce7097503"
+    },
+    {
+     "at": "2027-01-02T19:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/40ea4c66-d79c-4b97-abcd-ec3c6de94d65"
+    },
+    {
+     "at": "2027-01-02T21:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b0e0b0a5-815d-4ec8-9c3a-14da980f793e"
+    },
+    {
+     "at": "2027-01-03T09:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/fe6be17a-664d-4db7-a532-e9c1a6c03d5e"
+    },
+    {
+     "at": "2027-01-03T11:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d06bf5ae-5a77-4c56-826c-d4225137528c"
+    },
+    {
+     "at": "2027-01-03T14:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9eb967f3-85cb-4217-843b-a5b82bd65e21"
+    },
+    {
+     "at": "2027-01-03T16:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b1f7048d-3038-47df-b4e9-5533d3555c0f"
+    },
+    {
+     "at": "2027-01-03T19:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/c3ff306d-c64c-4b26-8392-c6dd4cabb785"
+    },
+    {
+     "at": "2027-01-03T21:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f43a92dc-c6d3-4653-b9ce-e27828c45b5a"
+    },
+    {
+     "at": "2027-01-04T09:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/032daa6f-9390-4467-bbb7-e8cb8007da93"
+    },
+    {
+     "at": "2027-01-04T11:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/833337f8-ca7d-4377-9e62-1b77b0c5f533"
+    },
+    {
+     "at": "2027-01-04T14:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7ffa283d-b993-4c1f-9776-322b2708215c"
+    },
+    {
+     "at": "2027-01-04T16:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/5cd6a875-07f5-4afe-bb45-0908bd173755"
+    },
+    {
+     "at": "2027-01-04T19:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f70aa88b-aee3-4577-8409-fde74285b09a"
+    },
+    {
+     "at": "2027-01-04T21:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f67a78a1-2195-447e-8afb-6bdf4803228b"
+    },
+    {
+     "at": "2027-01-05T11:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b85518a1-9069-46f6-a6de-2de2ad19e172"
+    },
+    {
+     "at": "2027-01-05T14:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/89311760-1329-4b81-a364-6081c0eb7f61"
+    },
+    {
+     "at": "2027-01-05T16:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/a1fbe86d-7180-4adc-8f23-fb1ce5709821"
+    },
+    {
+     "at": "2027-01-05T19:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/76589fc4-3a80-487e-b938-f74f30164c75"
+    },
+    {
+     "at": "2027-01-05T21:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/bc031920-5f0f-4e7c-a42e-75c8402e4124"
+    },
+    {
+     "at": "2027-01-06T11:35",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/af18fd94-31ff-4d4f-8d09-091720f2f6de"
+    },
+    {
+     "at": "2027-01-06T14:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e04acbd6-a428-4808-b125-b1f9d10eca05"
+    },
+    {
+     "at": "2027-01-06T16:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e79bc850-8f6f-4d25-8893-9c340bb7097b"
+    },
+    {
+     "at": "2027-01-06T19:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/80ce4cf1-8d34-494a-af84-c32ebac08076"
+    },
+    {
+     "at": "2027-01-06T21:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/82469e1e-fefb-40df-9486-521f7851d11e"
+    }
+   ]
+  },
+  {
+   "title": "Mr. Irrelevant",
+   "rating": "PG-13",
+   "runtime_min": 125,
+   "url": "https://www.classiccinemas.com/f/mr-irrelevant/2766",
+   "shows": [
+    {
+     "at": "2027-01-02T09:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d027b6a4-54b4-48c5-a63e-00c294875825"
+    },
+    {
+     "at": "2027-01-02T11:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/04658f95-bd94-4f37-987d-f3038cee011e"
+    },
+    {
+     "at": "2027-01-02T14:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/4d5ca665-db8a-44b2-af89-217c4ca9b84b"
+    },
+    {
+     "at": "2027-01-02T17:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/229c86af-c64c-4c76-b9a5-b1f0bbe8568b"
+    },
+    {
+     "at": "2027-01-02T19:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7d91a45c-bd96-4b7a-82e4-04cc2b068fab"
+    },
+    {
+     "at": "2027-01-02T22:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/0102f207-14c5-4e57-b327-f6a74d68e848"
+    },
+    {
+     "at": "2027-01-03T09:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7c2270c5-aa42-4eac-be83-fa759fb6f300"
+    },
+    {
+     "at": "2027-01-03T11:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/cf79945c-fca2-4648-8640-0aeac16a42ec"
+    },
+    {
+     "at": "2027-01-03T14:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9b9d0f98-37ca-455c-b6f4-b91866b3a6f2"
+    },
+    {
+     "at": "2027-01-03T17:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/1357d238-7a2d-4807-ba9e-3453dbbef69a"
+    },
+    {
+     "at": "2027-01-03T19:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/0be5accc-6f74-4de4-8cb3-5286fadb8b08"
+    },
+    {
+     "at": "2027-01-03T22:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/ee25bdad-c64d-4884-be04-7ca153991a9c"
+    },
+    {
+     "at": "2027-01-04T09:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/1936b0fc-c5a8-4fcd-87f2-440183523759"
+    },
+    {
+     "at": "2027-01-04T11:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/4dfc5958-0993-461d-bf75-12310c950e08"
+    },
+    {
+     "at": "2027-01-04T14:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/43493929-311a-4a5f-b0a0-5ffc464bf47f"
+    },
+    {
+     "at": "2027-01-04T17:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/229e4b0b-e3d3-4ec8-bfb4-97d0526b3926"
+    },
+    {
+     "at": "2027-01-04T19:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/8527a4e5-0247-4549-a5df-caabf40e94cd"
+    },
+    {
+     "at": "2027-01-04T22:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/60d76e61-97fe-49d2-b694-eb531f4fa6ca"
+    },
+    {
+     "at": "2027-01-05T11:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/556061ee-2fda-44be-9c0d-36b45623cb53"
+    },
+    {
+     "at": "2027-01-05T14:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/6b30840a-5513-4779-a418-b6f792c718a5"
+    },
+    {
+     "at": "2027-01-05T17:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/0f2750eb-eca5-45eb-8daf-1723d8693e52"
+    },
+    {
+     "at": "2027-01-05T19:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/22f78389-4bf8-4aac-a090-9e736d399cae"
+    },
+    {
+     "at": "2027-01-05T22:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/0c1b0743-a06d-4cfa-91cc-5b890be36742"
+    },
+    {
+     "at": "2027-01-06T11:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f450e3bb-871e-4430-a7f2-2b0630d69009"
+    },
+    {
+     "at": "2027-01-06T14:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/65fd74ed-b2d4-4a35-9449-0af312ea4d21"
+    },
+    {
+     "at": "2027-01-06T17:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/0c9607a2-e980-41f2-a530-9e6561a65215"
+    },
+    {
+     "at": "2027-01-06T19:45",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/ab70a805-29c7-4d98-8c7d-3aa436f98bd4"
+    },
+    {
+     "at": "2027-01-06T22:25",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/8193bc71-9cd5-4800-8ee3-c3dafc913102"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://www.classiccinemas.com/f/dune-part-three/2595",
+   "shows": [
+    {
+     "at": "2027-01-02T10:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/d488d112-b959-49f4-83f2-0b0fc90e5eaa"
+    },
+    {
+     "at": "2027-01-02T13:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7ad218bb-80c5-4f9e-ae90-505e39a5ae93"
+    },
+    {
+     "at": "2027-01-02T16:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/1fbaa090-8d7b-4da3-a841-a5b4077071cc"
+    },
+    {
+     "at": "2027-01-02T19:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/ee49a560-d540-453c-95dd-2ea031c5b1aa"
+    },
+    {
+     "at": "2027-01-02T22:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/3dda6c10-3cca-4952-aa7c-badb1bbaf916"
+    },
+    {
+     "at": "2027-01-03T10:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e6a1ba29-67c1-4141-9d5b-f6fdb266396e"
+    },
+    {
+     "at": "2027-01-03T13:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/84ef4204-d17e-42d9-aa0c-878a6ce26a18"
+    },
+    {
+     "at": "2027-01-03T16:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/663cd4a0-06e7-4cf5-aad9-a6372ab3322e"
+    },
+    {
+     "at": "2027-01-03T19:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/bdc524dd-6cc8-45c2-b1dd-fc5507a7fdaa"
+    },
+    {
+     "at": "2027-01-03T22:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/e43cdb2a-5049-486a-9761-ca1fa90e8d91"
+    },
+    {
+     "at": "2027-01-04T10:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/113d0e2e-5604-4b93-b52f-1e2c9896f91d"
+    },
+    {
+     "at": "2027-01-04T13:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/66deea6b-711a-4c85-ba06-e35af240749c"
+    },
+    {
+     "at": "2027-01-04T16:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/7f905415-cf1b-49b7-9c82-79f124c19a3e"
+    },
+    {
+     "at": "2027-01-04T19:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/0b793be5-a565-4f5c-8676-8b940af3b9b8"
+    },
+    {
+     "at": "2027-01-04T22:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/2c6e3f34-c241-435c-bef1-1aa51f2ff5df"
+    },
+    {
+     "at": "2027-01-05T10:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/77a395ad-bc25-403c-969c-cf293ffd0f0b"
+    },
+    {
+     "at": "2027-01-05T13:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/ea5bf4ca-ec2b-463b-aae5-7ec832a2322b"
+    },
+    {
+     "at": "2027-01-05T16:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/3e38cbf3-e7c7-483a-987b-403ac70c4a12"
+    },
+    {
+     "at": "2027-01-05T19:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/4ae72665-ea7c-4b70-8ad9-f7d797f911cf"
+    },
+    {
+     "at": "2027-01-05T22:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9f63cafd-a982-4dff-9955-a95618e79993"
+    },
+    {
+     "at": "2027-01-06T10:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/afbb0c9f-3ec7-416b-89b1-926ef9231343"
+    },
+    {
+     "at": "2027-01-06T13:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/f533cfe9-a5e5-481f-bfe1-41463439aa0d"
+    },
+    {
+     "at": "2027-01-06T16:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/79ffe067-1b92-401c-9372-9b0985aedbbe"
+    },
+    {
+     "at": "2027-01-06T19:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/df3afd06-4008-4079-a0ec-e3332aab7c97"
+    },
+    {
+     "at": "2027-01-06T22:20",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/b068918d-3803-4678-bf4e-b249d066e67f"
+    }
+   ]
+  },
+  {
+   "title": "Artificial",
+   "rating": "PG-13",
+   "runtime_min": 140,
+   "url": "https://www.classiccinemas.com/f/artificial/2769",
+   "shows": [
+    {
+     "at": "2027-01-07T14:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/60e53869-952d-4287-b0c7-6671a4e452d5"
+    },
+    {
+     "at": "2027-01-07T16:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/417e4c88-cf41-4ec0-b1b4-4eda6275881f"
+    },
+    {
+     "at": "2027-01-07T19:50",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/eb134dd2-721e-48e6-a1d0-d61f6b4e7eea"
+    },
+    {
+     "at": "2027-01-08T10:15",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/ab084a0c-3eb4-4fba-8284-ba35c15fd0dc"
+    },
+    {
+     "at": "2027-01-08T13:10",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/9679f6b4-963c-43df-8f30-893963577f15"
+    },
+    {
+     "at": "2027-01-08T16:05",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/47904d95-64bd-499c-a16b-243418f4b0f2"
+    },
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/29ab64d2-7d7b-4065-a45c-570ebc39f976"
+    },
+    {
+     "at": "2027-01-08T21:55",
+     "sold_out": false,
+     "url": "https://www.classiccinemas.com/showtime/511d7f27-407f-4943-8ef1-89016fe0b08f"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

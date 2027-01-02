@@ -1,0 +1,45 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "beltonian-belton",
+ "name": "The Beltonian Theatre",
+ "city": "austin",
+ "area": "Belton",
+ "region": "Central Texas",
+ "url": "https://thebeltoniantheatre.com/",
+ "films": [
+  {
+   "title": "Frozen",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.simpletix.com/e/frozen-tickets-305655",
+   "shows": [
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://www.simpletix.com/e/frozen-tickets-305655"
+    }
+   ]
+  },
+  {
+   "title": "Sherlock Holmes",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.simpletix.com/e/sherlock-holmes-tickets-306460",
+   "shows": [
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://www.simpletix.com/e/sherlock-holmes-tickets-306460"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

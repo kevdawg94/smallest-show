@@ -1,0 +1,885 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "linway",
+ "name": "Linway Cinema 14",
+ "city": "michiana",
+ "area": "Goshen",
+ "region": "Elkhart & Goshen",
+ "url": "https://www.linwaycinema.com/",
+ "films": [
+  {
+   "title": "Angry Birds Movie 3",
+   "rating": "NR",
+   "runtime_min": 96,
+   "url": "https://www.linwaycinema.com/movie/28433",
+   "shows": [
+    {
+     "at": "2027-01-02T12:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081858000024"
+    },
+    {
+     "at": "2027-01-02T15:25",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081857000024"
+    },
+    {
+     "at": "2027-01-02T18:05",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081856000024"
+    },
+    {
+     "at": "2027-01-02T20:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081855000024"
+    },
+    {
+     "at": "2027-01-03T12:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081899000024"
+    },
+    {
+     "at": "2027-01-03T15:25",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081898000024"
+    },
+    {
+     "at": "2027-01-03T18:05",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081897000024"
+    },
+    {
+     "at": "2027-01-04T17:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081935000028"
+    },
+    {
+     "at": "2027-01-04T19:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081936000028"
+    },
+    {
+     "at": "2027-01-05T17:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081970000028"
+    },
+    {
+     "at": "2027-01-05T19:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081969000028"
+    },
+    {
+     "at": "2027-01-06T17:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081988000028"
+    },
+    {
+     "at": "2027-01-06T19:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081987000028"
+    },
+    {
+     "at": "2027-01-07T17:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/082006000028"
+    },
+    {
+     "at": "2027-01-07T19:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/082005000028"
+    }
+   ]
+  },
+  {
+   "title": "Dune Part Three",
+   "rating": null,
+   "runtime_min": 168,
+   "url": "https://www.linwaycinema.com/movie/27514",
+   "shows": [
+    {
+     "at": "2027-01-02T12:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081871000023"
+    },
+    {
+     "at": "2027-01-02T13:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081864000020"
+    },
+    {
+     "at": "2027-01-02T16:15",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081872000023"
+    },
+    {
+     "at": "2027-01-02T19:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081873000023"
+    },
+    {
+     "at": "2027-01-03T12:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081912000023"
+    },
+    {
+     "at": "2027-01-03T13:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081905000020"
+    },
+    {
+     "at": "2027-01-03T16:15",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081913000023"
+    },
+    {
+     "at": "2027-01-03T19:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081914000023"
+    },
+    {
+     "at": "2027-01-04T16:20",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081951000024"
+    },
+    {
+     "at": "2027-01-04T19:10",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081952000033"
+    },
+    {
+     "at": "2027-01-05T16:20",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081957000024"
+    },
+    {
+     "at": "2027-01-05T19:10",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081964000033"
+    },
+    {
+     "at": "2027-01-06T16:20",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081975000024"
+    },
+    {
+     "at": "2027-01-06T19:10",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081982000033"
+    },
+    {
+     "at": "2027-01-07T16:20",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081993000024"
+    },
+    {
+     "at": "2027-01-07T19:10",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/082000000033"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 109,
+   "url": "https://www.linwaycinema.com/movie/28111",
+   "shows": [
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081877000025"
+    },
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081918000025"
+    },
+    {
+     "at": "2027-01-04T16:50",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081950000021"
+    },
+    {
+     "at": "2027-01-05T16:50",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081967000021"
+    },
+    {
+     "at": "2027-01-06T16:50",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081985000021"
+    },
+    {
+     "at": "2027-01-07T16:50",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/082003000021"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 121,
+   "url": "https://www.linwaycinema.com/movie/28434",
+   "shows": [
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081884000031"
+    },
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081885000017"
+    },
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081890000027"
+    },
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081883000031"
+    },
+    {
+     "at": "2027-01-02T17:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081886000017"
+    },
+    {
+     "at": "2027-01-02T18:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081889000027"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081878000031"
+    },
+    {
+     "at": "2027-01-02T20:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081887000017"
+    },
+    {
+     "at": "2027-01-02T21:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081888000027"
+    },
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081925000031"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081926000017"
+    },
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081931000027"
+    },
+    {
+     "at": "2027-01-03T16:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081924000031"
+    },
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081927000017"
+    },
+    {
+     "at": "2027-01-03T18:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081930000027"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081919000031"
+    },
+    {
+     "at": "2027-01-03T20:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081928000017"
+    },
+    {
+     "at": "2027-01-04T16:40",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081941000030"
+    },
+    {
+     "at": "2027-01-04T18:10",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/082007000025"
+    },
+    {
+     "at": "2027-01-04T19:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081942000021"
+    },
+    {
+     "at": "2027-01-05T16:40",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081958000030"
+    },
+    {
+     "at": "2027-01-05T18:10",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/082008000025"
+    },
+    {
+     "at": "2027-01-05T19:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081966000021"
+    },
+    {
+     "at": "2027-01-06T16:40",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081976000030"
+    },
+    {
+     "at": "2027-01-06T18:10",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/082009000025"
+    },
+    {
+     "at": "2027-01-06T19:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081984000021"
+    },
+    {
+     "at": "2027-01-07T16:40",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081994000030"
+    },
+    {
+     "at": "2027-01-07T19:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/082002000021"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 175,
+   "url": "https://www.linwaycinema.com/movie/27513",
+   "shows": [
+    {
+     "at": "2027-01-02T13:15",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081879000028"
+    },
+    {
+     "at": "2027-01-02T14:15",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081881000030"
+    },
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081892000018"
+    },
+    {
+     "at": "2027-01-02T15:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081876000025"
+    },
+    {
+     "at": "2027-01-02T17:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081882000020"
+    },
+    {
+     "at": "2027-01-02T18:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081891000018"
+    },
+    {
+     "at": "2027-01-02T19:15",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081874000025"
+    },
+    {
+     "at": "2027-01-02T20:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081893000028"
+    },
+    {
+     "at": "2027-01-03T13:15",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081920000028"
+    },
+    {
+     "at": "2027-01-03T14:15",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081922000030"
+    },
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081933000018"
+    },
+    {
+     "at": "2027-01-03T15:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081917000025"
+    },
+    {
+     "at": "2027-01-03T17:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081923000020"
+    },
+    {
+     "at": "2027-01-03T18:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081932000018"
+    },
+    {
+     "at": "2027-01-03T19:15",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081915000025"
+    },
+    {
+     "at": "2027-01-03T20:15",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081934000028"
+    },
+    {
+     "at": "2027-01-04T17:20",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081937000023"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081938000027"
+    },
+    {
+     "at": "2027-01-05T17:20",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081960000023"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081962000027"
+    },
+    {
+     "at": "2027-01-06T17:20",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081978000023"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081980000027"
+    },
+    {
+     "at": "2027-01-07T17:20",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081996000023"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081998000027"
+    }
+   ]
+  },
+  {
+   "title": "Mr. Irrelevant",
+   "rating": "PG-13",
+   "runtime_min": 143,
+   "url": "https://www.linwaycinema.com/movie/28543",
+   "shows": [
+    {
+     "at": "2027-01-02T13:15",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081866000026"
+    },
+    {
+     "at": "2027-01-02T16:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081867000026"
+    },
+    {
+     "at": "2027-01-02T19:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081868000026"
+    },
+    {
+     "at": "2027-01-03T13:15",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081907000026"
+    },
+    {
+     "at": "2027-01-03T16:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081908000026"
+    },
+    {
+     "at": "2027-01-03T19:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081909000026"
+    },
+    {
+     "at": "2027-01-04T16:40",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081943000026"
+    },
+    {
+     "at": "2027-01-04T19:10",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081944000018"
+    },
+    {
+     "at": "2027-01-05T16:40",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081961000026"
+    },
+    {
+     "at": "2027-01-05T19:10",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081965000018"
+    },
+    {
+     "at": "2027-01-06T16:40",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081979000026"
+    },
+    {
+     "at": "2027-01-06T19:10",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081983000018"
+    },
+    {
+     "at": "2027-01-07T16:40",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081997000026"
+    },
+    {
+     "at": "2027-01-07T19:10",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/082001000018"
+    }
+   ]
+  },
+  {
+   "title": "Drummer Boy",
+   "rating": "PG-13",
+   "runtime_min": 155,
+   "url": "https://www.linwaycinema.com/movie/27710",
+   "shows": [
+    {
+     "at": "2027-01-02T13:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081859000021"
+    },
+    {
+     "at": "2027-01-03T13:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081900000021"
+    },
+    {
+     "at": "2027-01-04T16:50",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081939000022"
+    },
+    {
+     "at": "2027-01-05T16:50",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081963000022"
+    },
+    {
+     "at": "2027-01-06T16:50",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081981000022"
+    }
+   ]
+  },
+  {
+   "title": "Zero Ad",
+   "rating": "NR",
+   "runtime_min": 130,
+   "url": "https://www.linwaycinema.com/movie/28336",
+   "shows": [
+    {
+     "at": "2027-01-02T13:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081869000022"
+    },
+    {
+     "at": "2027-01-02T16:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081870000022"
+    },
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081862000022"
+    },
+    {
+     "at": "2027-01-03T13:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081910000022"
+    },
+    {
+     "at": "2027-01-03T16:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081911000022"
+    },
+    {
+     "at": "2027-01-03T19:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081903000022"
+    },
+    {
+     "at": "2027-01-04T16:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081947000031"
+    },
+    {
+     "at": "2027-01-04T19:20",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081948000031"
+    },
+    {
+     "at": "2027-01-05T16:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081953000031"
+    },
+    {
+     "at": "2027-01-05T19:20",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081954000031"
+    },
+    {
+     "at": "2027-01-06T16:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081971000031"
+    },
+    {
+     "at": "2027-01-06T19:20",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081972000031"
+    },
+    {
+     "at": "2027-01-07T16:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081989000031"
+    },
+    {
+     "at": "2027-01-07T19:20",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081990000031"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": "R",
+   "runtime_min": 120,
+   "url": "https://www.linwaycinema.com/movie/28544",
+   "shows": [
+    {
+     "at": "2027-01-02T13:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081860000033"
+    },
+    {
+     "at": "2027-01-02T17:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081861000033"
+    },
+    {
+     "at": "2027-01-02T20:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081863000033"
+    },
+    {
+     "at": "2027-01-03T13:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081901000033"
+    },
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081902000033"
+    },
+    {
+     "at": "2027-01-03T20:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081904000033"
+    },
+    {
+     "at": "2027-01-04T16:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081945000020"
+    },
+    {
+     "at": "2027-01-04T19:40",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081946000030"
+    },
+    {
+     "at": "2027-01-05T16:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081955000020"
+    },
+    {
+     "at": "2027-01-05T19:40",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081959000030"
+    },
+    {
+     "at": "2027-01-06T16:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081973000020"
+    },
+    {
+     "at": "2027-01-06T19:40",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081977000030"
+    },
+    {
+     "at": "2027-01-07T16:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081991000020"
+    },
+    {
+     "at": "2027-01-07T19:40",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081995000030"
+    }
+   ]
+  },
+  {
+   "title": "Avengers Doomsday 3D",
+   "rating": "PG-13",
+   "runtime_min": 180,
+   "url": "https://www.linwaycinema.com/movie/27512",
+   "shows": [
+    {
+     "at": "2027-01-02T16:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081880000028"
+    },
+    {
+     "at": "2027-01-03T16:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081921000028"
+    }
+   ]
+  },
+  {
+   "title": "Hunger Games Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 168,
+   "url": "https://www.linwaycinema.com/movie/27856",
+   "shows": [
+    {
+     "at": "2027-01-02T16:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081854000021"
+    },
+    {
+     "at": "2027-01-02T20:20",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081853000021"
+    },
+    {
+     "at": "2027-01-03T16:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081895000021"
+    },
+    {
+     "at": "2027-01-03T20:15",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081894000021"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081940000017"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081968000017"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081986000017"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/082004000017"
+    }
+   ]
+  },
+  {
+   "title": "Focker in Law",
+   "rating": "PG-13",
+   "runtime_min": 120,
+   "url": "https://www.linwaycinema.com/movie/28109",
+   "shows": [
+    {
+     "at": "2027-01-02T17:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081875000030"
+    },
+    {
+     "at": "2027-01-02T21:00",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081865000020"
+    },
+    {
+     "at": "2027-01-03T17:45",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081916000030"
+    },
+    {
+     "at": "2027-01-03T20:30",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081906000030"
+    },
+    {
+     "at": "2027-01-04T19:20",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081949000020"
+    },
+    {
+     "at": "2027-01-05T19:20",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081956000020"
+    },
+    {
+     "at": "2027-01-06T19:20",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081974000020"
+    },
+    {
+     "at": "2027-01-07T19:20",
+     "sold_out": false,
+     "url": "https://www.linwaycinema.com/tickets/081992000020"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

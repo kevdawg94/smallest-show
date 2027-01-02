@@ -1,0 +1,75 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "eagles-theatre",
+ "name": "Eagles Theatre",
+ "city": "fortwayne",
+ "area": "Wabash",
+ "region": "Columbia City & Wabash",
+ "url": "https://honeywellarts.org/eagles-theatre",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=eggmkrgh8ehvdqdjrydrpj51br",
+   "shows": [
+    {
+     "at": "2027-01-02T14:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3750?siteToken=eggmkrgh8ehvdqdjrydrpj51br"
+    },
+    {
+     "at": "2027-01-02T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3751?siteToken=eggmkrgh8ehvdqdjrydrpj51br"
+    },
+    {
+     "at": "2027-01-03T14:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3753?siteToken=eggmkrgh8ehvdqdjrydrpj51br"
+    },
+    {
+     "at": "2027-01-03T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3755?siteToken=eggmkrgh8ehvdqdjrydrpj51br"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=eggmkrgh8ehvdqdjrydrpj51br",
+   "shows": [
+    {
+     "at": "2027-01-02T14:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3749?siteToken=eggmkrgh8ehvdqdjrydrpj51br"
+    },
+    {
+     "at": "2027-01-02T18:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3748?siteToken=eggmkrgh8ehvdqdjrydrpj51br"
+    },
+    {
+     "at": "2027-01-03T14:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3752?siteToken=eggmkrgh8ehvdqdjrydrpj51br"
+    },
+    {
+     "at": "2027-01-03T18:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/3754?siteToken=eggmkrgh8ehvdqdjrydrpj51br"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

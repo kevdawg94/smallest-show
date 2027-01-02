@@ -1,0 +1,805 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "yelm-cinemas",
+ "name": "Yelm Cinemas",
+ "city": "seattle",
+ "area": "Yelm",
+ "region": "West Seattle & South",
+ "url": "https://www.yelmcinemas.com/",
+ "films": [
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=rh5gz312pgknf3zqjz8bv8gbxr",
+   "shows": [
+    {
+     "at": "2027-01-02T10:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44374?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T10:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43957?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T13:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43958?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T16:10",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43959?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T17:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44375?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43965?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T20:35",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43981?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T10:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43960?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T11:50",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44368?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T13:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43961?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T14:25",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44369?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T16:10",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43962?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T17:10",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44371?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43967?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T20:35",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43983?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T10:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44138?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T11:50",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44380?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T13:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44139?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T14:25",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44381?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T16:10",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44140?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T17:10",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44382?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44141?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T20:35",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44147?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T10:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44192?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T11:50",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44396?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T13:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44193?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T14:25",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44397?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T16:10",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44194?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T17:10",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44398?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44195?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T20:35",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44201?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-08T12:25",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44206?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-08T15:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44207?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-08T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44208?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-08T21:20",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44189?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    }
+   ]
+  },
+  {
+   "title": "Mr. Irrelevant: The John Tuggle Story",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=rh5gz312pgknf3zqjz8bv8gbxr",
+   "shows": [
+    {
+     "at": "2027-01-02T10:40",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44275?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T17:35",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44276?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T20:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44277?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T11:35",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44269?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T14:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44270?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44271?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T19:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44274?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T11:35",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44389?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T14:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44390?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T17:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44391?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T19:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44392?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T11:35",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44405?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T17:05",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44407?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=rh5gz312pgknf3zqjz8bv8gbxr",
+   "shows": [
+    {
+     "at": "2027-01-02T11:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43941?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T12:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44284?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T14:10",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43942?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T15:20",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44285?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T17:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43943?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44286?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T20:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44376?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T20:25",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43948?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T11:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43944?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T12:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44280?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T14:10",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43945?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T15:20",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44281?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T17:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43946?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44283?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T19:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44373?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T20:25",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43949?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T11:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44134?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T12:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44377?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T14:10",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44135?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T15:20",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44378?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T17:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44136?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44379?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T19:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44383?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T20:25",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44137?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T11:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44174?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T12:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44393?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T14:10",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44175?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T15:20",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44394?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T17:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44176?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T18:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44395?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T19:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44399?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T20:25",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44177?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-08T11:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44178?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-08T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44179?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-08T18:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44184?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-08T21:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44209?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=rh5gz312pgknf3zqjz8bv8gbxr",
+   "shows": [
+    {
+     "at": "2027-01-02T11:20",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44251?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44252?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T16:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44253?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44259?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T21:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44260?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T11:20",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44254?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44255?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T16:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44256?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44261?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T21:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44262?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T11:20",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44384?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44385?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T16:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44386?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44387?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T21:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44388?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T11:20",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44400?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T14:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44401?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T16:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44402?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44403?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T21:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44404?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=rh5gz312pgknf3zqjz8bv8gbxr",
+   "shows": [
+    {
+     "at": "2027-01-02T11:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43972?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T13:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43973?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43974?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T18:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43980?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T21:40",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43966?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T11:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43975?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T13:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43976?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T16:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43977?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T18:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43982?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T21:40",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43968?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T11:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44143?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T13:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44144?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T16:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44145?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T18:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44146?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T21:40",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44142?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T11:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44197?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T13:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44198?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T16:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44199?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T18:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44200?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T21:40",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44196?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=rh5gz312pgknf3zqjz8bv8gbxr",
+   "shows": [
+    {
+     "at": "2027-01-02T11:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43990?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T14:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43991?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43996?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-02T21:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43997?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T11:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43992?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T14:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43993?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43998?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-03T21:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/43999?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T11:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44148?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T14:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44149?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44150?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-06T21:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44151?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T11:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44202?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T14:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44203?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T18:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44204?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T21:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44205?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    }
+   ]
+  },
+  {
+   "title": "Artificial",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=rh5gz312pgknf3zqjz8bv8gbxr",
+   "shows": [
+    {
+     "at": "2027-01-07T14:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44406?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-07T20:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44408?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-08T11:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44154?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-08T14:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44155?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-08T18:10",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44160?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    },
+    {
+     "at": "2027-01-08T21:10",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/44161?siteToken=rh5gz312pgknf3zqjz8bv8gbxr"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

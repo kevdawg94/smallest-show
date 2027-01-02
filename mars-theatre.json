@@ -1,0 +1,50 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "mars-theatre",
+ "name": "Mars Theatre",
+ "city": "savannah",
+ "area": "Springfield",
+ "region": "Springfield",
+ "url": "https://marstheatre.com/",
+ "films": [
+  {
+   "title": "Avengers Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 165,
+   "url": "https://marstheatre.com/movie/avengers-doomsday/",
+   "shows": [
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://marstheatre.com/checkout/showing/avengers-doomsday/4498128"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://marstheatre.com/checkout/showing/avengers-doomsday/4498129"
+    }
+   ]
+  },
+  {
+   "title": "Angry Birds 3",
+   "rating": "PG",
+   "runtime_min": 96,
+   "url": "https://marstheatre.com/movie/angry-birds-3/",
+   "shows": [
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://marstheatre.com/checkout/showing/angry-birds-3/4631267"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

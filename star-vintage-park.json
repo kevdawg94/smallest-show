@@ -1,0 +1,806 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "star-vintage-park",
+ "name": "Star Cinema Grill Vintage Park",
+ "city": "houston",
+ "area": "Vintage Park",
+ "region": "Outside the Loop",
+ "url": "https://www.starcinemagrill.net/movie-theater/vintagepark",
+ "films": [
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 140,
+   "url": "https://www.starcinemagrill.net/movie/VintagePark/DUNE-PART-THREE",
+   "shows": [
+    {
+     "at": "2027-01-02T09:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movie/VintagePark/DUNE-PART-THREE"
+    },
+    {
+     "at": "2027-01-02T12:25",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129662000023"
+    },
+    {
+     "at": "2027-01-02T15:50",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129669000023"
+    },
+    {
+     "at": "2027-01-02T19:25",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129676000023"
+    },
+    {
+     "at": "2027-01-02T22:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129684000023"
+    },
+    {
+     "at": "2027-01-03T09:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129685000023"
+    },
+    {
+     "at": "2027-01-03T12:25",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129694000023"
+    },
+    {
+     "at": "2027-01-03T15:50",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129701000023"
+    },
+    {
+     "at": "2027-01-03T19:25",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129708000023"
+    },
+    {
+     "at": "2027-01-03T22:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129716000023"
+    },
+    {
+     "at": "2027-01-04T11:10",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129717000021"
+    },
+    {
+     "at": "2027-01-04T12:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129726000023"
+    },
+    {
+     "at": "2027-01-04T15:50",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129733000023"
+    },
+    {
+     "at": "2027-01-04T19:25",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129740000023"
+    },
+    {
+     "at": "2027-01-04T22:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129748000023"
+    },
+    {
+     "at": "2027-01-05T11:10",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129777000021"
+    },
+    {
+     "at": "2027-01-05T12:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129753000023"
+    },
+    {
+     "at": "2027-01-05T15:50",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129760000023"
+    },
+    {
+     "at": "2027-01-05T19:25",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129767000023"
+    },
+    {
+     "at": "2027-01-05T22:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129775000023"
+    },
+    {
+     "at": "2027-01-06T11:10",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129806000021"
+    },
+    {
+     "at": "2027-01-06T12:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129782000023"
+    },
+    {
+     "at": "2027-01-06T15:50",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129789000023"
+    },
+    {
+     "at": "2027-01-06T19:25",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129796000023"
+    },
+    {
+     "at": "2027-01-06T22:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/DUNE-PART-THREE/DU6967-129804000023"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": 113,
+   "url": "https://www.starcinemagrill.net/movie/VintagePark/THE-ANGRY-BIRDS-MOVIE-3",
+   "shows": [
+    {
+     "at": "2027-01-02T09:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movie/VintagePark/THE-ANGRY-BIRDS-MOVIE-3"
+    },
+    {
+     "at": "2027-01-02T11:50",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129660000021"
+    },
+    {
+     "at": "2027-01-02T14:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129666000021"
+    },
+    {
+     "at": "2027-01-02T17:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129672000021"
+    },
+    {
+     "at": "2027-01-02T20:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129678000021"
+    },
+    {
+     "at": "2027-01-03T09:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129686000021"
+    },
+    {
+     "at": "2027-01-03T11:50",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129692000021"
+    },
+    {
+     "at": "2027-01-03T14:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129698000021"
+    },
+    {
+     "at": "2027-01-03T17:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129704000021"
+    },
+    {
+     "at": "2027-01-03T20:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129710000021"
+    },
+    {
+     "at": "2027-01-04T10:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129724000022"
+    },
+    {
+     "at": "2027-01-04T14:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129730000021"
+    },
+    {
+     "at": "2027-01-04T17:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129736000021"
+    },
+    {
+     "at": "2027-01-04T20:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129742000021"
+    },
+    {
+     "at": "2027-01-05T10:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129776000022"
+    },
+    {
+     "at": "2027-01-05T14:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129757000021"
+    },
+    {
+     "at": "2027-01-05T17:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129763000021"
+    },
+    {
+     "at": "2027-01-05T20:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129769000021"
+    },
+    {
+     "at": "2027-01-06T10:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129805000022"
+    },
+    {
+     "at": "2027-01-06T14:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129786000021"
+    },
+    {
+     "at": "2027-01-06T17:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129792000021"
+    },
+    {
+     "at": "2027-01-06T20:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/THE-ANGRY-BIRDS-MOVIE-3/TH15632-129798000021"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 136,
+   "url": "https://www.starcinemagrill.net/movie/VintagePark/JUMANJI-OPEN-WORLD",
+   "shows": [
+    {
+     "at": "2027-01-02T09:10",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movie/VintagePark/JUMANJI-OPEN-WORLD"
+    },
+    {
+     "at": "2027-01-02T10:05",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movie/VintagePark/JUMANJI-OPEN-WORLD"
+    },
+    {
+     "at": "2027-01-02T12:20",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129661000020"
+    },
+    {
+     "at": "2027-01-02T13:20",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129664000019"
+    },
+    {
+     "at": "2027-01-02T15:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129668000020"
+    },
+    {
+     "at": "2027-01-02T16:35",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129670000019"
+    },
+    {
+     "at": "2027-01-02T18:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129674000020"
+    },
+    {
+     "at": "2027-01-02T19:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129677000019"
+    },
+    {
+     "at": "2027-01-02T21:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129681000020"
+    },
+    {
+     "at": "2027-01-02T22:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129683000019"
+    },
+    {
+     "at": "2027-01-03T09:10",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129687000020"
+    },
+    {
+     "at": "2027-01-03T10:05",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129690000019"
+    },
+    {
+     "at": "2027-01-03T12:20",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129693000020"
+    },
+    {
+     "at": "2027-01-03T13:20",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129696000019"
+    },
+    {
+     "at": "2027-01-03T15:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129700000020"
+    },
+    {
+     "at": "2027-01-03T16:35",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129702000019"
+    },
+    {
+     "at": "2027-01-03T18:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129706000020"
+    },
+    {
+     "at": "2027-01-03T19:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129709000019"
+    },
+    {
+     "at": "2027-01-03T21:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129713000020"
+    },
+    {
+     "at": "2027-01-03T22:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129715000019"
+    },
+    {
+     "at": "2027-01-04T10:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129722000019"
+    },
+    {
+     "at": "2027-01-04T12:20",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129725000020"
+    },
+    {
+     "at": "2027-01-04T13:25",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129728000019"
+    },
+    {
+     "at": "2027-01-04T15:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129732000020"
+    },
+    {
+     "at": "2027-01-04T16:35",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129734000019"
+    },
+    {
+     "at": "2027-01-04T18:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129738000020"
+    },
+    {
+     "at": "2027-01-04T19:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129741000019"
+    },
+    {
+     "at": "2027-01-04T21:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129745000020"
+    },
+    {
+     "at": "2027-01-04T22:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129747000019"
+    },
+    {
+     "at": "2027-01-05T10:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129750000019"
+    },
+    {
+     "at": "2027-01-05T12:20",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129752000020"
+    },
+    {
+     "at": "2027-01-05T13:25",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129755000019"
+    },
+    {
+     "at": "2027-01-05T15:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129759000020"
+    },
+    {
+     "at": "2027-01-05T16:35",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129761000019"
+    },
+    {
+     "at": "2027-01-05T18:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129765000020"
+    },
+    {
+     "at": "2027-01-05T19:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129768000019"
+    },
+    {
+     "at": "2027-01-05T21:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129772000020"
+    },
+    {
+     "at": "2027-01-05T22:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129774000019"
+    },
+    {
+     "at": "2027-01-06T10:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129779000019"
+    },
+    {
+     "at": "2027-01-06T12:20",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129781000020"
+    },
+    {
+     "at": "2027-01-06T13:25",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129784000019"
+    },
+    {
+     "at": "2027-01-06T15:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129788000020"
+    },
+    {
+     "at": "2027-01-06T16:35",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129790000019"
+    },
+    {
+     "at": "2027-01-06T18:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129794000020"
+    },
+    {
+     "at": "2027-01-06T19:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129797000019"
+    },
+    {
+     "at": "2027-01-06T21:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129801000020"
+    },
+    {
+     "at": "2027-01-06T22:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/JUMANJI-OPEN-WORLD/RS607541587185-129803000019"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 165,
+   "url": "https://www.starcinemagrill.net/movie/VintagePark/AVENGERS-DOOMSDAY",
+   "shows": [
+    {
+     "at": "2027-01-02T09:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movie/VintagePark/AVENGERS-DOOMSDAY"
+    },
+    {
+     "at": "2027-01-02T10:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movie/VintagePark/AVENGERS-DOOMSDAY"
+    },
+    {
+     "at": "2027-01-02T11:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129659000025"
+    },
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129663000022"
+    },
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129665000024"
+    },
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129667000025"
+    },
+    {
+     "at": "2027-01-02T17:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129671000022"
+    },
+    {
+     "at": "2027-01-02T18:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129673000024"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129675000025"
+    },
+    {
+     "at": "2027-01-02T20:50",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129679000022"
+    },
+    {
+     "at": "2027-01-02T21:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129680000024"
+    },
+    {
+     "at": "2027-01-02T22:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129682000025"
+    },
+    {
+     "at": "2027-01-03T09:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129688000022"
+    },
+    {
+     "at": "2027-01-03T10:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129689000024"
+    },
+    {
+     "at": "2027-01-03T11:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129691000025"
+    },
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129695000022"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129697000024"
+    },
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129699000025"
+    },
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129703000022"
+    },
+    {
+     "at": "2027-01-03T18:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129705000024"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129707000025"
+    },
+    {
+     "at": "2027-01-03T20:50",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129711000022"
+    },
+    {
+     "at": "2027-01-03T21:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129712000024"
+    },
+    {
+     "at": "2027-01-03T22:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129714000025"
+    },
+    {
+     "at": "2027-01-04T10:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129721000024"
+    },
+    {
+     "at": "2027-01-04T11:10",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129723000025"
+    },
+    {
+     "at": "2027-01-04T13:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129727000022"
+    },
+    {
+     "at": "2027-01-04T14:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129729000024"
+    },
+    {
+     "at": "2027-01-04T15:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129731000025"
+    },
+    {
+     "at": "2027-01-04T17:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129735000022"
+    },
+    {
+     "at": "2027-01-04T18:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129737000024"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129739000025"
+    },
+    {
+     "at": "2027-01-04T20:50",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129743000022"
+    },
+    {
+     "at": "2027-01-04T21:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129744000024"
+    },
+    {
+     "at": "2027-01-04T22:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129746000025"
+    },
+    {
+     "at": "2027-01-05T10:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129749000024"
+    },
+    {
+     "at": "2027-01-05T11:10",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129751000025"
+    },
+    {
+     "at": "2027-01-05T13:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129754000022"
+    },
+    {
+     "at": "2027-01-05T14:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129756000024"
+    },
+    {
+     "at": "2027-01-05T15:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129758000025"
+    },
+    {
+     "at": "2027-01-05T17:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129762000022"
+    },
+    {
+     "at": "2027-01-05T18:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129764000024"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129766000025"
+    },
+    {
+     "at": "2027-01-05T20:50",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129770000022"
+    },
+    {
+     "at": "2027-01-05T21:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129771000024"
+    },
+    {
+     "at": "2027-01-05T22:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129773000025"
+    },
+    {
+     "at": "2027-01-06T10:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129778000024"
+    },
+    {
+     "at": "2027-01-06T11:10",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129780000025"
+    },
+    {
+     "at": "2027-01-06T13:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129783000022"
+    },
+    {
+     "at": "2027-01-06T14:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129785000024"
+    },
+    {
+     "at": "2027-01-06T15:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129787000025"
+    },
+    {
+     "at": "2027-01-06T17:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129791000022"
+    },
+    {
+     "at": "2027-01-06T18:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129793000024"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129795000025"
+    },
+    {
+     "at": "2027-01-06T20:50",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129799000022"
+    },
+    {
+     "at": "2027-01-06T21:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129800000024"
+    },
+    {
+     "at": "2027-01-06T22:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/VintagePark/AVENGERS-DOOMSDAY/RS983650349233-129802000025"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

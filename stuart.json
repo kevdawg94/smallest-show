@@ -1,0 +1,95 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "stuart",
+ "name": "Stuart Cinema & Café",
+ "city": "nyc",
+ "area": "Long Island City",
+ "region": "Queens & beyond",
+ "url": "https://www.stuartcinema.com/",
+ "films": [
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=7frn1y2mz8ppp12zhy5dsek9a8",
+   "shows": [
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7356?siteToken=7frn1y2mz8ppp12zhy5dsek9a8"
+    },
+    {
+     "at": "2027-01-03T11:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7339?siteToken=7frn1y2mz8ppp12zhy5dsek9a8"
+    },
+    {
+     "at": "2027-01-04T16:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7343?siteToken=7frn1y2mz8ppp12zhy5dsek9a8"
+    },
+    {
+     "at": "2027-01-05T11:30",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7346?siteToken=7frn1y2mz8ppp12zhy5dsek9a8"
+    },
+    {
+     "at": "2027-01-05T15:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7347?siteToken=7frn1y2mz8ppp12zhy5dsek9a8"
+    },
+    {
+     "at": "2027-01-06T11:15",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7360?siteToken=7frn1y2mz8ppp12zhy5dsek9a8"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=7frn1y2mz8ppp12zhy5dsek9a8",
+   "shows": [
+    {
+     "at": "2027-01-02T17:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7357?siteToken=7frn1y2mz8ppp12zhy5dsek9a8"
+    },
+    {
+     "at": "2027-01-03T19:45",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7358?siteToken=7frn1y2mz8ppp12zhy5dsek9a8"
+    },
+    {
+     "at": "2027-01-04T12:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7342?siteToken=7frn1y2mz8ppp12zhy5dsek9a8"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7359?siteToken=7frn1y2mz8ppp12zhy5dsek9a8"
+    },
+    {
+     "at": "2027-01-06T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7361?siteToken=7frn1y2mz8ppp12zhy5dsek9a8"
+    },
+    {
+     "at": "2027-01-06T18:55",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/7362?siteToken=7frn1y2mz8ppp12zhy5dsek9a8"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

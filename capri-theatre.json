@@ -1,0 +1,50 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "capri-theatre",
+ "name": "Capri Theatre",
+ "city": "montgomery",
+ "area": "Cloverdale, Montgomery",
+ "region": "Montgomery",
+ "url": "https://www.capritheatre.org/",
+ "films": [
+  {
+   "title": "The Learning Tree",
+   "rating": null,
+   "runtime_min": 107,
+   "url": "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1055703~3d1f8824-9c54-4f29-b6b4-f25903f278d6&",
+   "shows": [
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://prod3.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055704~3d1f8824-9c54-4f29-b6b4-f25903f278d6&"
+    }
+   ]
+  },
+  {
+   "title": "Naza",
+   "rating": null,
+   "runtime_min": 77,
+   "url": "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1053660~3d1f8824-9c54-4f29-b6b4-f25903f278d6&",
+   "shows": [
+    {
+     "at": "2027-01-08T16:00",
+     "sold_out": false,
+     "url": "https://prod3.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053661~3d1f8824-9c54-4f29-b6b4-f25903f278d6&"
+    },
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://prod3.agileticketing.net/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053665~3d1f8824-9c54-4f29-b6b4-f25903f278d6&"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

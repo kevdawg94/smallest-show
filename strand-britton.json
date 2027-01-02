@@ -1,0 +1,50 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "strand-britton",
+ "name": "Strand Theatre",
+ "city": "fargo",
+ "area": "Britton, SD",
+ "region": "Britton",
+ "url": "https://www.strand-theatre-brittonsd.com/",
+ "films": [
+  {
+   "title": "I Play Rocky",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.strand-theatre-brittonsd.com/",
+   "shows": [
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://www.strand-theatre-brittonsd.com/"
+    },
+    {
+     "at": "2027-01-03T19:30",
+     "sold_out": false,
+     "url": "https://www.strand-theatre-brittonsd.com/"
+    }
+   ]
+  },
+  {
+   "title": "Mr. Irrevelant",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.strand-theatre-brittonsd.com/",
+   "shows": [
+    {
+     "at": "2027-01-08T19:30",
+     "sold_out": false,
+     "url": "https://www.strand-theatre-brittonsd.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

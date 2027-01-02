@@ -1,0 +1,60 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "state-theatre-tc",
+ "name": "State Theatre",
+ "city": "traversecity",
+ "area": "Downtown Traverse City",
+ "region": "Traverse City",
+ "url": "https://stateandbijou.org/",
+ "films": [
+  {
+   "title": "Frozen II",
+   "rating": "PG",
+   "runtime_min": 103,
+   "url": "https://secure.traversecityfilmfest.org/websales/pages/info.aspx?evtinfo=897022~462fdd21-873c-4827-b227-8a36b913e449&",
+   "shows": [
+    {
+     "at": "2027-01-02T10:00",
+     "sold_out": false,
+     "url": "https://secure.traversecityfilmfest.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053979~462fdd21-873c-4827-b227-8a36b913e449&"
+    }
+   ]
+  },
+  {
+   "title": "The Debut",
+   "rating": "R",
+   "runtime_min": 105,
+   "url": "https://secure.traversecityfilmfest.org/websales/pages/info.aspx?evtinfo=1053087~462fdd21-873c-4827-b227-8a36b913e449&",
+   "shows": [
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://secure.traversecityfilmfest.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1057123~462fdd21-873c-4827-b227-8a36b913e449&"
+    },
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://secure.traversecityfilmfest.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1057125~462fdd21-873c-4827-b227-8a36b913e449&"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://secure.traversecityfilmfest.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1057127~462fdd21-873c-4827-b227-8a36b913e449&"
+    },
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://secure.traversecityfilmfest.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1057124~462fdd21-873c-4827-b227-8a36b913e449&"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

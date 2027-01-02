@@ -1,0 +1,831 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "pelican-cinema",
+ "name": "Pelican Cinema",
+ "city": "roguevalley",
+ "area": "Klamath Falls",
+ "region": "Klamath Falls",
+ "url": "https://catheatres.com/pelican-cinema/",
+ "films": [
+  {
+   "title": "Mr. Irrelevant",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3412",
+   "shows": [
+    {
+     "at": "2027-01-02T11:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172611"
+    },
+    {
+     "at": "2027-01-02T13:45",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172612"
+    },
+    {
+     "at": "2027-01-02T16:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172613"
+    },
+    {
+     "at": "2027-01-02T19:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172614"
+    },
+    {
+     "at": "2027-01-03T11:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172645"
+    },
+    {
+     "at": "2027-01-03T13:45",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172646"
+    },
+    {
+     "at": "2027-01-03T16:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172647"
+    },
+    {
+     "at": "2027-01-03T19:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172648"
+    },
+    {
+     "at": "2027-01-04T16:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172681"
+    },
+    {
+     "at": "2027-01-04T19:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172682"
+    },
+    {
+     "at": "2027-01-05T16:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172704"
+    },
+    {
+     "at": "2027-01-05T19:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172705"
+    },
+    {
+     "at": "2027-01-06T16:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172724"
+    },
+    {
+     "at": "2027-01-06T19:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172725"
+    },
+    {
+     "at": "2027-01-07T16:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172744"
+    },
+    {
+     "at": "2027-01-07T19:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172745"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World 2D",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3406",
+   "shows": [
+    {
+     "at": "2027-01-02T11:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172615"
+    },
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172616"
+    },
+    {
+     "at": "2027-01-02T16:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172617"
+    },
+    {
+     "at": "2027-01-02T18:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172605"
+    },
+    {
+     "at": "2027-01-02T19:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172618"
+    },
+    {
+     "at": "2027-01-03T11:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172649"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172650"
+    },
+    {
+     "at": "2027-01-03T16:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172651"
+    },
+    {
+     "at": "2027-01-03T18:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172639"
+    },
+    {
+     "at": "2027-01-03T19:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172652"
+    },
+    {
+     "at": "2027-01-04T16:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172685"
+    },
+    {
+     "at": "2027-01-04T18:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172673"
+    },
+    {
+     "at": "2027-01-04T19:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172686"
+    },
+    {
+     "at": "2027-01-05T16:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172706"
+    },
+    {
+     "at": "2027-01-05T18:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172701"
+    },
+    {
+     "at": "2027-01-05T19:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172707"
+    },
+    {
+     "at": "2027-01-06T16:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172726"
+    },
+    {
+     "at": "2027-01-06T18:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172721"
+    },
+    {
+     "at": "2027-01-06T19:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172727"
+    },
+    {
+     "at": "2027-01-07T16:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172746"
+    },
+    {
+     "at": "2027-01-07T18:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172741"
+    },
+    {
+     "at": "2027-01-07T19:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172747"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3 2D",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3408",
+   "shows": [
+    {
+     "at": "2027-01-02T11:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172601"
+    },
+    {
+     "at": "2027-01-02T12:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172619"
+    },
+    {
+     "at": "2027-01-02T13:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172602"
+    },
+    {
+     "at": "2027-01-02T16:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172603"
+    },
+    {
+     "at": "2027-01-02T18:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172604"
+    },
+    {
+     "at": "2027-01-03T11:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172635"
+    },
+    {
+     "at": "2027-01-03T12:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172653"
+    },
+    {
+     "at": "2027-01-03T13:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172636"
+    },
+    {
+     "at": "2027-01-03T16:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172637"
+    },
+    {
+     "at": "2027-01-03T18:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172638"
+    },
+    {
+     "at": "2027-01-04T15:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172670"
+    },
+    {
+     "at": "2027-01-04T16:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172671"
+    },
+    {
+     "at": "2027-01-04T18:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172672"
+    },
+    {
+     "at": "2027-01-05T15:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172698"
+    },
+    {
+     "at": "2027-01-05T16:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172699"
+    },
+    {
+     "at": "2027-01-05T18:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172700"
+    },
+    {
+     "at": "2027-01-06T15:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172718"
+    },
+    {
+     "at": "2027-01-06T16:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172719"
+    },
+    {
+     "at": "2027-01-06T18:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172720"
+    },
+    {
+     "at": "2027-01-07T15:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172738"
+    },
+    {
+     "at": "2027-01-07T16:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172739"
+    },
+    {
+     "at": "2027-01-07T18:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172740"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday 2D",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3289",
+   "shows": [
+    {
+     "at": "2027-01-02T11:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172598"
+    },
+    {
+     "at": "2027-01-02T12:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172586"
+    },
+    {
+     "at": "2027-01-02T13:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172593"
+    },
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172599"
+    },
+    {
+     "at": "2027-01-02T15:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172587"
+    },
+    {
+     "at": "2027-01-02T16:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172594"
+    },
+    {
+     "at": "2027-01-02T18:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172592"
+    },
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172588"
+    },
+    {
+     "at": "2027-01-02T20:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172595"
+    },
+    {
+     "at": "2027-01-03T11:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172632"
+    },
+    {
+     "at": "2027-01-03T12:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172620"
+    },
+    {
+     "at": "2027-01-03T13:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172627"
+    },
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172633"
+    },
+    {
+     "at": "2027-01-03T15:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172621"
+    },
+    {
+     "at": "2027-01-03T16:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172628"
+    },
+    {
+     "at": "2027-01-03T18:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172626"
+    },
+    {
+     "at": "2027-01-03T19:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172622"
+    },
+    {
+     "at": "2027-01-03T20:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172629"
+    },
+    {
+     "at": "2027-01-04T15:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172667"
+    },
+    {
+     "at": "2027-01-04T15:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172655"
+    },
+    {
+     "at": "2027-01-04T16:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172662"
+    },
+    {
+     "at": "2027-01-04T18:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172660"
+    },
+    {
+     "at": "2027-01-04T19:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172656"
+    },
+    {
+     "at": "2027-01-04T20:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172663"
+    },
+    {
+     "at": "2027-01-05T15:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172696"
+    },
+    {
+     "at": "2027-01-05T15:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172688"
+    },
+    {
+     "at": "2027-01-05T16:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172693"
+    },
+    {
+     "at": "2027-01-05T18:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172692"
+    },
+    {
+     "at": "2027-01-05T19:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172689"
+    },
+    {
+     "at": "2027-01-05T20:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172694"
+    },
+    {
+     "at": "2027-01-06T15:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172716"
+    },
+    {
+     "at": "2027-01-06T15:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172708"
+    },
+    {
+     "at": "2027-01-06T16:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172713"
+    },
+    {
+     "at": "2027-01-06T18:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172712"
+    },
+    {
+     "at": "2027-01-06T19:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172709"
+    },
+    {
+     "at": "2027-01-06T20:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172714"
+    },
+    {
+     "at": "2027-01-07T15:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172736"
+    },
+    {
+     "at": "2027-01-07T15:50",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172728"
+    },
+    {
+     "at": "2027-01-07T16:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172733"
+    },
+    {
+     "at": "2027-01-07T18:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172732"
+    },
+    {
+     "at": "2027-01-07T19:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172729"
+    },
+    {
+     "at": "2027-01-07T20:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172734"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": "R",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3411",
+   "shows": [
+    {
+     "at": "2027-01-02T11:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172607"
+    },
+    {
+     "at": "2027-01-02T14:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172608"
+    },
+    {
+     "at": "2027-01-02T17:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172609"
+    },
+    {
+     "at": "2027-01-02T20:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172610"
+    },
+    {
+     "at": "2027-01-03T11:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172641"
+    },
+    {
+     "at": "2027-01-03T14:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172642"
+    },
+    {
+     "at": "2027-01-03T17:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172643"
+    },
+    {
+     "at": "2027-01-03T20:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172644"
+    },
+    {
+     "at": "2027-01-04T17:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172677"
+    },
+    {
+     "at": "2027-01-04T20:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172678"
+    },
+    {
+     "at": "2027-01-05T17:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172702"
+    },
+    {
+     "at": "2027-01-05T20:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172703"
+    },
+    {
+     "at": "2027-01-06T17:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172722"
+    },
+    {
+     "at": "2027-01-06T20:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172723"
+    },
+    {
+     "at": "2027-01-07T17:30",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172742"
+    },
+    {
+     "at": "2027-01-07T20:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172743"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World 3D",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3407",
+   "shows": [
+    {
+     "at": "2027-01-02T12:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172606"
+    },
+    {
+     "at": "2027-01-03T12:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172640"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3370",
+   "shows": [
+    {
+     "at": "2027-01-02T12:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172589"
+    },
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172590"
+    },
+    {
+     "at": "2027-01-02T19:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172591"
+    },
+    {
+     "at": "2027-01-03T12:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172623"
+    },
+    {
+     "at": "2027-01-03T16:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172624"
+    },
+    {
+     "at": "2027-01-03T19:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172625"
+    },
+    {
+     "at": "2027-01-04T16:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172658"
+    },
+    {
+     "at": "2027-01-04T19:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172659"
+    },
+    {
+     "at": "2027-01-05T16:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172690"
+    },
+    {
+     "at": "2027-01-05T19:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172691"
+    },
+    {
+     "at": "2027-01-06T16:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172710"
+    },
+    {
+     "at": "2027-01-06T19:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172711"
+    },
+    {
+     "at": "2027-01-07T16:00",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172730"
+    },
+    {
+     "at": "2027-01-07T19:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172731"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Doomsday 3D",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3290",
+   "shows": [
+    {
+     "at": "2027-01-02T14:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172596"
+    },
+    {
+     "at": "2027-01-02T17:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172597"
+    },
+    {
+     "at": "2027-01-03T14:20",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172630"
+    },
+    {
+     "at": "2027-01-03T17:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172631"
+    },
+    {
+     "at": "2027-01-04T17:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172665"
+    },
+    {
+     "at": "2027-01-05T17:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172695"
+    },
+    {
+     "at": "2027-01-06T17:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172715"
+    },
+    {
+     "at": "2027-01-07T17:40",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172735"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping 2D",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/start?film=3381",
+   "shows": [
+    {
+     "at": "2027-01-02T15:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172600"
+    },
+    {
+     "at": "2027-01-03T15:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172634"
+    },
+    {
+     "at": "2027-01-04T15:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172668"
+    },
+    {
+     "at": "2027-01-05T15:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172697"
+    },
+    {
+     "at": "2027-01-06T15:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172717"
+    },
+    {
+     "at": "2027-01-07T15:10",
+     "sold_out": false,
+     "url": "https://www.internet-ticketing.com/websales/sales/COMPEL/book?perfcode=172737"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

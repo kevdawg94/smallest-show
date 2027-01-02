@@ -1,0 +1,112 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "porcupine-homer",
+ "name": "The Porcupine Theater",
+ "city": "kenai",
+ "area": "Homer",
+ "region": "Homer",
+ "url": "https://porcupinetheater.com/",
+ "films": [
+  {
+   "title": "Monty Python and the Holy Grail",
+   "rating": null,
+   "runtime_min": 91,
+   "url": "https://porcupinetheater.com/",
+   "shows": [
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/328731/"
+    },
+    {
+     "at": "2027-01-03T19:30",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/328745/"
+    }
+   ]
+  },
+  {
+   "title": "Focker In-Law",
+   "rating": null,
+   "runtime_min": 105,
+   "url": "https://porcupinetheater.com/",
+   "shows": [
+    {
+     "at": "2027-01-02T17:30",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/328733/"
+    },
+    {
+     "at": "2027-01-03T16:30",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/328743/"
+    }
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "rating": null,
+   "runtime_min": 158,
+   "url": "https://porcupinetheater.com/",
+   "shows": [
+    {
+     "at": "2027-01-02T20:30",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/328735/"
+    },
+    {
+     "at": "2027-01-03T12:30",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/328741/"
+    }
+   ]
+  },
+  {
+   "title": "Nausicaa: of the Vally of the Wind",
+   "rating": null,
+   "runtime_min": 95,
+   "url": "https://porcupinetheater.com/",
+   "shows": [
+    {
+     "at": "2027-01-08T16:30",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/329128/"
+    }
+   ]
+  },
+  {
+   "title": "Roadless",
+   "rating": null,
+   "runtime_min": 54,
+   "url": "https://porcupinetheater.com/",
+   "shows": [
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/329130/"
+    }
+   ]
+  },
+  {
+   "title": "All I've Got & Then Some",
+   "rating": null,
+   "runtime_min": 79,
+   "url": "https://porcupinetheater.com/",
+   "shows": [
+    {
+     "at": "2027-01-08T21:00",
+     "sold_out": false,
+     "url": "https://porcupinetheater.com/purchase/329131/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

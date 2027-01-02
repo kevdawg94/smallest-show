@@ -1,0 +1,81 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "speed-cinema",
+ "name": "Speed Cinema",
+ "city": "louisville",
+ "area": "Old Louisville, Louisville",
+ "region": "Old Louisville & Downtown",
+ "url": "https://www.speedmuseum.org/cinema/",
+ "films": [
+  {
+   "title": "Nuisance Bear",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.speedmuseum.org/event/nuisance-bear-at-speed-cinema-2/",
+   "shows": [
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://9620.blackbaudhosting.com/9620/tickets?tab=2&txobjid=17487829-9604-4bec-b6a2-1954f30a3ea3"
+    },
+    {
+     "at": "2027-01-02T18:00",
+     "sold_out": false,
+     "url": "https://9620.blackbaudhosting.com/9620/tickets?tab=2&txobjid=14869ff7-ebdf-4921-8e2d-67b27590693d"
+    },
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://9620.blackbaudhosting.com/9620/tickets?tab=2&txobjid=43dce715-d25c-4198-8178-1243e5e97b14"
+    }
+   ]
+  },
+  {
+   "title": "Sunrise: A Song of Two Humans",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.speedmuseum.org/event/sunrise-a-song-of-two-humans-at-speed-cinema/",
+   "shows": [
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://9620.blackbaudhosting.com/9620/tickets?tab=2&txobjid=3b8978cc-4648-4fda-96f2-7a37b603d261"
+    }
+   ]
+  },
+  {
+   "title": "Being John Malkovich",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.speedmuseum.org/event/being-john-malkovich-at-speed-cinema/",
+   "shows": [
+    {
+     "at": "2027-01-07T18:00",
+     "sold_out": false,
+     "url": "https://9620.blackbaudhosting.com/9620/tickets?tab=2&txobjid=e88e093f-54a7-4112-b1c3-5d604ffe6f54"
+    }
+   ]
+  },
+  {
+   "title": "Minotaur",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.speedmuseum.org/event/minotaur-at-speed-cinema/",
+   "shows": [
+    {
+     "at": "2027-01-08T18:00",
+     "sold_out": false,
+     "url": "https://9620.blackbaudhosting.com/9620/tickets?tab=2&txobjid=2b1c3c04-b2e9-41c9-a53f-6ef900d65a16"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

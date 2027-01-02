@@ -1,0 +1,75 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "grand-yoakum",
+ "name": "The Grand Theater",
+ "city": "austin",
+ "area": "Yoakum",
+ "region": "Yoakum & Lavaca County",
+ "url": "https://www.yoakumgrandtheater.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=akqyqryynxx0dgmcavbe1gw0x0",
+   "shows": [
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/5851?siteToken=akqyqryynxx0dgmcavbe1gw0x0"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/5849?siteToken=akqyqryynxx0dgmcavbe1gw0x0"
+    },
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/5852?siteToken=akqyqryynxx0dgmcavbe1gw0x0"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/5850?siteToken=akqyqryynxx0dgmcavbe1gw0x0"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=akqyqryynxx0dgmcavbe1gw0x0",
+   "shows": [
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/5846?siteToken=akqyqryynxx0dgmcavbe1gw0x0"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/5844?siteToken=akqyqryynxx0dgmcavbe1gw0x0"
+    },
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/5847?siteToken=akqyqryynxx0dgmcavbe1gw0x0"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/5845?siteToken=akqyqryynxx0dgmcavbe1gw0x0"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

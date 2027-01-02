@@ -1,0 +1,891 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "temeku-cinemas",
+ "name": "Temeku Cinemas",
+ "city": "palmsprings",
+ "area": "Temecula",
+ "region": "Inland Empire",
+ "url": "https://tristonecinemas.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://www.tristonecinemas.com/movie/avengers-doomsday-infinity-vision/",
+   "shows": [
+    {
+     "at": "2027-01-02T09:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617505"
+    },
+    {
+     "at": "2027-01-02T09:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617509"
+    },
+    {
+     "at": "2027-01-02T10:40",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617510"
+    },
+    {
+     "at": "2027-01-02T11:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617512"
+    },
+    {
+     "at": "2027-01-02T12:20",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617514"
+    },
+    {
+     "at": "2027-01-02T13:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617516"
+    },
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617518"
+    },
+    {
+     "at": "2027-01-02T14:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617519"
+    },
+    {
+     "at": "2027-01-02T15:40",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617522"
+    },
+    {
+     "at": "2027-01-02T16:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617524"
+    },
+    {
+     "at": "2027-01-02T17:20",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617526"
+    },
+    {
+     "at": "2027-01-02T18:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617527"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617529"
+    },
+    {
+     "at": "2027-01-02T19:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617532"
+    },
+    {
+     "at": "2027-01-02T20:40",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617533"
+    },
+    {
+     "at": "2027-01-02T21:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617534"
+    },
+    {
+     "at": "2027-01-02T22:20",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617538"
+    },
+    {
+     "at": "2027-01-03T09:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617271"
+    },
+    {
+     "at": "2027-01-03T09:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617275"
+    },
+    {
+     "at": "2027-01-03T10:40",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617276"
+    },
+    {
+     "at": "2027-01-03T11:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617278"
+    },
+    {
+     "at": "2027-01-03T12:20",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617280"
+    },
+    {
+     "at": "2027-01-03T13:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617282"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617284"
+    },
+    {
+     "at": "2027-01-03T14:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617285"
+    },
+    {
+     "at": "2027-01-03T15:40",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617288"
+    },
+    {
+     "at": "2027-01-03T16:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617290"
+    },
+    {
+     "at": "2027-01-03T17:20",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617292"
+    },
+    {
+     "at": "2027-01-03T18:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617293"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617295"
+    },
+    {
+     "at": "2027-01-03T19:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617298"
+    },
+    {
+     "at": "2027-01-03T20:40",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617299"
+    },
+    {
+     "at": "2027-01-03T21:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617300"
+    },
+    {
+     "at": "2027-01-03T22:20",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617304"
+    },
+    {
+     "at": "2027-01-04T09:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617305"
+    },
+    {
+     "at": "2027-01-04T09:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617309"
+    },
+    {
+     "at": "2027-01-04T10:40",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617310"
+    },
+    {
+     "at": "2027-01-04T11:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617312"
+    },
+    {
+     "at": "2027-01-04T12:20",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617314"
+    },
+    {
+     "at": "2027-01-04T13:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617316"
+    },
+    {
+     "at": "2027-01-04T14:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617318"
+    },
+    {
+     "at": "2027-01-04T14:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617319"
+    },
+    {
+     "at": "2027-01-04T15:40",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617322"
+    },
+    {
+     "at": "2027-01-04T16:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617324"
+    },
+    {
+     "at": "2027-01-04T17:20",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617326"
+    },
+    {
+     "at": "2027-01-04T18:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617327"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617329"
+    },
+    {
+     "at": "2027-01-04T19:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617335"
+    },
+    {
+     "at": "2027-01-04T20:40",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617336"
+    },
+    {
+     "at": "2027-01-04T21:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617337"
+    },
+    {
+     "at": "2027-01-04T22:20",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617341"
+    },
+    {
+     "at": "2027-01-05T09:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617342"
+    },
+    {
+     "at": "2027-01-05T09:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617352"
+    },
+    {
+     "at": "2027-01-05T10:40",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617356"
+    },
+    {
+     "at": "2027-01-05T11:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617363"
+    },
+    {
+     "at": "2027-01-05T12:20",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617369"
+    },
+    {
+     "at": "2027-01-05T13:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617376"
+    },
+    {
+     "at": "2027-01-05T14:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617384"
+    },
+    {
+     "at": "2027-01-05T14:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617386"
+    },
+    {
+     "at": "2027-01-05T15:40",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617389"
+    },
+    {
+     "at": "2027-01-05T16:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617393"
+    },
+    {
+     "at": "2027-01-05T17:20",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617398"
+    },
+    {
+     "at": "2027-01-05T18:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617401"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617406"
+    },
+    {
+     "at": "2027-01-05T19:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617415"
+    },
+    {
+     "at": "2027-01-05T20:40",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617418"
+    },
+    {
+     "at": "2027-01-05T21:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617420"
+    },
+    {
+     "at": "2027-01-05T22:20",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617432"
+    },
+    {
+     "at": "2027-01-06T09:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617436"
+    },
+    {
+     "at": "2027-01-06T09:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617442"
+    },
+    {
+     "at": "2027-01-06T10:40",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617444"
+    },
+    {
+     "at": "2027-01-06T11:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617446"
+    },
+    {
+     "at": "2027-01-06T12:20",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617448"
+    },
+    {
+     "at": "2027-01-06T13:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617450"
+    },
+    {
+     "at": "2027-01-06T14:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617452"
+    },
+    {
+     "at": "2027-01-06T14:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617453"
+    },
+    {
+     "at": "2027-01-06T15:40",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617456"
+    },
+    {
+     "at": "2027-01-06T16:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617458"
+    },
+    {
+     "at": "2027-01-06T17:20",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617460"
+    },
+    {
+     "at": "2027-01-06T18:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617461"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617463"
+    },
+    {
+     "at": "2027-01-06T19:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617466"
+    },
+    {
+     "at": "2027-01-06T20:40",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617467"
+    },
+    {
+     "at": "2027-01-06T21:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/avengers-doomsday-infinity-vision/4617468"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 150,
+   "url": "https://www.tristonecinemas.com/movie/dune-part-three/",
+   "shows": [
+    {
+     "at": "2027-01-02T09:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617506"
+    },
+    {
+     "at": "2027-01-02T12:15",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617513"
+    },
+    {
+     "at": "2027-01-02T15:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617521"
+    },
+    {
+     "at": "2027-01-02T18:45",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617528"
+    },
+    {
+     "at": "2027-01-02T22:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617536"
+    },
+    {
+     "at": "2027-01-03T09:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617272"
+    },
+    {
+     "at": "2027-01-03T12:15",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617279"
+    },
+    {
+     "at": "2027-01-03T15:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617287"
+    },
+    {
+     "at": "2027-01-03T18:45",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617294"
+    },
+    {
+     "at": "2027-01-03T22:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617302"
+    },
+    {
+     "at": "2027-01-04T09:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617306"
+    },
+    {
+     "at": "2027-01-04T12:15",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617313"
+    },
+    {
+     "at": "2027-01-04T15:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617321"
+    },
+    {
+     "at": "2027-01-04T18:45",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617328"
+    },
+    {
+     "at": "2027-01-04T22:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617339"
+    },
+    {
+     "at": "2027-01-05T09:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617344"
+    },
+    {
+     "at": "2027-01-05T12:15",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617366"
+    },
+    {
+     "at": "2027-01-05T15:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617388"
+    },
+    {
+     "at": "2027-01-05T18:45",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617403"
+    },
+    {
+     "at": "2027-01-05T22:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617425"
+    },
+    {
+     "at": "2027-01-06T09:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617437"
+    },
+    {
+     "at": "2027-01-06T15:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617455"
+    },
+    {
+     "at": "2027-01-06T18:45",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617462"
+    },
+    {
+     "at": "2027-01-06T22:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/dune-part-three/4617470"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": 96,
+   "url": "https://www.tristonecinemas.com/movie/the-angry-birds-movie-3/",
+   "shows": [
+    {
+     "at": "2027-01-02T09:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617507"
+    },
+    {
+     "at": "2027-01-02T12:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617515"
+    },
+    {
+     "at": "2027-01-02T14:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617520"
+    },
+    {
+     "at": "2027-01-02T17:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617525"
+    },
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617531"
+    },
+    {
+     "at": "2027-01-02T21:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617535"
+    },
+    {
+     "at": "2027-01-03T09:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617273"
+    },
+    {
+     "at": "2027-01-03T12:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617281"
+    },
+    {
+     "at": "2027-01-03T14:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617286"
+    },
+    {
+     "at": "2027-01-03T17:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617291"
+    },
+    {
+     "at": "2027-01-03T19:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617297"
+    },
+    {
+     "at": "2027-01-03T21:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617301"
+    },
+    {
+     "at": "2027-01-04T09:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617307"
+    },
+    {
+     "at": "2027-01-04T12:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617315"
+    },
+    {
+     "at": "2027-01-04T14:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617320"
+    },
+    {
+     "at": "2027-01-04T17:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617325"
+    },
+    {
+     "at": "2027-01-04T19:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617334"
+    },
+    {
+     "at": "2027-01-04T21:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617338"
+    },
+    {
+     "at": "2027-01-05T09:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617346"
+    },
+    {
+     "at": "2027-01-05T12:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617373"
+    },
+    {
+     "at": "2027-01-05T14:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617387"
+    },
+    {
+     "at": "2027-01-05T17:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617396"
+    },
+    {
+     "at": "2027-01-05T19:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617412"
+    },
+    {
+     "at": "2027-01-05T21:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617422"
+    },
+    {
+     "at": "2027-01-06T09:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617438"
+    },
+    {
+     "at": "2027-01-06T12:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617449"
+    },
+    {
+     "at": "2027-01-06T14:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617454"
+    },
+    {
+     "at": "2027-01-06T17:10",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617459"
+    },
+    {
+     "at": "2027-01-06T19:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617465"
+    },
+    {
+     "at": "2027-01-06T21:50",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/the-angry-birds-movie-3/4617469"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "13",
+   "runtime_min": 121,
+   "url": "https://www.tristonecinemas.com/movie/jumanji-open-world/",
+   "shows": [
+    {
+     "at": "2027-01-02T09:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617508"
+    },
+    {
+     "at": "2027-01-02T10:45",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617511"
+    },
+    {
+     "at": "2027-01-02T13:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617517"
+    },
+    {
+     "at": "2027-01-02T16:15",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617523"
+    },
+    {
+     "at": "2027-01-02T19:15",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617530"
+    },
+    {
+     "at": "2027-01-02T22:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617537"
+    },
+    {
+     "at": "2027-01-03T09:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617274"
+    },
+    {
+     "at": "2027-01-03T10:45",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617277"
+    },
+    {
+     "at": "2027-01-03T13:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617283"
+    },
+    {
+     "at": "2027-01-03T16:15",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617289"
+    },
+    {
+     "at": "2027-01-03T19:15",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617296"
+    },
+    {
+     "at": "2027-01-03T22:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617303"
+    },
+    {
+     "at": "2027-01-04T09:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617308"
+    },
+    {
+     "at": "2027-01-04T10:45",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617311"
+    },
+    {
+     "at": "2027-01-04T13:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617317"
+    },
+    {
+     "at": "2027-01-04T16:15",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617323"
+    },
+    {
+     "at": "2027-01-04T19:15",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617332"
+    },
+    {
+     "at": "2027-01-04T22:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617340"
+    },
+    {
+     "at": "2027-01-05T09:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617349"
+    },
+    {
+     "at": "2027-01-05T10:45",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617359"
+    },
+    {
+     "at": "2027-01-05T13:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617380"
+    },
+    {
+     "at": "2027-01-05T16:15",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617391"
+    },
+    {
+     "at": "2027-01-05T19:15",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617409"
+    },
+    {
+     "at": "2027-01-05T22:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617430"
+    },
+    {
+     "at": "2027-01-06T09:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617439"
+    },
+    {
+     "at": "2027-01-06T10:45",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617445"
+    },
+    {
+     "at": "2027-01-06T13:30",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617451"
+    },
+    {
+     "at": "2027-01-06T16:15",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617457"
+    },
+    {
+     "at": "2027-01-06T19:15",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617464"
+    },
+    {
+     "at": "2027-01-06T22:00",
+     "sold_out": false,
+     "url": "https://www.tristonecinemas.com/checkout/showing/jumanji-open-world/4617471"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

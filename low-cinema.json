@@ -1,0 +1,116 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "low-cinema",
+ "name": "Low Cinema",
+ "city": "nyc",
+ "area": "Ridgewood",
+ "region": "Queens & beyond",
+ "url": "https://lowcinema.com/tickets/",
+ "films": [
+  {
+   "title": "HOPE",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lowcinema.com/tickets/",
+   "shows": [
+    {
+     "at": "2027-01-02T18:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/06781b1c-2a2a-4919-bd4c-38b7c24da85d/"
+    }
+   ]
+  },
+  {
+   "title": "Wallace & Gromit: The Classic Shorts",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lowcinema.com/tickets/",
+   "shows": [
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": true,
+     "url": "https://lowcinema.com/tickets/"
+    },
+    {
+     "at": "2027-01-03T15:45",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/d8e2131a-c9b3-4896-bfdd-7b267e46f1ab/"
+    }
+   ]
+  },
+  {
+   "title": "Reindeerspotting: Escape From Santaland",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lowcinema.com/tickets/",
+   "shows": [
+    {
+     "at": "2027-01-03T18:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/4772e7d3-cd4a-47f6-8f40-de87fb49f2ca/"
+    },
+    {
+     "at": "2027-01-03T20:15",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/8cc8c604-5479-4fe5-9a19-296303312c00/"
+    },
+    {
+     "at": "2027-01-04T18:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/2c7a7095-a0df-403d-801c-d2792e4b59f6/"
+    },
+    {
+     "at": "2027-01-04T20:15",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/0d645fa4-1dca-487d-825c-7ca9f30739b7/"
+    },
+    {
+     "at": "2027-01-05T18:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/3371b26a-05e0-4b7d-9563-9bed423d0ca1/"
+    },
+    {
+     "at": "2027-01-05T20:15",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/5945ef59-a068-4802-9249-0e37fb85fc52/"
+    },
+    {
+     "at": "2027-01-06T18:00",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/65077cbf-3f7c-445c-b8ae-660450225343/"
+    },
+    {
+     "at": "2027-01-06T20:15",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/c1bda900-0267-434c-92e8-b46875eb6692/"
+    }
+   ]
+  },
+  {
+   "title": "The Cruise",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://lowcinema.com/tickets/",
+   "shows": [
+    {
+     "at": "2027-01-08T18:00",
+     "sold_out": true,
+     "url": "https://lowcinema.com/tickets/"
+    },
+    {
+     "at": "2027-01-08T20:15",
+     "sold_out": false,
+     "url": "https://lowcinema.com/checkout/3ab87fdf-1d65-4681-8127-9eaf999eafc7/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

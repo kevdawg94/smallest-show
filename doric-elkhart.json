@@ -1,0 +1,50 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "doric-elkhart",
+ "name": "Doric Theater",
+ "city": "elkhart",
+ "area": "Elkhart",
+ "region": "Elkhart",
+ "url": "https://dorictheatre.com/",
+ "films": [
+  {
+   "title": "I Play Rocky",
+   "rating": "PG-13",
+   "runtime_min": 127,
+   "url": "https://tickets.dorictheatre.com/movie/i-play-rocky/",
+   "shows": [
+    {
+     "at": "2027-01-06T19:30",
+     "sold_out": false,
+     "url": "https://tickets.dorictheatre.com/checkout/showing/i-play-rocky/4561177"
+    },
+    {
+     "at": "2027-01-07T19:30",
+     "sold_out": false,
+     "url": "https://tickets.dorictheatre.com/checkout/showing/i-play-rocky/4561178"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 109,
+   "url": "https://tickets.dorictheatre.com/movie/hexed/",
+   "shows": [
+    {
+     "at": "2027-01-08T19:30",
+     "sold_out": false,
+     "url": "https://tickets.dorictheatre.com/checkout/showing/hexed/4561179"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

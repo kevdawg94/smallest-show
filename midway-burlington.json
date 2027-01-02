@@ -1,0 +1,42 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "midway-burlington",
+ "name": "Midway Theater",
+ "city": "burlingtonco",
+ "area": "Burlington",
+ "region": "Burlington",
+ "url": "https://www.themidwaytheater.org/",
+ "films": [
+  {
+   "title": "ZERO A.D.: The Birth of Christ",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=6jabdtcwrj9fgx3x1dtnjnmxa0",
+   "shows": [
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2209?siteToken=6jabdtcwrj9fgx3x1dtnjnmxa0"
+    },
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2210?siteToken=6jabdtcwrj9fgx3x1dtnjnmxa0"
+    },
+    {
+     "at": "2027-01-07T19:00",
+     "sold_out": false,
+     "url": "https://ticketing.uswest.veezi.com/purchase/2211?siteToken=6jabdtcwrj9fgx3x1dtnjnmxa0"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

@@ -1,0 +1,937 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "star-citycentre",
+ "name": "Star Cinema Grill CityCentre",
+ "city": "houston",
+ "area": "CityCentre",
+ "region": "Outside the Loop",
+ "url": "https://www.starcinemagrill.net/movie-theater/citycentre",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 165,
+   "url": "https://www.starcinemagrill.net/movie/CITYCENTRE/AVENGERS-DOOMSDAY",
+   "shows": [
+    {
+     "at": "2027-01-02T09:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movie/CITYCENTRE/AVENGERS-DOOMSDAY"
+    },
+    {
+     "at": "2027-01-02T10:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movie/CITYCENTRE/AVENGERS-DOOMSDAY"
+    },
+    {
+     "at": "2027-01-02T10:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158857000031"
+    },
+    {
+     "at": "2027-01-02T11:20",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158855000033"
+    },
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158860000032"
+    },
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158883000030"
+    },
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158888000031"
+    },
+    {
+     "at": "2027-01-02T16:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158864000025"
+    },
+    {
+     "at": "2027-01-02T17:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158875000032"
+    },
+    {
+     "at": "2027-01-02T18:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158854000030"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158867000031"
+    },
+    {
+     "at": "2027-01-02T20:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158856000025"
+    },
+    {
+     "at": "2027-01-02T21:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158874000032"
+    },
+    {
+     "at": "2027-01-02T21:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158862000030"
+    },
+    {
+     "at": "2027-01-02T22:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158887000031"
+    },
+    {
+     "at": "2027-01-03T09:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158912000032"
+    },
+    {
+     "at": "2027-01-03T10:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158922000030"
+    },
+    {
+     "at": "2027-01-03T10:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158893000031"
+    },
+    {
+     "at": "2027-01-03T11:20",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158891000033"
+    },
+    {
+     "at": "2027-01-03T13:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158896000032"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158919000030"
+    },
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158924000031"
+    },
+    {
+     "at": "2027-01-03T16:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158900000025"
+    },
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158911000032"
+    },
+    {
+     "at": "2027-01-03T18:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158890000030"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158903000031"
+    },
+    {
+     "at": "2027-01-03T20:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158892000025"
+    },
+    {
+     "at": "2027-01-03T21:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158910000032"
+    },
+    {
+     "at": "2027-01-03T21:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158898000030"
+    },
+    {
+     "at": "2027-01-03T22:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-158923000031"
+    },
+    {
+     "at": "2027-01-04T10:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159191000030"
+    },
+    {
+     "at": "2027-01-04T10:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159168000031"
+    },
+    {
+     "at": "2027-01-04T11:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159166000033"
+    },
+    {
+     "at": "2027-01-04T13:05",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159171000032"
+    },
+    {
+     "at": "2027-01-04T14:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159188000030"
+    },
+    {
+     "at": "2027-01-04T15:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159193000031"
+    },
+    {
+     "at": "2027-01-04T16:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159175000025"
+    },
+    {
+     "at": "2027-01-04T17:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159184000032"
+    },
+    {
+     "at": "2027-01-04T18:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159165000030"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159178000031"
+    },
+    {
+     "at": "2027-01-04T20:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159167000025"
+    },
+    {
+     "at": "2027-01-04T21:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159183000032"
+    },
+    {
+     "at": "2027-01-04T21:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159173000030"
+    },
+    {
+     "at": "2027-01-04T22:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159192000031"
+    },
+    {
+     "at": "2027-01-05T10:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159225000030"
+    },
+    {
+     "at": "2027-01-05T10:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159202000031"
+    },
+    {
+     "at": "2027-01-05T11:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159200000033"
+    },
+    {
+     "at": "2027-01-05T13:05",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159205000032"
+    },
+    {
+     "at": "2027-01-05T14:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159222000030"
+    },
+    {
+     "at": "2027-01-05T15:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159227000031"
+    },
+    {
+     "at": "2027-01-05T16:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159209000025"
+    },
+    {
+     "at": "2027-01-05T17:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159218000032"
+    },
+    {
+     "at": "2027-01-05T18:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159199000030"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159212000031"
+    },
+    {
+     "at": "2027-01-05T20:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159201000025"
+    },
+    {
+     "at": "2027-01-05T21:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159217000032"
+    },
+    {
+     "at": "2027-01-05T21:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159207000030"
+    },
+    {
+     "at": "2027-01-05T22:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159226000031"
+    },
+    {
+     "at": "2027-01-06T10:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159124000030"
+    },
+    {
+     "at": "2027-01-06T10:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159100000031"
+    },
+    {
+     "at": "2027-01-06T11:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159098000033"
+    },
+    {
+     "at": "2027-01-06T13:05",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159103000032"
+    },
+    {
+     "at": "2027-01-06T14:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159121000030"
+    },
+    {
+     "at": "2027-01-06T15:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159126000031"
+    },
+    {
+     "at": "2027-01-06T16:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159107000025"
+    },
+    {
+     "at": "2027-01-06T17:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159116000032"
+    },
+    {
+     "at": "2027-01-06T18:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159097000030"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159110000031"
+    },
+    {
+     "at": "2027-01-06T20:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159099000025"
+    },
+    {
+     "at": "2027-01-06T21:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159115000032"
+    },
+    {
+     "at": "2027-01-06T21:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159105000030"
+    },
+    {
+     "at": "2027-01-06T22:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/AVENGERS-DOOMSDAY/AV18439-159125000031"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": 113,
+   "url": "https://www.starcinemagrill.net/movie/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3",
+   "shows": [
+    {
+     "at": "2027-01-02T09:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movie/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3"
+    },
+    {
+     "at": "2027-01-02T11:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-158879000027"
+    },
+    {
+     "at": "2027-01-02T13:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-158881000025"
+    },
+    {
+     "at": "2027-01-02T17:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-158884000027"
+    },
+    {
+     "at": "2027-01-02T20:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-158885000027"
+    },
+    {
+     "at": "2027-01-03T09:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-158916000027"
+    },
+    {
+     "at": "2027-01-03T11:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-158915000027"
+    },
+    {
+     "at": "2027-01-03T13:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-158917000025"
+    },
+    {
+     "at": "2027-01-03T17:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-158920000027"
+    },
+    {
+     "at": "2027-01-03T20:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-158921000027"
+    },
+    {
+     "at": "2027-01-04T10:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-159162000024"
+    },
+    {
+     "at": "2027-01-04T11:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-159186000027"
+    },
+    {
+     "at": "2027-01-04T13:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-159187000025"
+    },
+    {
+     "at": "2027-01-04T17:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-159189000027"
+    },
+    {
+     "at": "2027-01-04T19:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-159190000027"
+    },
+    {
+     "at": "2027-01-05T10:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-159196000024"
+    },
+    {
+     "at": "2027-01-05T11:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-159220000027"
+    },
+    {
+     "at": "2027-01-05T13:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-159221000025"
+    },
+    {
+     "at": "2027-01-05T17:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-159223000027"
+    },
+    {
+     "at": "2027-01-05T19:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-159224000027"
+    },
+    {
+     "at": "2027-01-06T10:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-159094000024"
+    },
+    {
+     "at": "2027-01-06T11:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-159118000027"
+    },
+    {
+     "at": "2027-01-06T13:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-159119000025"
+    },
+    {
+     "at": "2027-01-06T17:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-159122000027"
+    },
+    {
+     "at": "2027-01-06T19:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/THE-ANGRY-BIRDS-MOVIE-3/TH15632-159123000027"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "rating": "PG-13",
+   "runtime_min": 140,
+   "url": "https://www.starcinemagrill.net/movie/CITYCENTRE/DUNE-PART-THREE",
+   "shows": [
+    {
+     "at": "2027-01-02T09:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movie/CITYCENTRE/DUNE-PART-THREE"
+    },
+    {
+     "at": "2027-01-02T15:10",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/DUNE-PART-THREE/DU6967-158869000033"
+    },
+    {
+     "at": "2027-01-02T18:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/DUNE-PART-THREE/DU6967-158859000033"
+    },
+    {
+     "at": "2027-01-02T22:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/DUNE-PART-THREE/DU6967-158889000033"
+    },
+    {
+     "at": "2027-01-03T09:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/DUNE-PART-THREE/DU6967-158906000026"
+    },
+    {
+     "at": "2027-01-03T15:10",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/DUNE-PART-THREE/DU6967-158905000033"
+    },
+    {
+     "at": "2027-01-03T18:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/DUNE-PART-THREE/DU6967-158895000033"
+    },
+    {
+     "at": "2027-01-03T22:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/DUNE-PART-THREE/DU6967-158925000033"
+    },
+    {
+     "at": "2027-01-04T14:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/DUNE-PART-THREE/DU6967-159180000033"
+    },
+    {
+     "at": "2027-01-04T18:20",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/DUNE-PART-THREE/DU6967-159170000033"
+    },
+    {
+     "at": "2027-01-04T22:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/DUNE-PART-THREE/DU6967-159195000024"
+    },
+    {
+     "at": "2027-01-05T14:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/DUNE-PART-THREE/DU6967-159214000033"
+    },
+    {
+     "at": "2027-01-05T18:20",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/DUNE-PART-THREE/DU6967-159204000033"
+    },
+    {
+     "at": "2027-01-05T22:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/DUNE-PART-THREE/DU6967-159229000024"
+    },
+    {
+     "at": "2027-01-06T14:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/DUNE-PART-THREE/DU6967-159112000033"
+    },
+    {
+     "at": "2027-01-06T18:20",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/DUNE-PART-THREE/DU6967-159102000033"
+    },
+    {
+     "at": "2027-01-06T22:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/DUNE-PART-THREE/DU6967-159127000024"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 136,
+   "url": "https://www.starcinemagrill.net/movie/CITYCENTRE/JUMANJI-OPEN-WORLD",
+   "shows": [
+    {
+     "at": "2027-01-02T09:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movie/CITYCENTRE/JUMANJI-OPEN-WORLD"
+    },
+    {
+     "at": "2027-01-02T10:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-158877000025"
+    },
+    {
+     "at": "2027-01-02T12:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-158863000024"
+    },
+    {
+     "at": "2027-01-02T14:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-158868000027"
+    },
+    {
+     "at": "2027-01-02T16:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-158865000024"
+    },
+    {
+     "at": "2027-01-02T19:20",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-158861000024"
+    },
+    {
+     "at": "2027-01-02T22:35",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-158882000024"
+    },
+    {
+     "at": "2027-01-03T09:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-158914000024"
+    },
+    {
+     "at": "2027-01-03T10:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-158913000025"
+    },
+    {
+     "at": "2027-01-03T12:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-158899000024"
+    },
+    {
+     "at": "2027-01-03T14:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-158904000027"
+    },
+    {
+     "at": "2027-01-03T16:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-158901000024"
+    },
+    {
+     "at": "2027-01-03T19:20",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-158897000024"
+    },
+    {
+     "at": "2027-01-03T22:35",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-158918000024"
+    },
+    {
+     "at": "2027-01-04T10:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-159185000025"
+    },
+    {
+     "at": "2027-01-04T12:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-159174000024"
+    },
+    {
+     "at": "2027-01-04T13:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-159179000027"
+    },
+    {
+     "at": "2027-01-04T16:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-159176000024"
+    },
+    {
+     "at": "2027-01-04T19:20",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-159172000024"
+    },
+    {
+     "at": "2027-01-04T21:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-159194000033"
+    },
+    {
+     "at": "2027-01-05T10:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-159219000025"
+    },
+    {
+     "at": "2027-01-05T12:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-159208000024"
+    },
+    {
+     "at": "2027-01-05T13:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-159213000027"
+    },
+    {
+     "at": "2027-01-05T16:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-159210000024"
+    },
+    {
+     "at": "2027-01-05T19:20",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-159206000024"
+    },
+    {
+     "at": "2027-01-05T21:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-159228000033"
+    },
+    {
+     "at": "2027-01-06T10:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-159117000025"
+    },
+    {
+     "at": "2027-01-06T12:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-159106000024"
+    },
+    {
+     "at": "2027-01-06T13:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-159111000027"
+    },
+    {
+     "at": "2027-01-06T16:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-159108000024"
+    },
+    {
+     "at": "2027-01-06T19:20",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-159104000024"
+    },
+    {
+     "at": "2027-01-06T21:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/JUMANJI-OPEN-WORLD/RS607541587185-159120000033"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": "R",
+   "runtime_min": 120,
+   "url": "https://www.starcinemagrill.net/movie/CITYCENTRE/WERWULF",
+   "shows": [
+    {
+     "at": "2027-01-02T12:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-158871000026"
+    },
+    {
+     "at": "2027-01-02T16:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-158872000026"
+    },
+    {
+     "at": "2027-01-02T19:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-158858000026"
+    },
+    {
+     "at": "2027-01-02T22:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-158873000026"
+    },
+    {
+     "at": "2027-01-03T12:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-158907000026"
+    },
+    {
+     "at": "2027-01-03T16:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-158908000026"
+    },
+    {
+     "at": "2027-01-03T19:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-158894000026"
+    },
+    {
+     "at": "2027-01-03T22:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-158909000026"
+    },
+    {
+     "at": "2027-01-04T10:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-159164000032"
+    },
+    {
+     "at": "2027-01-04T12:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-159181000026"
+    },
+    {
+     "at": "2027-01-04T15:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-159163000026"
+    },
+    {
+     "at": "2027-01-04T18:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-159169000026"
+    },
+    {
+     "at": "2027-01-04T21:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-159182000026"
+    },
+    {
+     "at": "2027-01-05T10:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-159198000032"
+    },
+    {
+     "at": "2027-01-05T12:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-159215000026"
+    },
+    {
+     "at": "2027-01-05T15:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-159197000026"
+    },
+    {
+     "at": "2027-01-05T18:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-159203000026"
+    },
+    {
+     "at": "2027-01-05T21:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-159216000026"
+    },
+    {
+     "at": "2027-01-06T10:00",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-159096000032"
+    },
+    {
+     "at": "2027-01-06T12:15",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-159113000026"
+    },
+    {
+     "at": "2027-01-06T15:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-159095000026"
+    },
+    {
+     "at": "2027-01-06T18:40",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-159101000026"
+    },
+    {
+     "at": "2027-01-06T21:45",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/WERWULF/RS732824558110-159114000026"
+    }
+   ]
+  },
+  {
+   "title": "Hunger Games: Sunrise on the Reaping",
+   "rating": "PG-13",
+   "runtime_min": 173,
+   "url": "https://www.starcinemagrill.net/movie/CITYCENTRE/HUNGER-GAMES-SUNRISE-ON-THE-REAPING",
+   "shows": [
+    {
+     "at": "2027-01-02T22:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HU28436-158866000027"
+    },
+    {
+     "at": "2027-01-03T22:55",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HU28436-158902000027"
+    },
+    {
+     "at": "2027-01-04T22:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HU28436-159177000027"
+    },
+    {
+     "at": "2027-01-05T22:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HU28436-159211000027"
+    },
+    {
+     "at": "2027-01-06T22:30",
+     "sold_out": false,
+     "url": "https://www.starcinemagrill.net/movies/CITYCENTRE/HUNGER-GAMES-SUNRISE-ON-THE-REAPING/HU28436-159109000027"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

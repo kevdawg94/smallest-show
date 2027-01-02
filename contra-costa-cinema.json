@@ -1,0 +1,910 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "contra-costa-cinema",
+ "name": "Contra Costa Cinema",
+ "city": "bay",
+ "area": "Martinez",
+ "region": "East Bay",
+ "url": "https://www.contracostacinema.com/",
+ "films": [
+  {
+   "title": "Avengers: Doomsday",
+   "rating": "PG-13",
+   "runtime_min": 151,
+   "url": "https://www.contracostacinema.com/movie/contracosta/AVENGERS-DOOMSDAY",
+   "shows": [
+    {
+     "at": "2027-01-02T11:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309472000605"
+    },
+    {
+     "at": "2027-01-02T11:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-307974000594"
+    },
+    {
+     "at": "2027-01-02T12:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-307981000501"
+    },
+    {
+     "at": "2027-01-02T14:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309473000605"
+    },
+    {
+     "at": "2027-01-02T15:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-307975000594"
+    },
+    {
+     "at": "2027-01-02T16:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-307983000501"
+    },
+    {
+     "at": "2027-01-02T18:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309474000605"
+    },
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-307976000594"
+    },
+    {
+     "at": "2027-01-02T19:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-307984000501"
+    },
+    {
+     "at": "2027-01-02T22:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309478000600"
+    },
+    {
+     "at": "2027-01-03T11:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309494000605"
+    },
+    {
+     "at": "2027-01-03T11:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-308825000600"
+    },
+    {
+     "at": "2027-01-03T12:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-308828000501"
+    },
+    {
+     "at": "2027-01-03T14:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309495000605"
+    },
+    {
+     "at": "2027-01-03T15:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-308826000594"
+    },
+    {
+     "at": "2027-01-03T15:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-308830000501"
+    },
+    {
+     "at": "2027-01-03T18:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309496000605"
+    },
+    {
+     "at": "2027-01-03T18:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-308827000594"
+    },
+    {
+     "at": "2027-01-03T19:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-308831000501"
+    },
+    {
+     "at": "2027-01-04T11:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309620000605"
+    },
+    {
+     "at": "2027-01-04T11:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309614000600"
+    },
+    {
+     "at": "2027-01-04T12:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309615000501"
+    },
+    {
+     "at": "2027-01-04T14:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309610000605"
+    },
+    {
+     "at": "2027-01-04T15:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309587000594"
+    },
+    {
+     "at": "2027-01-04T15:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309591000501"
+    },
+    {
+     "at": "2027-01-04T18:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309611000605"
+    },
+    {
+     "at": "2027-01-04T18:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309588000594"
+    },
+    {
+     "at": "2027-01-04T19:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309592000501"
+    },
+    {
+     "at": "2027-01-05T11:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309694000605"
+    },
+    {
+     "at": "2027-01-05T11:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309684000600"
+    },
+    {
+     "at": "2027-01-05T12:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309689000501"
+    },
+    {
+     "at": "2027-01-05T14:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309574000605"
+    },
+    {
+     "at": "2027-01-05T15:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309551000594"
+    },
+    {
+     "at": "2027-01-05T15:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309555000501"
+    },
+    {
+     "at": "2027-01-05T18:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309575000605"
+    },
+    {
+     "at": "2027-01-05T18:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309552000594"
+    },
+    {
+     "at": "2027-01-05T19:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309556000501"
+    },
+    {
+     "at": "2027-01-06T14:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309682000605"
+    },
+    {
+     "at": "2027-01-06T15:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309657000600"
+    },
+    {
+     "at": "2027-01-06T15:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309662000501"
+    },
+    {
+     "at": "2027-01-06T18:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309683000605"
+    },
+    {
+     "at": "2027-01-06T18:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309658000594"
+    },
+    {
+     "at": "2027-01-06T19:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/AVENGERS-DOOMSDAY/RS762595197436-309664000501"
+    }
+   ]
+  },
+  {
+   "title": "Jumanji: Open World",
+   "rating": "PG-13",
+   "runtime_min": 135,
+   "url": "https://www.contracostacinema.com/movie/contracosta/JUMANJI-OPEN-WORLD",
+   "shows": [
+    {
+     "at": "2027-01-02T11:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-309640000609"
+    },
+    {
+     "at": "2027-01-02T13:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-309482000609"
+    },
+    {
+     "at": "2027-01-02T16:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-309489000609"
+    },
+    {
+     "at": "2027-01-02T19:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-307995000609"
+    },
+    {
+     "at": "2027-01-02T22:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-309484000609"
+    },
+    {
+     "at": "2027-01-03T11:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-308838000609"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-308837000609"
+    },
+    {
+     "at": "2027-01-03T16:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-308836000609"
+    },
+    {
+     "at": "2027-01-03T19:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-308835000609"
+    },
+    {
+     "at": "2027-01-04T11:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-309617000609"
+    },
+    {
+     "at": "2027-01-04T14:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-309598000609"
+    },
+    {
+     "at": "2027-01-04T16:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-309597000609"
+    },
+    {
+     "at": "2027-01-04T19:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-309596000609"
+    },
+    {
+     "at": "2027-01-05T11:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-309691000609"
+    },
+    {
+     "at": "2027-01-05T14:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-309562000609"
+    },
+    {
+     "at": "2027-01-05T16:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-309561000609"
+    },
+    {
+     "at": "2027-01-05T19:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-309560000609"
+    },
+    {
+     "at": "2027-01-06T13:40",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-309670000609"
+    },
+    {
+     "at": "2027-01-06T16:25",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-309669000609"
+    },
+    {
+     "at": "2027-01-06T19:10",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/JUMANJI-OPEN-WORLD/RS826690954419-309668000609"
+    }
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "rating": "R",
+   "runtime_min": 120,
+   "url": "https://www.contracostacinema.com/movie/contracosta/WERWULF",
+   "shows": [
+    {
+     "at": "2027-01-02T11:05",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-309466000604"
+    },
+    {
+     "at": "2027-01-02T13:35",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-309487000606"
+    },
+    {
+     "at": "2027-01-02T16:35",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-309476000595"
+    },
+    {
+     "at": "2027-01-02T19:10",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-309486000606"
+    },
+    {
+     "at": "2027-01-02T21:55",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-309488000606"
+    },
+    {
+     "at": "2027-01-03T11:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-308840000604"
+    },
+    {
+     "at": "2027-01-03T13:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-308839000606"
+    },
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-308820000595"
+    },
+    {
+     "at": "2027-01-03T19:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-308821000595"
+    },
+    {
+     "at": "2027-01-04T11:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-309618000604"
+    },
+    {
+     "at": "2027-01-04T13:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-309600000606"
+    },
+    {
+     "at": "2027-01-04T17:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-309581000595"
+    },
+    {
+     "at": "2027-01-04T19:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-309582000595"
+    },
+    {
+     "at": "2027-01-05T11:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-309692000604"
+    },
+    {
+     "at": "2027-01-05T13:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-309564000606"
+    },
+    {
+     "at": "2027-01-05T17:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-309545000595"
+    },
+    {
+     "at": "2027-01-05T19:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-309546000595"
+    },
+    {
+     "at": "2027-01-06T13:35",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-309672000604"
+    },
+    {
+     "at": "2027-01-06T17:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-309653000595"
+    },
+    {
+     "at": "2027-01-06T19:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/WERWULF/RS732824558110-309654000595"
+    }
+   ]
+  },
+  {
+   "title": "The Angry Birds Movie 3",
+   "rating": "PG",
+   "runtime_min": 115,
+   "url": "https://www.contracostacinema.com/movie/contracosta/THE-ANGRY-BIRDS-MOVIE-3",
+   "shows": [
+    {
+     "at": "2027-01-02T11:10",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-309501000606"
+    },
+    {
+     "at": "2027-01-02T14:10",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-309475000595"
+    },
+    {
+     "at": "2027-01-02T16:40",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-309468000604"
+    },
+    {
+     "at": "2027-01-02T19:20",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-309479000595"
+    },
+    {
+     "at": "2027-01-02T21:20",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-309480000605"
+    },
+    {
+     "at": "2027-01-03T11:20",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-308841000606"
+    },
+    {
+     "at": "2027-01-03T14:35",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-308842000595"
+    },
+    {
+     "at": "2027-01-03T16:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-308818000606"
+    },
+    {
+     "at": "2027-01-03T18:55",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-308819000606"
+    },
+    {
+     "at": "2027-01-04T11:20",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-309619000606"
+    },
+    {
+     "at": "2027-01-04T14:35",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-309603000595"
+    },
+    {
+     "at": "2027-01-04T16:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-309579000606"
+    },
+    {
+     "at": "2027-01-04T18:55",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-309580000606"
+    },
+    {
+     "at": "2027-01-05T11:20",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-309693000606"
+    },
+    {
+     "at": "2027-01-05T14:35",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-309567000595"
+    },
+    {
+     "at": "2027-01-05T16:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-309543000606"
+    },
+    {
+     "at": "2027-01-05T18:55",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-309544000606"
+    },
+    {
+     "at": "2027-01-06T13:50",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-309675000606"
+    },
+    {
+     "at": "2027-01-06T16:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-309651000606"
+    },
+    {
+     "at": "2027-01-06T18:40",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/THE-ANGRY-BIRDS-MOVIE-3/RS922092655307-309652000606"
+    }
+   ]
+  },
+  {
+   "title": "Hexed",
+   "rating": "PG",
+   "runtime_min": 103,
+   "url": "https://www.contracostacinema.com/movie/contracosta/HEXED",
+   "shows": [
+    {
+     "at": "2027-01-02T11:35",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/HEXED/RS337475847986-309644000595"
+    },
+    {
+     "at": "2027-01-03T12:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/HEXED/RS337475847986-309646000595"
+    },
+    {
+     "at": "2027-01-04T12:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/HEXED/RS337475847986-309648000595"
+    },
+    {
+     "at": "2027-01-05T12:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/HEXED/RS337475847986-309686000595"
+    },
+    {
+     "at": "2027-01-06T14:25",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/HEXED/RS337475847986-309695000595"
+    }
+   ]
+  },
+  {
+   "title": "Mr. Irrelevant",
+   "rating": "PG-13",
+   "runtime_min": 125,
+   "url": "https://www.contracostacinema.com/movie/contracosta/MR-IRRELEVANT",
+   "shows": [
+    {
+     "at": "2027-01-02T12:10",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-309477000596"
+    },
+    {
+     "at": "2027-01-02T13:50",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-309465000604"
+    },
+    {
+     "at": "2027-01-02T16:20",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-309483000606"
+    },
+    {
+     "at": "2027-01-02T19:05",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-309467000604"
+    },
+    {
+     "at": "2027-01-02T22:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-309464000604"
+    },
+    {
+     "at": "2027-01-03T11:55",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-308834000596"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-308843000604"
+    },
+    {
+     "at": "2027-01-03T16:50",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-308844000604"
+    },
+    {
+     "at": "2027-01-03T19:40",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-308845000604"
+    },
+    {
+     "at": "2027-01-04T11:55",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-309616000596"
+    },
+    {
+     "at": "2027-01-04T14:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-309604000604"
+    },
+    {
+     "at": "2027-01-04T16:50",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-309605000604"
+    },
+    {
+     "at": "2027-01-04T19:40",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-309606000604"
+    },
+    {
+     "at": "2027-01-05T11:55",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-309690000596"
+    },
+    {
+     "at": "2027-01-05T14:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-309568000604"
+    },
+    {
+     "at": "2027-01-05T16:50",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-309569000604"
+    },
+    {
+     "at": "2027-01-05T19:40",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-309570000604"
+    },
+    {
+     "at": "2027-01-06T14:10",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-309676000596"
+    },
+    {
+     "at": "2027-01-06T16:20",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-309677000604"
+    },
+    {
+     "at": "2027-01-06T19:10",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/MR-IRRELEVANT/RS554924355341-309678000604"
+    }
+   ]
+  },
+  {
+   "title": "Dune Part Three",
+   "rating": "PG-13",
+   "runtime_min": 140,
+   "url": "https://www.contracostacinema.com/movie/contracosta/DUNE-PART-THREE",
+   "shows": [
+    {
+     "at": "2027-01-02T12:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-308038000610"
+    },
+    {
+     "at": "2027-01-02T13:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309485000608"
+    },
+    {
+     "at": "2027-01-02T15:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309470000596"
+    },
+    {
+     "at": "2027-01-02T15:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-308039000610"
+    },
+    {
+     "at": "2027-01-02T16:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-307961000608"
+    },
+    {
+     "at": "2027-01-02T18:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309469000596"
+    },
+    {
+     "at": "2027-01-02T18:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-308040000610"
+    },
+    {
+     "at": "2027-01-02T19:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-307985000608"
+    },
+    {
+     "at": "2027-01-02T21:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309481000596"
+    },
+    {
+     "at": "2027-01-02T21:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-307991000595"
+    },
+    {
+     "at": "2027-01-03T11:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309647000594"
+    },
+    {
+     "at": "2027-01-03T12:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-308829000608"
+    },
+    {
+     "at": "2027-01-03T14:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309492000596"
+    },
+    {
+     "at": "2027-01-03T15:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-308816000610"
+    },
+    {
+     "at": "2027-01-03T16:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-308832000608"
+    },
+    {
+     "at": "2027-01-03T18:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309493000596"
+    },
+    {
+     "at": "2027-01-03T18:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-308817000610"
+    },
+    {
+     "at": "2027-01-03T19:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-308833000608"
+    },
+    {
+     "at": "2027-01-04T11:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309613000594"
+    },
+    {
+     "at": "2027-01-04T12:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309590000608"
+    },
+    {
+     "at": "2027-01-04T14:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309607000596"
+    },
+    {
+     "at": "2027-01-04T15:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309577000610"
+    },
+    {
+     "at": "2027-01-04T16:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309593000608"
+    },
+    {
+     "at": "2027-01-04T18:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309608000596"
+    },
+    {
+     "at": "2027-01-04T18:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309578000610"
+    },
+    {
+     "at": "2027-01-04T19:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309594000608"
+    },
+    {
+     "at": "2027-01-05T11:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309685000594"
+    },
+    {
+     "at": "2027-01-05T12:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309687000608"
+    },
+    {
+     "at": "2027-01-05T14:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309688000596"
+    },
+    {
+     "at": "2027-01-05T15:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309541000610"
+    },
+    {
+     "at": "2027-01-05T16:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309557000608"
+    },
+    {
+     "at": "2027-01-05T18:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309572000596"
+    },
+    {
+     "at": "2027-01-05T18:45",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309542000610"
+    },
+    {
+     "at": "2027-01-05T19:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309558000608"
+    },
+    {
+     "at": "2027-01-06T15:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309698000594"
+    },
+    {
+     "at": "2027-01-06T16:05",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309665000608"
+    },
+    {
+     "at": "2027-01-06T17:00",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309680000596"
+    },
+    {
+     "at": "2027-01-06T18:30",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309650000610"
+    },
+    {
+     "at": "2027-01-06T19:15",
+     "sold_out": false,
+     "url": "https://www.contracostacinema.com/movies/contracosta/DUNE-PART-THREE/RS6085373655-309666000608"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

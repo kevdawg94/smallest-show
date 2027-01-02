@@ -1,0 +1,96 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "modern",
+ "name": "Magnolia at the Modern",
+ "city": "dfw",
+ "area": "Cultural District",
+ "region": "Fort Worth",
+ "url": "https://www.themodern.org/films",
+ "films": [
+  {
+   "title": "Labyrinth",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.themodern.org/film/labyrinth",
+   "shows": [
+    {
+     "at": "2027-01-02T12:00",
+     "sold_out": false,
+     "url": "https://www.themodern.org/film/labyrinth"
+    }
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.themodern.org/film/i-play-rocky",
+   "shows": [
+    {
+     "at": "2027-01-02T17:00",
+     "sold_out": false,
+     "url": "https://www.themodern.org/film/i-play-rocky"
+    },
+    {
+     "at": "2027-01-03T11:30",
+     "sold_out": false,
+     "url": "https://www.themodern.org/film/i-play-rocky"
+    },
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://www.themodern.org/film/i-play-rocky"
+    },
+    {
+     "at": "2027-01-03T16:30",
+     "sold_out": false,
+     "url": "https://www.themodern.org/film/i-play-rocky"
+    }
+   ]
+  },
+  {
+   "title": "The Women",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.themodern.org/film/women-0",
+   "shows": [
+    {
+     "at": "2027-01-06T14:00",
+     "sold_out": false,
+     "url": "https://www.themodern.org/film/women-0"
+    }
+   ]
+  },
+  {
+   "title": "Tender Loving Care",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.themodern.org/film/tender-loving-care",
+   "shows": [
+    {
+     "at": "2027-01-08T16:00",
+     "sold_out": false,
+     "url": "https://www.themodern.org/film/tender-loving-care"
+    },
+    {
+     "at": "2027-01-08T18:00",
+     "sold_out": false,
+     "url": "https://www.themodern.org/film/tender-loving-care"
+    },
+    {
+     "at": "2027-01-08T20:00",
+     "sold_out": false,
+     "url": "https://www.themodern.org/film/tender-loving-care"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

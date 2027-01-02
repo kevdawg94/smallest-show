@@ -1,0 +1,37 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "ada-theatre",
+ "name": "Ada Theatre",
+ "city": "toledo",
+ "area": "Ada",
+ "region": "Kenton, Ada & Van Wert",
+ "url": "https://adatheatre.com/",
+ "films": [
+  {
+   "title": "Avengers Doomsday",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://adatheatre.com/",
+   "shows": [
+    {
+     "at": "2027-01-02T15:30",
+     "sold_out": false,
+     "url": "https://adatheatre.com/"
+    },
+    {
+     "at": "2027-01-03T15:30",
+     "sold_out": false,
+     "url": "https://adatheatre.com/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}

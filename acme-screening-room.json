@@ -1,0 +1,84 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "acme-screening-room",
+ "name": "ACME Screening Room",
+ "city": "philly",
+ "area": "Lambertville, NJ",
+ "region": "Suburbs",
+ "url": "https://acmescreeningroom.org/",
+ "films": [
+  {
+   "title": "New York Cat Film Festival - 2027",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.acmescreeningroom.org/now-playing/new-york-cat-film-festival-2027",
+   "shows": [
+    {
+     "at": "2027-01-02T17:00",
+     "sold_out": false,
+     "url": "https://ci.ovationtix.com/35991/production/1299960"
+    }
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.acmescreeningroom.org/now-playing/club-kid-fl9xy-9r4y6-pklxs",
+   "shows": [
+    {
+     "at": "2027-01-02T19:00",
+     "sold_out": false,
+     "url": "https://ci.ovationtix.com/35991/production/1298352"
+    }
+   ]
+  },
+  {
+   "title": "The Only Living Pickpocket in New York",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.acmescreeningroom.org/now-playing/the-only-living-pickpocket-in-new-york-zpf6p-ww6p7-sl4rx-78gz3-5sysg",
+   "shows": [
+    {
+     "at": "2027-01-03T14:45",
+     "sold_out": false,
+     "url": "https://ci.ovationtix.com/35991/production/1296262"
+    }
+   ]
+  },
+  {
+   "title": "Mouse",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.acmescreeningroom.org/now-playing/mouse-l7xxs",
+   "shows": [
+    {
+     "at": "2027-01-03T16:25",
+     "sold_out": false,
+     "url": "https://ci.ovationtix.com/35991/production/1299787"
+    }
+   ]
+  },
+  {
+   "title": "Foreign Fridays: Reprise",
+   "rating": null,
+   "runtime_min": null,
+   "url": "https://www.acmescreeningroom.org/now-playing/foreign-fridays-reprise",
+   "shows": [
+    {
+     "at": "2027-01-08T19:00",
+     "sold_out": false,
+     "url": "https://ci.ovationtix.com/35991/production/1299703"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T08:23",
+ "error": null,
+ "warning": null
+}

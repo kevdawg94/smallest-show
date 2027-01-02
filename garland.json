@@ -1,0 +1,63 @@
+{
+ "generated_at": "2027-01-02T08:23",
+ "tz": "America/Los_Angeles",
+ "window": [
+  "2027-01-02",
+  "2027-01-09"
+ ],
+ "id": "garland",
+ "name": "Garland Theater",
+ "city": "spokane",
+ "area": "Garland District",
+ "region": "Garland & North Spokane",
+ "url": "https://garlandtheater.org/showtimes/",
+ "films": [
+  {
+   "title": "Prince of Egypt",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://garlandtheater.org/showtimes/",
+   "shows": [
+    {
+     "at": "2027-01-02T14:00",
+     "sold_out": false,
+     "url": "https://garlandtheater.org/event/prince-of-egypt-free-admission-5/"
+    }
+   ]
+  },
+  {
+   "title": "Les Miserables",
+   "rating": "PG-13",
+   "runtime_min": null,
+   "url": "https://garlandtheater.org/showtimes/",
+   "shows": [
+    {
+     "at": "2027-01-02T17:00",
+     "sold_out": false,
+     "url": "https://square.link/u/1e85Rtdx"
+    },
+    {
+     "at": "2027-01-03T17:00",
+     "sold_out": false,
+     "url": "https://square.link/u/i47vjZu5"
+    }
+   ]
+  },
+  {
+   "title": "The Prince of Egypt",
+   "rating": "PG",
+   "runtime_min": null,
+   "url": "https://garlandtheater.org/showtimes/",
+   "shows": [
+    {
+     "at": "2027-01-03T14:00",
+     "sold_out": false,
+     "url": "https://garlandtheater.org/event/the-prince-of-egypt-free-admission/"
+    }
+   ]
+  }
+ ],
+ "fetched_at": "2027-01-02T02:23",
+ "error": null,
+ "warning": null
+}
